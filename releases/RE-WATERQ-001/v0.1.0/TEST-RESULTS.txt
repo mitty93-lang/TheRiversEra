@@ -1,0 +1,15 @@
+test_censored_crossing (test_mineralband.MineralTests.test_censored_crossing) ... ok
+test_censored_endpoints_with_grid (test_mineralband.MineralTests.test_censored_endpoints_with_grid) ... ok
+test_cli (test_mineralband.MineralTests.test_cli) ... ok
+test_exact_components_conserve (test_mineralband.MineralTests.test_exact_components_conserve) ... ok
+test_independent_molar_mass_check (test_mineralband.MineralTests.test_independent_molar_mass_check) ... ok
+test_invalid_concentrations (test_mineralband.MineralTests.test_invalid_concentrations) ... ok
+test_invalid_rows (test_mineralband.MineralTests.test_invalid_rows) ... ok
+test_saturated_components (test_mineralband.MineralTests.test_saturated_components) ... ok
+test_unrounded_classes (test_mineralband.MineralTests.test_unrounded_classes) ... ok
+test_usgs_coefficients (test_mineralband.MineralTests.test_usgs_coefficients) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.102s
+
+OK

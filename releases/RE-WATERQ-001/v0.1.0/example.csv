@@ -1,0 +1,4 @@
+sample,calcium_mg_L,magnesium_mg_L,alkalinity_as_CaCO3_mg_L
+both quantified,40.08,24.312,160
+one reporting limit,23,<5,60
+both limits,<20,<10,

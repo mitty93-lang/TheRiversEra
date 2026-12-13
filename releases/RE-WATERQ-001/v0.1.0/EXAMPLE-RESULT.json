@@ -1,0 +1,65 @@
+{
+  "unit": "mg/L as CaCO3",
+  "high_class_cutoffs_inclusive": [
+    60,
+    120,
+    180
+  ],
+  "samples": [
+    {
+      "sample": "both quantified",
+      "hardness": {
+        "minimum": "200.196576",
+        "maximum": "200.196576",
+        "maximum_excluded": false
+      },
+      "possible_classes": [
+        "very hard"
+      ],
+      "carbonate_hardness": {
+        "minimum": "160",
+        "maximum": "160",
+        "maximum_excluded": false
+      },
+      "noncarbonate_hardness": {
+        "minimum": "40.196576",
+        "maximum": "40.196576",
+        "maximum_excluded": false
+      }
+    },
+    {
+      "sample": "one reporting limit",
+      "hardness": {
+        "minimum": "57.431",
+        "maximum": "78.021",
+        "maximum_excluded": true
+      },
+      "possible_classes": [
+        "soft",
+        "moderately hard"
+      ],
+      "carbonate_hardness": {
+        "minimum": "57.431",
+        "maximum": "60",
+        "maximum_excluded": false
+      },
+      "noncarbonate_hardness": {
+        "minimum": "0",
+        "maximum": "18.021",
+        "maximum_excluded": true
+      }
+    },
+    {
+      "sample": "both limits",
+      "hardness": {
+        "minimum": "0.000",
+        "maximum": "91.120",
+        "maximum_excluded": true
+      },
+      "possible_classes": [
+        "soft",
+        "moderately hard"
+      ]
+    }
+  ]
+}
