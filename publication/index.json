@@ -647,6 +647,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d66d5132c141f8cfdac227f4b5e3336d7738604/releases/RE-WAVE-001/CrestSpan-v0.1.0.zip",
       "sha256": "714e027440cf63ed3fc28f1e1ee6a032342f0026dc5a53e5dc2fefe23f207561",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-APPORT-001",
+      "name": "SeatLedger",
+      "version": "0.1.0",
+      "source": "releases/RE-APPORT-001/v0.1.0",
+      "archive": "releases/RE-APPORT-001/SeatLedger-v0.1.0.zip",
+      "project_page": "projects/seatledger/README.md",
+      "version_page": "releases/RE-APPORT-001/v0.1.0/README.md",
+      "evidence": "Reproduces historical equal-proportions apportionment and traces the seat-priority calculation.",
+      "tests": 10,
+      "artifact_commit": "27a16e148636cd4318e15696c27478dafe775891",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27a16e148636cd4318e15696c27478dafe775891/releases/RE-APPORT-001/SeatLedger-v0.1.0.zip",
+      "sha256": "9cde02b0dc101930bd239823ffecd12191bbdca062f9eef1808d147751817560",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

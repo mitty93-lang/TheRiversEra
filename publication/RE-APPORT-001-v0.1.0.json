@@ -1,0 +1,30 @@
+{
+  "project_id": "RE-APPORT-001",
+  "name": "SeatLedger",
+  "version": "0.1.0",
+  "source": "releases/RE-APPORT-001/v0.1.0",
+  "archive": "releases/RE-APPORT-001/SeatLedger-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "9cde02b0dc101930bd239823ffecd12191bbdca062f9eef1808d147751817560",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "27a16e148636cd4318e15696c27478dafe775891",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27a16e148636cd4318e15696c27478dafe775891/releases/RE-APPORT-001/SeatLedger-v0.1.0.zip",
+  "project_page": "projects/seatledger/README.md",
+  "version_page": "releases/RE-APPORT-001/v0.1.0/README.md",
+  "evidence": "Reproduces historical equal-proportions apportionment and traces the seat-priority calculation.",
+  "scheduled_for": "2026-12-13T23:20:00Z",
+  "expected_parent": "b8784ef773437a0c75330560f4f11615bb8509c4",
+  "source_manifest_sha256": "706df2447f60d4de2ef2436c583437f4376bcbbda4b46064f6de9fe2e0618b94",
+  "archive_bytes": 9475,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "2cf87ca6cec3ef65f10ab791e199ef03bb3fe72abe17c9c643d7ad043c56c6b1",
+  "census_csv_sha256": "97ba8058178fae9db514d1d11b6c5f8f03c39e07a044e991cbf5c511b2537678",
+  "references": [
+    "https://cdn.www.census.gov/topics/public-sector/congressional-apportionment/about/computing.html",
+    "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment-2020-table01.pdf",
+    "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/2020PriorityValues.pdf#page=8",
+    "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment-2020-tableB.pdf"
+  ]
+}

@@ -83,3 +83,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - EcoCount v0.1.0: Compares observed diversity and expected richness at equal sample depth. Project: projects/ecocount/README.md; release: releases/RE-ECO-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/851adf2cee78f191b57a778b47f393d566dc9729/releases/RE-ECO-001/EcoCount-v0.1.0.zip
 
 - CrestSpan v0.1.0: Calculates idealized gravity-wave wavelength and wave-envelope speed at finite depth. Project: projects/crestspan/README.md; release: releases/RE-WAVE-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d66d5132c141f8cfdac227f4b5e3336d7738604/releases/RE-WAVE-001/CrestSpan-v0.1.0.zip
+
+- SeatLedger v0.1.0: Reproduces historical equal-proportions apportionment and traces the seat-priority calculation. Project: projects/seatledger/README.md; release: releases/RE-APPORT-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27a16e148636cd4318e15696c27478dafe775891/releases/RE-APPORT-001/SeatLedger-v0.1.0.zip
