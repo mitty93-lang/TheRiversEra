@@ -1,0 +1,15 @@
+test_chain_rejects_bad_input (test_levelledger.LevelTests.test_chain_rejects_bad_input) ... ok
+test_cli (test_levelledger.LevelTests.test_cli) ... ok
+test_closed_circuit (test_levelledger.LevelTests.test_closed_circuit) ... ok
+test_criterion_contract (test_levelledger.LevelTests.test_criterion_contract) ... ok
+test_equal_boundary_exact (test_levelledger.LevelTests.test_equal_boundary_exact) ... ok
+test_failed_closure_not_adjusted (test_levelledger.LevelTests.test_failed_closure_not_adjusted) ... ok
+test_independent_weighted_constraints (test_levelledger.LevelTests.test_independent_weighted_constraints) ... ok
+test_ngs_manual_worked_tolerance (test_levelledger.LevelTests.test_ngs_manual_worked_tolerance) ... ok
+test_reverse_run_sign (test_levelledger.LevelTests.test_reverse_run_sign) ... ok
+test_usgs_gage_limit_and_cap (test_levelledger.LevelTests.test_usgs_gage_limit_and_cap) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.133s
+
+OK

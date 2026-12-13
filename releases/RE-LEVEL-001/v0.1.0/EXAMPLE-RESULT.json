@@ -1,0 +1,31 @@
+{
+  "criterion": "distance",
+  "within_closure_tolerance": true,
+  "setups": 2,
+  "distance_m": "1600.000000000",
+  "raw_end_m": "100.503000000",
+  "known_end_m": "100.500000000",
+  "observed_minus_known_mm": "3.000000000",
+  "tolerance_mm": "3.794733192",
+  "balance_applied": true,
+  "setups_detail": [
+    {
+      "from": "START",
+      "to": "TURN_A",
+      "distance_m": "600.000000000",
+      "observed_change_m": "0.800000000",
+      "raw_elevation_m": "100.800000000",
+      "distance_weighted_correction_mm": "-1.125000000",
+      "balanced_elevation_m": "100.798875000"
+    },
+    {
+      "from": "TURN_A",
+      "to": "END",
+      "distance_m": "1000.000000000",
+      "observed_change_m": "-0.297000000",
+      "raw_elevation_m": "100.503000000",
+      "distance_weighted_correction_mm": "-1.875000000",
+      "balanced_elevation_m": "100.500000000"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+from,to,backsight_m,foresight_m,distance_m
+START,TURN_A,2.2,1.4,600
+TURN_A,END,0.903,1.2,1000
