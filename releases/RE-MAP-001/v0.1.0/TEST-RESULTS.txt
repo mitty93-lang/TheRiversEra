@@ -1,0 +1,15 @@
+test_antimeridian_deduplicates_world_tile (test_mapcell.MapCellTest.test_antimeridian_deduplicates_world_tile) ... ok
+test_antimeridian_splits_at_zoom_four (test_mapcell.MapCellTest.test_antimeridian_splits_at_zoom_four) ... ok
+test_csv_guard_and_expected_mirror_points (test_mapcell.MapCellTest.test_csv_guard_and_expected_mirror_points) ... ok
+test_half_open_edges_do_not_add_extra_tiles (test_mapcell.MapCellTest.test_half_open_edges_do_not_add_extra_tiles) ... ok
+test_independent_geographic_rectangular_intersection (test_mapcell.MapCellTest.test_independent_geographic_rectangular_intersection) ... ok
+test_inverse_tile_extents_retain_representative_centroids (test_mapcell.MapCellTest.test_inverse_tile_extents_retain_representative_centroids) ... ok
+test_ogc_world_grid (test_mapcell.MapCellTest.test_ogc_world_grid) ... ok
+test_osm_published_hachiko (test_mapcell.MapCellTest.test_osm_published_hachiko) ... ok
+test_point_date_line_alias (test_mapcell.MapCellTest.test_point_date_line_alias) ... ok
+test_reject_degenerate_invalid_or_nan_input (test_mapcell.MapCellTest.test_reject_degenerate_invalid_or_nan_input) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.094s
+
+OK
