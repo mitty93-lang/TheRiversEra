@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "mode": "duration",
+  "period_hours": 24.0,
+  "represented_hours": 23.0,
+  "missing_hours": 1.0,
+  "rated_kw": 5000.0,
+  "gross_kwh": 55200.0,
+  "net_kwh": 48244.8,
+  "measured_or_modelled_capacity_factor": 0.48,
+  "fraction_of_covered_hours_below_cut_in": 0.17391304347826086,
+  "fraction_of_covered_hours_at_or_above_cut_out": 0.043478260869565216,
+  "refinement": null
+}

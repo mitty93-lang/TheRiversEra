@@ -1,0 +1,15 @@
+test_cli_fixture (test_windcurve.WindCurveTest.test_cli_fixture) ... ok
+test_cut_in_cutout_and_rated (test_windcurve.WindCurveTest.test_cut_in_cutout_and_rated) ... ok
+test_duration_cannot_exceed_period (test_windcurve.WindCurveTest.test_duration_cannot_exceed_period) ... ok
+test_exact_exponential_benchmark (test_windcurve.WindCurveTest.test_exact_exponential_benchmark) ... ok
+test_input_does_not_admit_unphysical_loss (test_windcurve.WindCurveTest.test_input_does_not_admit_unphysical_loss) ... ok
+test_invalid_curve_and_resource (test_windcurve.WindCurveTest.test_invalid_curve_and_resource) ... ok
+test_partial_duration_is_not_extrapolated (test_windcurve.WindCurveTest.test_partial_duration_is_not_extrapolated) ... ok
+test_refined_example_is_stable (test_windcurve.WindCurveTest.test_refined_example_is_stable) ... ok
+test_segment_interpolation (test_windcurve.WindCurveTest.test_segment_interpolation) ... ok
+test_zero_availability (test_windcurve.WindCurveTest.test_zero_availability) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.152s
+
+OK
