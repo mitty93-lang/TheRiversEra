@@ -1,0 +1,3 @@
+FlexEigen v0.1.0: 10 Python tests pass, including analytic NASA root comparison,
+independent numerical energy-method static displacement, model shape and unit checks,
+diagnostics, malformed inputs, and exact actual CLI output.

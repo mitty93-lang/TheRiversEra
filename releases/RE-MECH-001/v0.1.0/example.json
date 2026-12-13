@@ -1,0 +1,11 @@
+{
+  "length": 500,
+  "length_unit": "mm",
+  "section": {"type":"rectangle","width":25,"height":8},
+  "young_modulus_gpa": 69,
+  "density_kg_m3": 2700,
+  "point_force_n": 1,
+  "uniform_load_n_m": 2,
+  "modes": 4,
+  "sample_positions": [0, 0.25, 0.5, 0.75, 1]
+}
