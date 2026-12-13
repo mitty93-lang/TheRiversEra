@@ -1,0 +1,19 @@
+{
+  "reference_c": "20",
+  "specimen_at_reference_mm": {
+    "nominal": "100.000000000",
+    "low": "99.999305086",
+    "high": "100.000684922"
+  },
+  "master_at_reference_mm": {
+    "nominal": "100.000000000",
+    "low": "99.999683018",
+    "high": "100.000312983"
+  },
+  "specimen_minus_master_um": {
+    "nominal": "0.000000000",
+    "low": "-1.007895841",
+    "high": "1.001902218"
+  },
+  "comparison": "overlap"
+}

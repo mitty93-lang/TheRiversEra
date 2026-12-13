@@ -1,0 +1,15 @@
+test_bad_input (test_benchdatum.BenchTests.test_bad_input) ... ok
+test_below_reference (test_benchdatum.BenchTests.test_below_reference) ... ok
+test_cli (test_benchdatum.BenchTests.test_cli) ... ok
+test_comparison_categories (test_benchdatum.BenchTests.test_comparison_categories) ... ok
+test_independent_dense_grid (test_benchdatum.BenchTests.test_independent_dense_grid) ... ok
+test_negative_and_zero_cte (test_benchdatum.BenchTests.test_negative_and_zero_cte) ... ok
+test_nist_faq_23 (test_benchdatum.BenchTests.test_nist_faq_23) ... ok
+test_nist_p30_steel (test_benchdatum.BenchTests.test_nist_p30_steel) ... ok
+test_nist_p32_comparison (test_benchdatum.BenchTests.test_nist_p32_comparison) ... ok
+test_outward_rounding (test_benchdatum.BenchTests.test_outward_rounding) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.105s
+
+OK

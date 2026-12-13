@@ -1,0 +1,14 @@
+{
+  "reference_c": "20",
+  "specimen": {
+    "length_mm": ["100.012", "0.0002"],
+    "temperature_c": ["25", "0.1"],
+    "cte_um_per_m_c": ["24", "0.5"]
+  },
+  "master": {
+    "length_mm": ["100.00575", "0.0001"],
+    "temperature_c": ["25", "0.1"],
+    "cte_um_per_m_c": ["11.5", "0.2"]
+  },
+  "comparison_tolerance_um": "0.5"
+}
