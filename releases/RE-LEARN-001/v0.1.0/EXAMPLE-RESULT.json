@@ -1,0 +1,84 @@
+{
+  "complete": true,
+  "daily_capacity": [
+    {
+      "assigned_minutes": 20,
+      "available_minutes": 30,
+      "date": "2026-12-13",
+      "remaining_minutes": 10
+    },
+    {
+      "assigned_minutes": 20,
+      "available_minutes": 20,
+      "date": "2026-12-14",
+      "remaining_minutes": 0
+    },
+    {
+      "assigned_minutes": 20,
+      "available_minutes": 25,
+      "date": "2026-12-18",
+      "remaining_minutes": 5
+    },
+    {
+      "assigned_minutes": 20,
+      "available_minutes": 20,
+      "date": "2026-12-21",
+      "remaining_minutes": 0
+    }
+  ],
+  "requested_reviews": 4,
+  "scheduled": [
+    {
+      "minutes": 20,
+      "review": 1,
+      "scheduled": "2026-12-13",
+      "shift_days": 0,
+      "target": "2026-12-13",
+      "topic": "Geometry",
+      "window": [
+        "2026-12-13",
+        "2026-12-13"
+      ]
+    },
+    {
+      "minutes": 20,
+      "review": 1,
+      "scheduled": "2026-12-14",
+      "shift_days": 1,
+      "target": "2026-12-13",
+      "topic": "Vocabulary",
+      "window": [
+        "2026-12-13",
+        "2026-12-14"
+      ]
+    },
+    {
+      "minutes": 20,
+      "review": 2,
+      "scheduled": "2026-12-18",
+      "shift_days": 0,
+      "target": "2026-12-18",
+      "topic": "Vocabulary",
+      "window": [
+        "2026-12-18",
+        "2026-12-18"
+      ]
+    },
+    {
+      "minutes": 20,
+      "review": 2,
+      "scheduled": "2026-12-21",
+      "shift_days": 0,
+      "target": "2026-12-21",
+      "topic": "Geometry",
+      "window": [
+        "2026-12-21",
+        "2026-12-21"
+      ]
+    }
+  ],
+  "scheduled_count": 4,
+  "schema": "recallgarden.plan.v1",
+  "total_shift_days": 1,
+  "unscheduled": []
+}

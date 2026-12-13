@@ -1,0 +1,10 @@
+RecallGarden v0.1.0 qualification
+12 tests from source and clean ZIP.
+150 deterministic small assignment cases matched exhaustive enumeration of
+maximum scheduled count and minimum total shift. Boundary fixture: 200 exact
+matches on a 366-day availability ledger, zero shift. Covered strict partial
+exit, capacity accounting, no-slot vs contention, past windows, chronological
+windows, leap dates, input limits, duplicate JSON keys, and stable ordering.
+The supplied worked plan schedules all four sessions in four daily slots,
+moving one flexible session one day so the fixed request keeps its only slot.
+The extracted sample CLI JSON and rebuilt ZIP both byte-match the originals.
