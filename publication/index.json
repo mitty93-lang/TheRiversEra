@@ -297,6 +297,22 @@
       "artifact_commit": "6b218a34fcd90198cea17baeb8d828381d856bf1",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b218a34fcd90198cea17baeb8d828381d856bf1/releases/RE-ACCESS-003/CuePace-v0.1.0.zip",
       "evidence": "Audits WebVTT caption pacing, line length, duration, and overlap offline."
+    },
+    {
+      "project_id": "RE-LEARN-001",
+      "name": "RecallGarden",
+      "version": "0.1.0",
+      "source": "releases/RE-LEARN-001/v0.1.0",
+      "archive": "releases/RE-LEARN-001/RecallGarden-v0.1.0.zip",
+      "tests": 12,
+      "sha256": "b2c77005863533e186b0aab639d7a6180866033376905de158e3c847aa074b30",
+      "license": "MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "artifact_commit": "46598bcf70b8285febb088daac42ba59acea9d67",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/46598bcf70b8285febb088daac42ba59acea9d67/releases/RE-LEARN-001/RecallGarden-v0.1.0.zip",
+      "project_page": "projects/recallgarden/README.md",
+      "version_page": "releases/RE-LEARN-001/v0.1.0/README.md",
+      "evidence": "Schedules as many fixed-length review sessions as fit and shows why others do not."
     }
   ]
 }

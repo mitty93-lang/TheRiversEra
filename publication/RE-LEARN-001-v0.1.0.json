@@ -1,0 +1,31 @@
+{
+  "project_id": "RE-LEARN-001",
+  "name": "RecallGarden",
+  "version": "0.1.0",
+  "source": "releases/RE-LEARN-001/v0.1.0",
+  "archive": "releases/RE-LEARN-001/RecallGarden-v0.1.0.zip",
+  "tests": 12,
+  "sha256": "b2c77005863533e186b0aab639d7a6180866033376905de158e3c847aa074b30",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "46598bcf70b8285febb088daac42ba59acea9d67",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/46598bcf70b8285febb088daac42ba59acea9d67/releases/RE-LEARN-001/RecallGarden-v0.1.0.zip",
+  "project_page": "projects/recallgarden/README.md",
+  "version_page": "releases/RE-LEARN-001/v0.1.0/README.md",
+  "evidence": "Schedules as many fixed-length review sessions as fit and shows why others do not.",
+  "scheduled_for": "2026-12-13T11:50:00Z",
+  "expected_parent": "35844fc843985b3a85a6d86770bd2b2e5dcd9b76",
+  "source_manifest_sha256": "3e176605e60782048c4c95f239d3916fd3aec0b41420f5cb20f3036bf0ad21c7",
+  "cli": [
+    "recallgarden.py",
+    "example.json",
+    "--strict"
+  ],
+  "cli_stdout_sha256": "b341552f696be215f2ae846fd7e216d6e8eddf6f94856b23533496ede4576832",
+  "extracted_tests": 12,
+  "reproduced_zip": true,
+  "exhaustive_small_cases": 150,
+  "max_fixture_reviews": 200,
+  "max_fixture_capacity_days": 366,
+  "reference": "Cepeda et al. (2008), https://doi.org/10.1111/j.1467-9280.2008.02209.x"
+}
