@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [LumenLattice v0.1.0](releases/RE-LIGHT-001/v0.1.0/README.md) compares direct illumination and uniformity across horizontal work-plane lighting layouts. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9463cbc7a970988f3a7e0789b8b6647dad94ef42/releases/RE-LIGHT-001/LumenLattice-v0.1.0.zip).
+**Latest release:** [ContourLoft v0.1.0](releases/RE-SURVEY-001/v0.1.0/README.md) estimates relative storage from a stage-area survey and supports inverse volume-to-stage queries. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60228f06da397c335d4945d414400d3fc66cd45b/releases/RE-SURVEY-001/ContourLoft-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -41,6 +41,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [CalibraWeft](projects/calibraweft/README.md) | Combines measurement uncertainty from repeat readings, tolerances and correlated errors. | 11 package tests; NIST result and covariance check | [v0.1.0](releases/RE-METROL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52c81e29300ed6bb4b6c45a4ad3957abb434a1db/releases/RE-METROL-001/CalibraWeft-v0.1.0.zip) |
 | [TerraCore Ledger](projects/terracore-ledger/README.md) | Calculates soil-core bulk density, water content and pore-space checks from field or lab measurements. | 10 package tests; USDA worked example | [v0.1.0](releases/RE-SOIL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/85f4ae3f3537c1190091bd2f03ca129ed1fad449/releases/RE-SOIL-001/TerraCoreLedger-v0.1.0.zip) |
 | [LumenLattice](projects/lumenlattice/README.md) | Compares direct illumination and uniformity across horizontal work-plane lighting layouts. | 10 tests; independent disk integral and refined layout comparison | [v0.1.0](releases/RE-LIGHT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9463cbc7a970988f3a7e0789b8b6647dad94ef42/releases/RE-LIGHT-001/LumenLattice-v0.1.0.zip) |
+| [ContourLoft](projects/contourloft/README.md) | Estimates relative storage from a stage-area survey and supports inverse volume-to-stage queries. | 10 tests; analytic geometry and published USGS reservoir comparison | [v0.1.0](releases/RE-SURVEY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60228f06da397c335d4945d414400d3fc66cd45b/releases/RE-SURVEY-001/ContourLoft-v0.1.0.zip) |
 
 ## First result: how much taper?
 

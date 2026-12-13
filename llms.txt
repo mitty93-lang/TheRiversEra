@@ -53,3 +53,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [TerraCore Ledger](projects/terracore-ledger/README.md): Calculates soil-core bulk density, water content and pore-space checks from field or lab measurements. [Version page](releases/RE-SOIL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/85f4ae3f3537c1190091bd2f03ca129ed1fad449/releases/RE-SOIL-001/TerraCoreLedger-v0.1.0.zip)
 
 - [LumenLattice](projects/lumenlattice/README.md): Compares direct illumination and uniformity across horizontal work-plane lighting layouts. [Version page](releases/RE-LIGHT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9463cbc7a970988f3a7e0789b8b6647dad94ef42/releases/RE-LIGHT-001/LumenLattice-v0.1.0.zip)
+
+- [ContourLoft](projects/contourloft/README.md): Estimates relative storage from a stage-area survey and supports inverse volume-to-stage queries. [Version page](releases/RE-SURVEY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60228f06da397c335d4945d414400d3fc66cd45b/releases/RE-SURVEY-001/ContourLoft-v0.1.0.zip)

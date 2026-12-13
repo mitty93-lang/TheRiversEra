@@ -422,6 +422,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9463cbc7a970988f3a7e0789b8b6647dad94ef42/releases/RE-LIGHT-001/LumenLattice-v0.1.0.zip",
       "sha256": "a3fc25fa1aedad7409f08a33a881b792d0de46305e3ee1b4655da662fb3cc892",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SURVEY-001",
+      "name": "ContourLoft",
+      "version": "0.1.0",
+      "source": "releases/RE-SURVEY-001/v0.1.0",
+      "archive": "releases/RE-SURVEY-001/ContourLoft-v0.1.0.zip",
+      "project_page": "projects/contourloft/README.md",
+      "version_page": "releases/RE-SURVEY-001/v0.1.0/README.md",
+      "evidence": "Estimates relative storage from a stage-area survey and supports inverse volume-to-stage queries.",
+      "tests": 10,
+      "artifact_commit": "60228f06da397c335d4945d414400d3fc66cd45b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60228f06da397c335d4945d414400d3fc66cd45b/releases/RE-SURVEY-001/ContourLoft-v0.1.0.zip",
+      "sha256": "2d813054cff278ba17f8dc2100f88b8a48530ad308a0297f60b57782b385171b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
