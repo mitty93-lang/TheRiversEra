@@ -1,0 +1,9 @@
+{
+  "mass_kg": 10,
+  "min_c": 20,
+  "transition_c": 24,
+  "max_c": 28,
+  "solid_cp_j_kg_k": 1800,
+  "liquid_cp_j_kg_k": 1800,
+  "latent_j_kg": 180000
+}

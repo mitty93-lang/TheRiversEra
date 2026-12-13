@@ -1,0 +1,15 @@
+test_cli_preserves_report_in_gate (test_driftgate.DriftTests.test_cli_preserves_report_in_gate) ... ok
+test_duplicates_require_review (test_driftgate.DriftTests.test_duplicates_require_review) ... ok
+test_epochs_and_precision (test_driftgate.DriftTests.test_epochs_and_precision) ... ok
+test_generator_fixture_exact (test_driftgate.DriftTests.test_generator_fixture_exact) ... ok
+test_malformed_timestamp (test_driftgate.DriftTests.test_malformed_timestamp) ... ok
+test_negative_drift_independent_segment (test_driftgate.DriftTests.test_negative_drift_independent_segment) ... ok
+test_permutation_stable_model (test_driftgate.DriftTests.test_permutation_stable_model) ... ok
+test_practical_10000_cycle_limit_case (test_driftgate.DriftTests.test_practical_10000_cycle_limit_case) ... ok
+test_robust_known_positive_drift (test_driftgate.DriftTests.test_robust_known_positive_drift) ... ok
+test_threshold (test_driftgate.DriftTests.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.110s
+
+OK

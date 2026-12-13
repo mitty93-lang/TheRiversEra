@@ -1,0 +1,72 @@
+{
+  "schema": "airloop.v1",
+  "room_volume_m3": 100.0,
+  "outdoor_ppm": 420.0,
+  "threshold_ppm": 700.0,
+  "baseline": {
+    "end_ppm": 861.2652916757619,
+    "maximum_ppm": 986.5958500138079,
+    "cumulative_ppm_hours": 1187.4694166484765,
+    "time_weighted_mean_ppm": 791.646277765651,
+    "threshold_minutes": 64.05322698364368,
+    "stages": [
+      {
+        "id": "occupied",
+        "start_min": 0.0,
+        "end_min": 60.0,
+        "occupants": 4,
+        "airflow_m3_h": 50.0,
+        "outdoor_air_changes_h": 0.5,
+        "start_ppm": 420.0,
+        "end_ppm": 986.5958500138079,
+        "threshold_minutes": 34.05322698364368,
+        "crossing_min": 25.946773016356317
+      },
+      {
+        "id": "unoccupied-flush",
+        "start_min": 60.0,
+        "end_min": 90.0,
+        "occupants": 0,
+        "airflow_m3_h": 50.0,
+        "outdoor_air_changes_h": 0.5,
+        "start_ppm": 986.5958500138079,
+        "end_ppm": 861.2652916757619,
+        "threshold_minutes": 30.0,
+        "crossing_min": null
+      }
+    ]
+  },
+  "staged": {
+    "end_ppm": 704.662322645493,
+    "maximum_ppm": 792.8975231287536,
+    "cumulative_ppm_hours": 1024.8001706609432,
+    "time_weighted_mean_ppm": 683.2001137739621,
+    "threshold_minutes": 54.981250505843995,
+    "stages": [
+      {
+        "id": "occupied",
+        "start_min": 0.0,
+        "end_min": 60.0,
+        "occupants": 4,
+        "airflow_m3_h": 150.0,
+        "outdoor_air_changes_h": 1.5,
+        "start_ppm": 420.0,
+        "end_ppm": 792.8975231287536,
+        "threshold_minutes": 24.981250505843995,
+        "crossing_min": 35.018749494156005
+      },
+      {
+        "id": "unoccupied-flush",
+        "start_min": 60.0,
+        "end_min": 90.0,
+        "occupants": 0,
+        "airflow_m3_h": 54.0,
+        "outdoor_air_changes_h": 0.54,
+        "start_ppm": 792.8975231287536,
+        "end_ppm": 704.662322645493,
+        "threshold_minutes": 30.0,
+        "crossing_min": null
+      }
+    ]
+  }
+}

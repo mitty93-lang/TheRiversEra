@@ -1,0 +1,85 @@
+{
+  "schema": "spectrapin.v1",
+  "medium": "air",
+  "unit": "nm",
+  "degree": 1,
+  "direction": "increasing",
+  "domain_px": [
+    407.24855,
+    2144.2771
+  ],
+  "pixel_center": 1275.7628249999998,
+  "pixel_scale": 868.5142749999999,
+  "coefficients_nm": [
+    639.0983704338461,
+    53.84843036254867
+  ],
+  "training": [
+    {
+      "id": "ne-5852",
+      "pixel": 407.24855,
+      "reference_nm": 585.24879,
+      "predicted_nm": 585.2499400712974,
+      "residual_nm": 0.001150071297388422
+    },
+    {
+      "id": "ne-6029",
+      "pixel": 693.49839,
+      "reference_nm": 602.99969,
+      "predicted_nm": 602.9976098784871,
+      "residual_nm": -0.002080121512904043
+    },
+    {
+      "id": "ne-6266",
+      "pixel": 1075.06194,
+      "reference_nm": 626.6495,
+      "predicted_nm": 626.6547895501302,
+      "residual_nm": 0.005289550130214593
+    },
+    {
+      "id": "ne-6402",
+      "pixel": 1293.92339,
+      "reference_nm": 640.2248,
+      "predicted_nm": 640.2243368662885,
+      "residual_nm": -0.0004631337114915368
+    },
+    {
+      "id": "ne-6929",
+      "pixel": 2144.2771,
+      "reference_nm": 692.9467300000001,
+      "predicted_nm": 692.9468007963948,
+      "residual_nm": 7.079639465246146e-05
+    }
+  ],
+  "holdout": [
+    {
+      "id": "ne-6143",
+      "pixel": 875.93742,
+      "reference_nm": 614.3062600000001,
+      "predicted_nm": 614.3089442861638,
+      "residual_nm": 0.002684286163685101
+    },
+    {
+      "id": "ne-6598",
+      "pixel": 1611.23935,
+      "reference_nm": 659.89529,
+      "predicted_nm": 659.8981256189089,
+      "residual_nm": 0.0028356189088754036
+    }
+  ],
+  "holdout_limit_nm": 0.025,
+  "holdout_rmse_nm": 0.0027609895694228016,
+  "holdout_max_abs_nm": 0.0028356189088754036,
+  "accepted": true,
+  "predictions": [
+    {
+      "pixel": 1000.0,
+      "wavelength_nm": 622.0009021411204
+    },
+    {
+      "pixel": 1500.0,
+      "wavelength_nm": 653.0012160752515
+    }
+  ],
+  "input_sha256": "8f8ea0403bc890032cf713bf88bdc054080936722ef790741806b3337b869a38"
+}

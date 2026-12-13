@@ -1,0 +1,64 @@
+{
+  "medium": "air",
+  "unit": "angstrom",
+  "degree": 1,
+  "direction": "increasing",
+  "holdout_limit_nm": 0.025,
+  "references": {
+    "ne-5852": 5852.4879,
+    "ne-6029": 6029.9969,
+    "ne-6143": 6143.0626,
+    "ne-6266": 6266.495,
+    "ne-6402": 6402.248,
+    "ne-6598": 6598.9529,
+    "ne-6929": 6929.4673
+  },
+  "observations": [
+    {
+      "id": "ne-5852",
+      "pixel": 407.24855,
+      "sigma_nm": 0.01,
+      "set": "fit"
+    },
+    {
+      "id": "ne-6029",
+      "pixel": 693.49839,
+      "sigma_nm": 0.01,
+      "set": "fit"
+    },
+    {
+      "id": "ne-6143",
+      "pixel": 875.93742,
+      "sigma_nm": 0.01,
+      "set": "validate"
+    },
+    {
+      "id": "ne-6266",
+      "pixel": 1075.06194,
+      "sigma_nm": 0.02,
+      "set": "fit"
+    },
+    {
+      "id": "ne-6402",
+      "pixel": 1293.92339,
+      "sigma_nm": 0.01,
+      "set": "fit"
+    },
+    {
+      "id": "ne-6598",
+      "pixel": 1611.23935,
+      "sigma_nm": 0.01,
+      "set": "validate"
+    },
+    {
+      "id": "ne-6929",
+      "pixel": 2144.2771,
+      "sigma_nm": 0.01,
+      "set": "fit"
+    }
+  ],
+  "queries": [
+    1000,
+    1500
+  ]
+}

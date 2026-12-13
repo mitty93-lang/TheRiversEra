@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "assumptions": {
+    "area": "75",
+    "efficiency": "0.8",
+    "capacity": "400",
+    "reserve": "50",
+    "initial": "50",
+    "flush": "10",
+    "timing": "before"
+  },
+  "days": 7,
+  "start_l": "50",
+  "end_l": "50.0",
+  "days_with_shortfall": 3,
+  "longest_shortfall_run_days": 2,
+  "balance_residual_l": "0.0",
+  "totals": {
+    "gross_l": "900",
+    "collection_loss_l": "180.0",
+    "diverted_l": "20.0",
+    "captured_l": "700.0",
+    "overflow_l": "240.0",
+    "demand_l": "700",
+    "served_l": "460.0",
+    "unmet_l": "240.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "time_utc": "2003-10-17T19:30:30+00:00",
+  "solar_elevation_deg": 40.09787088801449,
+  "solar_azimuth_deg": 194.47718718679113,
+  "dni_w_m2": 800.0,
+  "sun_hits_facade": true,
+  "facade_incidence_cosine": 0.7406562215431843,
+  "shaded_fraction": 0.24785110073576821,
+  "bare_direct_heat_gain_w": 977.6662124370034,
+  "direct_heat_gain_w": 735.3505655323228,
+  "blocked_direct_heat_gain_w": 242.3156469046807
+}

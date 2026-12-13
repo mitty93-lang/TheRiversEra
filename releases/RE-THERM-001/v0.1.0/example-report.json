@@ -1,0 +1,77 @@
+{
+  "capacity_wh": 540.0,
+  "capacity_components_wh": {
+    "solid_sensible": 20.0,
+    "latent": 500.0,
+    "liquid_sensible": 20.0
+  },
+  "initial_wh": 0.0,
+  "final_wh": 0.0,
+  "accepted_charge_wh": 540.0,
+  "delivered_wh": 540.0,
+  "spill_wh": 180.0,
+  "unmet_wh": 60.0,
+  "balance_residual_wh": 0.0,
+  "initial_state": {
+    "temperature_c": 20.0,
+    "liquid_fraction": 0.0
+  },
+  "final_state": {
+    "temperature_c": 20.0,
+    "liquid_fraction": 0.0
+  },
+  "steps": [
+    {
+      "start_minute": 0,
+      "end_minute": 360,
+      "net_w": 0.0,
+      "requested_wh": 0.0,
+      "accepted_charge_wh": 0.0,
+      "delivered_wh": 0.0,
+      "spill_wh": 0.0,
+      "unmet_wh": 0.0,
+      "end_wh": 0.0,
+      "temperature_c": 20.0,
+      "liquid_fraction": 0.0
+    },
+    {
+      "start_minute": 360,
+      "end_minute": 720,
+      "net_w": 120.0,
+      "requested_wh": 720.0,
+      "accepted_charge_wh": 540.0,
+      "delivered_wh": 0.0,
+      "spill_wh": 180.0,
+      "unmet_wh": 0.0,
+      "end_wh": 540.0,
+      "temperature_c": 28.0,
+      "liquid_fraction": 1.0
+    },
+    {
+      "start_minute": 720,
+      "end_minute": 1080,
+      "net_w": -100.0,
+      "requested_wh": -600.0,
+      "accepted_charge_wh": 0.0,
+      "delivered_wh": 540.0,
+      "spill_wh": 0.0,
+      "unmet_wh": 60.0,
+      "end_wh": 0.0,
+      "temperature_c": 20.0,
+      "liquid_fraction": 0.0
+    },
+    {
+      "start_minute": 1080,
+      "end_minute": 1440,
+      "net_w": 0.0,
+      "requested_wh": 0.0,
+      "accepted_charge_wh": 0.0,
+      "delivered_wh": 0.0,
+      "spill_wh": 0.0,
+      "unmet_wh": 0.0,
+      "end_wh": 0.0,
+      "temperature_c": 20.0,
+      "liquid_fraction": 0.0
+    }
+  ]
+}

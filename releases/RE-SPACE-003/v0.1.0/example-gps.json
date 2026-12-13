@@ -1,0 +1,15 @@
+{
+  "altitude_km": 20184.0,
+  "radius_km": 26562.137,
+  "ground_reference": "rotating_equator",
+  "orbit_speed_m_s": 3873.8016668897208,
+  "ground_speed_m_s": 465.10108489755,
+  "orbit_period_minutes": 718.0492759527846,
+  "gravitational_fraction": 5.283804635619874e-10,
+  "kinematic_fraction": -8.228058477510959e-11,
+  "net_fraction": 4.460998787868778e-10,
+  "gravitational_us_day": 45.65207205175572,
+  "kinematic_us_day": -7.109042524569469,
+  "net_us_day": 38.54302952718624,
+  "crossover_altitude_km": 3172.5391834167
+}

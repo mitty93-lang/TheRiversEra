@@ -1,0 +1,11 @@
+{
+  "room": {"value":100,"unit":"m3"},
+  "initial_ppm":420,
+  "outdoor_ppm":420,
+  "threshold_ppm":700,
+  "baseline_airflow":{"value":0.5,"unit":"ACH"},
+  "stages":[
+    {"id":"occupied","minutes":60,"occupants":4,"generation_ml_s_person":5,"airflow":{"value":1.5,"unit":"ACH"}},
+    {"id":"unoccupied-flush","minutes":30,"occupants":0,"generation_ml_s_person":0,"airflow":{"value":15,"unit":"L/s"}}
+  ]
+}
