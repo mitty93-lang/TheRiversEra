@@ -1,0 +1,28 @@
+{
+  "project_id": "RE-DATE-001",
+  "name": "AgeBasis",
+  "version": "0.1.0",
+  "source": "releases/RE-DATE-001/v0.1.0",
+  "archive": "releases/RE-DATE-001/AgeBasis-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "5baee43ac8bc3036381759f0ec197e16eec68dabcb77d05ceb14bad1a677903c",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "5cad9d1b32d297f3b8c6b1c3dc588677abc44064",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5cad9d1b32d297f3b8c6b1c3dc588677abc44064/releases/RE-DATE-001/AgeBasis-v0.1.0.zip",
+  "project_page": "projects/agebasis/README.md",
+  "version_page": "releases/RE-DATE-001/v0.1.0/README.md",
+  "evidence": "Converts normalized fraction modern to conventional radiocarbon years and preserves reported assay limits.",
+  "scheduled_for": "2026-12-13T20:20:00Z",
+  "expected_parent": "bfa61bd77a0268fc4920e1b61e790bca0608590d",
+  "source_manifest_sha256": "69d276f519653b531c1aa532ef61bf087d395494c30811c48a7030be56e7276d",
+  "archive_bytes": 8156,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "75032a427bedb9d96121f0cdfd17f16e2aea2ee3742cb4960ceb9871333294e4",
+  "references": [
+    "https://doi.org/10.1017/S0033822200003672",
+    "https://www2.whoi.edu/site/nosams/radiocarbon-data-and-calculations/",
+    "https://www.cambridge.org/core/journals/radiocarbon/information/author-instructions/preparing-your-materials"
+  ]
+}

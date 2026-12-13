@@ -557,6 +557,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/76d951e1fdce8eaa98ab0fe40a4b25eccab76edc/releases/RE-MUSIC-001/TemperLab-v0.1.0.zip",
       "sha256": "5b011dece9b01815aa0c1e87eff671dcf9bbc326b6cb2d4dd9de44337f7e85e4",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-DATE-001",
+      "name": "AgeBasis",
+      "version": "0.1.0",
+      "source": "releases/RE-DATE-001/v0.1.0",
+      "archive": "releases/RE-DATE-001/AgeBasis-v0.1.0.zip",
+      "project_page": "projects/agebasis/README.md",
+      "version_page": "releases/RE-DATE-001/v0.1.0/README.md",
+      "evidence": "Converts normalized fraction modern to conventional radiocarbon years and preserves reported assay limits.",
+      "tests": 10,
+      "artifact_commit": "5cad9d1b32d297f3b8c6b1c3dc588677abc44064",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5cad9d1b32d297f3b8c6b1c3dc588677abc44064/releases/RE-DATE-001/AgeBasis-v0.1.0.zip",
+      "sha256": "5baee43ac8bc3036381759f0ec197e16eec68dabcb77d05ceb14bad1a677903c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

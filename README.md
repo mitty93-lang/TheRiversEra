@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [TemperLab v0.1.0](releases/RE-MUSIC-001/v0.1.0/README.md) compares equal-step musical tunings against exact interval ratios. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/76d951e1fdce8eaa98ab0fe40a4b25eccab76edc/releases/RE-MUSIC-001/TemperLab-v0.1.0.zip).
+**Latest release:** [AgeBasis v0.1.0](releases/RE-DATE-001/v0.1.0/README.md) converts normalized laboratory fractions to conventional radiocarbon years. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5cad9d1b32d297f3b8c6b1c3dc588677abc44064/releases/RE-DATE-001/AgeBasis-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -53,6 +53,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [BenchDatum](projects/benchdatum/README.md) | Corrects bench lengths to a common temperature and checks declared comparison bounds. | 10 tests; NIST steel and aluminum benchmarks, independent interval grid | [v0.1.0](releases/RE-DIM-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d554a97b70538ac52fe87f554e1d7819dfcf28cd/releases/RE-DIM-001/BenchDatum-v0.1.0.zip) |
 
 | [TemperLab](projects/temperlab/README.md) | Compares equal-step musical tunings against exact frequency ratios. | 10 tests; MIDI and UNSW benchmarks; 426 independently enumerated steps | [v0.1.0](releases/RE-MUSIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/76d951e1fdce8eaa98ab0fe40a4b25eccab76edc/releases/RE-MUSIC-001/TemperLab-v0.1.0.zip) |
+
+| [AgeBasis](projects/agebasis/README.md) | Converts normalized fraction modern to conventional radiocarbon years and preserves reported assay limits. | 10 tests; NOSAMS formula, half-life benchmark and independent quadrature | [v0.1.0](releases/RE-DATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5cad9d1b32d297f3b8c6b1c3dc588677abc44064/releases/RE-DATE-001/AgeBasis-v0.1.0.zip) |
 
 ## First result: how much taper?
 
