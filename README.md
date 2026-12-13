@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [DewMargin v0.1.0](releases/RE-MOIST-001/v0.1.0/README.md) compares surface temperature with estimated dew point and checks how instrument tolerances change the result. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cf60fdd83bf467c5d2fc2254d7ee45ae753b833/releases/RE-MOIST-001/DewMargin-v0.1.0.zip).
+**Latest release:** [RateSpan v0.1.0](releases/RE-PROP-001/v0.1.0/README.md) compares Wilson and exact equal-tail proportion intervals and plans a conservative number of trials. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d216ff8137b85bce5fecc8971897bed1ec69fad/releases/RE-PROP-001/RateSpan-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -45,6 +45,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [WindCurve](projects/windcurve/README.md) | Combines a wind-speed duration table or Weibull resource with a declared turbine power curve. | 10 tests; exact integration and partial-duration checks | [v0.1.0](releases/RE-WIND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6894ab6c4b3c291ae1dd74b9d41269605a596a13/releases/RE-WIND-001/WindCurve-v0.1.0.zip) |
 | [MapCell](projects/mapcell/README.md) | Finds WebMercatorQuad tile indices, geographic bounds and date-line coverage without a network. | 10 tests; OGC grid and published OSM point benchmark | [v0.1.0](releases/RE-MAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/06606e08aaff77eb7f5e680f200d9883d958ce17/releases/RE-MAP-001/MapCell-v0.1.0.zip) |
 | [DewMargin](projects/dewmargin/README.md) | Compares surface temperature with estimated dew point and checks how instrument tolerances change the result. | 10 tests; NOAA example and WMO equation checked independently | [v0.1.0](releases/RE-MOIST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cf60fdd83bf467c5d2fc2254d7ee45ae753b833/releases/RE-MOIST-001/DewMargin-v0.1.0.zip) |
+| [RateSpan](projects/ratespan/README.md) | Compares Wilson and exact equal-tail proportion intervals and plans a conservative number of trials. | 10 tests; NIST worked example and independent binomial-tail checks | [v0.1.0](releases/RE-PROP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d216ff8137b85bce5fecc8971897bed1ec69fad/releases/RE-PROP-001/RateSpan-v0.1.0.zip) |
 
 ## First result: how much taper?
 

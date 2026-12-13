@@ -61,3 +61,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [MapCell](projects/mapcell/README.md): Finds WebMercatorQuad tile indices, geographic bounds and date-line coverage without a network. [Version page](releases/RE-MAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/06606e08aaff77eb7f5e680f200d9883d958ce17/releases/RE-MAP-001/MapCell-v0.1.0.zip)
 
 - [DewMargin](projects/dewmargin/README.md): Compares surface temperature with estimated dew point and checks how instrument tolerances change the result. [Version page](releases/RE-MOIST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cf60fdd83bf467c5d2fc2254d7ee45ae753b833/releases/RE-MOIST-001/DewMargin-v0.1.0.zip)
+
+- [RateSpan](projects/ratespan/README.md): Compares Wilson and exact equal-tail proportion intervals and plans a conservative number of trials. [Version page](releases/RE-PROP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d216ff8137b85bce5fecc8971897bed1ec69fad/releases/RE-PROP-001/RateSpan-v0.1.0.zip)

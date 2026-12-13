@@ -482,6 +482,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cf60fdd83bf467c5d2fc2254d7ee45ae753b833/releases/RE-MOIST-001/DewMargin-v0.1.0.zip",
       "sha256": "24da64f62941421c935065ea1dd30f61f8307aa1998bea0fda2dc75d99b7907a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-PROP-001",
+      "name": "RateSpan",
+      "version": "0.1.0",
+      "source": "releases/RE-PROP-001/v0.1.0",
+      "archive": "releases/RE-PROP-001/RateSpan-v0.1.0.zip",
+      "project_page": "projects/ratespan/README.md",
+      "version_page": "releases/RE-PROP-001/v0.1.0/README.md",
+      "evidence": "Compares Wilson and exact equal-tail proportion intervals and plans a conservative number of trials.",
+      "tests": 10,
+      "artifact_commit": "8d216ff8137b85bce5fecc8971897bed1ec69fad",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d216ff8137b85bce5fecc8971897bed1ec69fad/releases/RE-PROP-001/RateSpan-v0.1.0.zip",
+      "sha256": "c46f711a200bcba56717e255093b1fbda2f072f47390cd7209ce8ad00c098184",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
