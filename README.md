@@ -1,5 +1,7 @@
 # The Rivers Era
 
+[Public failure ledger](FAILURE-LEDGER.md)
+
 ![The Rivers Era: Applied research and engineering](assets/rivers-era.svg)
 
 The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious technologies. Each project starts with a question that can be tested and publishes the calculations, code, or data behind the answer. Results that rule out an approach are as useful as results that support one.
