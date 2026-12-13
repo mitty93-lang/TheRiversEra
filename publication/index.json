@@ -467,6 +467,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/06606e08aaff77eb7f5e680f200d9883d958ce17/releases/RE-MAP-001/MapCell-v0.1.0.zip",
       "sha256": "dd6fbf910c6b331d7fe02fdf4afa50b273a1694761f31a53333fd3c5488018b4",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-MOIST-001",
+      "name": "DewMargin",
+      "version": "0.1.0",
+      "source": "releases/RE-MOIST-001/v0.1.0",
+      "archive": "releases/RE-MOIST-001/DewMargin-v0.1.0.zip",
+      "project_page": "projects/dewmargin/README.md",
+      "version_page": "releases/RE-MOIST-001/v0.1.0/README.md",
+      "evidence": "Compares surface temperature with estimated dew point and checks how instrument tolerances change the result.",
+      "tests": 10,
+      "artifact_commit": "3cf60fdd83bf467c5d2fc2254d7ee45ae753b833",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cf60fdd83bf467c5d2fc2254d7ee45ae753b833/releases/RE-MOIST-001/DewMargin-v0.1.0.zip",
+      "sha256": "24da64f62941421c935065ea1dd30f61f8307aa1998bea0fda2dc75d99b7907a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

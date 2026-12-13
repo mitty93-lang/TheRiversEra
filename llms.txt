@@ -59,3 +59,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [WindCurve](projects/windcurve/README.md): Combines a wind-speed duration table or Weibull resource with a declared turbine power curve. [Version page](releases/RE-WIND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6894ab6c4b3c291ae1dd74b9d41269605a596a13/releases/RE-WIND-001/WindCurve-v0.1.0.zip)
 
 - [MapCell](projects/mapcell/README.md): Finds WebMercatorQuad tile indices, geographic bounds and date-line coverage without a network. [Version page](releases/RE-MAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/06606e08aaff77eb7f5e680f200d9883d958ce17/releases/RE-MAP-001/MapCell-v0.1.0.zip)
+
+- [DewMargin](projects/dewmargin/README.md): Compares surface temperature with estimated dew point and checks how instrument tolerances change the result. [Version page](releases/RE-MOIST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cf60fdd83bf467c5d2fc2254d7ee45ae753b833/releases/RE-MOIST-001/DewMargin-v0.1.0.zip)
