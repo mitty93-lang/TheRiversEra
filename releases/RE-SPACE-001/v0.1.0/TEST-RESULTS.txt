@@ -1,0 +1,17 @@
+test_examples_and_cli_error (test_tether.TetherTests.test_examples_and_cli_error) ... ok
+test_factors (test_tether.TetherTests.test_factors) ... ok
+test_geo (test_tether.TetherTests.test_geo) ... ok
+test_independent_quadrature (test_tether.TetherTests.test_independent_quadrature) ... ok
+test_log_space_handles_overflow (test_tether.TetherTests.test_log_space_handles_overflow) ... ok
+test_monotonic_profile (test_tether.TetherTests.test_monotonic_profile) ... ok
+test_no_rotation_closed_form (test_tether.TetherTests.test_no_rotation_closed_form) ... ok
+test_rejects_bounds (test_tether.TetherTests.test_rejects_bounds) ... ok
+test_required_strength (test_tether.TetherTests.test_required_strength) ... ok
+test_surface_gravity (test_tether.TetherTests.test_surface_gravity) ... ok
+test_toray_preset (test_tether.TetherTests.test_toray_preset) ... ok
+test_zylon_preset (test_tether.TetherTests.test_zylon_preset) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests
+
+OK

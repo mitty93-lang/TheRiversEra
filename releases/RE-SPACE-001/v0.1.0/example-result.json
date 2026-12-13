@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "model": "static axial self-weight, equatorial anchor to geostationary altitude or below",
+  "results": [
+    {
+      "material": "toray-t1100g",
+      "source": "https://www.toraycma.com/wp-content/uploads/T1100G-Data-Sheet.pdf",
+      "schema_version": 1,
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "rotating": true,
+      "anchor_radius_km": 6378.137,
+      "top_altitude_km": 35786.03241524304,
+      "geostationary_altitude_km": 35786.03241524304,
+      "density_kg_per_m3": 1790.0,
+      "nominal_ultimate_gpa": 7.0,
+      "safety_factor": 2.0,
+      "working_stress_gpa": 3.5,
+      "specific_working_strength_J_per_kg": 1955307.2625698324,
+      "integrated_effective_acceleration_J_per_kg": 48422663.76195099,
+      "numerical_integral_J_per_kg": 48422663.76198033,
+      "integration_absolute_difference_J_per_kg": 2.9340386390686035e-05,
+      "log10_area_ratio": 10.755187214531613,
+      "area_ratio": 56909820334.23023,
+      "taper_limit": 1000.0,
+      "passes_taper_limit": false,
+      "required_nominal_gpa_for_taper_limit": 25.0954368339071,
+      "profile": [
+        {
+          "altitude_km": 0.0,
+          "effective_acceleration_m_s2": 9.764369610568677,
+          "log10_area_ratio": 0.0
+        },
+        {
+          "altitude_km": 4473.254051905379,
+          "effective_acceleration_m_s2": 3.3273622137354,
+          "log10_area_ratio": 5.676532541090236
+        },
+        {
+          "altitude_km": 8946.50810381076,
+          "effective_acceleration_m_s2": 1.6158046513482374,
+          "log10_area_ratio": 7.988908515078902
+        },
+        {
+          "altitude_km": 13419.76215571614,
+          "effective_acceleration_m_s2": 0.9116746522556604,
+          "log10_area_ratio": 9.201460514424461
+        },
+        {
+          "altitude_km": 17893.01620762152,
+          "effective_acceleration_m_s2": 0.5475771300154725,
+          "log10_area_ratio": 9.909225098153295
+        },
+        {
+          "altitude_km": 22366.270259526897,
+          "effective_acceleration_m_s2": 0.3295781344667653,
+          "log10_area_ratio": 10.33683637800328
+        },
+        {
+          "altitude_km": 26839.52431143228,
+          "effective_acceleration_m_s2": 0.18460842562847077,
+          "log10_area_ratio": 10.587927117531061
+        },
+        {
+          "altitude_km": 31312.778363337657,
+          "effective_acceleration_m_s2": 0.08016369940705334,
+          "log10_area_ratio": 10.716932476571438
+        },
+        {
+          "altitude_km": 35786.03241524304,
+          "effective_acceleration_m_s2": 6.938893903907228e-16,
+          "log10_area_ratio": 10.755187214531613
+        }
+      ]
+    },
+    {
+      "material": "zylon-hm",
+      "source": "https://cn.toyobo-global.com/seihin/kc/pbo/zylon-p/bussei-p/technical.pdf",
+      "schema_version": 1,
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "rotating": true,
+      "anchor_radius_km": 6378.137,
+      "top_altitude_km": 35786.03241524304,
+      "geostationary_altitude_km": 35786.03241524304,
+      "density_kg_per_m3": 1560.0,
+      "nominal_ultimate_gpa": 5.8,
+      "safety_factor": 2.0,
+      "working_stress_gpa": 2.9,
+      "specific_working_strength_J_per_kg": 1858974.358974359,
+      "integrated_effective_acceleration_J_per_kg": 48422663.76195099,
+      "numerical_integral_J_per_kg": 48422663.76198033,
+      "integration_absolute_difference_J_per_kg": 2.9340386390686035e-05,
+      "log10_area_ratio": 11.312525947089695,
+      "area_ratio": 205364771875.9291,
+      "taper_limit": 1000.0,
+      "passes_taper_limit": false,
+      "required_nominal_gpa_for_taper_limit": 21.870883497706753,
+      "profile": [
+        {
+          "altitude_km": 0.0,
+          "effective_acceleration_m_s2": 9.764369610568677,
+          "log10_area_ratio": 0.0
+        },
+        {
+          "altitude_km": 4473.254051905379,
+          "effective_acceleration_m_s2": 3.3273622137354,
+          "log10_area_ratio": 5.970693059979326
+        },
+        {
+          "altitude_km": 8946.50810381076,
+          "effective_acceleration_m_s2": 1.6158046513482374,
+          "log10_area_ratio": 8.402897417131728
+        },
+        {
+          "altitude_km": 13419.76215571614,
+          "effective_acceleration_m_s2": 0.9116746522556604,
+          "log10_area_ratio": 9.678284417021297
+        },
+        {
+          "altitude_km": 17893.01620762152,
+          "effective_acceleration_m_s2": 0.5475771300154725,
+          "log10_area_ratio": 10.422725685979
+        },
+        {
+          "altitude_km": 22366.270259526897,
+          "effective_acceleration_m_s2": 0.3295781344667653,
+          "log10_area_ratio": 10.872495978404528
+        },
+        {
+          "altitude_km": 26839.52431143228,
+          "effective_acceleration_m_s2": 0.18460842562847077,
+          "log10_area_ratio": 11.136598355176188
+        },
+        {
+          "altitude_km": 31312.778363337657,
+          "effective_acceleration_m_s2": 0.08016369940705334,
+          "log10_area_ratio": 11.272288831069169
+        },
+        {
+          "altitude_km": 35786.03241524304,
+          "effective_acceleration_m_s2": 6.938893903907228e-16,
+          "log10_area_ratio": 11.312525947089695
+        }
+      ]
+    }
+  ]
+}

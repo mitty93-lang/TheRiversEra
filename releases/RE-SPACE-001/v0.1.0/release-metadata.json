@@ -1,0 +1,11 @@
+{
+  "project_id": "RE-SPACE-001",
+  "name": "TetherForge",
+  "version": "0.1.0",
+  "creator": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "evidence_level": "analytic calculation with independent numerical quadrature",
+  "python": "3.10+",
+  "runtime_dependencies": [],
+  "entrypoint": "python tether.py"
+}

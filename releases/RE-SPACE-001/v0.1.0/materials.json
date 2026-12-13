@@ -1,0 +1,12 @@
+{
+  "toray-t1100g": {
+    "density_kg_per_m3": 1790,
+    "nominal_ultimate_gpa": 7.0,
+    "source": "https://www.toraycma.com/wp-content/uploads/T1100G-Data-Sheet.pdf"
+  },
+  "zylon-hm": {
+    "density_kg_per_m3": 1560,
+    "nominal_ultimate_gpa": 5.8,
+    "source": "https://cn.toyobo-global.com/seihin/kc/pbo/zylon-p/bussei-p/technical.pdf"
+  }
+}
