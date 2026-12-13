@@ -662,6 +662,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27a16e148636cd4318e15696c27478dafe775891/releases/RE-APPORT-001/SeatLedger-v0.1.0.zip",
       "sha256": "9cde02b0dc101930bd239823ffecd12191bbdca062f9eef1808d147751817560",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-RAD-001",
+      "name": "PlanckBands",
+      "version": "0.1.0",
+      "source": "releases/RE-RAD-001/v0.1.0",
+      "archive": "releases/RE-RAD-001/PlanckBands-v0.1.0.zip",
+      "project_page": "projects/planckbands/README.md",
+      "version_page": "releases/RE-RAD-001/v0.1.0/README.md",
+      "evidence": "Computes ideal stellar wavelength peaks and energy fractions in declared wavelength bands.",
+      "tests": 10,
+      "artifact_commit": "c5809a0c05d0d1b3f18c3ae1d854284db95b9a32",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c5809a0c05d0d1b3f18c3ae1d854284db95b9a32/releases/RE-RAD-001/PlanckBands-v0.1.0.zip",
+      "sha256": "ef05641ee15cb167c2c91e785df53a4b9a09a3f20bcadf583ece0447697c909e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

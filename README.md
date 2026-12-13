@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [SeatLedger v0.1.0](releases/RE-APPORT-001/v0.1.0/README.md) reproduces the historical 2020 U.S. Census seat-allocation benchmark. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27a16e148636cd4318e15696c27478dafe775891/releases/RE-APPORT-001/SeatLedger-v0.1.0.zip).
+**Latest release:** [PlanckBands v0.1.0](releases/RE-RAD-001/v0.1.0/README.md) compares wavelength peaks and energy bands for ideal stellar spectra. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c5809a0c05d0d1b3f18c3ae1d854284db95b9a32/releases/RE-RAD-001/PlanckBands-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -67,6 +67,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [CrestSpan](projects/crestspan/README.md) | Calculates idealized gravity-wave wavelength and wave-envelope speed at finite depth. | 10 tests; NOAA deep-water benchmark and independent inversions and derivatives | [v0.1.0](releases/RE-WAVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d66d5132c141f8cfdac227f4b5e3336d7738604/releases/RE-WAVE-001/CrestSpan-v0.1.0.zip) |
 
 | [SeatLedger](projects/seatledger/README.md) | Reproduces historical equal-proportions apportionment and traces the seat-priority calculation. | 10 tests; all 50 published state counts and full 385-award independent trace | [v0.1.0](releases/RE-APPORT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27a16e148636cd4318e15696c27478dafe775891/releases/RE-APPORT-001/SeatLedger-v0.1.0.zip) |
+
+| [PlanckBands](projects/planckbands/README.md) | Computes ideal stellar wavelength peaks and energy fractions in declared wavelength bands. | 10 tests; NIST constants, NASA example and independent analytic series | [v0.1.0](releases/RE-RAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c5809a0c05d0d1b3f18c3ae1d854284db95b9a32/releases/RE-RAD-001/PlanckBands-v0.1.0.zip) |
 
 ## First result: how much taper?
 

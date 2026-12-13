@@ -1,0 +1,29 @@
+{
+  "project_id": "RE-RAD-001",
+  "name": "PlanckBands",
+  "version": "0.1.0",
+  "source": "releases/RE-RAD-001/v0.1.0",
+  "archive": "releases/RE-RAD-001/PlanckBands-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "ef05641ee15cb167c2c91e785df53a4b9a09a3f20bcadf583ece0447697c909e",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "c5809a0c05d0d1b3f18c3ae1d854284db95b9a32",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c5809a0c05d0d1b3f18c3ae1d854284db95b9a32/releases/RE-RAD-001/PlanckBands-v0.1.0.zip",
+  "project_page": "projects/planckbands/README.md",
+  "version_page": "releases/RE-RAD-001/v0.1.0/README.md",
+  "evidence": "Computes ideal stellar wavelength peaks and energy fractions in declared wavelength bands.",
+  "scheduled_for": "2026-12-13T23:50:00Z",
+  "expected_parent": "ee3e8cdec9e65e2e279ee40b29f991cfc9226609",
+  "source_manifest_sha256": "bae5877a5a5af42e8b8e7268fab0a21613abff013006b92e8f488a40e5dea2e4",
+  "archive_bytes": 8039,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "7e2d152a77642fb63bb50a753b24fdcb65ac740ff33b43cc9dc85954416d0b52",
+  "references": [
+    "https://physics.nist.gov/cuu/pdf/wallet_2022.pdf#page=1",
+    "https://physics.nist.gov/cgi-bin/cuu/Results?search_for=Wien+wavelength+displacement+law+constant",
+    "https://science.nasa.gov/asset/webb/continuous-spectra-blackbody-curves-of-stars/",
+    "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/"
+  ]
+}
