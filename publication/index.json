@@ -361,6 +361,22 @@
       "project_page": "projects/sampleslate/README.md",
       "version_page": "releases/RE-STATS-001/v0.1.0/README.md",
       "evidence": "Selects a reproducible sample from a local roster and reports exact group quotas."
+    },
+    {
+      "project_id": "RE-LAYOUT-001",
+      "name": "PageNest",
+      "version": "0.1.0",
+      "source": "releases/RE-LAYOUT-001/v0.1.0",
+      "archive": "releases/RE-LAYOUT-001/PageNest-v0.1.0.zip",
+      "tests": 11,
+      "sha256": "470960503fd50d7eebf434f00e332702ef52c7e9e6c77b770246807a1d9aad0a",
+      "license": "MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "artifact_commit": "ea0e728f4df4b1bb8be15e03575a9b6cd7c3006d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ea0e728f4df4b1bb8be15e03575a9b6cd7c3006d/releases/RE-LAYOUT-001/PageNest-v0.1.0.zip",
+      "project_page": "projects/pagenest/README.md",
+      "version_page": "releases/RE-LAYOUT-001/v0.1.0/README.md",
+      "evidence": "Plans the left and right page positions of folded booklet sheets and checks existing layouts."
     }
   ]
 }
