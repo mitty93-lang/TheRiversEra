@@ -2,6 +2,10 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
+**Latest release:** [FlexEigen v0.1.0](releases/RE-MECH-001/v0.1.0/README.md) calculates cantilever bending frequencies and tip deflection. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fa0f66d3d6f77a8ffd93b931b08667049273c30/releases/RE-MECH-001/FlexEigen-v0.1.0.zip).
+
+[Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
+
 ![The Rivers Era: Applied research and engineering](assets/rivers-era.svg)
 
 The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious technologies. Each project starts with a question that can be tested and publishes the calculations, code, or data behind the answer. Results that rule out an approach are as useful as results that support one.
