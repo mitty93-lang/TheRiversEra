@@ -47,3 +47,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [SampleSlate](projects/sampleslate/README.md): Selects a reproducible sample from a local roster and reports exact group quotas. [Version page](releases/RE-STATS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb4b77df18f0fea7d21837d6971c77c9bb3af8ee/releases/RE-STATS-001/SampleSlate-v0.1.0.zip)
 
 - [PageNest](projects/pagenest/README.md): Plans the left and right page positions of folded booklet sheets and checks existing layouts. [Version page](releases/RE-LAYOUT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ea0e728f4df4b1bb8be15e03575a9b6cd7c3006d/releases/RE-LAYOUT-001/PageNest-v0.1.0.zip)
+
+- [CalibraWeft](projects/calibraweft/README.md): Combines measurement uncertainty from repeat readings, tolerances and correlated errors. [Version page](releases/RE-METROL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52c81e29300ed6bb4b6c45a4ad3957abb434a1db/releases/RE-METROL-001/CalibraWeft-v0.1.0.zip)

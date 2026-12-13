@@ -377,6 +377,21 @@
       "project_page": "projects/pagenest/README.md",
       "version_page": "releases/RE-LAYOUT-001/v0.1.0/README.md",
       "evidence": "Plans the left and right page positions of folded booklet sheets and checks existing layouts."
+    },
+    {
+      "project_id": "RE-METROL-001",
+      "name": "CalibraWeft",
+      "version": "0.1.0",
+      "source": "releases/RE-METROL-001/v0.1.0",
+      "archive": "releases/RE-METROL-001/CalibraWeft-v0.1.0.zip",
+      "project_page": "projects/calibraweft/README.md",
+      "version_page": "releases/RE-METROL-001/v0.1.0/README.md",
+      "evidence": "Combines measurement uncertainty from repeat readings, tolerances and correlated errors.",
+      "tests": 11,
+      "artifact_commit": "52c81e29300ed6bb4b6c45a4ad3957abb434a1db",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52c81e29300ed6bb4b6c45a4ad3957abb434a1db/releases/RE-METROL-001/CalibraWeft-v0.1.0.zip",
+      "sha256": "09e69acd8616139263a7430da1dd964c8cd38ae1e5e212d64f4d0a2d46e51b5e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
