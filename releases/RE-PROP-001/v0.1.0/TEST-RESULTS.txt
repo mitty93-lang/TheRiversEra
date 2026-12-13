@@ -1,0 +1,15 @@
+test_cli_nist_through_real_entry_point (test_ratespan.RateSpanTest.test_cli_nist_through_real_entry_point) ... ok
+test_cli_rejects_impossible_trial_count (test_ratespan.RateSpanTest.test_cli_rejects_impossible_trial_count) ... ok
+test_exact_cdf_tail_symmetry (test_ratespan.RateSpanTest.test_exact_cdf_tail_symmetry) ... ok
+test_independent_binomial_cdf_at_endpoints (test_ratespan.RateSpanTest.test_independent_binomial_cdf_at_endpoints) ... ok
+test_nist_exact_example_with_reported_precision (test_ratespan.RateSpanTest.test_nist_exact_example_with_reported_precision) ... ok
+test_plan_conservative_minimal (test_ratespan.RateSpanTest.test_plan_conservative_minimal) ... ok
+test_twenty_trial_wilson_rounding (test_ratespan.RateSpanTest.test_twenty_trial_wilson_rounding) ... ok
+test_validation_invalid_and_precise_types (test_ratespan.RateSpanTest.test_validation_invalid_and_precise_types) ... ok
+test_wilson_score_inversion (test_ratespan.RateSpanTest.test_wilson_score_inversion) ... ok
+test_zero_and_all_success (test_ratespan.RateSpanTest.test_zero_and_all_success) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.143s
+
+OK

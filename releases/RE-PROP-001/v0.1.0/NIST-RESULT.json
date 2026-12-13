@@ -1,0 +1,18 @@
+{
+  "successes": 4,
+  "trials": 20,
+  "observed_fraction": 0.2,
+  "confidence": 0.9,
+  "two_sided_intervals": {
+    "wilson": {
+      "lower": 0.09311801658121097,
+      "upper": 0.37837668583536765,
+      "full_width": 0.28525866925415666
+    },
+    "exact": {
+      "lower": 0.07135388430861778,
+      "upper": 0.40102811733197496,
+      "full_width": 0.3296742330233572
+    }
+  }
+}

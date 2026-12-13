@@ -1,0 +1,7 @@
+{
+  "trials": 381,
+  "max_width_requested": 0.1,
+  "continuous_worst_width": 0.099909587269964,
+  "confidence": 0.95,
+  "method": "wilson_conservative_at_half"
+}
