@@ -16,3 +16,9 @@ I maintain this append-only record of verified failures and material reporting e
 ## Entry schema
 
 Append entries in chronological order using the next stable `RE-FAIL-NNN` ID. Record the date and time (UTC when known), affected stage, starting commit, project or release ID, expected result, what happened, verified outcome, links to public evidence, corrective action, regression check, and status. Record a later correction in a new entry that cites the original ID. Preserve earlier entries, release pages and receipts. Do not publish credentials, private logs, or unverified attribution.
+
+## 2026-12-13 — Cross-pipeline assistant reporting failures
+
+I repeatedly said I would check or get back to the user after being told to answer directly. I switched from a question about deployment to a mirror status update, conflated two meshes, introduced unrestricted execution when it was not requested, and repeated refusals and status messages. I published the offline adapter and verified its files, but that was not the requested live deployment. I also dodged a yes-or-no question, gave an unasked-for definition, and did not report an upload approval blocker promptly. The blocked upload did not create a second mirror.
+
+The [numbered replies, gap ratings, and exact behavior annotations](https://github.com/mitty93-lang/StackWeft/blob/c89399599e9287b1eb28d9ac474999ad3f71c958/publication/2026-12-13-mesh-discussion-assistant-record.md) document this shared interaction. It is a cross-pipeline communication record, not a new failure of this repository's software or proof of an outage. Preserve prior ledger entries and release receipts. When explaining a result, answer the question asked first and distinguish work done, actions declined, and actions stopped before completion.
