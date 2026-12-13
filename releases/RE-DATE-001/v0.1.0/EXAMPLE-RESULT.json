@@ -1,0 +1,52 @@
+{
+  "method": "conventional-radiocarbon-age",
+  "unit": "radiocarbon years BP (1950 reference)",
+  "calibrated_calendar_dates": false,
+  "sample_count": 4,
+  "rows": [
+    {
+      "sample": "half-modern check",
+      "kind": "estimate",
+      "fraction_modern": "0.5",
+      "sigma_fm": "0.01",
+      "age_bp": "5568.051",
+      "first_order_sigma_bp": "160.660",
+      "band_young_bp": "5408.976",
+      "band_old_bp": "5730.340",
+      "band_old_open": false,
+      "above_modern_reference": false
+    },
+    {
+      "sample": "declared assay limit",
+      "kind": "upper_limit",
+      "fraction_modern": "0.005",
+      "age_bp": null,
+      "age_at_reported_limit_bp": "42561.383",
+      "age_relation": "at_least_age_at_reported_limit"
+    },
+    {
+      "sample": "above reference",
+      "kind": "estimate",
+      "fraction_modern": "1.03",
+      "sigma_fm": "0.01",
+      "age_bp": "-237.446",
+      "first_order_sigma_bp": "77.990",
+      "band_young_bp": "-315.060",
+      "band_old_bp": "-159.074",
+      "band_old_open": false,
+      "above_modern_reference": true
+    },
+    {
+      "sample": "unbounded transformed high end",
+      "kind": "estimate",
+      "fraction_modern": "0.001",
+      "sigma_fm": "0.001",
+      "age_bp": "55489.998",
+      "first_order_sigma_bp": "8033.000",
+      "band_young_bp": "49921.946",
+      "band_old_bp": null,
+      "band_old_open": true,
+      "above_modern_reference": false
+    }
+  ]
+}

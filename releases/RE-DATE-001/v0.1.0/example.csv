@@ -1,0 +1,5 @@
+sample,kind,fraction_modern,sigma_fm
+half-modern check,estimate,0.5,0.01
+declared assay limit,upper_limit,0.005,
+above reference,estimate,1.03,0.01
+unbounded transformed high end,estimate,0.001,0.001

@@ -1,0 +1,15 @@
+test_assay_limit_is_not_estimate (test_agebasis.AgeTests.test_assay_limit_is_not_estimate) ... ok
+test_bad_rows (test_agebasis.AgeTests.test_bad_rows) ... ok
+test_cli (test_agebasis.AgeTests.test_cli) ... ok
+test_independent_derivative (test_agebasis.AgeTests.test_independent_derivative) ... ok
+test_independent_integral (test_agebasis.AgeTests.test_independent_integral) ... ok
+test_modern (test_agebasis.AgeTests.test_modern) ... ok
+test_nonpositive_lower_band (test_agebasis.AgeTests.test_nonpositive_lower_band) ... ok
+test_primary_half_life (test_agebasis.AgeTests.test_primary_half_life) ... ok
+test_uncertainty_asymmetric (test_agebasis.AgeTests.test_uncertainty_asymmetric) ... ok
+test_zero_sigma (test_agebasis.AgeTests.test_zero_sigma) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.136s
+
+OK
