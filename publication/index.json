@@ -265,6 +265,22 @@
       "artifact_commit": "4fa0f66d3d6f77a8ffd93b931b08667049273c30",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fa0f66d3d6f77a8ffd93b931b08667049273c30/releases/RE-MECH-001/FlexEigen-v0.1.0.zip",
       "evidence": "Calculates uniform cantilever bending modes and static tip deflection, with independent eigenvalue and load-integration checks."
+    },
+    {
+      "project_id": "RE-ACOUSTIC-001",
+      "name": "ReverbBudget",
+      "version": "0.1.0",
+      "source": "releases/RE-ACOUSTIC-001/v0.1.0",
+      "archive": "releases/RE-ACOUSTIC-001/ReverbBudget-v0.1.0.zip",
+      "project_page": "projects/reverbbudget/README.md",
+      "version_page": "releases/RE-ACOUSTIC-001/v0.1.0/README.md",
+      "tests": 10,
+      "sha256": "e5b2023f4074b6b4a4165b69baa5f151218c687e2459c8f48dbc87fea7881861",
+      "license": "MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "artifact_commit": "a62ea95144ae21ca040862b0f8560372ae7ba1d9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a62ea95144ae21ca040862b0f8560372ae7ba1d9/releases/RE-ACOUSTIC-001/ReverbBudget-v0.1.0.zip",
+      "evidence": "Estimates band-specific reverberation and the least modeled treatment area needed for declared targets."
     }
   ]
 }

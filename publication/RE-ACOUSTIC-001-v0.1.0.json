@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ACOUSTIC-001",
+  "name": "ReverbBudget",
+  "version": "0.1.0",
+  "source": "releases/RE-ACOUSTIC-001/v0.1.0",
+  "archive": "releases/RE-ACOUSTIC-001/ReverbBudget-v0.1.0.zip",
+  "project_page": "projects/reverbbudget/README.md",
+  "version_page": "releases/RE-ACOUSTIC-001/v0.1.0/README.md",
+  "tests": 10,
+  "sha256": "e5b2023f4074b6b4a4165b69baa5f151218c687e2459c8f48dbc87fea7881861",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "a62ea95144ae21ca040862b0f8560372ae7ba1d9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a62ea95144ae21ca040862b0f8560372ae7ba1d9/releases/RE-ACOUSTIC-001/ReverbBudget-v0.1.0.zip",
+  "evidence": "Estimates band-specific reverberation and the least modeled treatment area needed for declared targets.",
+  "expected_parent": "cadd72ea068bd983be0aa58e634294cb762da761",
+  "source_manifest_sha256": "f0d2a7a226e1fb5f42d1ffa338e07a843c86f49f53aec8561b72754d690666eb",
+  "cli": [
+    "reverbbudget.py",
+    "example-treatment.json"
+  ],
+  "cli_stdout_sha256": "ece1271809c3adf2035734f7fe8e0210332b98244e7172d277227d8b6e0ec7ef",
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "reference": "Montana State University EELE 217 Sabine calculation, https://ougfc.montana.edu/rmaher/eele217_fl18/sabine_calc_example_FL18.pdf"
+}
