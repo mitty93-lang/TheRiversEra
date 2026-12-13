@@ -1,0 +1,9 @@
+ChartTeller v0.1.0 qualification
+12 tests from source and clean ZIP: analytic deltas/maxima/ties and gap count,
+exact small-decimal difference, no interpolation, empty and singleton series,
+numeric/date/CSV validation, unit and cadence validation, HTML structure and
+escaped labels, actual CLI output for all formats, file limits and duplicate
+metadata, and declared chart type.
+Illustrative source fixture: Visits 20 to 23; Reading time 3.3 to 3.9 minutes.
+Missing reading-time cell and omitted date are accounted for independently.
+Clean extracted CLI output matches the packaged JSON and HTML bytes.
