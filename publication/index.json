@@ -407,6 +407,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/85f4ae3f3537c1190091bd2f03ca129ed1fad449/releases/RE-SOIL-001/TerraCoreLedger-v0.1.0.zip",
       "sha256": "0ff3cb1505464b694cb7d87827a1780f8621aa063bbc4e01c224690cde5b120e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-LIGHT-001",
+      "name": "LumenLattice",
+      "version": "0.1.0",
+      "source": "releases/RE-LIGHT-001/v0.1.0",
+      "archive": "releases/RE-LIGHT-001/LumenLattice-v0.1.0.zip",
+      "project_page": "projects/lumenlattice/README.md",
+      "version_page": "releases/RE-LIGHT-001/v0.1.0/README.md",
+      "evidence": "Compares direct illumination and uniformity across horizontal work-plane lighting layouts.",
+      "tests": 10,
+      "artifact_commit": "9463cbc7a970988f3a7e0789b8b6647dad94ef42",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9463cbc7a970988f3a7e0789b8b6647dad94ef42/releases/RE-LIGHT-001/LumenLattice-v0.1.0.zip",
+      "sha256": "a3fc25fa1aedad7409f08a33a881b792d0de46305e3ee1b4655da662fb3cc892",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
