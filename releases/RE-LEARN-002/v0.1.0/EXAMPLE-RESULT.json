@@ -1,0 +1,230 @@
+{
+  "all_ungraded_as_zero": {
+    "groups": [
+      {
+        "active_weight_percent": {
+          "decimal": "20.0000",
+          "exact": "20"
+        },
+        "configured_weight_percent": {
+          "decimal": "20.0000",
+          "exact": "20"
+        },
+        "contribution_points": {
+          "decimal": "15.0000",
+          "exact": "15"
+        },
+        "group": "GroupA",
+        "group_percent": {
+          "decimal": "75.0000",
+          "exact": "75"
+        },
+        "points_earned": {
+          "decimal": "15.000000",
+          "exact": "15"
+        },
+        "points_possible": {
+          "decimal": "20.000000",
+          "exact": "20"
+        }
+      },
+      {
+        "active_weight_percent": {
+          "decimal": "50.0000",
+          "exact": "50"
+        },
+        "configured_weight_percent": {
+          "decimal": "50.0000",
+          "exact": "50"
+        },
+        "contribution_points": {
+          "decimal": "49.0000",
+          "exact": "49"
+        },
+        "group": "GroupB",
+        "group_percent": {
+          "decimal": "98.0000",
+          "exact": "98"
+        },
+        "points_earned": {
+          "decimal": "49.000000",
+          "exact": "49"
+        },
+        "points_possible": {
+          "decimal": "50.000000",
+          "exact": "50"
+        }
+      },
+      {
+        "active_weight_percent": {
+          "decimal": "30.0000",
+          "exact": "30"
+        },
+        "configured_weight_percent": {
+          "decimal": "30.0000",
+          "exact": "30"
+        },
+        "contribution_points": {
+          "decimal": "0.0000",
+          "exact": "0"
+        },
+        "group": "GroupC",
+        "group_percent": {
+          "decimal": "0.0000",
+          "exact": "0"
+        },
+        "points_earned": {
+          "decimal": "0.000000",
+          "exact": "0"
+        },
+        "points_possible": {
+          "decimal": "100.000000",
+          "exact": "100"
+        }
+      }
+    ],
+    "overall_percent": {
+      "decimal": "64.0000",
+      "exact": "64"
+    }
+  },
+  "current": {
+    "groups": [
+      {
+        "active_weight_percent": {
+          "decimal": "28.5714",
+          "exact": "200/7"
+        },
+        "configured_weight_percent": {
+          "decimal": "20.0000",
+          "exact": "20"
+        },
+        "contribution_points": {
+          "decimal": "21.4286",
+          "exact": "150/7"
+        },
+        "group": "GroupA",
+        "group_percent": {
+          "decimal": "75.0000",
+          "exact": "75"
+        },
+        "points_earned": {
+          "decimal": "15.000000",
+          "exact": "15"
+        },
+        "points_possible": {
+          "decimal": "20.000000",
+          "exact": "20"
+        }
+      },
+      {
+        "active_weight_percent": {
+          "decimal": "71.4286",
+          "exact": "500/7"
+        },
+        "configured_weight_percent": {
+          "decimal": "50.0000",
+          "exact": "50"
+        },
+        "contribution_points": {
+          "decimal": "70.0000",
+          "exact": "70"
+        },
+        "group": "GroupB",
+        "group_percent": {
+          "decimal": "98.0000",
+          "exact": "98"
+        },
+        "points_earned": {
+          "decimal": "49.000000",
+          "exact": "49"
+        },
+        "points_possible": {
+          "decimal": "50.000000",
+          "exact": "50"
+        }
+      },
+      {
+        "active_weight_percent": {
+          "decimal": "0.0000",
+          "exact": "0"
+        },
+        "configured_weight_percent": {
+          "decimal": "30.0000",
+          "exact": "30"
+        },
+        "contribution_points": {
+          "decimal": "0.0000",
+          "exact": "0"
+        },
+        "group": "GroupC",
+        "group_percent": null,
+        "points_earned": {
+          "decimal": "0.000000",
+          "exact": "0"
+        },
+        "points_possible": {
+          "decimal": "0.000000",
+          "exact": "0"
+        }
+      }
+    ],
+    "overall_percent": {
+      "decimal": "91.4286",
+      "exact": "640/7"
+    }
+  },
+  "schema": "gradelens.report.v1",
+  "status_counts": {
+    "excused": 1,
+    "graded": 2,
+    "missing": 0,
+    "ungraded": 1
+  },
+  "target": {
+    "assignment": "C1",
+    "max_points": {
+      "decimal": "100.000000",
+      "exact": "100"
+    },
+    "scenarios": {
+      "other_ungraded_as_zero": {
+        "grade_at_full_score": {
+          "decimal": "94.0000",
+          "exact": "94"
+        },
+        "grade_at_zero": {
+          "decimal": "64.0000",
+          "exact": "64"
+        },
+        "minimum_score": {
+          "decimal": "87",
+          "exact": "87"
+        },
+        "score_rounded_up": "87",
+        "status": "reachable"
+      },
+      "other_ungraded_ignored": {
+        "grade_at_full_score": {
+          "decimal": "94.0000",
+          "exact": "94"
+        },
+        "grade_at_zero": {
+          "decimal": "64.0000",
+          "exact": "64"
+        },
+        "minimum_score": {
+          "decimal": "87",
+          "exact": "87"
+        },
+        "score_rounded_up": "87",
+        "status": "reachable"
+      }
+    },
+    "score_decimal_places": 0,
+    "target_percent": {
+      "decimal": "90.1000",
+      "exact": "901/10"
+    }
+  }
+}

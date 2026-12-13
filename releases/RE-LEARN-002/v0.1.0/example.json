@@ -1,0 +1,49 @@
+{
+  "groups": [
+    {
+      "id": "GroupA",
+      "weight": 20,
+      "assignments": [
+        {
+          "id": "A1",
+          "status": "graded",
+          "max_points": 20,
+          "points": 15
+        }
+      ]
+    },
+    {
+      "id": "GroupB",
+      "weight": 50,
+      "assignments": [
+        {
+          "id": "B1",
+          "status": "graded",
+          "max_points": 50,
+          "points": 49
+        }
+      ]
+    },
+    {
+      "id": "GroupC",
+      "weight": 30,
+      "assignments": [
+        {
+          "id": "C1",
+          "status": "ungraded",
+          "max_points": 100
+        },
+        {
+          "id": "C2",
+          "status": "excused",
+          "max_points": 7
+        }
+      ]
+    }
+  ],
+  "target": {
+    "assignment": "C1",
+    "percentage": 90.1,
+    "score_places": 0
+  }
+}

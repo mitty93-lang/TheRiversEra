@@ -1,0 +1,9 @@
+GradeLens v0.1.0 qualification
+12 tests from source and clean ZIP. A worked grade example in Instructure’s
+published weighting guide reproduces 640/7 percent with two active groups
+and 901/10 percent after entering 87/100 in the third group.
+300 target scenarios (150 seeded gradebooks, both ungraded policies) matched
+independent exhaustive hundredth-point calculation.
+Tests cover the 40-group/2,000-assignment bound, exact fractions, clearing
+rounded thresholds, excused/blank/missing handling, invalid input, provenance,
+actual CLI, and leaving the input unchanged. ZIP and CLI output are reproducible.
