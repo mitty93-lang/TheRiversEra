@@ -43,3 +43,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ChartTeller](projects/chartteller/README.md): Builds an accessible table and factual descriptions from dated chart data. [Version page](releases/RE-ACCESS-004/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b45e419107e177d33fc25a371de45f9095990ac/releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip)
 
 - [GradeLens](projects/gradelens/README.md): Computes weighted grades and the exact score needed on one planned assignment. [Version page](releases/RE-LEARN-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9232b1a47b1dbcaec4aa2d667552c4c040ad0293/releases/RE-LEARN-002/GradeLens-v0.1.0.zip)
+
+- [SampleSlate](projects/sampleslate/README.md): Selects a reproducible sample from a local roster and reports exact group quotas. [Version page](releases/RE-STATS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb4b77df18f0fea7d21837d6971c77c9bb3af8ee/releases/RE-STATS-001/SampleSlate-v0.1.0.zip)

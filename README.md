@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [GradeLens v0.1.0](releases/RE-LEARN-002/v0.1.0/README.md) shows how your current grade adds up and the score you need on one assignment. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9232b1a47b1dbcaec4aa2d667552c4c040ad0293/releases/RE-LEARN-002/GradeLens-v0.1.0.zip).
+**Latest release:** [SampleSlate v0.1.0](releases/RE-STATS-001/v0.1.0/README.md) chooses a repeatable sample from your roster and shows how many records came from each group. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb4b77df18f0fea7d21837d6971c77c9bb3af8ee/releases/RE-STATS-001/SampleSlate-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -36,6 +36,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [RecallGarden](projects/recallgarden/README.md) | Schedules as many fixed-length review sessions as fit and shows why others do not. | 12 package tests | [v0.1.0](releases/RE-LEARN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/46598bcf70b8285febb088daac42ba59acea9d67/releases/RE-LEARN-001/RecallGarden-v0.1.0.zip) |
 | [ChartTeller](projects/chartteller/README.md) | Builds an accessible table and factual descriptions from dated chart data. | 12 package tests | [v0.1.0](releases/RE-ACCESS-004/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b45e419107e177d33fc25a371de45f9095990ac/releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip) |
 | [GradeLens](projects/gradelens/README.md) | Computes weighted grades and the exact score needed on one planned assignment. | 12 package tests | [v0.1.0](releases/RE-LEARN-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9232b1a47b1dbcaec4aa2d667552c4c040ad0293/releases/RE-LEARN-002/GradeLens-v0.1.0.zip) |
+| [SampleSlate](projects/sampleslate/README.md) | Selects a reproducible sample from a local roster and reports exact group quotas. | 11 package tests | [v0.1.0](releases/RE-STATS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb4b77df18f0fea7d21837d6971c77c9bb3af8ee/releases/RE-STATS-001/SampleSlate-v0.1.0.zip) |
 
 ## First result: how much taper?
 
