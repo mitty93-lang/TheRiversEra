@@ -41,3 +41,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [RecallGarden](projects/recallgarden/README.md): Schedules as many fixed-length review sessions as fit and shows why others do not. [Version page](releases/RE-LEARN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/46598bcf70b8285febb088daac42ba59acea9d67/releases/RE-LEARN-001/RecallGarden-v0.1.0.zip)
 
 - [ChartTeller](projects/chartteller/README.md): Builds an accessible table and factual descriptions from dated chart data. [Version page](releases/RE-ACCESS-004/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b45e419107e177d33fc25a371de45f9095990ac/releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip)
+
+- [GradeLens](projects/gradelens/README.md): Computes weighted grades and the exact score needed on one planned assignment. [Version page](releases/RE-LEARN-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9232b1a47b1dbcaec4aa2d667552c4c040ad0293/releases/RE-LEARN-002/GradeLens-v0.1.0.zip)

@@ -1,0 +1,31 @@
+{
+  "project_id": "RE-LEARN-002",
+  "name": "GradeLens",
+  "version": "0.1.0",
+  "source": "releases/RE-LEARN-002/v0.1.0",
+  "archive": "releases/RE-LEARN-002/GradeLens-v0.1.0.zip",
+  "tests": 12,
+  "sha256": "ccb7448d70f129459b8abb997dc23a712e5d62480cdd311a54f0b4113a045632",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "9232b1a47b1dbcaec4aa2d667552c4c040ad0293",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9232b1a47b1dbcaec4aa2d667552c4c040ad0293/releases/RE-LEARN-002/GradeLens-v0.1.0.zip",
+  "project_page": "projects/gradelens/README.md",
+  "version_page": "releases/RE-LEARN-002/v0.1.0/README.md",
+  "evidence": "Computes weighted grades and the exact score needed on one planned assignment.",
+  "scheduled_for": "2026-12-13T12:50:00Z",
+  "expected_parent": "00fa4d37163ef70e67741f8a9947f308b7c22611",
+  "source_manifest_sha256": "cb2b95b37e17f6d578b60b8cf8ab7aa199400fc9de664029760548281fe3fa7b",
+  "cli": [
+    "gradelens.py",
+    "example.json"
+  ],
+  "cli_stdout_sha256": "e09136bf5f408ce0ecc5fe827f0c0c1fc0094b201e9ec520ab79df5bdd559158",
+  "extracted_tests": 12,
+  "reproduced_zip": true,
+  "exhaustive_target_cases": 300,
+  "max_fixture_assignments": 2000,
+  "current_example_percent": "640/7",
+  "example_target_score": 87,
+  "reference": "Instructure Canvas assignment-weight worked example, https://community.instructure.com/zh/instructure/kb/articles/660669-how-do-i-weight-the-final-course-grade-based-on-assignment-groups"
+}

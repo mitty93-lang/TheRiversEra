@@ -329,6 +329,22 @@
       "project_page": "projects/chartteller/README.md",
       "version_page": "releases/RE-ACCESS-004/v0.1.0/README.md",
       "evidence": "Builds an accessible table and factual descriptions from dated chart data."
+    },
+    {
+      "project_id": "RE-LEARN-002",
+      "name": "GradeLens",
+      "version": "0.1.0",
+      "source": "releases/RE-LEARN-002/v0.1.0",
+      "archive": "releases/RE-LEARN-002/GradeLens-v0.1.0.zip",
+      "tests": 12,
+      "sha256": "ccb7448d70f129459b8abb997dc23a712e5d62480cdd311a54f0b4113a045632",
+      "license": "MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "artifact_commit": "9232b1a47b1dbcaec4aa2d667552c4c040ad0293",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9232b1a47b1dbcaec4aa2d667552c4c040ad0293/releases/RE-LEARN-002/GradeLens-v0.1.0.zip",
+      "project_page": "projects/gradelens/README.md",
+      "version_page": "releases/RE-LEARN-002/v0.1.0/README.md",
+      "evidence": "Computes weighted grades and the exact score needed on one planned assignment."
     }
   ]
 }

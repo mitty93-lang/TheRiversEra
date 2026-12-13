@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [ChartTeller v0.1.0](releases/RE-ACCESS-004/v0.1.0/README.md) gives readers a text description and exact table for chart data. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b45e419107e177d33fc25a371de45f9095990ac/releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip).
+**Latest release:** [GradeLens v0.1.0](releases/RE-LEARN-002/v0.1.0/README.md) shows how your current grade adds up and the score you need on one assignment. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9232b1a47b1dbcaec4aa2d667552c4c040ad0293/releases/RE-LEARN-002/GradeLens-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -35,6 +35,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [CuePace](projects/cuepace/README.md) | Audits WebVTT caption pacing, line length, duration, and overlap offline. | 11 package tests | [v0.1.0](releases/RE-ACCESS-003/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b218a34fcd90198cea17baeb8d828381d856bf1/releases/RE-ACCESS-003/CuePace-v0.1.0.zip) |
 | [RecallGarden](projects/recallgarden/README.md) | Schedules as many fixed-length review sessions as fit and shows why others do not. | 12 package tests | [v0.1.0](releases/RE-LEARN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/46598bcf70b8285febb088daac42ba59acea9d67/releases/RE-LEARN-001/RecallGarden-v0.1.0.zip) |
 | [ChartTeller](projects/chartteller/README.md) | Builds an accessible table and factual descriptions from dated chart data. | 12 package tests | [v0.1.0](releases/RE-ACCESS-004/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b45e419107e177d33fc25a371de45f9095990ac/releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip) |
+| [GradeLens](projects/gradelens/README.md) | Computes weighted grades and the exact score needed on one planned assignment. | 12 package tests | [v0.1.0](releases/RE-LEARN-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9232b1a47b1dbcaec4aa2d667552c4c040ad0293/releases/RE-LEARN-002/GradeLens-v0.1.0.zip) |
 
 ## First result: how much taper?
 
