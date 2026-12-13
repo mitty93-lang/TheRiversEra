@@ -617,6 +617,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/112a746da04f22c9e4f49a99b5b9e3cbc736de65/releases/RE-COLOR-001/ChromaMatch-v0.1.0.zip",
       "sha256": "6d9c566493bd56c41552d9aa35d8a45aa074573625eab5a7f96405acbd90059f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ECO-001",
+      "name": "EcoCount",
+      "version": "0.1.0",
+      "source": "releases/RE-ECO-001/v0.1.0",
+      "archive": "releases/RE-ECO-001/EcoCount-v0.1.0.zip",
+      "project_page": "projects/ecocount/README.md",
+      "version_page": "releases/RE-ECO-001/v0.1.0/README.md",
+      "evidence": "Compares observed diversity and expected richness at equal sample depth.",
+      "tests": 10,
+      "artifact_commit": "851adf2cee78f191b57a778b47f393d566dc9729",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/851adf2cee78f191b57a778b47f393d566dc9729/releases/RE-ECO-001/EcoCount-v0.1.0.zip",
+      "sha256": "639263aef844a9774321e792e504fd56be8f5a3ca21c1b3c26b84d5f29b6ce36",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

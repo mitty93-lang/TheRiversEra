@@ -1,0 +1,29 @@
+{
+  "project_id": "RE-ECO-001",
+  "name": "EcoCount",
+  "version": "0.1.0",
+  "source": "releases/RE-ECO-001/v0.1.0",
+  "archive": "releases/RE-ECO-001/EcoCount-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "639263aef844a9774321e792e504fd56be8f5a3ca21c1b3c26b84d5f29b6ce36",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "851adf2cee78f191b57a778b47f393d566dc9729",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/851adf2cee78f191b57a778b47f393d566dc9729/releases/RE-ECO-001/EcoCount-v0.1.0.zip",
+  "project_page": "projects/ecocount/README.md",
+  "version_page": "releases/RE-ECO-001/v0.1.0/README.md",
+  "evidence": "Compares observed diversity and expected richness at equal sample depth.",
+  "scheduled_for": "2026-12-13T22:20:00Z",
+  "expected_parent": "eb458c828359ce546160c6d6823d582647e98efa",
+  "source_manifest_sha256": "4d139a70e9f95cd76c55745c15398e3f6ad3b3a4afa833a9fd00ee59dfadba97",
+  "archive_bytes": 7790,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "7113522862716ded11884de14cce2dc4df457a5564f4adf1f1e877a160c108b6",
+  "references": [
+    "https://doi.org/10.2307/1934352",
+    "https://doi.org/10.1111/j.2006.0030-1299.14714.x",
+    "https://doi.org/10.2307/1934145",
+    "https://noaa-edab.github.io/tech-doc/exp_n.html"
+  ]
+}

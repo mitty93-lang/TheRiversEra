@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [ChromaMatch v0.1.0](releases/RE-COLOR-001/v0.1.0/README.md) compares pairs of measured colors under matching conditions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/112a746da04f22c9e4f49a99b5b9e3cbc736de65/releases/RE-COLOR-001/ChromaMatch-v0.1.0.zip).
+**Latest release:** [EcoCount v0.1.0](releases/RE-ECO-001/v0.1.0/README.md) compares observed biodiversity and expected richness at a common collection depth. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/851adf2cee78f191b57a778b47f393d566dc9729/releases/RE-ECO-001/EcoCount-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -61,6 +61,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [MineralBand](projects/mineralband/README.md) | Calculates water hardness and preserves laboratory reporting limits as ranges. | 10 tests; USGS factor checks, independent molar equivalents and bounded-grid verification | [v0.1.0](releases/RE-WATERQ-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3cc0fb90a7082d2639a773e4baff095141aa014/releases/RE-WATERQ-001/MineralBand-v0.1.0.zip) |
 
 | [ChromaMatch](projects/chromamatch/README.md) | Compares measured CIELAB color pairs using CIEDE2000 and CIE76. | 10 tests; 12 published color differences and 49 analytic controls | [v0.1.0](releases/RE-COLOR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/112a746da04f22c9e4f49a99b5b9e3cbc736de65/releases/RE-COLOR-001/ChromaMatch-v0.1.0.zip) |
+
+| [EcoCount](projects/ecocount/README.md) | Compares observed diversity and expected richness at equal sample depth. | 10 tests; Hill diversity identities and independently enumerated draws | [v0.1.0](releases/RE-ECO-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/851adf2cee78f191b57a778b47f393d566dc9729/releases/RE-ECO-001/EcoCount-v0.1.0.zip) |
 
 ## First result: how much taper?
 
