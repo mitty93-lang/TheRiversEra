@@ -1,0 +1,27 @@
+{
+  "project_id": "RE-AGRI-001",
+  "name": "ThermalHarvest",
+  "version": "0.1.0",
+  "source": "releases/RE-AGRI-001/v0.1.0",
+  "archive": "releases/RE-AGRI-001/ThermalHarvest-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "788e4b866cb3b5455407a424332b8e7f600d8238fc34d4d274c72f618f054920",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "a645f55992cc195dc836451a0e9bcd6ac190f00c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a645f55992cc195dc836451a0e9bcd6ac190f00c/releases/RE-AGRI-001/ThermalHarvest-v0.1.0.zip",
+  "project_page": "projects/thermalharvest/README.md",
+  "version_page": "releases/RE-AGRI-001/v0.1.0/README.md",
+  "evidence": "Calculates crop heat units and bounds target dates when daily temperatures are missing.",
+  "scheduled_for": "2026-12-13T18:50:00Z",
+  "expected_parent": "7aa0228553c8f065e515b5450db8907817341312",
+  "source_manifest_sha256": "67072be5626bc5f020df02d72c4e6e6c5f538dab1165a3327bae2e3e8d94d4d2",
+  "archive_bytes": 7842,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "12ce50aa259115a281b20e4e7034cc6039101423cf9fc734487d482376c5089a",
+  "references": [
+    "https://preview.weather.gov/media/wrh/online_publications/TMs/TM-215.pdf#page=28",
+    "https://blog-crop-news.extension.umn.edu/2019/05/key-factors-for-evaluating-corn-stand.html"
+  ]
+}

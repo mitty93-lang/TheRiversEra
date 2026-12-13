@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [RefractionDesk v0.1.0](releases/RE-OPTIC-002/v0.1.0/README.md) computes polarized reflection, transmission, and special angles for a transparent interface. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8fbde939d1f46330e71d646d8f0f34289cb588fa/releases/RE-OPTIC-002/RefractionDesk-v0.1.0.zip).
+**Latest release:** [ThermalHarvest v0.1.0](releases/RE-AGRI-001/v0.1.0/README.md) calculates crop heat units and shows how missing readings affect milestone dates. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a645f55992cc195dc836451a0e9bcd6ac190f00c/releases/RE-AGRI-001/ThermalHarvest-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -47,6 +47,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [DewMargin](projects/dewmargin/README.md) | Compares surface temperature with estimated dew point and checks how instrument tolerances change the result. | 10 tests; NOAA example and WMO equation checked independently | [v0.1.0](releases/RE-MOIST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cf60fdd83bf467c5d2fc2254d7ee45ae753b833/releases/RE-MOIST-001/DewMargin-v0.1.0.zip) |
 | [RateSpan](projects/ratespan/README.md) | Compares Wilson and exact equal-tail proportion intervals and plans a conservative number of trials. | 10 tests; NIST worked example and independent binomial-tail checks | [v0.1.0](releases/RE-PROP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d216ff8137b85bce5fecc8971897bed1ec69fad/releases/RE-PROP-001/RateSpan-v0.1.0.zip) |
 | [RefractionDesk](projects/refractiondesk/README.md) | Computes polarized reflection, transmission, and special angles for a transparent interface. | 10 tests; OpenStax values and independent Fresnel checks | [v0.1.0](releases/RE-OPTIC-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8fbde939d1f46330e71d646d8f0f34289cb588fa/releases/RE-OPTIC-002/RefractionDesk-v0.1.0.zip) |
+
+| [ThermalHarvest](projects/thermalharvest/README.md) | Calculates crop heat units and bounds target dates when daily temperatures are missing. | 10 tests; NWS and UMN worked examples, all gap extremes checked | [v0.1.0](releases/RE-AGRI-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a645f55992cc195dc836451a0e9bcd6ac190f00c/releases/RE-AGRI-001/ThermalHarvest-v0.1.0.zip) |
 
 ## First result: how much taper?
 

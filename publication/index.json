@@ -512,6 +512,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8fbde939d1f46330e71d646d8f0f34289cb588fa/releases/RE-OPTIC-002/RefractionDesk-v0.1.0.zip",
       "sha256": "e2580a0d43cb178db57381c03bb1adb9cc01ec2d84d162ffac24b26f34d495ad",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-AGRI-001",
+      "name": "ThermalHarvest",
+      "version": "0.1.0",
+      "source": "releases/RE-AGRI-001/v0.1.0",
+      "archive": "releases/RE-AGRI-001/ThermalHarvest-v0.1.0.zip",
+      "project_page": "projects/thermalharvest/README.md",
+      "version_page": "releases/RE-AGRI-001/v0.1.0/README.md",
+      "evidence": "Calculates crop heat units and bounds target dates when daily temperatures are missing.",
+      "tests": 10,
+      "artifact_commit": "a645f55992cc195dc836451a0e9bcd6ac190f00c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a645f55992cc195dc836451a0e9bcd6ac190f00c/releases/RE-AGRI-001/ThermalHarvest-v0.1.0.zip",
+      "sha256": "788e4b866cb3b5455407a424332b8e7f600d8238fc34d4d274c72f618f054920",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
