@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "audit": "declared_srgb_color_pairs_only",
+  "themes": [
+    {
+      "theme": "default",
+      "failures": 2,
+      "pairs": [
+        {
+          "id": "body",
+          "criterion": "1.4.3",
+          "rule": "aa-text",
+          "min_ratio": 4.5,
+          "ratio": 4.542224959605253,
+          "display_ratio": "4.54:1",
+          "passes": true
+        },
+        {
+          "id": "muted",
+          "criterion": "1.4.3",
+          "rule": "aa-text",
+          "min_ratio": 4.5,
+          "ratio": 4.478089453577215,
+          "display_ratio": "4.48:1",
+          "passes": false
+        },
+        {
+          "id": "focus border",
+          "criterion": "1.4.11",
+          "rule": "aa-nontext",
+          "min_ratio": 3.0,
+          "ratio": 5.566637067604819,
+          "display_ratio": "5.57:1",
+          "passes": true
+        },
+        {
+          "id": "tinted panel",
+          "criterion": "1.4.3",
+          "rule": "aa-large-text",
+          "min_ratio": 3.0,
+          "ratio": 4.100460040357107,
+          "display_ratio": "4.10:1",
+          "passes": true
+        },
+        {
+          "id": "rounding boundary",
+          "criterion": "1.4.3",
+          "rule": "aa-text",
+          "min_ratio": 4.5,
+          "ratio": 4.498804585330822,
+          "display_ratio": "4.50:1",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "theme": "night",
+      "failures": 0,
+      "pairs": [
+        {
+          "id": "body",
+          "criterion": "1.4.3",
+          "rule": "aa-text",
+          "min_ratio": 4.5,
+          "ratio": 15.73154526417931,
+          "display_ratio": "15.73:1",
+          "passes": true
+        },
+        {
+          "id": "muted",
+          "criterion": "1.4.3",
+          "rule": "aa-text",
+          "min_ratio": 4.5,
+          "ratio": 6.855821238311226,
+          "display_ratio": "6.86:1",
+          "passes": true
+        },
+        {
+          "id": "focus border",
+          "criterion": "1.4.11",
+          "rule": "aa-nontext",
+          "min_ratio": 3.0,
+          "ratio": 8.824353800710984,
+          "display_ratio": "8.82:1",
+          "passes": true
+        },
+        {
+          "id": "tinted panel",
+          "criterion": "1.4.3",
+          "rule": "aa-large-text",
+          "min_ratio": 3.0,
+          "ratio": 10.822159225591932,
+          "display_ratio": "10.82:1",
+          "passes": true
+        },
+        {
+          "id": "rounding boundary",
+          "criterion": "1.4.3",
+          "rule": "aa-text",
+          "min_ratio": 4.5,
+          "ratio": 9.149131010583245,
+          "display_ratio": "9.15:1",
+          "passes": true
+        }
+      ]
+    }
+  ],
+  "failures": 2
+}

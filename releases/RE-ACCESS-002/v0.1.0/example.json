@@ -1,0 +1,55 @@
+{
+  "tokens": {
+    "paper": "#FFFFFF",
+    "body": "#767676",
+    "muted": "#777777",
+    "focus": "#0066CC",
+    "overlay": "#00000088",
+    "tint": "#00448833",
+    "boundary": "#647C72"
+  },
+  "pairs": [
+    {
+      "id": "body",
+      "foreground": "body",
+      "background": "paper",
+      "rule": "aa-text"
+    },
+    {
+      "id": "muted",
+      "foreground": "muted",
+      "background": "paper",
+      "rule": "aa-text"
+    },
+    {
+      "id": "focus border",
+      "foreground": "focus",
+      "background": "paper",
+      "rule": "aa-nontext"
+    },
+    {
+      "id": "tinted panel",
+      "foreground": "overlay",
+      "background": "tint",
+      "canvas": "paper",
+      "rule": "aa-large-text"
+    },
+    {
+      "id": "rounding boundary",
+      "foreground": "boundary",
+      "background": "paper",
+      "rule": "aa-text"
+    }
+  ],
+  "themes": {
+    "night": {
+      "paper": "#171717",
+      "body": "#F0F0F0",
+      "muted": "#A0A0A0",
+      "focus": "#77BBFF",
+      "overlay": "#FFFFFFDD",
+      "tint": "#4488CC33",
+      "boundary": "#ACBDB7"
+    }
+  }
+}
