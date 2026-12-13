@@ -572,6 +572,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5cad9d1b32d297f3b8c6b1c3dc588677abc44064/releases/RE-DATE-001/AgeBasis-v0.1.0.zip",
       "sha256": "5baee43ac8bc3036381759f0ec197e16eec68dabcb77d05ceb14bad1a677903c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-LEVEL-001",
+      "name": "LevelLedger",
+      "version": "0.1.0",
+      "source": "releases/RE-LEVEL-001/v0.1.0",
+      "archive": "releases/RE-LEVEL-001/LevelLedger-v0.1.0.zip",
+      "project_page": "projects/levelledger/README.md",
+      "version_page": "releases/RE-LEVEL-001/v0.1.0/README.md",
+      "evidence": "Checks differential-leveling closure against a known end elevation and explicit tolerance.",
+      "tests": 10,
+      "artifact_commit": "23518b764a460af7759ed95a24caf1f70198f80d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/23518b764a460af7759ed95a24caf1f70198f80d/releases/RE-LEVEL-001/LevelLedger-v0.1.0.zip",
+      "sha256": "c0d2cee627290d766fa3e94efb35baa1475faeb7aa057d87d893e37caa691e6d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

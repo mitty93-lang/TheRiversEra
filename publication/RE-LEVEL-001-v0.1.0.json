@@ -1,0 +1,27 @@
+{
+  "project_id": "RE-LEVEL-001",
+  "name": "LevelLedger",
+  "version": "0.1.0",
+  "source": "releases/RE-LEVEL-001/v0.1.0",
+  "archive": "releases/RE-LEVEL-001/LevelLedger-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "c0d2cee627290d766fa3e94efb35baa1475faeb7aa057d87d893e37caa691e6d",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "23518b764a460af7759ed95a24caf1f70198f80d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/23518b764a460af7759ed95a24caf1f70198f80d/releases/RE-LEVEL-001/LevelLedger-v0.1.0.zip",
+  "project_page": "projects/levelledger/README.md",
+  "version_page": "releases/RE-LEVEL-001/v0.1.0/README.md",
+  "evidence": "Checks differential-leveling closure against a known end elevation and explicit tolerance.",
+  "scheduled_for": "2026-12-13T20:50:00Z",
+  "expected_parent": "0a7bd34cb54158080ec3fd244eec6d3f887aa753",
+  "source_manifest_sha256": "f71d345b2a65f5a81734ac1ada352fa0659f6f6d70eb0c5253603f44feea8523",
+  "archive_bytes": 8393,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "9286e83d22e747b9d42c934248f5fbd5cc55c614cd1dd713a77dc8cb2acde16d",
+  "references": [
+    "https://www.ngs.noaa.gov/PUBS_LIB/Geodeticleveling_nos_3.pdf#page=132",
+    "https://pubs.usgs.gov/publication/tm3A19"
+  ]
+}
