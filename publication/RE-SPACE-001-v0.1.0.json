@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-001",
+  "name": "TetherForge",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-001/v0.1.0",
+  "archive": "releases/RE-SPACE-001/TetherForge-v0.1.0.zip",
+  "project_page": "projects/tetherforge/README.md",
+  "version_page": "releases/RE-SPACE-001/v0.1.0/README.md",
+  "evidence": "Analytic model and independent numerical integration. Default run compares two sourced fiber specifications.",
+  "tests": 12,
+  "artifact_commit": "d0c3d14101aefba9e2d3eb791e46181e429481b4",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d0c3d14101aefba9e2d3eb791e46181e429481b4/releases/RE-SPACE-001/TetherForge-v0.1.0.zip",
+  "sha256": "6dee9cb30cdae96e44aa42e4abd00048e8fe561dfcc5b10833b63e29449885ab",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "expected_parent": "62210fd6edf52fba4a9cc0328761eb0c900a95ec",
+  "example": "example-result.json",
+  "checks": [
+    "12 source and extracted ZIP tests",
+    "byte-identical ZIP rebuild",
+    "full manufacturer and JPL provenance"
+  ]
+}

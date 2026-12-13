@@ -1,0 +1,9 @@
+# The Rivers Era
+Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+- [Programme landing page](README.md)
+- [Research evidence standard](docs/research-method.md)
+- [Research tracks](docs/research-tracks.md)
+- [Publication index](publication/index.json)
+- [TetherForge landing page](projects/tetherforge/README.md)
+- [TetherForge v0.1.0](releases/RE-SPACE-001/v0.1.0/README.md)
