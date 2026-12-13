@@ -49,3 +49,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [PageNest](projects/pagenest/README.md): Plans the left and right page positions of folded booklet sheets and checks existing layouts. [Version page](releases/RE-LAYOUT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ea0e728f4df4b1bb8be15e03575a9b6cd7c3006d/releases/RE-LAYOUT-001/PageNest-v0.1.0.zip)
 
 - [CalibraWeft](projects/calibraweft/README.md): Combines measurement uncertainty from repeat readings, tolerances and correlated errors. [Version page](releases/RE-METROL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52c81e29300ed6bb4b6c45a4ad3957abb434a1db/releases/RE-METROL-001/CalibraWeft-v0.1.0.zip)
+
+- [TerraCore Ledger](projects/terracore-ledger/README.md): Calculates soil-core bulk density, water content and pore-space checks from field or lab measurements. [Version page](releases/RE-SOIL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/85f4ae3f3537c1190091bd2f03ca129ed1fad449/releases/RE-SOIL-001/TerraCoreLedger-v0.1.0.zip)

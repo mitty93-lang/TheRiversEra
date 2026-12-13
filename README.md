@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [CalibraWeft v0.1.0](releases/RE-METROL-001/v0.1.0/README.md) combines measurement uncertainty from repeat readings, tolerances and correlated errors. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52c81e29300ed6bb4b6c45a4ad3957abb434a1db/releases/RE-METROL-001/CalibraWeft-v0.1.0.zip).
+**Latest release:** [TerraCore Ledger v0.1.0](releases/RE-SOIL-001/v0.1.0/README.md) calculates soil-core bulk density, water content and pore-space checks from field or lab measurements. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/85f4ae3f3537c1190091bd2f03ca129ed1fad449/releases/RE-SOIL-001/TerraCoreLedger-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -39,6 +39,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [SampleSlate](projects/sampleslate/README.md) | Selects a reproducible sample from a local roster and reports exact group quotas. | 11 package tests | [v0.1.0](releases/RE-STATS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb4b77df18f0fea7d21837d6971c77c9bb3af8ee/releases/RE-STATS-001/SampleSlate-v0.1.0.zip) |
 | [PageNest](projects/pagenest/README.md) | Plans the left and right page positions of folded booklet sheets and checks existing layouts. | 11 package tests | [v0.1.0](releases/RE-LAYOUT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ea0e728f4df4b1bb8be15e03575a9b6cd7c3006d/releases/RE-LAYOUT-001/PageNest-v0.1.0.zip) |
 | [CalibraWeft](projects/calibraweft/README.md) | Combines measurement uncertainty from repeat readings, tolerances and correlated errors. | 11 package tests; NIST result and covariance check | [v0.1.0](releases/RE-METROL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52c81e29300ed6bb4b6c45a4ad3957abb434a1db/releases/RE-METROL-001/CalibraWeft-v0.1.0.zip) |
+| [TerraCore Ledger](projects/terracore-ledger/README.md) | Calculates soil-core bulk density, water content and pore-space checks from field or lab measurements. | 10 package tests; USDA worked example | [v0.1.0](releases/RE-SOIL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/85f4ae3f3537c1190091bd2f03ca129ed1fad449/releases/RE-SOIL-001/TerraCoreLedger-v0.1.0.zip) |
 
 ## First result: how much taper?
 

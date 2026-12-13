@@ -392,6 +392,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52c81e29300ed6bb4b6c45a4ad3957abb434a1db/releases/RE-METROL-001/CalibraWeft-v0.1.0.zip",
       "sha256": "09e69acd8616139263a7430da1dd964c8cd38ae1e5e212d64f4d0a2d46e51b5e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SOIL-001",
+      "name": "TerraCore Ledger",
+      "version": "0.1.0",
+      "source": "releases/RE-SOIL-001/v0.1.0",
+      "archive": "releases/RE-SOIL-001/TerraCoreLedger-v0.1.0.zip",
+      "project_page": "projects/terracore-ledger/README.md",
+      "version_page": "releases/RE-SOIL-001/v0.1.0/README.md",
+      "evidence": "Calculates soil-core bulk density, water content and pore-space checks from field or lab measurements.",
+      "tests": 10,
+      "artifact_commit": "85f4ae3f3537c1190091bd2f03ca129ed1fad449",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/85f4ae3f3537c1190091bd2f03ca129ed1fad449/releases/RE-SOIL-001/TerraCoreLedger-v0.1.0.zip",
+      "sha256": "0ff3cb1505464b694cb7d87827a1780f8621aa063bbc4e01c224690cde5b120e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
