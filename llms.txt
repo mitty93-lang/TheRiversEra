@@ -81,3 +81,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - ChromaMatch v0.1.0: Compares measured CIELAB color pairs using CIEDE2000 and CIE76. Project: projects/chromamatch/README.md; release: releases/RE-COLOR-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/112a746da04f22c9e4f49a99b5b9e3cbc736de65/releases/RE-COLOR-001/ChromaMatch-v0.1.0.zip
 
 - EcoCount v0.1.0: Compares observed diversity and expected richness at equal sample depth. Project: projects/ecocount/README.md; release: releases/RE-ECO-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/851adf2cee78f191b57a778b47f393d566dc9729/releases/RE-ECO-001/EcoCount-v0.1.0.zip
+
+- CrestSpan v0.1.0: Calculates idealized gravity-wave wavelength and wave-envelope speed at finite depth. Project: projects/crestspan/README.md; release: releases/RE-WAVE-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d66d5132c141f8cfdac227f4b5e3336d7738604/releases/RE-WAVE-001/CrestSpan-v0.1.0.zip

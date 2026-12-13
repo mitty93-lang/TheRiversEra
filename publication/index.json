@@ -632,6 +632,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/851adf2cee78f191b57a778b47f393d566dc9729/releases/RE-ECO-001/EcoCount-v0.1.0.zip",
       "sha256": "639263aef844a9774321e792e504fd56be8f5a3ca21c1b3c26b84d5f29b6ce36",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-WAVE-001",
+      "name": "CrestSpan",
+      "version": "0.1.0",
+      "source": "releases/RE-WAVE-001/v0.1.0",
+      "archive": "releases/RE-WAVE-001/CrestSpan-v0.1.0.zip",
+      "project_page": "projects/crestspan/README.md",
+      "version_page": "releases/RE-WAVE-001/v0.1.0/README.md",
+      "evidence": "Calculates idealized gravity-wave wavelength and wave-envelope speed at finite depth.",
+      "tests": 10,
+      "artifact_commit": "2d66d5132c141f8cfdac227f4b5e3336d7738604",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d66d5132c141f8cfdac227f4b5e3336d7738604/releases/RE-WAVE-001/CrestSpan-v0.1.0.zip",
+      "sha256": "714e027440cf63ed3fc28f1e1ee6a032342f0026dc5a53e5dc2fefe23f207561",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "project_id": "RE-WAVE-001",
+  "name": "CrestSpan",
+  "version": "0.1.0",
+  "source": "releases/RE-WAVE-001/v0.1.0",
+  "archive": "releases/RE-WAVE-001/CrestSpan-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "714e027440cf63ed3fc28f1e1ee6a032342f0026dc5a53e5dc2fefe23f207561",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "2d66d5132c141f8cfdac227f4b5e3336d7738604",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d66d5132c141f8cfdac227f4b5e3336d7738604/releases/RE-WAVE-001/CrestSpan-v0.1.0.zip",
+  "project_page": "projects/crestspan/README.md",
+  "version_page": "releases/RE-WAVE-001/v0.1.0/README.md",
+  "evidence": "Calculates idealized gravity-wave wavelength and wave-envelope speed at finite depth.",
+  "scheduled_for": "2026-12-13T22:50:00Z",
+  "expected_parent": "5dec788b788666ab1fa11b472a1980d1207bef4c",
+  "source_manifest_sha256": "484dbb14c47a68dc3370c63911e1720aa2b0c3fcb3cf7751186473f0c4afdef4",
+  "archive_bytes": 7826,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "9eda6a0405b80bdc25f02b09821fefb74be66d326d970d993a009c0da931bff9",
+  "references": [
+    "https://ocw.mit.edu/courses/12-802-wave-motion-in-the-ocean-and-the-atmosphere-spring-2008/fca533a5edb5f5d3e975ec4c2e63019f_MIT12_802S08_lec03.pdf#page=10",
+    "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/resources/2005reading7/",
+    "https://vos.woc.noaa.gov/MWL/201512/waveheight.shtml"
+  ]
+}
