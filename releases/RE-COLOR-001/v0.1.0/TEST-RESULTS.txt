@@ -1,0 +1,15 @@
+test_bad_rows (test_chromamatch.ColorTests.test_bad_rows) ... ok
+test_circular_hue_continuity (test_chromamatch.ColorTests.test_circular_hue_continuity) ... ok
+test_cli (test_chromamatch.ColorTests.test_cli) ... ok
+test_declared_limit_only (test_chromamatch.ColorTests.test_declared_limit_only) ... ok
+test_identical (test_chromamatch.ColorTests.test_identical) ... ok
+test_mismatched_conditions (test_chromamatch.ColorTests.test_mismatched_conditions) ... ok
+test_neutral_lightness_oracle (test_chromamatch.ColorTests.test_neutral_lightness_oracle) ... ok
+test_nonfinite_and_out_of_range (test_chromamatch.ColorTests.test_nonfinite_and_out_of_range) ... ok
+test_published_benchmarks (test_chromamatch.ColorTests.test_published_benchmarks) ... ok
+test_symmetry_across_branches (test_chromamatch.ColorTests.test_symmetry_across_branches) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.114s
+
+OK

@@ -1,0 +1,32 @@
+{
+  "method": "CIEDE2000",
+  "parametric_factors": [
+    1,
+    1,
+    1
+  ],
+  "declared_limit": 2.5,
+  "pairs": [
+    {
+      "pair": "Sharma et al pair 1",
+      "condition": "reference fixture",
+      "delta_E_00": "2.04245968",
+      "delta_E_76": "4.00106328",
+      "within_declared_delta_E_00_limit": true
+    },
+    {
+      "pair": "Sharma et al pair 2",
+      "condition": "reference fixture",
+      "delta_E_00": "2.86151017",
+      "delta_E_76": "6.31415011",
+      "within_declared_delta_E_00_limit": false
+    },
+    {
+      "pair": "neutral lightness control",
+      "condition": "illustrative same setup",
+      "delta_E_00": "20.00000000",
+      "delta_E_76": "20.00000000",
+      "within_declared_delta_E_00_limit": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+pair,reference_condition,sample_condition,L_ref,a_ref,b_ref,L_sample,a_sample,b_sample
+Sharma et al pair 1,reference fixture,reference fixture,50,2.6772,-79.7751,50,0,-82.7485
+Sharma et al pair 2,reference fixture,reference fixture,50,3.1571,-77.2803,50,0,-82.7485
+neutral lightness control,illustrative same setup,illustrative same setup,40,0,0,60,0,0
