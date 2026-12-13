@@ -1,0 +1,21 @@
+{
+  "project_id": "RE-SPACE-002",
+  "name": "SunLedger",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-002/v0.1.0",
+  "archive": "releases/RE-SPACE-002/SunLedger-v0.1.0.zip",
+  "project_page": "projects/sunledger/README.md",
+  "version_page": "releases/RE-SPACE-002/v0.1.0/README.md",
+  "evidence": "Calculates orbital eclipse, sunlight and collector energy. At 400 km and zero beta angle, 61.0% of an orbit is sunlit.",
+  "tests": 13,
+  "sha256": "816192a1b121a8371db4a6d0de9278d3b73764caa24c4b2205589faf78a5ac17",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "142fd8891f3134acd68181b61bb9b8f7ab7e9325",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/142fd8891f3134acd68181b61bb9b8f7ab7e9325/releases/RE-SPACE-002/SunLedger-v0.1.0.zip",
+  "expected_parent": "59b476a32edb1b5c9c368d32089147eb42948238",
+  "checks": [
+    "versioned source tests",
+    "source/ZIP digest manifest",
+    "repository immutable readback gate"
+  ]
+}

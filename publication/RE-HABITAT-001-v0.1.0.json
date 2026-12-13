@@ -1,0 +1,21 @@
+{
+  "project_id": "RE-HABITAT-001",
+  "name": "HabitatWater",
+  "version": "0.1.0",
+  "source": "releases/RE-HABITAT-001/v0.1.0",
+  "archive": "releases/RE-HABITAT-001/HabitatWater-v0.1.0.zip",
+  "project_page": "projects/habitatwater/README.md",
+  "version_page": "releases/RE-HABITAT-001/v0.1.0/README.md",
+  "evidence": "Models habitat potable-water reserve, conservation, delivery and recovery outages.",
+  "tests": 12,
+  "sha256": "b3a2ece946cb5189bcc78f84090b4e1180a88eecbfa664b77c0582f41eb9cdce",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "4a3c8bcb788df4345b41780250220c14aa28ed9a",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a3c8bcb788df4345b41780250220c14aa28ed9a/releases/RE-HABITAT-001/HabitatWater-v0.1.0.zip",
+  "expected_parent": "59b476a32edb1b5c9c368d32089147eb42948238",
+  "checks": [
+    "versioned source tests",
+    "source/ZIP digest manifest",
+    "repository immutable readback gate"
+  ]
+}

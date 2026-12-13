@@ -26,7 +26,9 @@ def verify():
         for line in sums.decode("ascii").splitlines():
             h,n=line.split("  ",1)
             member=path(src,n)
-            if member.parent!=src or n in expected or sha(member.read_bytes())!=h:
+            if (not re.fullmatch(r"[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*", n)
+                or any(x in {".",".."} for x in n.split("/")) or not member.is_relative_to(src)
+                or n in expected or sha(member.read_bytes())!=h):
                 raise ValueError(f"invalid source member: {key} {n}")
             expected[n]=member.read_bytes()
         with ZipFile(pkg) as z:
@@ -34,7 +36,8 @@ def verify():
                 raise ValueError(f"ZIP members differ from source: {key}")
         with tempfile.TemporaryDirectory() as d:
             checkout=Path(d)
-            for n,b in expected.items():(checkout/n).write_bytes(b)
+            for n,b in expected.items():
+                target=checkout/n;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b)
             subprocess.run([sys.executable,"-m","unittest","-q"],cwd=checkout,check=True,timeout=45,
                            env={**os.environ,"PYTHONDONTWRITEBYTECODE":"1"})
         path(ROOT,r["project_page"])

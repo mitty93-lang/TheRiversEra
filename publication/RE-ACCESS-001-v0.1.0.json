@@ -1,0 +1,21 @@
+{
+  "project_id": "RE-ACCESS-001",
+  "name": "SwitchDraft",
+  "version": "0.1.0",
+  "source": "releases/RE-ACCESS-001/v0.1.0",
+  "archive": "releases/RE-ACCESS-001/SwitchDraft-v0.1.0.zip",
+  "project_page": "projects/switchdraft/README.md",
+  "version_page": "releases/RE-ACCESS-001/v0.1.0/README.md",
+  "evidence": "Creates an editable code draft from keyboard-only scanning; requires explicit approval before emitting text and never executes drafts.",
+  "tests": 9,
+  "sha256": "6328553f76882752f8cf7f7ab7c0661bd829f329fcb30c99fa87f974fca8e490",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "3cdead1a9daa23f0c52042eaef5399127fbe5976",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cdead1a9daa23f0c52042eaef5399127fbe5976/releases/RE-ACCESS-001/SwitchDraft-v0.1.0.zip",
+  "expected_parent": "59b476a32edb1b5c9c368d32089147eb42948238",
+  "checks": [
+    "versioned source tests",
+    "source/ZIP digest manifest",
+    "repository immutable readback gate"
+  ]
+}

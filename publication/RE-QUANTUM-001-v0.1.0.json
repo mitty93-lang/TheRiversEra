@@ -1,0 +1,21 @@
+{
+  "project_id": "RE-QUANTUM-001",
+  "name": "StateRelay",
+  "version": "0.1.0",
+  "source": "releases/RE-QUANTUM-001/v0.1.0",
+  "archive": "releases/RE-QUANTUM-001/StateRelay-v0.1.0.zip",
+  "project_page": "projects/staterelay/README.md",
+  "version_page": "releases/RE-QUANTUM-001/v0.1.0/README.md",
+  "evidence": "Simulates all four quantum-state teleportation branches and reports ideal and noisy fidelity.",
+  "tests": 5,
+  "sha256": "398f0082ffadc4922257f4abe4e2588dbf437164a95f3c1c3a2a8cd3ecd503a0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "19a439b9e0eda6cc7663068619f44ef684c29a7e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/19a439b9e0eda6cc7663068619f44ef684c29a7e/releases/RE-QUANTUM-001/StateRelay-v0.1.0.zip",
+  "expected_parent": "59b476a32edb1b5c9c368d32089147eb42948238",
+  "checks": [
+    "versioned source tests",
+    "source/ZIP digest manifest",
+    "repository immutable readback gate"
+  ]
+}

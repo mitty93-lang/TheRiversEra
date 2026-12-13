@@ -1,0 +1,21 @@
+{
+  "project_id": "RE-SIGNAL-001",
+  "name": "CycleSNR",
+  "version": "0.1.0",
+  "source": "releases/RE-SIGNAL-001/v0.1.0",
+  "archive": "releases/RE-SIGNAL-001/CycleSNR-v0.1.0.zip",
+  "project_page": "projects/cyclesnr/README.md",
+  "version_page": "releases/RE-SIGNAL-001/v0.1.0/README.md",
+  "evidence": "Scores departures from phase-aligned reference traces; qualified on 2,205 measured hydraulic instrument cycles.",
+  "tests": 8,
+  "sha256": "070d928206e2373a2fb6f62c8b87d0084330b4e63bdea294d4fee76c2ec39bc5",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "91b592ce11eaa8fbb35c5c0d6af30886afc018ac",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91b592ce11eaa8fbb35c5c0d6af30886afc018ac/releases/RE-SIGNAL-001/CycleSNR-v0.1.0.zip",
+  "expected_parent": "59b476a32edb1b5c9c368d32089147eb42948238",
+  "checks": [
+    "versioned source tests",
+    "source/ZIP digest manifest",
+    "repository immutable readback gate"
+  ]
+}
