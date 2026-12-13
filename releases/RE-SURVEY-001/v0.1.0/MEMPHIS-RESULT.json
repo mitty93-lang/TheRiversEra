@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "units": {
+    "stage": "ft",
+    "area": "acre",
+    "volume": "acre-ft"
+  },
+  "baseline_stage": 708.0,
+  "top_stage": 718.1,
+  "source_rows": 7,
+  "methods": {
+    "conic": {
+      "nodes": [
+        {
+          "stage": 708.0,
+          "area": 0.75,
+          "volume_above_first_stage": 0.0,
+          "reference_relative_volume": 0.0,
+          "model_minus_reference": 0.0
+        },
+        {
+          "stage": 710.0,
+          "area": 3.41,
+          "volume_above_first_stage": 3.8394790394479643,
+          "reference_relative_volume": 3.92,
+          "model_minus_reference": -0.08052096055203561
+        },
+        {
+          "stage": 712.0,
+          "area": 15.6,
+          "volume_above_first_stage": 21.37518490752878,
+          "reference_relative_volume": 20.32,
+          "model_minus_reference": 1.0551849075287798
+        },
+        {
+          "stage": 714.0,
+          "area": 27.7,
+          "volume_above_first_stage": 64.10018240201643,
+          "reference_relative_volume": 64.92,
+          "model_minus_reference": -0.8198175979835725
+        },
+        {
+          "stage": 716.0,
+          "area": 32.6,
+          "volume_above_first_stage": 124.33370985531886,
+          "reference_relative_volume": 125.72,
+          "model_minus_reference": -1.3862901446811406
+        },
+        {
+          "stage": 718.0,
+          "area": 39.7,
+          "volume_above_first_stage": 196.51722271079706,
+          "reference_relative_volume": 198.72,
+          "model_minus_reference": -2.202777289202942
+        },
+        {
+          "stage": 718.1,
+          "area": 39.8,
+          "volume_above_first_stage": 200.4922216625795,
+          "reference_relative_volume": 202.72,
+          "model_minus_reference": -2.2277783374204887
+        }
+      ],
+      "stage_queries": [
+        {
+          "stage": 717.0,
+          "area": 36.06263464160867,
+          "volume_above_first_stage": 158.65046628305797
+        }
+      ],
+      "volume_queries": [
+        {
+          "relative_volume": 150.0,
+          "stage_low": 716.75723745754,
+          "stage_high": 716.75723745754
+        }
+      ]
+    },
+    "end-area": {
+      "nodes": [
+        {
+          "stage": 708.0,
+          "area": 0.75,
+          "volume_above_first_stage": 0.0,
+          "reference_relative_volume": 0.0,
+          "model_minus_reference": 0.0
+        },
+        {
+          "stage": 710.0,
+          "area": 3.41,
+          "volume_above_first_stage": 4.16,
+          "reference_relative_volume": 3.92,
+          "model_minus_reference": 0.2400000000000002
+        },
+        {
+          "stage": 712.0,
+          "area": 15.6,
+          "volume_above_first_stage": 23.169999999999998,
+          "reference_relative_volume": 20.32,
+          "model_minus_reference": 2.849999999999998
+        },
+        {
+          "stage": 714.0,
+          "area": 27.7,
+          "volume_above_first_stage": 66.47,
+          "reference_relative_volume": 64.92,
+          "model_minus_reference": 1.5499999999999972
+        },
+        {
+          "stage": 716.0,
+          "area": 32.6,
+          "volume_above_first_stage": 126.77,
+          "reference_relative_volume": 125.72,
+          "model_minus_reference": 1.0499999999999972
+        },
+        {
+          "stage": 718.0,
+          "area": 39.7,
+          "volume_above_first_stage": 199.07,
+          "reference_relative_volume": 198.72,
+          "model_minus_reference": 0.3499999999999943
+        },
+        {
+          "stage": 718.1,
+          "area": 39.8,
+          "volume_above_first_stage": 203.0450000000009,
+          "reference_relative_volume": 202.72,
+          "model_minus_reference": 0.3250000000008981
+        }
+      ],
+      "stage_queries": [
+        {
+          "stage": 717.0,
+          "area": 36.150000000000006,
+          "volume_above_first_stage": 161.14499999999998
+        }
+      ],
+      "volume_queries": [
+        {
+          "relative_volume": 150.0,
+          "stage_low": 716.6868874107597,
+          "stage_high": 716.6868874107597
+        }
+      ]
+    }
+  }
+}

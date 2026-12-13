@@ -1,0 +1,15 @@
+test_cone_closed_form_for_partial_queries (test_contourloft.ContourLoftTest.test_cone_closed_form_for_partial_queries) ... ok
+test_end_area_plane_analytic (test_contourloft.ContourLoftTest.test_end_area_plane_analytic) ... ok
+test_inverse_forward_round_trip (test_contourloft.ContourLoftTest.test_inverse_forward_round_trip) ... ok
+test_inversion_reports_flat_range (test_contourloft.ContourLoftTest.test_inversion_reports_flat_range) ... ok
+test_precision_loss_cannot_create_apparent_flat (test_contourloft.ContourLoftTest.test_precision_loss_cannot_create_apparent_flat) ... ok
+test_prism_exact_in_both_methods (test_contourloft.ContourLoftTest.test_prism_exact_in_both_methods) ... ok
+test_real_usgs_sparse_reconstruction (test_contourloft.ContourLoftTest.test_real_usgs_sparse_reconstruction) ... ok
+test_rejects_nonascending_stage_or_area (test_contourloft.ContourLoftTest.test_rejects_nonascending_stage_or_area) ... ok
+test_stage_or_volume_out_of_bounds (test_contourloft.ContourLoftTest.test_stage_or_volume_out_of_bounds) ... ok
+test_subslice_agrees_with_numeric_integration (test_contourloft.ContourLoftTest.test_subslice_agrees_with_numeric_integration) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.178s
+
+OK
