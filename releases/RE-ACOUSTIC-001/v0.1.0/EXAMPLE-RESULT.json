@@ -1,0 +1,58 @@
+{
+  "bands": {
+    "1000": {
+      "equivalent_absorption_m2": 23.8,
+      "eyring_seconds": 0.7489625664380369,
+      "mean_absorption": 0.15063291139240506,
+      "sabine_seconds": 0.8117647058823529
+    },
+    "250": {
+      "equivalent_absorption_m2": 16.6,
+      "eyring_seconds": 1.1015853142152103,
+      "mean_absorption": 0.10506329113924051,
+      "sabine_seconds": 1.163855421686747
+    },
+    "500": {
+      "equivalent_absorption_m2": 19.8,
+      "eyring_seconds": 0.9132543887703545,
+      "mean_absorption": 0.12531645569620253,
+      "sabine_seconds": 0.9757575757575757
+    }
+  },
+  "schema_version": 1,
+  "surface_area_m2": 158.0,
+  "treatment": {
+    "available_area_m2": 20.0,
+    "bands": {
+      "1000": {
+        "equivalent_absorption_m2": 35.127272727272725,
+        "eyring_seconds": 0.48630125294741494,
+        "mean_absorption": 0.22232451093210587,
+        "sabine_seconds": 0.55
+      },
+      "250": {
+        "equivalent_absorption_m2": 23.024423337856174,
+        "eyring_seconds": 0.7763654689148647,
+        "mean_absorption": 0.14572419834086187,
+        "sabine_seconds": 0.8391089634038541
+      },
+      "500": {
+        "equivalent_absorption_m2": 30.789145183175034,
+        "eyring_seconds": 0.5641477159473339,
+        "mean_absorption": 0.19486800748844957,
+        "sabine_seconds": 0.6274938743852351
+      }
+    },
+    "blocking_bands": {},
+    "decision_model": "sabine",
+    "evaluated_area_m2": 16.906377204884667,
+    "evaluation": "least_area_meeting_all_targets",
+    "feasible": true,
+    "required_area_by_target_band_m2": {
+      "1000": 16.906377204884667,
+      "500": 15.266272189349113
+    },
+    "surface": "ceiling"
+  },
+  "volume_m3": 120.0
+}
