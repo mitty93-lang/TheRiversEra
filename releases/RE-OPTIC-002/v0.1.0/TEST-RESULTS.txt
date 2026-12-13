@@ -1,0 +1,15 @@
+test_brewster_and_parallel_reflection (test_refractiondesk.RefractionDeskTest.test_brewster_and_parallel_reflection) ... ok
+test_cli_published_reference_values (test_refractiondesk.RefractionDeskTest.test_cli_published_reference_values) ... ok
+test_cli_sweep_and_bounds_are_exact (test_refractiondesk.RefractionDeskTest.test_cli_sweep_and_bounds_are_exact) ... ok
+test_critical_inclusive_and_total_internal_beyond (test_refractiondesk.RefractionDeskTest.test_critical_inclusive_and_total_internal_beyond) ... ok
+test_equal_index_at_steep_angle (test_refractiondesk.RefractionDeskTest.test_equal_index_at_steep_angle) ... ok
+test_independent_trigonometric_amplitudes (test_refractiondesk.RefractionDeskTest.test_independent_trigonometric_amplitudes) ... ok
+test_invalid_angles_or_indices (test_refractiondesk.RefractionDeskTest.test_invalid_angles_or_indices) ... ok
+test_lossless_flux_and_reciprocity (test_refractiondesk.RefractionDeskTest.test_lossless_flux_and_reciprocity) ... ok
+test_normal_incidence_closed_form (test_refractiondesk.RefractionDeskTest.test_normal_incidence_closed_form) ... ok
+test_openstax_water_examples (test_refractiondesk.RefractionDeskTest.test_openstax_water_examples) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.156s
+
+OK
