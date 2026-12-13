@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "water_density_g_cm3": 1.0,
+  "samples": [
+    {
+      "core": "direct-1",
+      "group": "site-A",
+      "method": "whole_core",
+      "volume_cm3": 100.0,
+      "wet_soil_g": 150.0,
+      "dry_soil_g": 120.0,
+      "water_g": 30.0,
+      "water_cm3": 30.0,
+      "bulk_density_g_cm3": 1.2,
+      "gravimetric_water_g_g": 0.25,
+      "volumetric_water_cm3_cm3": 0.3,
+      "porosity_fraction": 0.5471698113207547,
+      "air_filled_porosity_fraction": 0.24716981132075472,
+      "flags": []
+    },
+    {
+      "core": "direct-2",
+      "group": "site-A",
+      "method": "whole_core",
+      "volume_cm3": 200.0,
+      "wet_soil_g": 240.0,
+      "dry_soil_g": 220.0,
+      "water_g": 20.0,
+      "water_cm3": 20.0,
+      "bulk_density_g_cm3": 1.1,
+      "gravimetric_water_g_g": 0.09090909090909091,
+      "volumetric_water_cm3_cm3": 0.1,
+      "porosity_fraction": null,
+      "air_filled_porosity_fraction": null,
+      "flags": []
+    },
+    {
+      "core": "pore-check",
+      "group": "site-B",
+      "method": "whole_core",
+      "volume_cm3": 100.0,
+      "wet_soil_g": 170.0,
+      "dry_soil_g": 120.0,
+      "water_g": 50.0,
+      "water_cm3": 50.0,
+      "bulk_density_g_cm3": 1.2,
+      "gravimetric_water_g_g": 0.4166666666666667,
+      "volumetric_water_cm3_cm3": 0.5,
+      "porosity_fraction": 0.4,
+      "air_filled_porosity_fraction": null,
+      "flags": [
+        "water_exceeds_inferred_pore_space"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group": "site-A",
+      "cores": 2,
+      "volume_cm3": 300.0,
+      "pooled_bulk_density_g_cm3": 1.1333333333333333,
+      "pooled_gravimetric_water_g_g": 0.14705882352941177,
+      "pooled_volumetric_water_cm3_cm3": 0.16666666666666666,
+      "flagged_cores": 0
+    },
+    {
+      "group": "site-B",
+      "cores": 1,
+      "volume_cm3": 100.0,
+      "pooled_bulk_density_g_cm3": 1.2,
+      "pooled_gravimetric_water_g_g": 0.4166666666666667,
+      "pooled_volumetric_water_cm3_cm3": 0.5,
+      "flagged_cores": 1
+    }
+  ]
+}

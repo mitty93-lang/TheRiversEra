@@ -1,0 +1,4 @@
+core,group,volume_cm3,wet_soil_g,dry_soil_g,subsample_wet_soil_g,subsample_dry_soil_g,particle_density_g_cm3
+direct-1,site-A,100,150,120,,,2.65
+direct-2,site-A,200,240,220,,,
+pore-check,site-B,100,170,120,,,2.0

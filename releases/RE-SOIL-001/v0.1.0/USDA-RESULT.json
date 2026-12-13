@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "water_density_g_cm3": 1.0,
+  "samples": [
+    {
+      "core": "USDA-example",
+      "group": "reference",
+      "method": "subsample_inferred",
+      "volume_cm3": 321.0,
+      "wet_soil_g": 485.0,
+      "dry_soil_g": 385.1470588235294,
+      "water_g": 99.85294117647061,
+      "water_cm3": 99.85294117647061,
+      "bulk_density_g_cm3": 1.1998350742166024,
+      "gravimetric_water_g_g": 0.2592592592592593,
+      "volumetric_water_cm3_cm3": 0.3110683525746748,
+      "porosity_fraction": 0.5472320474654331,
+      "air_filled_porosity_fraction": 0.23616369489075828,
+      "flags": []
+    }
+  ],
+  "groups": [
+    {
+      "group": "reference",
+      "cores": 1,
+      "volume_cm3": 321.0,
+      "pooled_bulk_density_g_cm3": 1.1998350742166024,
+      "pooled_gravimetric_water_g_g": 0.2592592592592593,
+      "pooled_volumetric_water_cm3_cm3": 0.3110683525746748,
+      "flagged_cores": 0
+    }
+  ]
+}

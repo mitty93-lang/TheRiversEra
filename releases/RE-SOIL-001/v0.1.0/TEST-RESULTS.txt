@@ -1,0 +1,15 @@
+test_cli_usda_and_flags (test_terracore.TerraCoreTest.test_cli_usda_and_flags) ... ok
+test_direct_example (test_terracore.TerraCoreTest.test_direct_example) ... ok
+test_dry_above_wet_and_nonfinite_rejected (test_terracore.TerraCoreTest.test_dry_above_wet_and_nonfinite_rejected) ... ok
+test_duplicate_core_and_bad_columns_rejected (test_terracore.TerraCoreTest.test_duplicate_core_and_bad_columns_rejected) ... ok
+test_pooled_group_uses_mass_and_volume (test_terracore.TerraCoreTest.test_pooled_group_uses_mass_and_volume) ... ok
+test_pore_check_does_not_emit_impossible_air (test_terracore.TerraCoreTest.test_pore_check_does_not_emit_impossible_air) ... ok
+test_refuse_ambiguous_modes_and_invalid_subsample (test_terracore.TerraCoreTest.test_refuse_ambiguous_modes_and_invalid_subsample) ... ok
+test_usda_worked_example (test_terracore.TerraCoreTest.test_usda_worked_example) ... ok
+test_water_density_is_configurable (test_terracore.TerraCoreTest.test_water_density_is_configurable) ... ok
+test_zero_water_not_missing (test_terracore.TerraCoreTest.test_zero_water_not_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.185s
+
+OK
