@@ -1,0 +1,54 @@
+{
+  "model": "linear surface gravity wave, uniform still water",
+  "gravity_m_s2": 9.80665,
+  "cases": [
+    {
+      "case": "ten-second deep case",
+      "period_s": "10",
+      "depth_m": "1000",
+      "depth_over_wavelength": "6.40706592688",
+      "wavenumber_rad_m": "0.0402567824939",
+      "wavelength_m": "156.077682267",
+      "phase_speed_m_s": "15.6077682267",
+      "group_speed_m_s": "7.80388411336",
+      "group_to_phase": "0.5",
+      "shallow_limit_wavelength_m": "990.285312423",
+      "deep_limit_wavelength_m": "156.077682267",
+      "shallow_limit_overestimate_pct": "534.482328311",
+      "deep_limit_overestimate_pct": "-2.22044604925e-14",
+      "relative_dispersion_residual": "2.22044604925e-16"
+    },
+    {
+      "case": "ten-second intermediate case",
+      "period_s": "10",
+      "depth_m": "20",
+      "depth_over_wavelength": "0.16500309986",
+      "wavenumber_rad_m": "0.0518372526339",
+      "wavelength_m": "121.209844039",
+      "phase_speed_m_s": "12.1209844039",
+      "group_speed_m_s": "9.27161212056",
+      "group_to_phase": "0.764922370296",
+      "shallow_limit_wavelength_m": "140.047491945",
+      "deep_limit_wavelength_m": "156.077682267",
+      "shallow_limit_overestimate_pct": "15.5413514924",
+      "deep_limit_overestimate_pct": "28.7665069652",
+      "relative_dispersion_residual": "1.11022302463e-16"
+    },
+    {
+      "case": "ten-second shallow case",
+      "period_s": "10",
+      "depth_m": "0.5",
+      "depth_over_wavelength": "0.0226560679124",
+      "wavenumber_rad_m": "0.284704546051",
+      "wavelength_m": "22.0691428863",
+      "phase_speed_m_s": "2.20691428863",
+      "group_speed_m_s": "2.19214696915",
+      "group_to_phase": "0.993308612142",
+      "shallow_limit_wavelength_m": "22.143452757",
+      "deep_limit_wavelength_m": "156.077682267",
+      "shallow_limit_overestimate_pct": "0.33671389527",
+      "deep_limit_overestimate_pct": "607.22131381",
+      "relative_dispersion_residual": "2.22044604925e-16"
+    }
+  ]
+}

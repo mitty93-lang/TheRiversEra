@@ -1,0 +1,15 @@
+test_cli (test_crestspan.WaveTests.test_cli) ... ok
+test_independent_group_derivative (test_crestspan.WaveTests.test_independent_group_derivative) ... ok
+test_invalid_values (test_crestspan.WaveTests.test_invalid_values) ... ok
+test_known_kh_inverse_grid (test_crestspan.WaveTests.test_known_kh_inverse_grid) ... ok
+test_noaa_deep_wavelength_and_group (test_crestspan.WaveTests.test_noaa_deep_wavelength_and_group) ... ok
+test_phase_identity (test_crestspan.WaveTests.test_phase_identity) ... ok
+test_residual_and_speed_bounds (test_crestspan.WaveTests.test_residual_and_speed_bounds) ... ok
+test_schema_and_duplicate (test_crestspan.WaveTests.test_schema_and_duplicate) ... ok
+test_shallow_analytic_limit (test_crestspan.WaveTests.test_shallow_analytic_limit) ... ok
+test_wavelength_increases_at_fixed_period (test_crestspan.WaveTests.test_wavelength_increases_at_fixed_period) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.096s
+
+OK

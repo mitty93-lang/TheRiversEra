@@ -1,0 +1,4 @@
+case,period_s,depth_m
+ten-second deep case,10,1000
+ten-second intermediate case,10,20
+ten-second shallow case,10,0.5
