@@ -1,0 +1,12 @@
+{
+  "altitude": 400,
+  "altitude_unit": "km",
+  "beta_deg": 0,
+  "solar_distance_au": 1,
+  "demand_w": 500,
+  "thermal_delta_c": 20,
+  "collectors": [
+    {"id":"north","area_m2":4,"efficiency_ref":0.3,"incidence_deg":0,"phase_deg":0,"reference_temp_c":25,"nominal_temp_c":45,"temp_coefficient_per_c":-0.004},
+    {"id":"south","area_m2":4,"efficiency_ref":0.3,"incidence_deg":0,"phase_deg":180,"reference_temp_c":25,"nominal_temp_c":45,"temp_coefficient_per_c":-0.004}
+  ]
+}

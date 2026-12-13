@@ -1,0 +1,75 @@
+{
+  "schema": "sunledger.v1",
+  "altitude_km": 400.0,
+  "beta_deg": 0.0,
+  "irradiance_w_m2": 1361.0,
+  "period_s": 5553.624315091814,
+  "shadow_half_angle_deg": 70.21793128127197,
+  "eclipse_fraction": 0.39009961822928874,
+  "eclipse_duration_s": 2166.466725106212,
+  "sunlight_fraction": 0.6099003817707113,
+  "constant_demand_w": 500.0,
+  "phase_segments": 5,
+  "scenarios": {
+    "cool": {
+      "temp_offset_c": -20.0,
+      "total_generated_wh": 3073.2809866469374,
+      "mean_generation_w": 1992.1786070158519,
+      "minimum_generation_w": 1633.2,
+      "served_load_time_fraction": 1.0,
+      "energy_deficit_wh": 0.0,
+      "collectors": [
+        {
+          "id": "north",
+          "sunlight_generation_w": 1633.2,
+          "energy_per_orbit_wh": 1536.6404933234685
+        },
+        {
+          "id": "south",
+          "sunlight_generation_w": 1633.2,
+          "energy_per_orbit_wh": 1536.6404933234685
+        }
+      ]
+    },
+    "nominal": {
+      "temp_offset_c": 0,
+      "total_generated_wh": 2827.4185077151824,
+      "mean_generation_w": 1832.8043184545834,
+      "minimum_generation_w": 1502.544,
+      "served_load_time_fraction": 1.0,
+      "energy_deficit_wh": 0.0,
+      "collectors": [
+        {
+          "id": "north",
+          "sunlight_generation_w": 1502.544,
+          "energy_per_orbit_wh": 1413.7092538575907
+        },
+        {
+          "id": "south",
+          "sunlight_generation_w": 1502.544,
+          "energy_per_orbit_wh": 1413.7092538575907
+        }
+      ]
+    },
+    "warm": {
+      "temp_offset_c": 20.0,
+      "total_generated_wh": 2581.556028783427,
+      "mean_generation_w": 1673.4300298933151,
+      "minimum_generation_w": 1371.888,
+      "served_load_time_fraction": 1.0,
+      "energy_deficit_wh": 0.0,
+      "collectors": [
+        {
+          "id": "north",
+          "sunlight_generation_w": 1371.888,
+          "energy_per_orbit_wh": 1290.7780143917134
+        },
+        {
+          "id": "south",
+          "sunlight_generation_w": 1371.888,
+          "energy_per_orbit_wh": 1290.7780143917134
+        }
+      ]
+    }
+  }
+}
