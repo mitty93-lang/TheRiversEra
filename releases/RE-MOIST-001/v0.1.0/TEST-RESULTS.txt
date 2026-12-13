@@ -1,0 +1,15 @@
+test_assumed_tolerances_cross_threshold (test_dewmargin.DewMarginTest.test_assumed_tolerances_cross_threshold) ... ok
+test_both_unambiguous_classes (test_dewmargin.DewMarginTest.test_both_unambiguous_classes) ... ok
+test_cli_batch_matches_expected_groups (test_dewmargin.DewMarginTest.test_cli_batch_matches_expected_groups) ... ok
+test_duplicate_input_ids_rejected (test_dewmargin.DewMarginTest.test_duplicate_input_ids_rejected) ... ok
+test_independent_numeric_inverse (test_dewmargin.DewMarginTest.test_independent_numeric_inverse) ... ok
+test_invalid_and_out_of_domain (test_dewmargin.DewMarginTest.test_invalid_and_out_of_domain) ... ok
+test_noaa_reference_rounded (test_dewmargin.DewMarginTest.test_noaa_reference_rounded) ... ok
+test_saturation_and_fahrenheit_delta (test_dewmargin.DewMarginTest.test_saturation_and_fahrenheit_delta) ... ok
+test_subzero_surface_is_flagged_as_phase_note (test_dewmargin.DewMarginTest.test_subzero_surface_is_flagged_as_phase_note) ... ok
+test_uncertainty_extrema_match_exhaustive_corners (test_dewmargin.DewMarginTest.test_uncertainty_extrema_match_exhaustive_corners) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.041s
+
+OK

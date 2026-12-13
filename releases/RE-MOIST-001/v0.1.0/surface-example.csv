@@ -1,0 +1,4 @@
+id,air_temperature,relative_humidity_pct,surface_temperature
+near-example,90,50,69
+warmer-surface,90,50,75
+colder-surface,90,50,63

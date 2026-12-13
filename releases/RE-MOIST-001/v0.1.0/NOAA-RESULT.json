@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "unit": "F",
+  "readings": [
+    {
+      "id": "spot",
+      "dew_point": 68.86088772476808,
+      "dew_point_interval": [
+        67.2160295590341,
+        70.46922483166327
+      ],
+      "surface_minus_dew_point": 0.13911227523193334,
+      "margin_interval": [
+        -1.969224831663275,
+        2.2839704409659176
+      ],
+      "relation": "overlaps_dew_point",
+      "phase_note": "above_or_at_freezing_surface"
+    }
+  ],
+  "counts": {
+    "above_dew_point": 0,
+    "below_dew_point": 0,
+    "overlaps_dew_point": 1
+  }
+}
