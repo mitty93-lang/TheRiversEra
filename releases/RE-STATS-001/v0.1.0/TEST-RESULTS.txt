@@ -1,0 +1,8 @@
+SampleSlate v0.1.0 qualification
+11 tests from source and clean ZIP. Checks include independently computed
+quota/probability example, 150 exact Fraction allocation cross-checks, quota
+ties, infeasible reservations, uncovered groups, no replacement, stable seed
+and reordered roster, invalid input, actual CLI, allocation-only output,
+and 50,000 records across 100 groups.
+Example: populations 9/5/2 yield allocations 4/2/1 when selecting seven with
+a one-per-group minimum. Public example JSON and ZIP must rebuild byte-for-byte.

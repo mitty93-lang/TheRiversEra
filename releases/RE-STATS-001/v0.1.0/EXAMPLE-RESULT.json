@@ -1,0 +1,67 @@
+{
+  "allocation": "reserve then remaining-capacity largest remainder; ties by stratum",
+  "minimum_requested": 1,
+  "population": 16,
+  "population_sha256": "778930dc8a15a1efb342e5a624061573903e3d68a0d34f952592246779fccc72",
+  "sample": 7,
+  "schema": "sampleslate.selection.v1",
+  "seed": 42,
+  "selected": [
+    {
+      "id": "Central-01",
+      "stratum": "Central"
+    },
+    {
+      "id": "Central-07",
+      "stratum": "Central"
+    },
+    {
+      "id": "Central-08",
+      "stratum": "Central"
+    },
+    {
+      "id": "Central-09",
+      "stratum": "Central"
+    },
+    {
+      "id": "North-02",
+      "stratum": "North"
+    },
+    {
+      "id": "North-05",
+      "stratum": "North"
+    },
+    {
+      "id": "South-01",
+      "stratum": "South"
+    }
+  ],
+  "selection": "versioned SHA-256 stream with unbiased integer rejection and partial Fisher-Yates",
+  "strata": [
+    {
+      "base_weight_design_exact": "9/4",
+      "inclusion_probability_design_exact": "4/9",
+      "population": 9,
+      "reserve": 1,
+      "sample": 4,
+      "stratum": "Central"
+    },
+    {
+      "base_weight_design_exact": "5/2",
+      "inclusion_probability_design_exact": "2/5",
+      "population": 5,
+      "reserve": 1,
+      "sample": 2,
+      "stratum": "North"
+    },
+    {
+      "base_weight_design_exact": "2",
+      "inclusion_probability_design_exact": "1/2",
+      "population": 2,
+      "reserve": 1,
+      "sample": 1,
+      "stratum": "South"
+    }
+  ],
+  "zero_sample_strata": []
+}
