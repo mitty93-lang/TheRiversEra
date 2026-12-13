@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [WindCurve v0.1.0](releases/RE-WIND-001/v0.1.0/README.md) combines wind-speed frequencies and turbine power to estimate energy. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6894ab6c4b3c291ae1dd74b9d41269605a596a13/releases/RE-WIND-001/WindCurve-v0.1.0.zip).
+**Latest release:** [MapCell v0.1.0](releases/RE-MAP-001/v0.1.0/README.md) finds WebMercatorQuad tile indices, geographic bounds and date-line coverage without a network. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/06606e08aaff77eb7f5e680f200d9883d958ce17/releases/RE-MAP-001/MapCell-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -43,6 +43,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [LumenLattice](projects/lumenlattice/README.md) | Compares direct illumination and uniformity across horizontal work-plane lighting layouts. | 10 tests; independent disk integral and refined layout comparison | [v0.1.0](releases/RE-LIGHT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9463cbc7a970988f3a7e0789b8b6647dad94ef42/releases/RE-LIGHT-001/LumenLattice-v0.1.0.zip) |
 | [ContourLoft](projects/contourloft/README.md) | Estimates relative storage from a stage-area survey and supports inverse volume-to-stage queries. | 10 tests; analytic geometry and published USGS reservoir comparison | [v0.1.0](releases/RE-SURVEY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60228f06da397c335d4945d414400d3fc66cd45b/releases/RE-SURVEY-001/ContourLoft-v0.1.0.zip) |
 | [WindCurve](projects/windcurve/README.md) | Combines a wind-speed duration table or Weibull resource with a declared turbine power curve. | 10 tests; exact integration and partial-duration checks | [v0.1.0](releases/RE-WIND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6894ab6c4b3c291ae1dd74b9d41269605a596a13/releases/RE-WIND-001/WindCurve-v0.1.0.zip) |
+| [MapCell](projects/mapcell/README.md) | Finds WebMercatorQuad tile indices, geographic bounds and date-line coverage without a network. | 10 tests; OGC grid and published OSM point benchmark | [v0.1.0](releases/RE-MAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/06606e08aaff77eb7f5e680f200d9883d958ce17/releases/RE-MAP-001/MapCell-v0.1.0.zip) |
 
 ## First result: how much taper?
 
