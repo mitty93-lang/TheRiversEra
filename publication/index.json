@@ -437,6 +437,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60228f06da397c335d4945d414400d3fc66cd45b/releases/RE-SURVEY-001/ContourLoft-v0.1.0.zip",
       "sha256": "2d813054cff278ba17f8dc2100f88b8a48530ad308a0297f60b57782b385171b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-WIND-001",
+      "name": "WindCurve",
+      "version": "0.1.0",
+      "source": "releases/RE-WIND-001/v0.1.0",
+      "archive": "releases/RE-WIND-001/WindCurve-v0.1.0.zip",
+      "project_page": "projects/windcurve/README.md",
+      "version_page": "releases/RE-WIND-001/v0.1.0/README.md",
+      "evidence": "Combines a wind-speed duration table or Weibull resource with a declared turbine power curve.",
+      "tests": 10,
+      "artifact_commit": "6894ab6c4b3c291ae1dd74b9d41269605a596a13",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6894ab6c4b3c291ae1dd74b9d41269605a596a13/releases/RE-WIND-001/WindCurve-v0.1.0.zip",
+      "sha256": "298205435c92bbe79e14dee3751128f956287bf4125f6e82c6a122a681904456",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
