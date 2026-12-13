@@ -1,0 +1,15 @@
+test_cli (test_ecocount.EcologyTests.test_cli) ... ok
+test_exact_enumeration_small_collections (test_ecocount.EcologyTests.test_exact_enumeration_small_collections) ... ok
+test_hill_independent_uniform_control (test_ecocount.EcologyTests.test_hill_independent_uniform_control) ... ok
+test_independent_binomial_coefficients (test_ecocount.EcologyTests.test_independent_binomial_coefficients) ... ok
+test_invalid_and_zero_rows (test_ecocount.EcologyTests.test_invalid_and_zero_rows) ... ok
+test_sample_depth_identities (test_ecocount.EcologyTests.test_sample_depth_identities) ... ok
+test_scaling_invariance_and_monotonicity (test_ecocount.EcologyTests.test_scaling_invariance_and_monotonicity) ... ok
+test_shannon_and_simpson_closed_form (test_ecocount.EcologyTests.test_shannon_and_simpson_closed_form) ... ok
+test_strict_depth_bounds (test_ecocount.EcologyTests.test_strict_depth_bounds) ... ok
+test_work_bound (test_ecocount.EcologyTests.test_work_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.122s
+
+OK

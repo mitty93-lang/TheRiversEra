@@ -1,0 +1,8 @@
+sample,taxon,count
+Balanced,Maple,2
+Balanced,Oak,2
+Dominant,Maple,3
+Dominant,Oak,1
+Larger,Maple,8
+Larger,Oak,3
+Larger,Birch,1

@@ -1,0 +1,60 @@
+{
+  "basis": "observed sample; no extrapolation",
+  "depths": [
+    2,
+    4
+  ],
+  "samples": [
+    {
+      "sample": "Balanced",
+      "observations": 4,
+      "hill_q0": 2,
+      "hill_q1": "2.0000000000",
+      "hill_q2": "2.0000000000",
+      "rarefied_richness": [
+        {
+          "draws": 2,
+          "expected_taxa": "1.6666666667"
+        },
+        {
+          "draws": 4,
+          "expected_taxa": "2.0000000000"
+        }
+      ]
+    },
+    {
+      "sample": "Dominant",
+      "observations": 4,
+      "hill_q0": 2,
+      "hill_q1": "1.7547653506",
+      "hill_q2": "1.6000000000",
+      "rarefied_richness": [
+        {
+          "draws": 2,
+          "expected_taxa": "1.5000000000"
+        },
+        {
+          "draws": 4,
+          "expected_taxa": "2.0000000000"
+        }
+      ]
+    },
+    {
+      "sample": "Larger",
+      "observations": 12,
+      "hill_q0": 3,
+      "hill_q1": "2.2795070570",
+      "hill_q2": "1.9459459459",
+      "rarefied_richness": [
+        {
+          "draws": 2,
+          "expected_taxa": "1.5303030303"
+        },
+        {
+          "draws": 4,
+          "expected_taxa": "2.0767676768"
+        }
+      ]
+    }
+  ]
+}
