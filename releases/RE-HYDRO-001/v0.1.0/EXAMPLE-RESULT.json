@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "depth_m": 0.6039909622343911,
+  "discharge_m3_s": 2.999999999999999,
+  "area_m2": 1.6355966082732378,
+  "top_width_m": 3.9159638489375643,
+  "wetted_perimeter_m": 4.201129698703213,
+  "hydraulic_radius_m": 0.3893230453651804,
+  "mean_velocity_m_s": 1.8341930918817533,
+  "froude_number": 0.9062874205279892,
+  "critical_depth_m": 0.5727703560182416,
+  "requested_discharge_m3_s": 3.0,
+  "flow_residual_m3_s": -8.881784197001252e-16,
+  "bankfull_discharge_m3_s": 8.432025842327503,
+  "bankfull_depth_m": 1.0,
+  "distance_to_bank_lip_m": 0.3960090377656089
+}
