@@ -13,3 +13,17 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [CycleSNR](projects/cyclesnr/README.md) · [v0.1.0](releases/RE-SIGNAL-001/v0.1.0/README.md)
 - [HabitatWater](projects/habitatwater/README.md) · [v0.1.0](releases/RE-HABITAT-001/v0.1.0/README.md)
 - [HomeGrid Replay](projects/homegrid/README.md) · [v0.1.0](releases/RE-GRID-001/v0.1.0/README.md)
+
+- [AirLoop Planner](projects/airloop-planner/README.md): Models indoor CO₂ dilution under baseline and staged airflow with identical occupancy. [Version page](releases/RE-BUILD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-BUILD-001/AirLoopPlanner-v0.1.0.zip)
+
+- [OrbitClock](projects/orbitclock/README.md): Calculates orbital clock rate shifts and compares them against a published GPS benchmark. [Version page](releases/RE-SPACE-003/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-SPACE-003/OrbitClock-v0.1.0.zip)
+
+- [DriftGate](projects/driftgate/README.md): Estimates clock offset and drift from paired observations and reports outliers. [Version page](releases/RE-TIME-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-TIME-001/DriftGate-v0.1.0.zip)
+
+- [SpectraPin](projects/spectrapin/README.md): Calibrates spectrometer pixels against published neon wavelengths and reports holdout error. [Version page](releases/RE-OPTIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-OPTIC-001/SpectraPin-v0.1.0.zip)
+
+- [HeatBuffer](projects/heatbuffer/README.md): Replays phase-change energy storage and checks the charge/discharge balance. [Version page](releases/RE-THERM-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-THERM-001/HeatBuffer-v0.1.0.zip)
+
+- [RoofReserve](projects/roofreserve/README.md): Replays non-potable roof runoff, tank reserve, overflow and supplied demand. [Version page](releases/RE-WATER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-WATER-001/RoofReserve-v0.1.0.zip)
+
+- [ShadeYield](projects/shadeyield/README.md): Computes finite-width passive overhang shade and direct window solar gain. [Version page](releases/RE-BUILD-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-BUILD-002/ShadeYield-v0.1.0.zip)

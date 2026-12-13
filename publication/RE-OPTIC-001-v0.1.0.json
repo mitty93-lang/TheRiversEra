@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-OPTIC-001",
+  "name": "SpectraPin",
+  "version": "0.1.0",
+  "source": "releases/RE-OPTIC-001/v0.1.0",
+  "archive": "releases/RE-OPTIC-001/SpectraPin-v0.1.0.zip",
+  "project_page": "projects/spectrapin/README.md",
+  "version_page": "releases/RE-OPTIC-001/v0.1.0/README.md",
+  "tests": 11,
+  "sha256": "947bd884dfd471a4a0a330980510c3ba67b588d214f568bfed2e90614805d550",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "artifact_commit": "7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-OPTIC-001/SpectraPin-v0.1.0.zip",
+  "evidence": "Calibrates spectrometer pixels against published neon wavelengths and reports holdout error.",
+  "expected_parent": "650087202426003ac069e014ac90c15e57edfdcc",
+  "source_manifest_sha256": "28eaeb9875c00a7353686237ad19d5a2dfe87aa648e8e048c5d9696e6b625f0c",
+  "cli": [
+    "spectrapin.py",
+    "example.json"
+  ],
+  "cli_stdout_sha256": "425c4390f674c9d5060483d18393efdaf8c5cb222128bf0c6b8bde21c4042e77",
+  "extracted_tests": 11,
+  "reproduced_zip": true
+}

@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-THERM-001",
+  "name": "HeatBuffer",
+  "version": "0.1.0",
+  "source": "releases/RE-THERM-001/v0.1.0",
+  "archive": "releases/RE-THERM-001/HeatBuffer-v0.1.0.zip",
+  "project_page": "projects/heatbuffer/README.md",
+  "version_page": "releases/RE-THERM-001/v0.1.0/README.md",
+  "tests": 8,
+  "sha256": "ce3c89b7e5f1ae6b79ac237c1f326854598322bff55c6595f7dc7b0bb28fc7c4",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "artifact_commit": "7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-THERM-001/HeatBuffer-v0.1.0.zip",
+  "evidence": "Replays phase-change energy storage and checks the charge/discharge balance.",
+  "expected_parent": "650087202426003ac069e014ac90c15e57edfdcc",
+  "source_manifest_sha256": "811bb20fa4c862c345679f785645e0386cde5f13bd06a137f38f726fd0f70aa5",
+  "cli": [
+    "heatbuffer.py",
+    "example-material.json",
+    "example-day.csv"
+  ],
+  "cli_stdout_sha256": "37871278b6c925ad2d0feb34547579fc149b86d9c113239489fab7b6d50abb6e",
+  "extracted_tests": 8,
+  "reproduced_zip": true
+}

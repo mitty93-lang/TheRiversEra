@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-TIME-001",
+  "name": "DriftGate",
+  "version": "0.1.0",
+  "source": "releases/RE-TIME-001/v0.1.0",
+  "archive": "releases/RE-TIME-001/DriftGate-v0.1.0.zip",
+  "project_page": "projects/driftgate/README.md",
+  "version_page": "releases/RE-TIME-001/v0.1.0/README.md",
+  "tests": 10,
+  "sha256": "e128b3c8ef5b6035ddebfd9e72343629ca5fb61fcd76e9630f16a9d95c895f3e",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "artifact_commit": "7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-TIME-001/DriftGate-v0.1.0.zip",
+  "evidence": "Estimates clock offset and drift from paired observations and reports outliers.",
+  "expected_parent": "650087202426003ac069e014ac90c15e57edfdcc",
+  "source_manifest_sha256": "b3c438e1b77295b164cf45db56f67589105c6b75b2392416d7852ae94f9ddb06",
+  "cli": [
+    "driftgate.py",
+    "fixtures/calibration.csv"
+  ],
+  "cli_stdout_sha256": "bc5d800ba726cd1547be98cce58cbcd777ac5a637c683aaf75ebc3f067a3e579",
+  "extracted_tests": 10,
+  "reproduced_zip": true
+}

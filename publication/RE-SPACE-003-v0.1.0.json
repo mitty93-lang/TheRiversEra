@@ -1,0 +1,24 @@
+{
+  "project_id": "RE-SPACE-003",
+  "name": "OrbitClock",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-003/v0.1.0",
+  "archive": "releases/RE-SPACE-003/OrbitClock-v0.1.0.zip",
+  "project_page": "projects/orbitclock/README.md",
+  "version_page": "releases/RE-SPACE-003/v0.1.0/README.md",
+  "tests": 6,
+  "sha256": "37672e8765f25d745a7c97d4f6de4538e08fbc8606974be214eaf5ebe631a7f0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "artifact_commit": "7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-SPACE-003/OrbitClock-v0.1.0.zip",
+  "evidence": "Calculates orbital clock rate shifts and compares them against a published GPS benchmark.",
+  "expected_parent": "650087202426003ac069e014ac90c15e57edfdcc",
+  "source_manifest_sha256": "da10a60d7e154f28b9b42fdf5c9191a5a15a2618911c57fb79d51833f4be4dde",
+  "cli": [
+    "orbitclock.py"
+  ],
+  "cli_stdout_sha256": "1861ea52e35bb7293a03c13a99e9775a72e0d72dc15a0b7b5a4a76a108a51e9b",
+  "extracted_tests": 6,
+  "reproduced_zip": true
+}

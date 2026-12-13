@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-BUILD-001",
+  "name": "AirLoop Planner",
+  "version": "0.1.0",
+  "source": "releases/RE-BUILD-001/v0.1.0",
+  "archive": "releases/RE-BUILD-001/AirLoopPlanner-v0.1.0.zip",
+  "project_page": "projects/airloop-planner/README.md",
+  "version_page": "releases/RE-BUILD-001/v0.1.0/README.md",
+  "tests": 12,
+  "sha256": "91f5e8657c6acb4ca1cad9b57bcf6266b4304056a03712f2328fd31278ffd4e9",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "artifact_commit": "7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-BUILD-001/AirLoopPlanner-v0.1.0.zip",
+  "evidence": "Models indoor CO₂ dilution under baseline and staged airflow with identical occupancy.",
+  "expected_parent": "650087202426003ac069e014ac90c15e57edfdcc",
+  "source_manifest_sha256": "310d8e0a3ae0f0a59fdafa80fb5c350d43aecb305b98fe1a01ad1f6b8d26fedb",
+  "cli": [
+    "airloop.py",
+    "example.json"
+  ],
+  "cli_stdout_sha256": "232423c4ecba523dbc48d62188de1932376ca55a3c4fe0c3e6f9fea48c8d002b",
+  "extracted_tests": 12,
+  "reproduced_zip": true
+}
