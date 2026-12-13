@@ -1,0 +1,15 @@
+test_cli (test_temperlab.TemperTests.test_cli) ... ok
+test_independent_step_enumeration (test_temperlab.TemperTests.test_independent_step_enumeration) ... ok
+test_invalid_csv (test_temperlab.TemperTests.test_invalid_csv) ... ok
+test_invalid_divisions_and_root (test_temperlab.TemperTests.test_invalid_divisions_and_root) ... ok
+test_inversion (test_temperlab.TemperTests.test_inversion) ... ok
+test_midi_a4_and_octaves (test_temperlab.TemperTests.test_midi_a4_and_octaves) ... ok
+test_minimax_and_ties (test_temperlab.TemperTests.test_minimax_and_ties) ... ok
+test_root_scaling (test_temperlab.TemperTests.test_root_scaling) ... ok
+test_unsw_fifth (test_temperlab.TemperTests.test_unsw_fifth) ... ok
+test_unsw_third (test_temperlab.TemperTests.test_unsw_third) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.183s
+
+OK

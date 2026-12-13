@@ -1,0 +1,147 @@
+{
+  "root_hz": "440.000000000",
+  "ranking": "minimum worst absolute cents error, then RMS, then fewer divisions",
+  "systems": [
+    {
+      "divisions": 31,
+      "worst_abs_error_cents": "5.180807317",
+      "rms_error_cents": "3.295290955",
+      "intervals": [
+        {
+          "label": "root",
+          "target_ratio": "1/1",
+          "step": 0,
+          "target_hz": "440.000000000",
+          "tempered_hz": "440.000000000",
+          "signed_error_cents": "0.000000000"
+        },
+        {
+          "label": "pure major third",
+          "target_ratio": "5/4",
+          "step": 10,
+          "target_hz": "550.000000000",
+          "tempered_hz": "550.248828630",
+          "signed_error_cents": "0.783060329"
+        },
+        {
+          "label": "pure fourth",
+          "target_ratio": "4/3",
+          "step": 13,
+          "target_hz": "586.666666667",
+          "tempered_hz": "588.424926500",
+          "signed_error_cents": "5.180807317"
+        },
+        {
+          "label": "pure fifth",
+          "target_ratio": "3/2",
+          "step": 18,
+          "target_hz": "660.000000000",
+          "tempered_hz": "658.027868233",
+          "signed_error_cents": "-5.180807317"
+        },
+        {
+          "label": "octave",
+          "target_ratio": "2/1",
+          "step": 31,
+          "target_hz": "880.000000000",
+          "tempered_hz": "880.000000000",
+          "signed_error_cents": "0.000000000"
+        }
+      ]
+    },
+    {
+      "divisions": 19,
+      "worst_abs_error_cents": "7.366345444",
+      "rms_error_cents": "5.629683419",
+      "intervals": [
+        {
+          "label": "root",
+          "target_ratio": "1/1",
+          "step": 0,
+          "target_hz": "440.000000000",
+          "tempered_hz": "440.000000000",
+          "signed_error_cents": "0.000000000"
+        },
+        {
+          "label": "pure major third",
+          "target_ratio": "5/4",
+          "step": 6,
+          "target_hz": "550.000000000",
+          "tempered_hz": "547.664739364",
+          "signed_error_cents": "-7.366345444"
+        },
+        {
+          "label": "pure fourth",
+          "target_ratio": "4/3",
+          "step": 8,
+          "target_hz": "586.666666667",
+          "tempered_hz": "589.117804539",
+          "signed_error_cents": "7.218158760"
+        },
+        {
+          "label": "pure fifth",
+          "target_ratio": "3/2",
+          "step": 11,
+          "target_hz": "660.000000000",
+          "tempered_hz": "657.253943128",
+          "signed_error_cents": "-7.218158760"
+        },
+        {
+          "label": "octave",
+          "target_ratio": "2/1",
+          "step": 19,
+          "target_hz": "880.000000000",
+          "tempered_hz": "880.000000000",
+          "signed_error_cents": "0.000000000"
+        }
+      ]
+    },
+    {
+      "divisions": 12,
+      "worst_abs_error_cents": "13.686286135",
+      "rms_error_cents": "6.244333190",
+      "intervals": [
+        {
+          "label": "root",
+          "target_ratio": "1/1",
+          "step": 0,
+          "target_hz": "440.000000000",
+          "tempered_hz": "440.000000000",
+          "signed_error_cents": "0.000000000"
+        },
+        {
+          "label": "pure major third",
+          "target_ratio": "5/4",
+          "step": 4,
+          "target_hz": "550.000000000",
+          "tempered_hz": "554.365261954",
+          "signed_error_cents": "13.686286135"
+        },
+        {
+          "label": "pure fourth",
+          "target_ratio": "4/3",
+          "step": 5,
+          "target_hz": "586.666666667",
+          "tempered_hz": "587.329535835",
+          "signed_error_cents": "1.955000865"
+        },
+        {
+          "label": "pure fifth",
+          "target_ratio": "3/2",
+          "step": 7,
+          "target_hz": "660.000000000",
+          "tempered_hz": "659.255113826",
+          "signed_error_cents": "-1.955000865"
+        },
+        {
+          "label": "octave",
+          "target_ratio": "2/1",
+          "step": 12,
+          "target_hz": "880.000000000",
+          "tempered_hz": "880.000000000",
+          "signed_error_cents": "0.000000000"
+        }
+      ]
+    }
+  ]
+}
