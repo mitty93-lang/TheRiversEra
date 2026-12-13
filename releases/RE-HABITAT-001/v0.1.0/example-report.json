@@ -1,0 +1,77 @@
+{
+  "sensitivity": [
+    {
+      "cumulative_abs_balance_error_L": "0.00",
+      "deliveries_L": "0",
+      "end_potable_L": "49.20",
+      "end_wastewater_L": "14.0",
+      "first_reserve_breach_day": 10,
+      "first_unserved_day": null,
+      "max_daily_abs_balance_error_L": "0",
+      "min_potable_L": "17.80",
+      "per_crew_L": "3.5",
+      "processor_yield": "0.9",
+      "reserve_breached_initially": false,
+      "total_losses_L": "56.80",
+      "unserved_L": "0.0"
+    },
+    {
+      "cumulative_abs_balance_error_L": "0.000",
+      "deliveries_L": "0",
+      "end_potable_L": "80.240",
+      "end_wastewater_L": "14.0",
+      "first_reserve_breach_day": 10,
+      "first_unserved_day": null,
+      "max_daily_abs_balance_error_L": "0",
+      "min_potable_L": "21.160",
+      "per_crew_L": "3.5",
+      "processor_yield": "0.98",
+      "reserve_breached_initially": false,
+      "total_losses_L": "25.760",
+      "unserved_L": "0.0"
+    },
+    {
+      "cumulative_abs_balance_error_L": "0.0",
+      "deliveries_L": "0",
+      "end_potable_L": "28.8",
+      "end_wastewater_L": "16",
+      "first_reserve_breach_day": 9,
+      "first_unserved_day": null,
+      "max_daily_abs_balance_error_L": "0",
+      "min_potable_L": "3.2",
+      "per_crew_L": "4",
+      "processor_yield": "0.9",
+      "reserve_breached_initially": false,
+      "total_losses_L": "75.2",
+      "unserved_L": "0"
+    },
+    {
+      "cumulative_abs_balance_error_L": "0.00",
+      "deliveries_L": "0",
+      "end_potable_L": "63.36",
+      "end_wastewater_L": "16",
+      "first_reserve_breach_day": 9,
+      "first_unserved_day": null,
+      "max_daily_abs_balance_error_L": "0",
+      "min_potable_L": "7.04",
+      "per_crew_L": "4",
+      "processor_yield": "0.98",
+      "reserve_breached_initially": false,
+      "total_losses_L": "40.64",
+      "unserved_L": "0"
+    }
+  ],
+  "summary": {
+    "cumulative_abs_balance_error_L": "0.00000000000",
+    "deliveries_L": "0",
+    "end_potable_L": "70.60449817216",
+    "end_wastewater_L": "15.141647136",
+    "first_reserve_breach_day": 9,
+    "first_unserved_day": null,
+    "max_daily_abs_balance_error_L": "0",
+    "min_potable_L": "13.09997121984",
+    "reserve_breached_initially": false,
+    "total_losses_L": "34.25385469184",
+    "unserved_L": "0.000000000"
+  }
+}
