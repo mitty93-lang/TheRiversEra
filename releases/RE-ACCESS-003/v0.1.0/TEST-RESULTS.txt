@@ -1,0 +1,7 @@
+CuePace 0.1.0 release qualification
+11 tests: timestamps, markup, fixture CLI, merging overlapping intervals,
+touching/nested cues, exact WPM cutoff, metadata/line endings, BOM/profiles,
+invalid structure/configuration, bounded input/encoding, and input preservation.
+Sample line 9: 18 words / .750 s = 1,440 wpm; 250 ms overlap.
+Coverage check: 7,750 ms summed cue duration, 7,500 ms merged coverage.
+Source and clean ZIP tests; example JSON reproduced byte-for-byte.
