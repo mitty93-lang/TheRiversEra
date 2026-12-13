@@ -217,6 +217,22 @@
       "artifact_commit": "7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-BUILD-002/ShadeYield-v0.1.0.zip",
       "evidence": "Computes finite-width passive overhang shade and direct window solar gain."
+    },
+    {
+      "project_id": "RE-HYDRO-001",
+      "name": "ChannelGauge",
+      "version": "0.1.0",
+      "source": "releases/RE-HYDRO-001/v0.1.0",
+      "archive": "releases/RE-HYDRO-001/ChannelGauge-v0.1.0.zip",
+      "project_page": "projects/channelgauge/README.md",
+      "version_page": "releases/RE-HYDRO-001/v0.1.0/README.md",
+      "tests": 10,
+      "sha256": "86125cbe1794aca2d702951f22b86e2d32d63bb5040b6b0cb5db7fd5b9ed29b0",
+      "license": "MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "artifact_commit": "b54e55892e969601fc6ac917675410a0eb2898c4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b54e55892e969601fc6ac917675410a0eb2898c4/releases/RE-HYDRO-001/ChannelGauge-v0.1.0.zip",
+      "evidence": "Calculates trapezoidal open-channel depth, discharge and Froude number, with numerical checks against FHWA HDS-4 examples."
     }
   ]
 }
