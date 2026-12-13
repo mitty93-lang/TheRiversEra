@@ -313,6 +313,22 @@
       "project_page": "projects/recallgarden/README.md",
       "version_page": "releases/RE-LEARN-001/v0.1.0/README.md",
       "evidence": "Schedules as many fixed-length review sessions as fit and shows why others do not."
+    },
+    {
+      "project_id": "RE-ACCESS-004",
+      "name": "ChartTeller",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-004/v0.1.0",
+      "archive": "releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip",
+      "tests": 12,
+      "sha256": "d2da540116502b39c6692c6c578ebdfdbf6953d58e1cfe5a92123d10f86c9ea2",
+      "license": "MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "artifact_commit": "8b45e419107e177d33fc25a371de45f9095990ac",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b45e419107e177d33fc25a371de45f9095990ac/releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip",
+      "project_page": "projects/chartteller/README.md",
+      "version_page": "releases/RE-ACCESS-004/v0.1.0/README.md",
+      "evidence": "Builds an accessible table and factual descriptions from dated chart data."
     }
   ]
 }

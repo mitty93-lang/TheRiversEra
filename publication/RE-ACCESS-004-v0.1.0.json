@@ -1,0 +1,33 @@
+{
+  "project_id": "RE-ACCESS-004",
+  "name": "ChartTeller",
+  "version": "0.1.0",
+  "source": "releases/RE-ACCESS-004/v0.1.0",
+  "archive": "releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip",
+  "tests": 12,
+  "sha256": "d2da540116502b39c6692c6c578ebdfdbf6953d58e1cfe5a92123d10f86c9ea2",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "8b45e419107e177d33fc25a371de45f9095990ac",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b45e419107e177d33fc25a371de45f9095990ac/releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip",
+  "project_page": "projects/chartteller/README.md",
+  "version_page": "releases/RE-ACCESS-004/v0.1.0/README.md",
+  "evidence": "Builds an accessible table and factual descriptions from dated chart data.",
+  "scheduled_for": "2026-12-13T12:20:00Z",
+  "expected_parent": "b0a01fbfe8143bad447ce6d2e61abfd10710326f",
+  "source_manifest_sha256": "14de4d4db502c46b2e4d6cedb420783b7125e9582ee5d2f8724f8d54a5b15167",
+  "cli": [
+    "chartteller.py",
+    "example.csv",
+    "example-meta.json",
+    "--format",
+    "json"
+  ],
+  "cli_stdout_sha256": "9b0f9c33841ab211f4e56738962f88510c006ff5a4841d0d0e5b2670865a6f59",
+  "extracted_tests": 12,
+  "reproduced_zip": true,
+  "fixture_rows": 4,
+  "missing_cells": 1,
+  "cadence_breaks": 1,
+  "reference": "W3C WAI Complex Images and Caption & Summary, https://www.w3.org/WAI/tutorials/images/complex/"
+}

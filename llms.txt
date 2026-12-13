@@ -39,3 +39,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [CuePace](projects/cuepace/README.md): Audits WebVTT caption pacing, line length, duration, and overlap offline. [Version page](releases/RE-ACCESS-003/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b218a34fcd90198cea17baeb8d828381d856bf1/releases/RE-ACCESS-003/CuePace-v0.1.0.zip)
 
 - [RecallGarden](projects/recallgarden/README.md): Schedules as many fixed-length review sessions as fit and shows why others do not. [Version page](releases/RE-LEARN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/46598bcf70b8285febb088daac42ba59acea9d67/releases/RE-LEARN-001/RecallGarden-v0.1.0.zip)
+
+- [ChartTeller](projects/chartteller/README.md): Builds an accessible table and factual descriptions from dated chart data. [Version page](releases/RE-ACCESS-004/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b45e419107e177d33fc25a371de45f9095990ac/releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip)
