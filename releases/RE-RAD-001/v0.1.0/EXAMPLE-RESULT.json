@@ -1,0 +1,39 @@
+{
+  "model": "ideal blackbody, wavelength bands, unit emissivity",
+  "dimensionless_shortwave_cutoff": 80.0,
+  "cases": [
+    {
+      "case": "solar-temperature visible example",
+      "temperature_K": "5800",
+      "low_um": "0.4",
+      "high_um": "0.7",
+      "wavelength_peak_um": "0.499615854342",
+      "fraction_of_radiant_power": "0.367658289643",
+      "percent_of_radiant_power": "36.7658289643",
+      "ideal_surface_total_W_m2": "64168769.4332",
+      "ideal_surface_band_W_m2": "23592180.0183"
+    },
+    {
+      "case": "cool ideal star same band",
+      "temperature_K": "3000",
+      "low_um": "0.4",
+      "high_um": "0.7",
+      "wavelength_peak_um": "0.965923985062",
+      "fraction_of_radiant_power": "0.0809191622312",
+      "percent_of_radiant_power": "8.09191622312",
+      "ideal_surface_total_W_m2": "4593003.27954",
+      "ideal_surface_band_W_m2": "371661.977505"
+    },
+    {
+      "case": "warm ideal star same band",
+      "temperature_K": "10000",
+      "low_um": "0.4",
+      "high_um": "0.7",
+      "wavelength_peak_um": "0.289777195519",
+      "fraction_of_radiant_power": "0.327210326183",
+      "percent_of_radiant_power": "32.7210326183",
+      "ideal_surface_total_W_m2": "567037441.918",
+      "ideal_surface_band_W_m2": "185540506.328"
+    }
+  ]
+}

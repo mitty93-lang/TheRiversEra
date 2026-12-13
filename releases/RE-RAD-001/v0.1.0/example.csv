@@ -1,0 +1,4 @@
+case,temperature_K,low_um,high_um
+solar-temperature visible example,5800,0.4,0.7
+cool ideal star same band,3000,0.4,0.7
+warm ideal star same band,10000,0.4,0.7

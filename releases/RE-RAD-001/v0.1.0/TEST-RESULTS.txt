@@ -1,0 +1,15 @@
+test_adjacent_bands_sum (test_planckbands.PlanckTests.test_adjacent_bands_sum) ... ok
+test_bad_cases (test_planckbands.PlanckTests.test_bad_cases) ... ok
+test_cli (test_planckbands.PlanckTests.test_cli) ... ok
+test_complete_integral (test_planckbands.PlanckTests.test_complete_integral) ... ok
+test_nasa_solar_temperature_peak (test_planckbands.PlanckTests.test_nasa_solar_temperature_peak) ... ok
+test_nist_stefan_constant (test_planckbands.PlanckTests.test_nist_stefan_constant) ... ok
+test_nist_wien_constant (test_planckbands.PlanckTests.test_nist_wien_constant) ... ok
+test_scaling_and_flux_identity (test_planckbands.PlanckTests.test_scaling_and_flux_identity) ... ok
+test_series_reference (test_planckbands.PlanckTests.test_series_reference) ... ok
+test_truncated_tail_is_tiny (test_planckbands.PlanckTests.test_truncated_tail_is_tiny) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.114s
+
+OK
