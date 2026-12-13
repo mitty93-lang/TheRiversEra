@@ -497,6 +497,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d216ff8137b85bce5fecc8971897bed1ec69fad/releases/RE-PROP-001/RateSpan-v0.1.0.zip",
       "sha256": "c46f711a200bcba56717e255093b1fbda2f072f47390cd7209ce8ad00c098184",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-OPTIC-002",
+      "name": "RefractionDesk",
+      "version": "0.1.0",
+      "source": "releases/RE-OPTIC-002/v0.1.0",
+      "archive": "releases/RE-OPTIC-002/RefractionDesk-v0.1.0.zip",
+      "project_page": "projects/refractiondesk/README.md",
+      "version_page": "releases/RE-OPTIC-002/v0.1.0/README.md",
+      "evidence": "Computes polarized reflection, transmission, and special angles for a transparent interface.",
+      "tests": 10,
+      "artifact_commit": "8fbde939d1f46330e71d646d8f0f34289cb588fa",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8fbde939d1f46330e71d646d8f0f34289cb588fa/releases/RE-OPTIC-002/RefractionDesk-v0.1.0.zip",
+      "sha256": "e2580a0d43cb178db57381c03bb1adb9cc01ec2d84d162ffac24b26f34d495ad",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

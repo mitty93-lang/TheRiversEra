@@ -63,3 +63,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [DewMargin](projects/dewmargin/README.md): Compares surface temperature with estimated dew point and checks how instrument tolerances change the result. [Version page](releases/RE-MOIST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cf60fdd83bf467c5d2fc2254d7ee45ae753b833/releases/RE-MOIST-001/DewMargin-v0.1.0.zip)
 
 - [RateSpan](projects/ratespan/README.md): Compares Wilson and exact equal-tail proportion intervals and plans a conservative number of trials. [Version page](releases/RE-PROP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d216ff8137b85bce5fecc8971897bed1ec69fad/releases/RE-PROP-001/RateSpan-v0.1.0.zip)
+
+- [RefractionDesk](projects/refractiondesk/README.md): Computes polarized reflection, transmission, and special angles for a transparent interface. [Version page](releases/RE-OPTIC-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8fbde939d1f46330e71d646d8f0f34289cb588fa/releases/RE-OPTIC-002/RefractionDesk-v0.1.0.zip)
