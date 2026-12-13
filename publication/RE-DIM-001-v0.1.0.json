@@ -1,0 +1,28 @@
+{
+  "project_id": "RE-DIM-001",
+  "name": "BenchDatum",
+  "version": "0.1.0",
+  "source": "releases/RE-DIM-001/v0.1.0",
+  "archive": "releases/RE-DIM-001/BenchDatum-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "363f6b87d896e4414566d90ac881a0f591c7d2b616da3d985bb9eaba37871b18",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "d554a97b70538ac52fe87f554e1d7819dfcf28cd",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d554a97b70538ac52fe87f554e1d7819dfcf28cd/releases/RE-DIM-001/BenchDatum-v0.1.0.zip",
+  "project_page": "projects/benchdatum/README.md",
+  "version_page": "releases/RE-DIM-001/v0.1.0/README.md",
+  "evidence": "Corrects bench lengths to a common temperature and checks declared comparison bounds.",
+  "scheduled_for": "2026-12-13T19:20:00Z",
+  "expected_parent": "5c06412b8fe445da36298e9f7b846709499dab66",
+  "source_manifest_sha256": "2fd4eda4ff80351a3d610b9d300919ce4a48be7fc7080e3078b19c5b4feb3592",
+  "archive_bytes": 7814,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "d7296b0d5e3fccb8c09fc1a53e11d00a0975e5b5299d1d836c5ba086aa5f5118",
+  "references": [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nistmonograph180.pdf#page=30",
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nistmonograph180.pdf#page=32",
+    "https://emtoolbox.nist.gov/faq/faq.asp"
+  ]
+}

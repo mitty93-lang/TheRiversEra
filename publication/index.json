@@ -527,6 +527,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a645f55992cc195dc836451a0e9bcd6ac190f00c/releases/RE-AGRI-001/ThermalHarvest-v0.1.0.zip",
       "sha256": "788e4b866cb3b5455407a424332b8e7f600d8238fc34d4d274c72f618f054920",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-DIM-001",
+      "name": "BenchDatum",
+      "version": "0.1.0",
+      "source": "releases/RE-DIM-001/v0.1.0",
+      "archive": "releases/RE-DIM-001/BenchDatum-v0.1.0.zip",
+      "project_page": "projects/benchdatum/README.md",
+      "version_page": "releases/RE-DIM-001/v0.1.0/README.md",
+      "evidence": "Corrects bench lengths to a common temperature and checks declared comparison bounds.",
+      "tests": 10,
+      "artifact_commit": "d554a97b70538ac52fe87f554e1d7819dfcf28cd",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d554a97b70538ac52fe87f554e1d7819dfcf28cd/releases/RE-DIM-001/BenchDatum-v0.1.0.zip",
+      "sha256": "363f6b87d896e4414566d90ac881a0f591c7d2b616da3d985bb9eaba37871b18",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
