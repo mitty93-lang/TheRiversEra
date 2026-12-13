@@ -1,0 +1,8 @@
+PageNest v0.1.0 qualification
+11 tests from source and clean ZIP. Adobe's published outside spread [16,1]
+and reverse [2,15] match exactly. An independent fold traversal reconstructed
+consecutive reading order and trailing blanks for 240 seeded cases spanning
+both bindings, page number offsets, multiple signature sizes and padding modes.
+The tested maximum is 10,000 pages. Tests check missing, extra and swapped
+sides, malformed and duplicate lines, actual CLI exit statuses and formats,
+exact example outputs and byte-identical ZIP reproduction.

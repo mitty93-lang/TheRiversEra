@@ -1,0 +1,114 @@
+{
+  "binding": "left",
+  "blank_positions": 2,
+  "first_logical_page": 1,
+  "logical_pages": 22,
+  "placements": [
+    {
+      "left": 16,
+      "right": 1,
+      "sheet": 1,
+      "side": "front",
+      "signature": 1
+    },
+    {
+      "left": 2,
+      "right": 15,
+      "sheet": 1,
+      "side": "back",
+      "signature": 1
+    },
+    {
+      "left": 14,
+      "right": 3,
+      "sheet": 2,
+      "side": "front",
+      "signature": 1
+    },
+    {
+      "left": 4,
+      "right": 13,
+      "sheet": 2,
+      "side": "back",
+      "signature": 1
+    },
+    {
+      "left": 12,
+      "right": 5,
+      "sheet": 3,
+      "side": "front",
+      "signature": 1
+    },
+    {
+      "left": 6,
+      "right": 11,
+      "sheet": 3,
+      "side": "back",
+      "signature": 1
+    },
+    {
+      "left": 10,
+      "right": 7,
+      "sheet": 4,
+      "side": "front",
+      "signature": 1
+    },
+    {
+      "left": 8,
+      "right": 9,
+      "sheet": 4,
+      "side": "back",
+      "signature": 1
+    },
+    {
+      "left": null,
+      "right": 17,
+      "sheet": 1,
+      "side": "front",
+      "signature": 2
+    },
+    {
+      "left": 18,
+      "right": null,
+      "sheet": 1,
+      "side": "back",
+      "signature": 2
+    },
+    {
+      "left": 22,
+      "right": 19,
+      "sheet": 2,
+      "side": "front",
+      "signature": 2
+    },
+    {
+      "left": 20,
+      "right": 21,
+      "sheet": 2,
+      "side": "back",
+      "signature": 2
+    }
+  ],
+  "schema": "pagenest.plan.v1",
+  "sheets": 6,
+  "signature_pages": 16,
+  "signatures": [
+    {
+      "blank_positions": 0,
+      "first_logical_page": 1,
+      "last_logical_page": 16,
+      "logical_pages": 16,
+      "sheets": 4,
+      "signature": 1
+    },
+    {
+      "blank_positions": 2,
+      "first_logical_page": 17,
+      "last_logical_page": 22,
+      "logical_pages": 6,
+      "sheets": 2,
+      "signature": 2
+    }
+  ],
+  "tail": "minimal"
+}
