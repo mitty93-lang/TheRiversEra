@@ -1,0 +1,275 @@
+{
+  "method": "equal proportions",
+  "worksheet_exact_tie_order": "case-sensitive unit label",
+  "units": 50,
+  "population_sum": 331108434,
+  "seats": 435,
+  "exact_ties_among_awarded_choices": 0,
+  "last_priority_award": {
+    "unit": "Minnesota",
+    "unit_seat": 8,
+    "priority_display": "762997.705265974"
+  },
+  "next_unawarded_priority": {
+    "unit": "New York",
+    "unit_seat": 27,
+    "priority_display": "762994.352842855"
+  },
+  "cutoff_tie": false,
+  "allocation": [
+    {
+      "unit": "Alabama",
+      "population": 5030053,
+      "seats": 7
+    },
+    {
+      "unit": "Alaska",
+      "population": 736081,
+      "seats": 1
+    },
+    {
+      "unit": "Arizona",
+      "population": 7158923,
+      "seats": 9
+    },
+    {
+      "unit": "Arkansas",
+      "population": 3013756,
+      "seats": 4
+    },
+    {
+      "unit": "California",
+      "population": 39576757,
+      "seats": 52
+    },
+    {
+      "unit": "Colorado",
+      "population": 5782171,
+      "seats": 8
+    },
+    {
+      "unit": "Connecticut",
+      "population": 3608298,
+      "seats": 5
+    },
+    {
+      "unit": "Delaware",
+      "population": 990837,
+      "seats": 1
+    },
+    {
+      "unit": "Florida",
+      "population": 21570527,
+      "seats": 28
+    },
+    {
+      "unit": "Georgia",
+      "population": 10725274,
+      "seats": 14
+    },
+    {
+      "unit": "Hawaii",
+      "population": 1460137,
+      "seats": 2
+    },
+    {
+      "unit": "Idaho",
+      "population": 1841377,
+      "seats": 2
+    },
+    {
+      "unit": "Illinois",
+      "population": 12822739,
+      "seats": 17
+    },
+    {
+      "unit": "Indiana",
+      "population": 6790280,
+      "seats": 9
+    },
+    {
+      "unit": "Iowa",
+      "population": 3192406,
+      "seats": 4
+    },
+    {
+      "unit": "Kansas",
+      "population": 2940865,
+      "seats": 4
+    },
+    {
+      "unit": "Kentucky",
+      "population": 4509342,
+      "seats": 6
+    },
+    {
+      "unit": "Louisiana",
+      "population": 4661468,
+      "seats": 6
+    },
+    {
+      "unit": "Maine",
+      "population": 1363582,
+      "seats": 2
+    },
+    {
+      "unit": "Maryland",
+      "population": 6185278,
+      "seats": 8
+    },
+    {
+      "unit": "Massachusetts",
+      "population": 7033469,
+      "seats": 9
+    },
+    {
+      "unit": "Michigan",
+      "population": 10084442,
+      "seats": 13
+    },
+    {
+      "unit": "Minnesota",
+      "population": 5709752,
+      "seats": 8
+    },
+    {
+      "unit": "Mississippi",
+      "population": 2963914,
+      "seats": 4
+    },
+    {
+      "unit": "Missouri",
+      "population": 6160281,
+      "seats": 8
+    },
+    {
+      "unit": "Montana",
+      "population": 1085407,
+      "seats": 2
+    },
+    {
+      "unit": "Nebraska",
+      "population": 1963333,
+      "seats": 3
+    },
+    {
+      "unit": "Nevada",
+      "population": 3108462,
+      "seats": 4
+    },
+    {
+      "unit": "New Hampshire",
+      "population": 1379089,
+      "seats": 2
+    },
+    {
+      "unit": "New Jersey",
+      "population": 9294493,
+      "seats": 12
+    },
+    {
+      "unit": "New Mexico",
+      "population": 2120220,
+      "seats": 3
+    },
+    {
+      "unit": "New York",
+      "population": 20215751,
+      "seats": 26
+    },
+    {
+      "unit": "North Carolina",
+      "population": 10453948,
+      "seats": 14
+    },
+    {
+      "unit": "North Dakota",
+      "population": 779702,
+      "seats": 1
+    },
+    {
+      "unit": "Ohio",
+      "population": 11808848,
+      "seats": 15
+    },
+    {
+      "unit": "Oklahoma",
+      "population": 3963516,
+      "seats": 5
+    },
+    {
+      "unit": "Oregon",
+      "population": 4241500,
+      "seats": 6
+    },
+    {
+      "unit": "Pennsylvania",
+      "population": 13011844,
+      "seats": 17
+    },
+    {
+      "unit": "Rhode Island",
+      "population": 1098163,
+      "seats": 2
+    },
+    {
+      "unit": "South Carolina",
+      "population": 5124712,
+      "seats": 7
+    },
+    {
+      "unit": "South Dakota",
+      "population": 887770,
+      "seats": 1
+    },
+    {
+      "unit": "Tennessee",
+      "population": 6916897,
+      "seats": 9
+    },
+    {
+      "unit": "Texas",
+      "population": 29183290,
+      "seats": 38
+    },
+    {
+      "unit": "Utah",
+      "population": 3275252,
+      "seats": 4
+    },
+    {
+      "unit": "Vermont",
+      "population": 643503,
+      "seats": 1
+    },
+    {
+      "unit": "Virginia",
+      "population": 8654542,
+      "seats": 11
+    },
+    {
+      "unit": "Washington",
+      "population": 7715946,
+      "seats": 10
+    },
+    {
+      "unit": "West Virginia",
+      "population": 1795045,
+      "seats": 2
+    },
+    {
+      "unit": "Wisconsin",
+      "population": 5897473,
+      "seats": 8
+    },
+    {
+      "unit": "Wyoming",
+      "population": 577719,
+      "seats": 1
+    }
+  ],
+  "benchmark": {
+    "matched_units": 50,
+    "mismatches": []
+  }
+}

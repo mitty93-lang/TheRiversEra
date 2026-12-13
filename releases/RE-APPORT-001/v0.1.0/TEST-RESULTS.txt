@@ -1,0 +1,15 @@
+test_all_50_census_rows_and_total (test_seatledger.SeatTests.test_all_50_census_rows_and_total) ... ok
+test_bad_house (test_seatledger.SeatTests.test_bad_house) ... ok
+test_bad_population_and_schema (test_seatledger.SeatTests.test_bad_population_and_schema) ... ok
+test_base_only (test_seatledger.SeatTests.test_base_only) ... ok
+test_cli_reference_and_mismatch (test_seatledger.SeatTests.test_cli_reference_and_mismatch) ... ok
+test_equal_populations_balance (test_seatledger.SeatTests.test_equal_populations_balance) ... ok
+test_exact_tie_not_erased_by_display (test_seatledger.SeatTests.test_exact_tie_not_erased_by_display) ... ok
+test_high_integer_priority (test_seatledger.SeatTests.test_high_integer_priority) ... ok
+test_independent_full_sorted_priority_list (test_seatledger.SeatTests.test_independent_full_sorted_priority_list) ... ok
+test_primary_cutoff (test_seatledger.SeatTests.test_primary_cutoff) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.140s
+
+OK
