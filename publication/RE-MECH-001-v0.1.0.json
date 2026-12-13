@@ -1,0 +1,31 @@
+{
+  "project_id": "RE-MECH-001",
+  "name": "FlexEigen",
+  "version": "0.1.0",
+  "source": "releases/RE-MECH-001/v0.1.0",
+  "archive": "releases/RE-MECH-001/FlexEigen-v0.1.0.zip",
+  "project_page": "projects/flexeigen/README.md",
+  "version_page": "releases/RE-MECH-001/v0.1.0/README.md",
+  "tests": 10,
+  "sha256": "01d0bbe2ae95ac2609c42b1f1c346d8658ed592958e30466cababbb68c1f88a8",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "4fa0f66d3d6f77a8ffd93b931b08667049273c30",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fa0f66d3d6f77a8ffd93b931b08667049273c30/releases/RE-MECH-001/FlexEigen-v0.1.0.zip",
+  "evidence": "Calculates uniform cantilever bending modes and static tip deflection, with independent eigenvalue and load-integration checks.",
+  "expected_parent": "8a844165ee2b76463722f2855160602e43e02f98",
+  "source_manifest_sha256": "8264ec3c9e59596895b546a2a926684f173224f54c706e2c3afd925292f96f89",
+  "cli": [
+    "flexeigen.py",
+    "example.json"
+  ],
+  "cli_stdout_sha256": "ccd231e1b9b281342fbf1e4e7172a12646e73a09de588197ec4653f0b4f2a365",
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "reference": "https://ntrs.nasa.gov/api/citations/19970011190/downloads/19970011190.pdf#page=22",
+  "example": {
+    "first_mode_hz": 26.132015227165304,
+    "point_plus_uniform_tip_deflection_m": 0.0007784193840579708,
+    "evidence_type": "modeled"
+  }
+}
