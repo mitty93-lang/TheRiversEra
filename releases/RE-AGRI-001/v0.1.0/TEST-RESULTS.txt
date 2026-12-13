@@ -1,0 +1,15 @@
+test_all_absent (test_thermalharvest.HeatTest.test_all_absent) ... ok
+test_bad_limits_and_date (test_thermalharvest.HeatTest.test_bad_limits_and_date) ... ok
+test_bad_observations (test_thermalharvest.HeatTest.test_bad_observations) ... ok
+test_cli (test_thermalharvest.HeatTest.test_cli) ... ok
+test_exact_decimal_threshold (test_thermalharvest.HeatTest.test_exact_decimal_threshold) ... ok
+test_exhaustive_extreme_completions (test_thermalharvest.HeatTest.test_exhaustive_extreme_completions) ... ok
+test_nws_worked (test_thermalharvest.HeatTest.test_nws_worked) ... ok
+test_official_range (test_thermalharvest.HeatTest.test_official_range) ... ok
+test_umn_worked (test_thermalharvest.HeatTest.test_umn_worked) ... ok
+test_user_limits (test_thermalharvest.HeatTest.test_user_limits) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.111s
+
+OK

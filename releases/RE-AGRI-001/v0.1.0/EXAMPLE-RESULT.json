@@ -1,0 +1,44 @@
+{
+  "units": "\u00b0F\u00b7day",
+  "method": "bounded-midpoint",
+  "base_f": "50",
+  "cap_f": "86",
+  "threshold_f_day": "40",
+  "days_observed": 3,
+  "days_missing": 1,
+  "first_possible_crossing": "2026-05-03",
+  "first_certain_crossing_by": "2026-05-04",
+  "exact_crossing": null,
+  "columns": [
+    "date",
+    "observed_credit",
+    "cumulative_low",
+    "cumulative_high"
+  ],
+  "daily": [
+    [
+      "2026-05-01",
+      "18",
+      "18",
+      "18"
+    ],
+    [
+      "2026-05-02",
+      "8",
+      "26",
+      "26"
+    ],
+    [
+      "2026-05-03",
+      null,
+      "26",
+      "62"
+    ],
+    [
+      "2026-05-04",
+      "15",
+      "41",
+      "77"
+    ]
+  ]
+}
