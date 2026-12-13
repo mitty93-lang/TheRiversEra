@@ -1,0 +1,2 @@
+{"cycle": 1, "offset": -0.0771641666666667, "quality_db": 15.859389809600668, "residual_rms": 0.483170042100432, "status": "review"}
+{"cycle": 2, "offset": 0.0024924999999999986, "quality_db": 20.008066200046983, "residual_rms": 0.29968580977973136, "status": "within_threshold"}

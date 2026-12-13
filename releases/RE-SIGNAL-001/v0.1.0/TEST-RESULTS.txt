@@ -1,0 +1,13 @@
+test_cli (test_cyclesnr.CycleTests.test_cli) ... ok
+test_exact_match (test_cyclesnr.CycleTests.test_exact_match) ... ok
+test_flat_reference (test_cyclesnr.CycleTests.test_flat_reference) ... ok
+test_invalid_template_rms (test_cyclesnr.CycleTests.test_invalid_template_rms) ... ok
+test_known_ratio (test_cyclesnr.CycleTests.test_known_ratio) ... ok
+test_measured_example (test_cyclesnr.CycleTests.test_measured_example) ... ok
+test_nonfinite_and_length (test_cyclesnr.CycleTests.test_nonfinite_and_length) ... ok
+test_split_receipt (test_cyclesnr.CycleTests.test_split_receipt) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.106s
+
+OK

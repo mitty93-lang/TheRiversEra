@@ -1,0 +1,42 @@
+{
+  "archive_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "calibration": {
+    "first_source_row": 101,
+    "last_source_row": 140,
+    "median_quality_db": 20.382083,
+    "n": 40,
+    "review": 1
+  },
+  "matched_holdout": {
+    "first_source_row": 141,
+    "last_source_row": 293,
+    "median_quality_db": 21.17625,
+    "n": 71,
+    "review": 0
+  },
+  "matched_profile": [
+    3,
+    100,
+    0,
+    130,
+    1
+  ],
+  "minimum_db": 16.39714742,
+  "other_profiles_after_calibration": {
+    "first_source_row": 211,
+    "last_source_row": 2205,
+    "median_quality_db": 16.325185,
+    "n": 1994,
+    "review": 1001
+  },
+  "qualification": "Real measurements; analytical deviation, not verified physical noise.",
+  "source": "UCI 447 FS1 measured flow, 10 Hz",
+  "threshold_rule": "second-lowest calibration value; strictly below is review",
+  "training": {
+    "first_source_row": 1,
+    "last_source_row": 100,
+    "median_quality_db": 20.604675,
+    "n": 100,
+    "review": 1
+  }
+}
