@@ -35,3 +35,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [FlexEigen](projects/flexeigen/README.md): Calculates uniform cantilever bending modes and static tip deflection, with independent eigenvalue and load-integration checks. [Version page](releases/RE-MECH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fa0f66d3d6f77a8ffd93b931b08667049273c30/releases/RE-MECH-001/FlexEigen-v0.1.0.zip)
 
 - [ReverbBudget](projects/reverbbudget/README.md): Estimates band-specific reverberation and the least modeled treatment area needed for declared targets. [Version page](releases/RE-ACOUSTIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a62ea95144ae21ca040862b0f8560372ae7ba1d9/releases/RE-ACOUSTIC-001/ReverbBudget-v0.1.0.zip)
+
+- [CuePace](projects/cuepace/README.md): Audits WebVTT caption pacing, line length, duration, and overlap offline. [Version page](releases/RE-ACCESS-003/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b218a34fcd90198cea17baeb8d828381d856bf1/releases/RE-ACCESS-003/CuePace-v0.1.0.zip)

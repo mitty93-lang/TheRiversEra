@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [ReverbBudget v0.1.0](releases/RE-ACOUSTIC-001/v0.1.0/README.md) estimates room reverberation and acoustical treatment area. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a62ea95144ae21ca040862b0f8560372ae7ba1d9/releases/RE-ACOUSTIC-001/ReverbBudget-v0.1.0.zip).
+**Latest release:** [CuePace v0.1.0](releases/RE-ACCESS-003/v0.1.0/README.md) checks subtitle readability, pacing, and cue overlap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b218a34fcd90198cea17baeb8d828381d856bf1/releases/RE-ACCESS-003/CuePace-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -32,6 +32,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [ContrastWeave](projects/contrastweave/README.md) | Checks sRGB foreground and background pairings across themes against unrounded WCAG 2.2 contrast limits. | 10 package tests | [v0.1.0](releases/RE-ACCESS-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1aa7289553418f7bf06d814f01be572edf28bf0b/releases/RE-ACCESS-002/ContrastWeave-v0.1.0.zip) |
 | [FlexEigen](projects/flexeigen/README.md) | Calculates uniform cantilever bending modes and static tip deflection, with independent eigenvalue and load-integration checks. | 10 package tests | [v0.1.0](releases/RE-MECH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fa0f66d3d6f77a8ffd93b931b08667049273c30/releases/RE-MECH-001/FlexEigen-v0.1.0.zip) |
 | [ReverbBudget](projects/reverbbudget/README.md) | Estimates band-specific reverberation and the least modeled treatment area needed for declared targets. | 10 package tests | [v0.1.0](releases/RE-ACOUSTIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a62ea95144ae21ca040862b0f8560372ae7ba1d9/releases/RE-ACOUSTIC-001/ReverbBudget-v0.1.0.zip) |
+| [CuePace](projects/cuepace/README.md) | Audits WebVTT caption pacing, line length, duration, and overlap offline. | 11 package tests | [v0.1.0](releases/RE-ACCESS-003/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b218a34fcd90198cea17baeb8d828381d856bf1/releases/RE-ACCESS-003/CuePace-v0.1.0.zip) |
 
 ## First result: how much taper?
 

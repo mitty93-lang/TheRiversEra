@@ -281,6 +281,22 @@
       "artifact_commit": "a62ea95144ae21ca040862b0f8560372ae7ba1d9",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a62ea95144ae21ca040862b0f8560372ae7ba1d9/releases/RE-ACOUSTIC-001/ReverbBudget-v0.1.0.zip",
       "evidence": "Estimates band-specific reverberation and the least modeled treatment area needed for declared targets."
+    },
+    {
+      "project_id": "RE-ACCESS-003",
+      "name": "CuePace",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-003/v0.1.0",
+      "archive": "releases/RE-ACCESS-003/CuePace-v0.1.0.zip",
+      "project_page": "projects/cuepace/README.md",
+      "version_page": "releases/RE-ACCESS-003/v0.1.0/README.md",
+      "tests": 11,
+      "sha256": "f33c9b8acb241c9c57bf1bd99b26b69cc289068683c4f9ff201f03fc32c76dfd",
+      "license": "MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "artifact_commit": "6b218a34fcd90198cea17baeb8d828381d856bf1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b218a34fcd90198cea17baeb8d828381d856bf1/releases/RE-ACCESS-003/CuePace-v0.1.0.zip",
+      "evidence": "Audits WebVTT caption pacing, line length, duration, and overlap offline."
     }
   ]
 }
