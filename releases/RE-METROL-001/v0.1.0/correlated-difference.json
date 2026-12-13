@@ -1,0 +1,26 @@
+{
+  "unit": "mm",
+  "estimate": 10,
+  "coverage_factor": 2,
+  "components": [
+    {
+      "id": "first reading",
+      "mode": "standard",
+      "u": 0.2,
+      "sensitivity": 1
+    },
+    {
+      "id": "second reading",
+      "mode": "standard",
+      "u": 0.2,
+      "sensitivity": -1
+    }
+  ],
+  "correlations": [
+    [
+      "first reading",
+      "second reading",
+      0.75
+    ]
+  ]
+}

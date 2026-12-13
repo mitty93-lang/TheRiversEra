@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "estimate": 10.0,
+  "unit": "mm",
+  "standard_uncertainty": 0.1414213562373095,
+  "independent_standard_uncertainty": 0.282842712474619,
+  "coverage_factor": 2.0,
+  "expanded_uncertainty": 0.282842712474619,
+  "expanded_interval": [
+    9.717157287525382,
+    10.282842712474618
+  ],
+  "components": [
+    {
+      "id": "first reading",
+      "mode": "standard",
+      "sensitivity": 1.0,
+      "mean": null,
+      "degrees_of_freedom": null,
+      "standard_uncertainty": 0.2,
+      "weighted_standard_uncertainty": 0.2
+    },
+    {
+      "id": "second reading",
+      "mode": "standard",
+      "sensitivity": -1.0,
+      "mean": null,
+      "degrees_of_freedom": null,
+      "standard_uncertainty": 0.2,
+      "weighted_standard_uncertainty": -0.2
+    }
+  ],
+  "specified_correlation_pairs": 1
+}

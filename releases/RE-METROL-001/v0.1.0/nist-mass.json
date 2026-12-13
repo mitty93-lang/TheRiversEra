@@ -1,0 +1,13 @@
+{
+  "unit": "g",
+  "estimate": 100.02147,
+  "coverage_factor": 2,
+  "components": [
+    {
+      "id": "NIST reported combined u",
+      "mode": "standard",
+      "u": 0.00035,
+      "sensitivity": 1
+    }
+  ]
+}

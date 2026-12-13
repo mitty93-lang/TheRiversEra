@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "estimate": 100.02147,
+  "unit": "g",
+  "standard_uncertainty": 0.00035,
+  "independent_standard_uncertainty": 0.00035,
+  "coverage_factor": 2.0,
+  "expanded_uncertainty": 0.0007,
+  "expanded_interval": [
+    100.02077,
+    100.02216999999999
+  ],
+  "components": [
+    {
+      "id": "NIST reported combined u",
+      "mode": "standard",
+      "sensitivity": 1.0,
+      "mean": null,
+      "degrees_of_freedom": null,
+      "standard_uncertainty": 0.00035,
+      "weighted_standard_uncertainty": 0.00035
+    }
+  ],
+  "specified_correlation_pairs": 0
+}

@@ -1,0 +1,16 @@
+test_bool_nan_and_negative (test_calibraweft.CalibraWeftTest.test_bool_nan_and_negative) ... ok
+test_correlated_subtraction (test_calibraweft.CalibraWeftTest.test_correlated_subtraction) ... ok
+test_duplicate_json_key_rejected (test_calibraweft.CalibraWeftTest.test_duplicate_json_key_rejected) ... ok
+test_duplicate_pair_and_unknown_label (test_calibraweft.CalibraWeftTest.test_duplicate_pair_and_unknown_label) ... ok
+test_full_cli_contract (test_calibraweft.CalibraWeftTest.test_full_cli_contract) ... ok
+test_impossible_correlations_rejected (test_calibraweft.CalibraWeftTest.test_impossible_correlations_rejected) ... ok
+test_independent (test_calibraweft.CalibraWeftTest.test_independent) ... ok
+test_nist_reporting_example (test_calibraweft.CalibraWeftTest.test_nist_reporting_example) ... ok
+test_perfect_cancellation (test_calibraweft.CalibraWeftTest.test_perfect_cancellation) ... ok
+test_repeat_mean_and_standard_error (test_calibraweft.CalibraWeftTest.test_repeat_mean_and_standard_error) ... ok
+test_uniform_half_width (test_calibraweft.CalibraWeftTest.test_uniform_half_width) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.069s
+
+OK
