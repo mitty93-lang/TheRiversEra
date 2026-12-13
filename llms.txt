@@ -29,3 +29,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ShadeYield](projects/shadeyield/README.md): Computes finite-width passive overhang shade and direct window solar gain. [Version page](releases/RE-BUILD-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-BUILD-002/ShadeYield-v0.1.0.zip)
 
 - [ChannelGauge](projects/channelgauge/README.md): Calculates trapezoidal open-channel depth, discharge and Froude number, with numerical checks against FHWA HDS-4 examples. [Version page](releases/RE-HYDRO-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b54e55892e969601fc6ac917675410a0eb2898c4/releases/RE-HYDRO-001/ChannelGauge-v0.1.0.zip)
+
+- [ContrastWeave](projects/contrastweave/README.md): Checks sRGB foreground and background pairings across themes against unrounded WCAG 2.2 contrast limits. [Version page](releases/RE-ACCESS-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1aa7289553418f7bf06d814f01be572edf28bf0b/releases/RE-ACCESS-002/ContrastWeave-v0.1.0.zip)
