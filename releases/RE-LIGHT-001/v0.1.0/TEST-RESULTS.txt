@@ -1,0 +1,15 @@
+test_boundary_and_nonfinite_inputs (test_lumenlattice.LumenLatticeTest.test_boundary_and_nonfinite_inputs) ... ok
+test_cli_reference_grid_export (test_lumenlattice.LumenLatticeTest.test_cli_reference_grid_export) ... ok
+test_coarse_grid_warns_about_underresolved_spike (test_lumenlattice.LumenLatticeTest.test_coarse_grid_warns_about_underresolved_spike) ... ok
+test_equal_flux_layout_tradeoff_and_refinement (test_lumenlattice.LumenLatticeTest.test_equal_flux_layout_tradeoff_and_refinement) ... ok
+test_fixture_superposition (test_lumenlattice.LumenLatticeTest.test_fixture_superposition) ... ok
+test_horizontal_cosines_off_axis (test_lumenlattice.LumenLatticeTest.test_horizontal_cosines_off_axis) ... ok
+test_inverse_square_on_axis (test_lumenlattice.LumenLatticeTest.test_inverse_square_on_axis) ... ok
+test_source_integration_matches_exact_disk_flux (test_lumenlattice.LumenLatticeTest.test_source_integration_matches_exact_disk_flux) ... ok
+test_work_budget_rejects_large_combinations (test_lumenlattice.LumenLatticeTest.test_work_budget_rejects_large_combinations) ... ok
+test_zero_source_defined_summary (test_lumenlattice.LumenLatticeTest.test_zero_source_defined_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.138s
+
+OK

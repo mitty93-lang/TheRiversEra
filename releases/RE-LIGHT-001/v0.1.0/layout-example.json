@@ -1,0 +1,63 @@
+{
+  "plane": {
+    "width_m": 6,
+    "length_m": 4,
+    "nx": 30,
+    "ny": 20
+  },
+  "target_lux": 150,
+  "layouts": [
+    {
+      "id": "two-center",
+      "fixtures": [
+        {
+          "x_m": 1.5,
+          "y_m": 2,
+          "height_m": 2.2,
+          "lumens": 3000,
+          "beam_power": 2
+        },
+        {
+          "x_m": 4.5,
+          "y_m": 2,
+          "height_m": 2.2,
+          "lumens": 3000,
+          "beam_power": 2
+        }
+      ]
+    },
+    {
+      "id": "four-distributed",
+      "fixtures": [
+        {
+          "x_m": 1.5,
+          "y_m": 1,
+          "height_m": 2.2,
+          "lumens": 1500,
+          "beam_power": 2
+        },
+        {
+          "x_m": 4.5,
+          "y_m": 1,
+          "height_m": 2.2,
+          "lumens": 1500,
+          "beam_power": 2
+        },
+        {
+          "x_m": 1.5,
+          "y_m": 3,
+          "height_m": 2.2,
+          "lumens": 1500,
+          "beam_power": 2
+        },
+        {
+          "x_m": 4.5,
+          "y_m": 3,
+          "height_m": 2.2,
+          "lumens": 1500,
+          "beam_power": 2
+        }
+      ]
+    }
+  ]
+}

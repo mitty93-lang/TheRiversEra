@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "target_lux": 150.0,
+  "plane_m2": 24.0,
+  "layouts": [
+    {
+      "id": "two-center",
+      "sample_points": 600,
+      "minimum_lux": 47.36145422737532,
+      "average_lux": 167.44295956690613,
+      "maximum_lux": 315.791285794207,
+      "minimum_to_average": 0.28285127275507116,
+      "fraction_at_or_above_target": 0.5466666666666666,
+      "estimated_flux_on_plane_lm": 4018.6310296057472,
+      "declared_downward_flux_lm": 6000.0,
+      "refinement": {
+        "samples": 2400,
+        "average_lux": 167.36751274917535,
+        "average_change_lux": -0.07544681773077855,
+        "target_coverage_change": -0.015000000000000013
+      },
+      "grid_overestimates_total_flux": false
+    },
+    {
+      "id": "four-distributed",
+      "sample_points": 600,
+      "minimum_lux": 59.881298921337105,
+      "average_lux": 149.95147059834432,
+      "maximum_lux": 205.65928706484908,
+      "minimum_to_average": 0.3993378569906355,
+      "fraction_at_or_above_target": 0.5333333333333333,
+      "estimated_flux_on_plane_lm": 3598.8352943602636,
+      "declared_downward_flux_lm": 6000.0,
+      "refinement": {
+        "samples": 2400,
+        "average_lux": 149.87550245886436,
+        "average_change_lux": -0.07596813947995429,
+        "target_coverage_change": 0.0050000000000000044
+      },
+      "grid_overestimates_total_flux": false
+    }
+  ]
+}
