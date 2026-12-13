@@ -587,6 +587,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/23518b764a460af7759ed95a24caf1f70198f80d/releases/RE-LEVEL-001/LevelLedger-v0.1.0.zip",
       "sha256": "c0d2cee627290d766fa3e94efb35baa1475faeb7aa057d87d893e37caa691e6d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-WATERQ-001",
+      "name": "MineralBand",
+      "version": "0.1.0",
+      "source": "releases/RE-WATERQ-001/v0.1.0",
+      "archive": "releases/RE-WATERQ-001/MineralBand-v0.1.0.zip",
+      "project_page": "projects/mineralband/README.md",
+      "version_page": "releases/RE-WATERQ-001/v0.1.0/README.md",
+      "evidence": "Calculates water hardness and preserves laboratory reporting limits as ranges.",
+      "tests": 10,
+      "artifact_commit": "b3cc0fb90a7082d2639a773e4baff095141aa014",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3cc0fb90a7082d2639a773e4baff095141aa014/releases/RE-WATERQ-001/MineralBand-v0.1.0.zip",
+      "sha256": "8cea5913ba38f2bf5f548a73200c63bf77e6d2485c0bae46614ab25a3e9d4507",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

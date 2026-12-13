@@ -75,3 +75,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - AgeBasis v0.1.0: Converts normalized fraction modern to conventional radiocarbon years and preserves reported assay limits. Project: projects/agebasis/README.md; release: releases/RE-DATE-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5cad9d1b32d297f3b8c6b1c3dc588677abc44064/releases/RE-DATE-001/AgeBasis-v0.1.0.zip
 
 - LevelLedger v0.1.0: Checks differential-leveling closure against a known end elevation and explicit tolerance. Project: projects/levelledger/README.md; release: releases/RE-LEVEL-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/23518b764a460af7759ed95a24caf1f70198f80d/releases/RE-LEVEL-001/LevelLedger-v0.1.0.zip
+
+- MineralBand v0.1.0: Calculates water hardness and preserves laboratory reporting limits as ranges. Project: projects/mineralband/README.md; release: releases/RE-WATERQ-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3cc0fb90a7082d2639a773e4baff095141aa014/releases/RE-WATERQ-001/MineralBand-v0.1.0.zip

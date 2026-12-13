@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [LevelLedger v0.1.0](releases/RE-LEVEL-001/v0.1.0/README.md) checks a leveling line against a known end elevation. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/23518b764a460af7759ed95a24caf1f70198f80d/releases/RE-LEVEL-001/LevelLedger-v0.1.0.zip).
+**Latest release:** [MineralBand v0.1.0](releases/RE-WATERQ-001/v0.1.0/README.md) calculates water hardness from lab measurements and retains reporting-limit ranges. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3cc0fb90a7082d2639a773e4baff095141aa014/releases/RE-WATERQ-001/MineralBand-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -57,6 +57,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [AgeBasis](projects/agebasis/README.md) | Converts normalized fraction modern to conventional radiocarbon years and preserves reported assay limits. | 10 tests; NOSAMS formula, half-life benchmark and independent quadrature | [v0.1.0](releases/RE-DATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5cad9d1b32d297f3b8c6b1c3dc588677abc44064/releases/RE-DATE-001/AgeBasis-v0.1.0.zip) |
 
 | [LevelLedger](projects/levelledger/README.md) | Checks differential-leveling closure against a known end elevation and explicit tolerance. | 10 tests; NOAA worked tolerance, USGS cap and exact boundary checks | [v0.1.0](releases/RE-LEVEL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/23518b764a460af7759ed95a24caf1f70198f80d/releases/RE-LEVEL-001/LevelLedger-v0.1.0.zip) |
+
+| [MineralBand](projects/mineralband/README.md) | Calculates water hardness and preserves laboratory reporting limits as ranges. | 10 tests; USGS factor checks, independent molar equivalents and bounded-grid verification | [v0.1.0](releases/RE-WATERQ-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3cc0fb90a7082d2639a773e4baff095141aa014/releases/RE-WATERQ-001/MineralBand-v0.1.0.zip) |
 
 ## First result: how much taper?
 

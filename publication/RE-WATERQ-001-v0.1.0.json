@@ -1,0 +1,28 @@
+{
+  "project_id": "RE-WATERQ-001",
+  "name": "MineralBand",
+  "version": "0.1.0",
+  "source": "releases/RE-WATERQ-001/v0.1.0",
+  "archive": "releases/RE-WATERQ-001/MineralBand-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "8cea5913ba38f2bf5f548a73200c63bf77e6d2485c0bae46614ab25a3e9d4507",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "b3cc0fb90a7082d2639a773e4baff095141aa014",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3cc0fb90a7082d2639a773e4baff095141aa014/releases/RE-WATERQ-001/MineralBand-v0.1.0.zip",
+  "project_page": "projects/mineralband/README.md",
+  "version_page": "releases/RE-WATERQ-001/v0.1.0/README.md",
+  "evidence": "Calculates water hardness and preserves laboratory reporting limits as ranges.",
+  "scheduled_for": "2026-12-13T21:20:00Z",
+  "expected_parent": "be001f8255fc644104a84285b8af2fdcd5d00237",
+  "source_manifest_sha256": "7dd0c48c2271b1a30192829c0e52b7f30f6e8a89eb3fa1c8f3ac5ede0f7eac3e",
+  "archive_bytes": 7587,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "522724ac878c279cf6b9ff192fd3372e6fc726bec02390be9a7b17e907f1c419",
+  "references": [
+    "https://pubs.usgs.gov/sir/2006/5245/pdf/sir20065245.pdf#page=10",
+    "https://pubs.usgs.gov/sir/2010/5024/pdf/sir20105024_appendixes.pdf#page=23",
+    "https://www.usgs.gov/water-science-school/science/hardness-water"
+  ]
+}
