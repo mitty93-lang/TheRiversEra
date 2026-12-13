@@ -1,0 +1,27 @@
+{
+  "project_id": "RE-COLOR-001",
+  "name": "ChromaMatch",
+  "version": "0.1.0",
+  "source": "releases/RE-COLOR-001/v0.1.0",
+  "archive": "releases/RE-COLOR-001/ChromaMatch-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "6d9c566493bd56c41552d9aa35d8a45aa074573625eab5a7f96405acbd90059f",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "112a746da04f22c9e4f49a99b5b9e3cbc736de65",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/112a746da04f22c9e4f49a99b5b9e3cbc736de65/releases/RE-COLOR-001/ChromaMatch-v0.1.0.zip",
+  "project_page": "projects/chromamatch/README.md",
+  "version_page": "releases/RE-COLOR-001/v0.1.0/README.md",
+  "evidence": "Compares measured CIELAB color pairs using CIEDE2000 and CIE76.",
+  "scheduled_for": "2026-12-13T21:50:00Z",
+  "expected_parent": "4b777c7245e3f525e6883351e7fa1b682bf7a853",
+  "source_manifest_sha256": "46ed0850f4b8e6236ef1036843c6723c9574d0ecbe6429672f62da7f645fd8a8",
+  "archive_bytes": 8096,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "46c4a90185e02857ed2b2617d43fccdb11984bf22184c129d950eb108071601b",
+  "references": [
+    "https://www.cie.co.at/publications/colorimetry-part-6-ciede2000-colour-difference-formula",
+    "https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/"
+  ]
+}

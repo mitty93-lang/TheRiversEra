@@ -602,6 +602,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3cc0fb90a7082d2639a773e4baff095141aa014/releases/RE-WATERQ-001/MineralBand-v0.1.0.zip",
       "sha256": "8cea5913ba38f2bf5f548a73200c63bf77e6d2485c0bae46614ab25a3e9d4507",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-COLOR-001",
+      "name": "ChromaMatch",
+      "version": "0.1.0",
+      "source": "releases/RE-COLOR-001/v0.1.0",
+      "archive": "releases/RE-COLOR-001/ChromaMatch-v0.1.0.zip",
+      "project_page": "projects/chromamatch/README.md",
+      "version_page": "releases/RE-COLOR-001/v0.1.0/README.md",
+      "evidence": "Compares measured CIELAB color pairs using CIEDE2000 and CIE76.",
+      "tests": 10,
+      "artifact_commit": "112a746da04f22c9e4f49a99b5b9e3cbc736de65",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/112a746da04f22c9e4f49a99b5b9e3cbc736de65/releases/RE-COLOR-001/ChromaMatch-v0.1.0.zip",
+      "sha256": "6d9c566493bd56c41552d9aa35d8a45aa074573625eab5a7f96405acbd90059f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
