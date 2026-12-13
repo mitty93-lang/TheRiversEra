@@ -1,0 +1,28 @@
+{
+  "project_id": "RE-MUSIC-001",
+  "name": "TemperLab",
+  "version": "0.1.0",
+  "source": "releases/RE-MUSIC-001/v0.1.0",
+  "archive": "releases/RE-MUSIC-001/TemperLab-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "5b011dece9b01815aa0c1e87eff671dcf9bbc326b6cb2d4dd9de44337f7e85e4",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "76d951e1fdce8eaa98ab0fe40a4b25eccab76edc",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/76d951e1fdce8eaa98ab0fe40a4b25eccab76edc/releases/RE-MUSIC-001/TemperLab-v0.1.0.zip",
+  "project_page": "projects/temperlab/README.md",
+  "version_page": "releases/RE-MUSIC-001/v0.1.0/README.md",
+  "evidence": "Compares equal-step musical tunings against exact frequency ratios.",
+  "scheduled_for": "2026-12-13T19:50:00Z",
+  "expected_parent": "451aae1edafdb1c6faacc227fe2d558528164373",
+  "source_manifest_sha256": "3457a2c15ccb114a4bd5d59e6736bf9555e9cef2c089cb2620231d053f0f563a",
+  "archive_bytes": 8389,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "0637ecc54c8b07d65f604f31af694b7c6f48ad9a90b926b21c29bbae64d3800b",
+  "references": [
+    "https://midi.org/community/midi-specifications/the-midi-tuning-standard",
+    "https://www.phys.unsw.edu.au/jw/musFAQ.html",
+    "https://www.phys.unsw.edu.au/jw/tartini-temperament.html"
+  ]
+}

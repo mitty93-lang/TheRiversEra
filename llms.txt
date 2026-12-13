@@ -69,3 +69,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - ThermalHarvest v0.1.0: Calculates crop heat units and bounds target dates when daily temperatures are missing. Project: projects/thermalharvest/README.md; release: releases/RE-AGRI-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a645f55992cc195dc836451a0e9bcd6ac190f00c/releases/RE-AGRI-001/ThermalHarvest-v0.1.0.zip
 
 - BenchDatum v0.1.0: Corrects bench lengths to a common temperature and checks declared comparison bounds. Project: projects/benchdatum/README.md; release: releases/RE-DIM-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d554a97b70538ac52fe87f554e1d7819dfcf28cd/releases/RE-DIM-001/BenchDatum-v0.1.0.zip
+
+- TemperLab v0.1.0: Compares equal-step musical tunings against exact frequency ratios. Project: projects/temperlab/README.md; release: releases/RE-MUSIC-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/76d951e1fdce8eaa98ab0fe40a4b25eccab76edc/releases/RE-MUSIC-001/TemperLab-v0.1.0.zip

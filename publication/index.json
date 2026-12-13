@@ -542,6 +542,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d554a97b70538ac52fe87f554e1d7819dfcf28cd/releases/RE-DIM-001/BenchDatum-v0.1.0.zip",
       "sha256": "363f6b87d896e4414566d90ac881a0f591c7d2b616da3d985bb9eaba37871b18",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-MUSIC-001",
+      "name": "TemperLab",
+      "version": "0.1.0",
+      "source": "releases/RE-MUSIC-001/v0.1.0",
+      "archive": "releases/RE-MUSIC-001/TemperLab-v0.1.0.zip",
+      "project_page": "projects/temperlab/README.md",
+      "version_page": "releases/RE-MUSIC-001/v0.1.0/README.md",
+      "evidence": "Compares equal-step musical tunings against exact frequency ratios.",
+      "tests": 10,
+      "artifact_commit": "76d951e1fdce8eaa98ab0fe40a4b25eccab76edc",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/76d951e1fdce8eaa98ab0fe40a4b25eccab76edc/releases/RE-MUSIC-001/TemperLab-v0.1.0.zip",
+      "sha256": "5b011dece9b01815aa0c1e87eff671dcf9bbc326b6cb2d4dd9de44337f7e85e4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

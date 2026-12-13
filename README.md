@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [BenchDatum v0.1.0](releases/RE-DIM-001/v0.1.0/README.md) converts bench measurements to a common reference temperature. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d554a97b70538ac52fe87f554e1d7819dfcf28cd/releases/RE-DIM-001/BenchDatum-v0.1.0.zip).
+**Latest release:** [TemperLab v0.1.0](releases/RE-MUSIC-001/v0.1.0/README.md) compares equal-step musical tunings against exact interval ratios. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/76d951e1fdce8eaa98ab0fe40a4b25eccab76edc/releases/RE-MUSIC-001/TemperLab-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -51,6 +51,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [ThermalHarvest](projects/thermalharvest/README.md) | Calculates crop heat units and bounds target dates when daily temperatures are missing. | 10 tests; NWS and UMN worked examples, all gap extremes checked | [v0.1.0](releases/RE-AGRI-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a645f55992cc195dc836451a0e9bcd6ac190f00c/releases/RE-AGRI-001/ThermalHarvest-v0.1.0.zip) |
 
 | [BenchDatum](projects/benchdatum/README.md) | Corrects bench lengths to a common temperature and checks declared comparison bounds. | 10 tests; NIST steel and aluminum benchmarks, independent interval grid | [v0.1.0](releases/RE-DIM-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d554a97b70538ac52fe87f554e1d7819dfcf28cd/releases/RE-DIM-001/BenchDatum-v0.1.0.zip) |
+
+| [TemperLab](projects/temperlab/README.md) | Compares equal-step musical tunings against exact frequency ratios. | 10 tests; MIDI and UNSW benchmarks; 426 independently enumerated steps | [v0.1.0](releases/RE-MUSIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/76d951e1fdce8eaa98ab0fe40a4b25eccab76edc/releases/RE-MUSIC-001/TemperLab-v0.1.0.zip) |
 
 ## First result: how much taper?
 
