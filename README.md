@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [FlowLedger v0.1.0](releases/RE-RIVER-FLOW-001/v0.1.0/README.md) Reconcile approved USGS daily river discharge, water volume, observation gaps, and strict rolling flow windows. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/59992f530037a02a2db3ce6fb5a0488e091fe6db/releases/RE-RIVER-FLOW-001/FlowLedger-v0.1.0.zip).
+**Latest release:** [SondeScope v0.1.0](releases/RE-ATMOS-STATIONS-001/v0.1.0/README.md) Shortlist historical radiosonde stations by NOAA inventory archive years and geodesic proximity. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c58bb1ac3e427e3eb5f81b32dfc6df4d298662a/releases/RE-ATMOS-STATIONS-001/SondeScope-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -121,6 +121,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [MixMileage](projects/mixmileage/README.md) | Compares liquid-fuel label consumption using real distance-based trip mixes without arithmetic averaging of MPG. | 8 tests | [v0.1.0](releases/RE-TRANSPORT-ENERGY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc7ba2b4d06f1acca177658f1fcc32df9958240d/releases/RE-TRANSPORT-ENERGY-001/MixMileage-v0.1.0.zip) |
 
 | [FlowLedger](projects/flowledger/README.md) | Reconcile approved USGS daily river discharge, water volume, observation gaps, and strict rolling flow windows. | 8 tests | [v0.1.0](releases/RE-RIVER-FLOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/59992f530037a02a2db3ce6fb5a0488e091fe6db/releases/RE-RIVER-FLOW-001/FlowLedger-v0.1.0.zip) |
+
+| [SondeScope](projects/sondescope/README.md) | Shortlist historical radiosonde stations by NOAA inventory archive years and geodesic proximity. | 7 tests | [v0.1.0](releases/RE-ATMOS-STATIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c58bb1ac3e427e3eb5f81b32dfc6df4d298662a/releases/RE-ATMOS-STATIONS-001/SondeScope-v0.1.0.zip) |
 
 ## First result: how much taper?
 

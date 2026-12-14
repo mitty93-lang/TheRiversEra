@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATMOS-STATIONS-001",
+  "name": "SondeScope",
+  "version": "0.1.0",
+  "source": "releases/RE-ATMOS-STATIONS-001/v0.1.0",
+  "archive": "releases/RE-ATMOS-STATIONS-001/SondeScope-v0.1.0.zip",
+  "project_page": "projects/sondescope/README.md",
+  "version_page": "releases/RE-ATMOS-STATIONS-001/v0.1.0/README.md",
+  "evidence": "Shortlist historical radiosonde stations by NOAA inventory archive years and geodesic proximity.",
+  "tests": 7,
+  "artifact_commit": "6c58bb1ac3e427e3eb5f81b32dfc6df4d298662a",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c58bb1ac3e427e3eb5f81b32dfc6df4d298662a/releases/RE-ATMOS-STATIONS-001/SondeScope-v0.1.0.zip",
+  "sha256": "2cf7d684d33e765450f3557cecda5821e4948b7a4e397bd44a6b672d3ff42500",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T13:20:00Z",
+  "archive_bytes": 10414,
+  "expected_parent": "e8e32bb2dbd6538892db57bda5592209fc961fcf",
+  "reference": "https://www.ncei.noaa.gov/products/weather-balloon/integrated-global-radiosonde-archive"
+}
