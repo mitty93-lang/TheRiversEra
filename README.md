@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [TenureLens v0.1.0](releases/RE-CIVIC-STATS-001/v0.1.0/README.md) Teaches ACS renter-share estimates and their 90% sampling uncertainty using authentic Census tenure records. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3482e6fd29670f55856536024c067cdf3a44b93e/releases/RE-CIVIC-STATS-001/TenureLens-v0.1.0.zip).
+**Latest release:** [CalCurve v0.1.0](releases/RE-CALCURVE-001/v0.1.0/README.md) Fits auditable polynomial calibration curves with exact arithmetic and independently verifies NIST's measured load-cell benchmark. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7bf4d038abb78979f0e2424c8be774e102bc9ba2/releases/RE-CALCURVE-001/CalCurve-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -111,6 +111,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [SolarSpan](projects/solarspan/README.md) | Verifies solar model inputs by aligning NASA POWER hourly and daily energy data and exposing missing hours or mismatched metadata. | 8 tests | [v0.1.0](releases/RE-SOLAR-DATA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/330e652abee19c27d4e800d610242756c0c00a79/releases/RE-SOLAR-DATA-001/SolarSpan-v0.1.0.zip) |
 
 | [TenureLens](projects/tenurelens/README.md) | Teaches ACS renter-share estimates and their 90% sampling uncertainty using authentic Census tenure records. | 8 tests | [v0.1.0](releases/RE-CIVIC-STATS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3482e6fd29670f55856536024c067cdf3a44b93e/releases/RE-CIVIC-STATS-001/TenureLens-v0.1.0.zip) |
+
+| [CalCurve](projects/calcurve/README.md) | Fits auditable polynomial calibration curves with exact arithmetic and independently verifies NIST's measured load-cell benchmark. | 8 tests | [v0.1.0](releases/RE-CALCURVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7bf4d038abb78979f0e2424c8be774e102bc9ba2/releases/RE-CALCURVE-001/CalCurve-v0.1.0.zip) |
 
 ## First result: how much taper?
 

@@ -992,6 +992,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3482e6fd29670f55856536024c067cdf3a44b93e/releases/RE-CIVIC-STATS-001/TenureLens-v0.1.0.zip",
       "sha256": "15285bc526a139f98bf8db4e54fefbacbb40b5a1ba60b44d1c7792cb2a2957ea",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-CALCURVE-001",
+      "name": "CalCurve",
+      "version": "0.1.0",
+      "source": "releases/RE-CALCURVE-001/v0.1.0",
+      "archive": "releases/RE-CALCURVE-001/CalCurve-v0.1.0.zip",
+      "project_page": "projects/calcurve/README.md",
+      "version_page": "releases/RE-CALCURVE-001/v0.1.0/README.md",
+      "evidence": "Fits auditable polynomial calibration curves with exact arithmetic and independently verifies NIST's measured load-cell benchmark.",
+      "tests": 8,
+      "artifact_commit": "7bf4d038abb78979f0e2424c8be774e102bc9ba2",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7bf4d038abb78979f0e2424c8be774e102bc9ba2/releases/RE-CALCURVE-001/CalCurve-v0.1.0.zip",
+      "sha256": "d389abdc9fb88c0c7c27e9b360252c6e63351e4101a87d3e9923fb48bfd99b4b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

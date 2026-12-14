@@ -129,3 +129,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - SolarSpan: Verifies solar model inputs by aligning NASA POWER hourly and daily energy data and exposing missing hours or mismatched metadata. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/330e652abee19c27d4e800d610242756c0c00a79/releases/RE-SOLAR-DATA-001/SolarSpan-v0.1.0.zip
 
 - TenureLens: Teaches ACS renter-share estimates and their 90% sampling uncertainty using authentic Census tenure records. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3482e6fd29670f55856536024c067cdf3a44b93e/releases/RE-CIVIC-STATS-001/TenureLens-v0.1.0.zip
+
+- CalCurve: Fits auditable polynomial calibration curves with exact arithmetic and independently verifies NIST's measured load-cell benchmark. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7bf4d038abb78979f0e2424c8be774e102bc9ba2/releases/RE-CALCURVE-001/CalCurve-v0.1.0.zip

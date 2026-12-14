@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-CALCURVE-001",
+  "name": "CalCurve",
+  "version": "0.1.0",
+  "source": "releases/RE-CALCURVE-001/v0.1.0",
+  "archive": "releases/RE-CALCURVE-001/CalCurve-v0.1.0.zip",
+  "project_page": "projects/calcurve/README.md",
+  "version_page": "releases/RE-CALCURVE-001/v0.1.0/README.md",
+  "evidence": "Fits auditable polynomial calibration curves with exact arithmetic and independently verifies NIST's measured load-cell benchmark.",
+  "tests": 8,
+  "artifact_commit": "7bf4d038abb78979f0e2424c8be774e102bc9ba2",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7bf4d038abb78979f0e2424c8be774e102bc9ba2/releases/RE-CALCURVE-001/CalCurve-v0.1.0.zip",
+  "sha256": "d389abdc9fb88c0c7c27e9b360252c6e63351e4101a87d3e9923fb48bfd99b4b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T10:50:00Z",
+  "archive_bytes": 9443,
+  "expected_parent": "0937b3f311d2e5ca7974c5eff31bdfa86e8078c6",
+  "reference": "https://www.itl.nist.gov/div898/strd/lls/data/Pontius.shtml"
+}
