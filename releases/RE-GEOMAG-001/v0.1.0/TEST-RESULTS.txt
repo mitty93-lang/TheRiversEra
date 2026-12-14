@@ -1,0 +1,12 @@
+test_1957_printed_control (test_fluxchron.Events.test_1957_printed_control) ... ok
+test_cli (test_fluxchron.Events.test_cli) ... ok
+test_daily_disagreement (test_fluxchron.Events.test_daily_disagreement) ... ok
+test_gap (test_fluxchron.Events.test_gap) ... ok
+test_modern (test_fluxchron.Events.test_modern) ... ok
+test_provisional (test_fluxchron.Events.test_provisional) ... ok
+test_threshold_validation (test_fluxchron.Events.test_threshold_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.076s
+
+OK

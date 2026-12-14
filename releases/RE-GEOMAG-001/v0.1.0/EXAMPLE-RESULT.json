@@ -1,0 +1,61 @@
+{
+  "source_sha256": "7c2e1bbe9be3650d9d50ec26801551d0728b31c215508aa59cbbfbef8e569fce",
+  "start": "2024-05-09",
+  "end": "2024-05-14",
+  "threshold": 5.0,
+  "known_kp_intervals": 48,
+  "gaps": [],
+  "days": [
+    {
+      "date": "2024-05-09",
+      "reported_daily_ap": 5,
+      "computed_daily_ap": 5,
+      "known_intervals": 8
+    },
+    {
+      "date": "2024-05-10",
+      "reported_daily_ap": 105,
+      "computed_daily_ap": 105,
+      "known_intervals": 8
+    },
+    {
+      "date": "2024-05-11",
+      "reported_daily_ap": 271,
+      "computed_daily_ap": 271,
+      "known_intervals": 8
+    },
+    {
+      "date": "2024-05-12",
+      "reported_daily_ap": 53,
+      "computed_daily_ap": 53,
+      "known_intervals": 8
+    },
+    {
+      "date": "2024-05-13",
+      "reported_daily_ap": 27,
+      "computed_daily_ap": 27,
+      "known_intervals": 8
+    },
+    {
+      "date": "2024-05-14",
+      "reported_daily_ap": 6,
+      "computed_daily_ap": 6,
+      "known_intervals": 8
+    }
+  ],
+  "ap_mismatches": [],
+  "episodes": [
+    {
+      "first_start": "2024-05-10T15:00Z",
+      "last_start": "2024-05-12T03:00Z",
+      "intervals": 13,
+      "peak_kp": 9.0
+    },
+    {
+      "first_start": "2024-05-12T21:00Z",
+      "last_start": "2024-05-13T03:00Z",
+      "intervals": 3,
+      "peak_kp": 6.333
+    }
+  ]
+}
