@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [SeismicLedger v0.1.0](releases/RE-SEISMIC-001/v0.1.0/README.md) Reconciles saved USGS earthquake CSV and GeoJSON into digest-bound disclosure of missing events and mismatched measurements. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f694669d0ed27d19e8d06eb1bd2de510f8761e1a/releases/RE-SEISMIC-001/SeismicLedger-v0.1.0.zip).
+**Latest release:** [TransitWindow v0.1.0](releases/RE-TRANSIT-001/v0.1.0/README.md) Screens proposed exoplanet observing blocks for full transit coverage using real ephemeris records and explicit asymmetric uncertainty. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65b826fc9738da0e1d19daf8f100e11f2b017618/releases/RE-TRANSIT-001/TransitWindow-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -93,6 +93,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [CiteGate](projects/citegate/README.md) | Audits scholarly citation claims against offline Crossref and DataCite snapshots and emits digest-bound release evidence. | 8 tests | [v0.1.0](releases/RE-CITE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd5731774550f04978587d8859f17e0d93bd649c/releases/RE-CITE-001/CiteGate-v0.1.0.zip) |
 
 | [SeismicLedger](projects/seismicledger/README.md) | Reconciles saved USGS earthquake CSV and GeoJSON into digest-bound disclosure of missing events and mismatched measurements. | 7 tests | [v0.1.0](releases/RE-SEISMIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f694669d0ed27d19e8d06eb1bd2de510f8761e1a/releases/RE-SEISMIC-001/SeismicLedger-v0.1.0.zip) |
+
+| [TransitWindow](projects/transitwindow/README.md) | Screens proposed exoplanet observing blocks for full transit coverage using real ephemeris records and explicit asymmetric uncertainty. | 8 tests | [v0.1.0](releases/RE-TRANSIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65b826fc9738da0e1d19daf8f100e11f2b017618/releases/RE-TRANSIT-001/TransitWindow-v0.1.0.zip) |
 
 ## First result: how much taper?
 

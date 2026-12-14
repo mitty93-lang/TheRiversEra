@@ -857,6 +857,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f694669d0ed27d19e8d06eb1bd2de510f8761e1a/releases/RE-SEISMIC-001/SeismicLedger-v0.1.0.zip",
       "sha256": "ef24ff92092335048e8a16a2e145543c99bcca907114cb6aeb0feee8e99fc362",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-TRANSIT-001",
+      "name": "TransitWindow",
+      "version": "0.1.0",
+      "source": "releases/RE-TRANSIT-001/v0.1.0",
+      "archive": "releases/RE-TRANSIT-001/TransitWindow-v0.1.0.zip",
+      "project_page": "projects/transitwindow/README.md",
+      "version_page": "releases/RE-TRANSIT-001/v0.1.0/README.md",
+      "evidence": "Screens proposed exoplanet observing blocks for full transit coverage using real ephemeris records and explicit asymmetric uncertainty.",
+      "tests": 8,
+      "artifact_commit": "65b826fc9738da0e1d19daf8f100e11f2b017618",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65b826fc9738da0e1d19daf8f100e11f2b017618/releases/RE-TRANSIT-001/TransitWindow-v0.1.0.zip",
+      "sha256": "0fdc03cbe4d4f1dcf425580380905c9589009ba33f8c0862bd9f29d5d6cfc036",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
