@@ -1,0 +1,10 @@
+test_boundaries (test_weekledger.Tests.test_boundaries) ... ok
+test_cli (test_weekledger.Tests.test_cli) ... ok
+test_complete_leap_cycle (test_weekledger.Tests.test_complete_leap_cycle) ... ok
+test_invalid (test_weekledger.Tests.test_invalid) ... ok
+test_published_example (test_weekledger.Tests.test_published_example) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.647s
+
+OK
