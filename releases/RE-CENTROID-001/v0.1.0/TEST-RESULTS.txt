@@ -1,0 +1,12 @@
+test_boxes_independent (test_polymoment.Tests.test_boxes_independent) ... ok
+test_cli (test_polymoment.Tests.test_cli) ... ok
+test_crossing (test_polymoment.Tests.test_crossing) ... ok
+test_fold (test_polymoment.Tests.test_fold) ... ok
+test_l_shape_disjoint_rectangles (test_polymoment.Tests.test_l_shape_disjoint_rectangles) ... ok
+test_reversal_and_close (test_polymoment.Tests.test_reversal_and_close) ... ok
+test_triangle_median (test_polymoment.Tests.test_triangle_median) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.033s
+
+OK
