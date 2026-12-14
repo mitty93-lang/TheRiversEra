@@ -1,0 +1,13 @@
+{
+  "input_sha256": "2719f85ea93c858ab30d21665404b9d4b42b0ab376fea7ae581cb4e47e21ba81",
+  "point_count": 1,
+  "computed_bbox": [
+    -178.4314,
+    -22.5595,
+    -178.4314,
+    -22.5595
+  ],
+  "longitude_span_deg": 0.0,
+  "crosses_antimeridian": false,
+  "tied_minimal_extent": false
+}

@@ -1,0 +1,12 @@
+test_RFC7946 (test_wrapextent.T.test_RFC7946) ... ok
+test_bad_declared_extent (test_wrapextent.T.test_bad_declared_extent) ... ok
+test_complement (test_wrapextent.T.test_complement) ... ok
+test_independent_enumeration (test_wrapextent.T.test_independent_enumeration) ... ok
+test_invalid_and_nonpoint (test_wrapextent.T.test_invalid_and_nonpoint) ... ok
+test_tie_and_identical_dateline (test_wrapextent.T.test_tie_and_identical_dateline) ... ok
+test_usgs_point_projection (test_wrapextent.T.test_usgs_point_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK
