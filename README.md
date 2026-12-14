@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [TransitWindow v0.1.0](releases/RE-TRANSIT-001/v0.1.0/README.md) Screens proposed exoplanet observing blocks for full transit coverage using real ephemeris records and explicit asymmetric uncertainty. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65b826fc9738da0e1d19daf8f100e11f2b017618/releases/RE-TRANSIT-001/TransitWindow-v0.1.0.zip).
+**Latest release:** [DirectBound v0.1.0](releases/RE-CIVIC-001/v0.1.0/README.md) Finds direct rides from saved transit schedules with calendar exceptions, boarding rules and explicit accessibility requirements. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c919744e83411d65d4d2fdb2de05906ef8311fe3/releases/RE-CIVIC-001/DirectBound-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -95,6 +95,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [SeismicLedger](projects/seismicledger/README.md) | Reconciles saved USGS earthquake CSV and GeoJSON into digest-bound disclosure of missing events and mismatched measurements. | 7 tests | [v0.1.0](releases/RE-SEISMIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f694669d0ed27d19e8d06eb1bd2de510f8761e1a/releases/RE-SEISMIC-001/SeismicLedger-v0.1.0.zip) |
 
 | [TransitWindow](projects/transitwindow/README.md) | Screens proposed exoplanet observing blocks for full transit coverage using real ephemeris records and explicit asymmetric uncertainty. | 8 tests | [v0.1.0](releases/RE-TRANSIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65b826fc9738da0e1d19daf8f100e11f2b017618/releases/RE-TRANSIT-001/TransitWindow-v0.1.0.zip) |
+
+| [DirectBound](projects/directbound/README.md) | Finds direct rides from saved transit schedules with calendar exceptions, boarding rules and explicit accessibility requirements. | 8 tests | [v0.1.0](releases/RE-CIVIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c919744e83411d65d4d2fdb2de05906ef8311fe3/releases/RE-CIVIC-001/DirectBound-v0.1.0.zip) |
 
 ## First result: how much taper?
 
