@@ -887,6 +887,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c919744e83411d65d4d2fdb2de05906ef8311fe3/releases/RE-CIVIC-001/DirectBound-v0.1.0.zip",
       "sha256": "1511f3177527f484a2e77809b74a58aa88c3de0790af3926b25003bd3b90794a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATMOS-001",
+      "name": "CarbonProof",
+      "version": "0.1.0",
+      "source": "releases/RE-ATMOS-001/v0.1.0",
+      "archive": "releases/RE-ATMOS-001/CarbonProof-v0.1.0.zip",
+      "project_page": "projects/carbonproof/README.md",
+      "version_page": "releases/RE-ATMOS-001/v0.1.0/README.md",
+      "evidence": "Rebuilds and verifies NOAA Mauna Loa annual CO2 growth from archived monthly source records, exposing incomplete and revised values.",
+      "tests": 8,
+      "artifact_commit": "a5b99b9f89047c622739ac60c35c748712e4ffeb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5b99b9f89047c622739ac60c35c748712e4ffeb/releases/RE-ATMOS-001/CarbonProof-v0.1.0.zip",
+      "sha256": "491c902cb5bb6a4be54b0e8b89cbf3d78230bdca433d275444415d78146699df",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [DirectBound v0.1.0](releases/RE-CIVIC-001/v0.1.0/README.md) Finds direct rides from saved transit schedules with calendar exceptions, boarding rules and explicit accessibility requirements. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c919744e83411d65d4d2fdb2de05906ef8311fe3/releases/RE-CIVIC-001/DirectBound-v0.1.0.zip).
+**Latest release:** [CarbonProof v0.1.0](releases/RE-ATMOS-001/v0.1.0/README.md) Rebuilds and verifies NOAA Mauna Loa annual CO2 growth from archived monthly source records, exposing incomplete and revised values. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5b99b9f89047c622739ac60c35c748712e4ffeb/releases/RE-ATMOS-001/CarbonProof-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -97,6 +97,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [TransitWindow](projects/transitwindow/README.md) | Screens proposed exoplanet observing blocks for full transit coverage using real ephemeris records and explicit asymmetric uncertainty. | 8 tests | [v0.1.0](releases/RE-TRANSIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65b826fc9738da0e1d19daf8f100e11f2b017618/releases/RE-TRANSIT-001/TransitWindow-v0.1.0.zip) |
 
 | [DirectBound](projects/directbound/README.md) | Finds direct rides from saved transit schedules with calendar exceptions, boarding rules and explicit accessibility requirements. | 8 tests | [v0.1.0](releases/RE-CIVIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c919744e83411d65d4d2fdb2de05906ef8311fe3/releases/RE-CIVIC-001/DirectBound-v0.1.0.zip) |
+
+| [CarbonProof](projects/carbonproof/README.md) | Rebuilds and verifies NOAA Mauna Loa annual CO2 growth from archived monthly source records, exposing incomplete and revised values. | 8 tests | [v0.1.0](releases/RE-ATMOS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5b99b9f89047c622739ac60c35c748712e4ffeb/releases/RE-ATMOS-001/CarbonProof-v0.1.0.zip) |
 
 ## First result: how much taper?
 

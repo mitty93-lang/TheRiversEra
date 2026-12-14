@@ -115,3 +115,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - TransitWindow: Screens proposed exoplanet observing blocks for full transit coverage using real ephemeris records and explicit asymmetric uncertainty. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65b826fc9738da0e1d19daf8f100e11f2b017618/releases/RE-TRANSIT-001/TransitWindow-v0.1.0.zip
 
 - DirectBound: Finds direct rides from saved transit schedules with calendar exceptions, boarding rules and explicit accessibility requirements. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c919744e83411d65d4d2fdb2de05906ef8311fe3/releases/RE-CIVIC-001/DirectBound-v0.1.0.zip
+
+- CarbonProof: Rebuilds and verifies NOAA Mauna Loa annual CO2 growth from archived monthly source records, exposing incomplete and revised values. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5b99b9f89047c622739ac60c35c748712e4ffeb/releases/RE-ATMOS-001/CarbonProof-v0.1.0.zip

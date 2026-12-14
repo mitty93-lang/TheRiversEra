@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATMOS-001",
+  "name": "CarbonProof",
+  "version": "0.1.0",
+  "source": "releases/RE-ATMOS-001/v0.1.0",
+  "archive": "releases/RE-ATMOS-001/CarbonProof-v0.1.0.zip",
+  "project_page": "projects/carbonproof/README.md",
+  "version_page": "releases/RE-ATMOS-001/v0.1.0/README.md",
+  "evidence": "Rebuilds and verifies NOAA Mauna Loa annual CO2 growth from archived monthly source records, exposing incomplete and revised values.",
+  "tests": 8,
+  "artifact_commit": "a5b99b9f89047c622739ac60c35c748712e4ffeb",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5b99b9f89047c622739ac60c35c748712e4ffeb/releases/RE-ATMOS-001/CarbonProof-v0.1.0.zip",
+  "sha256": "491c902cb5bb6a4be54b0e8b89cbf3d78230bdca433d275444415d78146699df",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T07:20:00Z",
+  "archive_bytes": 25894,
+  "expected_parent": "c45a615be9d2e31a38b7387ac7e99ef878d9f032",
+  "reference": "https://gml.noaa.gov/ccgg/trends/gr.html"
+}
