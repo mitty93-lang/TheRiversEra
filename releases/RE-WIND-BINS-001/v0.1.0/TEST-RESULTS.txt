@@ -1,0 +1,11 @@
+test_all_observed (test_breezeband.T.test_all_observed) ... ok
+test_duplicates (test_breezeband.T.test_duplicates) ... ok
+test_expected (test_breezeband.T.test_expected) ... ok
+test_missing (test_breezeband.T.test_missing) ... ok
+test_negative (test_breezeband.T.test_negative) ... ok
+test_official_thresholds (test_breezeband.T.test_official_thresholds) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK

@@ -1,0 +1,1461 @@
+{
+  "source_sha256": "60ebfb18ac40d12d9e1d9a386c1c785c3bcb6ff163e687caba0a1745ab970a6b",
+  "counts_force_0_through_12": [
+    0,
+    0,
+    0,
+    19,
+    153,
+    59,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "missing": 0,
+  "records": [
+    {
+      "utc": "2024-03-20T00:00Z",
+      "wspd_mps": "8.9",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T00:06Z",
+      "wspd_mps": "8.5",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T00:12Z",
+      "wspd_mps": "8.8",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T00:18Z",
+      "wspd_mps": "7.7",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T00:24Z",
+      "wspd_mps": "9.2",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T00:30Z",
+      "wspd_mps": "7.8",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T00:36Z",
+      "wspd_mps": "8.3",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T00:42Z",
+      "wspd_mps": "8.4",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T00:48Z",
+      "wspd_mps": "8.7",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T00:54Z",
+      "wspd_mps": "8.4",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T01:00Z",
+      "wspd_mps": "8.2",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T01:06Z",
+      "wspd_mps": "7.2",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T01:12Z",
+      "wspd_mps": "7.5",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T01:18Z",
+      "wspd_mps": "8.1",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T01:24Z",
+      "wspd_mps": "7.0",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T01:30Z",
+      "wspd_mps": "9.1",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T01:36Z",
+      "wspd_mps": "7.1",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T01:42Z",
+      "wspd_mps": "8.0",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T01:48Z",
+      "wspd_mps": "7.5",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T01:54Z",
+      "wspd_mps": "7.6",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T02:00Z",
+      "wspd_mps": "8.0",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T02:06Z",
+      "wspd_mps": "9.4",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T02:12Z",
+      "wspd_mps": "8.2",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T02:18Z",
+      "wspd_mps": "8.2",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T02:24Z",
+      "wspd_mps": "7.7",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T02:30Z",
+      "wspd_mps": "9.0",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T02:36Z",
+      "wspd_mps": "8.0",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T02:42Z",
+      "wspd_mps": "9.1",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T02:48Z",
+      "wspd_mps": "9.0",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T02:54Z",
+      "wspd_mps": "9.5",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T03:00Z",
+      "wspd_mps": "9.0",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T03:06Z",
+      "wspd_mps": "8.0",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T03:12Z",
+      "wspd_mps": "9.3",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T03:18Z",
+      "wspd_mps": "9.1",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T03:24Z",
+      "wspd_mps": "9.0",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T03:30Z",
+      "wspd_mps": "9.8",
+      "rounded_knots": 19,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T03:36Z",
+      "wspd_mps": "11.1",
+      "rounded_knots": 22,
+      "beaufort": 6
+    },
+    {
+      "utc": "2024-03-20T03:42Z",
+      "wspd_mps": "9.2",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T03:48Z",
+      "wspd_mps": "10.5",
+      "rounded_knots": 20,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T03:54Z",
+      "wspd_mps": "11.8",
+      "rounded_knots": 23,
+      "beaufort": 6
+    },
+    {
+      "utc": "2024-03-20T04:00Z",
+      "wspd_mps": "10.3",
+      "rounded_knots": 20,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T04:06Z",
+      "wspd_mps": "9.6",
+      "rounded_knots": 19,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T04:12Z",
+      "wspd_mps": "9.9",
+      "rounded_knots": 19,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T04:18Z",
+      "wspd_mps": "10.8",
+      "rounded_knots": 21,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T04:24Z",
+      "wspd_mps": "9.6",
+      "rounded_knots": 19,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T04:30Z",
+      "wspd_mps": "11.0",
+      "rounded_knots": 21,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T04:36Z",
+      "wspd_mps": "11.1",
+      "rounded_knots": 22,
+      "beaufort": 6
+    },
+    {
+      "utc": "2024-03-20T04:42Z",
+      "wspd_mps": "10.1",
+      "rounded_knots": 20,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T04:48Z",
+      "wspd_mps": "9.7",
+      "rounded_knots": 19,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T04:54Z",
+      "wspd_mps": "11.4",
+      "rounded_knots": 22,
+      "beaufort": 6
+    },
+    {
+      "utc": "2024-03-20T05:00Z",
+      "wspd_mps": "11.0",
+      "rounded_knots": 21,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T05:06Z",
+      "wspd_mps": "10.5",
+      "rounded_knots": 20,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T05:12Z",
+      "wspd_mps": "11.5",
+      "rounded_knots": 22,
+      "beaufort": 6
+    },
+    {
+      "utc": "2024-03-20T05:18Z",
+      "wspd_mps": "10.5",
+      "rounded_knots": 20,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T05:24Z",
+      "wspd_mps": "12.4",
+      "rounded_knots": 24,
+      "beaufort": 6
+    },
+    {
+      "utc": "2024-03-20T05:30Z",
+      "wspd_mps": "11.7",
+      "rounded_knots": 23,
+      "beaufort": 6
+    },
+    {
+      "utc": "2024-03-20T05:36Z",
+      "wspd_mps": "12.3",
+      "rounded_knots": 24,
+      "beaufort": 6
+    },
+    {
+      "utc": "2024-03-20T05:42Z",
+      "wspd_mps": "11.2",
+      "rounded_knots": 22,
+      "beaufort": 6
+    },
+    {
+      "utc": "2024-03-20T05:48Z",
+      "wspd_mps": "10.9",
+      "rounded_knots": 21,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T05:54Z",
+      "wspd_mps": "9.5",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:00Z",
+      "wspd_mps": "10.8",
+      "rounded_knots": 21,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:06Z",
+      "wspd_mps": "10.4",
+      "rounded_knots": 20,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:12Z",
+      "wspd_mps": "9.6",
+      "rounded_knots": 19,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:18Z",
+      "wspd_mps": "8.7",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:24Z",
+      "wspd_mps": "9.8",
+      "rounded_knots": 19,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:30Z",
+      "wspd_mps": "9.7",
+      "rounded_knots": 19,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:36Z",
+      "wspd_mps": "10.1",
+      "rounded_knots": 20,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:42Z",
+      "wspd_mps": "8.9",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:48Z",
+      "wspd_mps": "8.9",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T06:54Z",
+      "wspd_mps": "9.0",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T07:00Z",
+      "wspd_mps": "7.7",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T07:06Z",
+      "wspd_mps": "8.9",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T07:12Z",
+      "wspd_mps": "8.8",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T07:18Z",
+      "wspd_mps": "9.0",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T07:24Z",
+      "wspd_mps": "7.2",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T07:30Z",
+      "wspd_mps": "9.0",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T07:36Z",
+      "wspd_mps": "8.8",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T07:42Z",
+      "wspd_mps": "8.0",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T07:48Z",
+      "wspd_mps": "7.7",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T07:54Z",
+      "wspd_mps": "8.6",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T08:00Z",
+      "wspd_mps": "8.1",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T08:06Z",
+      "wspd_mps": "7.7",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T08:12Z",
+      "wspd_mps": "9.2",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T08:18Z",
+      "wspd_mps": "8.4",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T08:24Z",
+      "wspd_mps": "7.9",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T08:30Z",
+      "wspd_mps": "7.8",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T08:36Z",
+      "wspd_mps": "6.7",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T08:42Z",
+      "wspd_mps": "7.6",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T08:48Z",
+      "wspd_mps": "6.9",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T08:54Z",
+      "wspd_mps": "7.1",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T09:00Z",
+      "wspd_mps": "6.5",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T09:06Z",
+      "wspd_mps": "7.1",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T09:12Z",
+      "wspd_mps": "6.3",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T09:18Z",
+      "wspd_mps": "6.7",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T09:24Z",
+      "wspd_mps": "5.2",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T09:30Z",
+      "wspd_mps": "7.3",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T09:36Z",
+      "wspd_mps": "6.6",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T09:42Z",
+      "wspd_mps": "7.0",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T09:48Z",
+      "wspd_mps": "5.9",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T09:54Z",
+      "wspd_mps": "6.5",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T10:00Z",
+      "wspd_mps": "5.9",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T10:06Z",
+      "wspd_mps": "5.9",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T10:12Z",
+      "wspd_mps": "6.1",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T10:18Z",
+      "wspd_mps": "5.3",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T10:24Z",
+      "wspd_mps": "5.9",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T10:30Z",
+      "wspd_mps": "5.8",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T10:36Z",
+      "wspd_mps": "6.1",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T10:42Z",
+      "wspd_mps": "6.8",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T10:48Z",
+      "wspd_mps": "6.6",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T10:54Z",
+      "wspd_mps": "5.8",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T11:00Z",
+      "wspd_mps": "6.7",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T11:06Z",
+      "wspd_mps": "6.4",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T11:12Z",
+      "wspd_mps": "6.0",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T11:18Z",
+      "wspd_mps": "5.4",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T11:24Z",
+      "wspd_mps": "6.1",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T11:30Z",
+      "wspd_mps": "5.7",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T11:36Z",
+      "wspd_mps": "5.6",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T11:42Z",
+      "wspd_mps": "5.6",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T11:48Z",
+      "wspd_mps": "5.9",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T11:54Z",
+      "wspd_mps": "5.6",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T12:00Z",
+      "wspd_mps": "6.3",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T12:06Z",
+      "wspd_mps": "5.7",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T12:12Z",
+      "wspd_mps": "5.1",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T12:18Z",
+      "wspd_mps": "5.2",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T12:24Z",
+      "wspd_mps": "5.4",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T12:30Z",
+      "wspd_mps": "6.1",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T12:36Z",
+      "wspd_mps": "5.8",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T12:42Z",
+      "wspd_mps": "5.9",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T12:48Z",
+      "wspd_mps": "4.8",
+      "rounded_knots": 9,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T12:54Z",
+      "wspd_mps": "4.7",
+      "rounded_knots": 9,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T13:00Z",
+      "wspd_mps": "5.0",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T13:06Z",
+      "wspd_mps": "5.8",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T13:12Z",
+      "wspd_mps": "5.1",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T13:18Z",
+      "wspd_mps": "5.0",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T13:24Z",
+      "wspd_mps": "5.7",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T13:30Z",
+      "wspd_mps": "6.3",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T13:36Z",
+      "wspd_mps": "5.2",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T13:42Z",
+      "wspd_mps": "5.8",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T13:48Z",
+      "wspd_mps": "6.1",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T13:54Z",
+      "wspd_mps": "5.7",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T14:00Z",
+      "wspd_mps": "5.0",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T14:06Z",
+      "wspd_mps": "5.8",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T14:12Z",
+      "wspd_mps": "5.4",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T14:18Z",
+      "wspd_mps": "5.8",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T14:24Z",
+      "wspd_mps": "5.4",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T14:30Z",
+      "wspd_mps": "5.5",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T14:36Z",
+      "wspd_mps": "6.3",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T14:42Z",
+      "wspd_mps": "5.7",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T14:48Z",
+      "wspd_mps": "6.5",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T14:54Z",
+      "wspd_mps": "6.5",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:00Z",
+      "wspd_mps": "6.2",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:06Z",
+      "wspd_mps": "5.5",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:12Z",
+      "wspd_mps": "5.5",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:18Z",
+      "wspd_mps": "6.2",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:24Z",
+      "wspd_mps": "6.8",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:30Z",
+      "wspd_mps": "6.3",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:36Z",
+      "wspd_mps": "5.7",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:42Z",
+      "wspd_mps": "6.5",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:48Z",
+      "wspd_mps": "6.9",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T15:54Z",
+      "wspd_mps": "5.8",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T16:00Z",
+      "wspd_mps": "6.2",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T16:06Z",
+      "wspd_mps": "6.6",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T16:12Z",
+      "wspd_mps": "6.4",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T16:18Z",
+      "wspd_mps": "6.0",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T16:24Z",
+      "wspd_mps": "7.4",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T16:30Z",
+      "wspd_mps": "8.2",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T16:36Z",
+      "wspd_mps": "7.0",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T16:42Z",
+      "wspd_mps": "7.8",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T16:48Z",
+      "wspd_mps": "8.7",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T16:54Z",
+      "wspd_mps": "8.3",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T17:00Z",
+      "wspd_mps": "7.9",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T17:06Z",
+      "wspd_mps": "9.3",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T17:12Z",
+      "wspd_mps": "8.2",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T17:18Z",
+      "wspd_mps": "8.0",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T17:24Z",
+      "wspd_mps": "7.1",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T17:30Z",
+      "wspd_mps": "7.5",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T17:36Z",
+      "wspd_mps": "6.4",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T17:42Z",
+      "wspd_mps": "5.4",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T17:48Z",
+      "wspd_mps": "7.5",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T17:54Z",
+      "wspd_mps": "6.4",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T18:00Z",
+      "wspd_mps": "6.7",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T18:06Z",
+      "wspd_mps": "6.3",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T18:12Z",
+      "wspd_mps": "7.0",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T18:18Z",
+      "wspd_mps": "7.4",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T18:24Z",
+      "wspd_mps": "7.9",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T18:30Z",
+      "wspd_mps": "7.8",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T18:36Z",
+      "wspd_mps": "8.0",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T18:42Z",
+      "wspd_mps": "8.5",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T18:48Z",
+      "wspd_mps": "8.1",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T18:54Z",
+      "wspd_mps": "9.3",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T19:00Z",
+      "wspd_mps": "7.4",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T19:06Z",
+      "wspd_mps": "8.9",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T19:12Z",
+      "wspd_mps": "9.0",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T19:18Z",
+      "wspd_mps": "7.7",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T19:24Z",
+      "wspd_mps": "8.4",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T19:30Z",
+      "wspd_mps": "9.4",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T19:36Z",
+      "wspd_mps": "7.8",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T19:42Z",
+      "wspd_mps": "8.2",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T19:48Z",
+      "wspd_mps": "8.3",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T19:54Z",
+      "wspd_mps": "7.5",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T20:00Z",
+      "wspd_mps": "7.4",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T20:06Z",
+      "wspd_mps": "7.5",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T20:12Z",
+      "wspd_mps": "9.1",
+      "rounded_knots": 18,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T20:18Z",
+      "wspd_mps": "8.0",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T20:24Z",
+      "wspd_mps": "7.9",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T20:30Z",
+      "wspd_mps": "7.8",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T20:36Z",
+      "wspd_mps": "7.5",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T20:42Z",
+      "wspd_mps": "6.9",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T20:48Z",
+      "wspd_mps": "7.6",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T20:54Z",
+      "wspd_mps": "7.8",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T21:00Z",
+      "wspd_mps": "7.5",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T21:06Z",
+      "wspd_mps": "8.1",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T21:12Z",
+      "wspd_mps": "8.7",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T21:18Z",
+      "wspd_mps": "8.1",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T21:24Z",
+      "wspd_mps": "8.2",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T21:30Z",
+      "wspd_mps": "8.5",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T21:36Z",
+      "wspd_mps": "8.7",
+      "rounded_knots": 17,
+      "beaufort": 5
+    },
+    {
+      "utc": "2024-03-20T21:42Z",
+      "wspd_mps": "8.0",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T21:48Z",
+      "wspd_mps": "8.2",
+      "rounded_knots": 16,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T21:54Z",
+      "wspd_mps": "7.6",
+      "rounded_knots": 15,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:00Z",
+      "wspd_mps": "7.4",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:06Z",
+      "wspd_mps": "7.2",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:12Z",
+      "wspd_mps": "7.1",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:18Z",
+      "wspd_mps": "6.6",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:24Z",
+      "wspd_mps": "7.1",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:30Z",
+      "wspd_mps": "6.7",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:36Z",
+      "wspd_mps": "6.7",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:42Z",
+      "wspd_mps": "6.4",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:48Z",
+      "wspd_mps": "5.6",
+      "rounded_knots": 11,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T22:54Z",
+      "wspd_mps": "6.2",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T23:00Z",
+      "wspd_mps": "7.1",
+      "rounded_knots": 14,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T23:06Z",
+      "wspd_mps": "6.5",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T23:12Z",
+      "wspd_mps": "6.3",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T23:18Z",
+      "wspd_mps": "6.6",
+      "rounded_knots": 13,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T23:24Z",
+      "wspd_mps": "6.3",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T23:30Z",
+      "wspd_mps": "6.2",
+      "rounded_knots": 12,
+      "beaufort": 4
+    },
+    {
+      "utc": "2024-03-20T23:36Z",
+      "wspd_mps": "5.4",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T23:42Z",
+      "wspd_mps": "5.4",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T23:48Z",
+      "wspd_mps": "5.3",
+      "rounded_knots": 10,
+      "beaufort": 3
+    },
+    {
+      "utc": "2024-03-20T23:54Z",
+      "wspd_mps": "5.6",
+      "rounded_knots": 11,
+      "beaufort": 4
+    }
+  ]
+}
