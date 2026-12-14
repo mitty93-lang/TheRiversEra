@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [WindCompass v0.1.0](releases/RE-WIND-OBS-001/v0.1.0/README.md) Distinguishes scalar and circular wind averages, flags gaps, and validates against genuine NOAA coastal station observations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9e37621af5d71fc167cc8d93d165215c15ccc1d8/releases/RE-WIND-OBS-001/WindCompass-v0.1.0.zip).
+**Latest release:** [SubgroupGuard v0.1.0](releases/RE-PROC-STAT-001/v0.1.0/README.md) Audits small production measurement groups against a frozen statistical baseline and reports separate mean and range signals. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b2fa77e0f9aebbeb10861d0ddebdaf209be80f3/releases/RE-PROC-STAT-001/SubgroupGuard-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -115,6 +115,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [CalCurve](projects/calcurve/README.md) | Fits auditable polynomial calibration curves with exact arithmetic and independently verifies NIST's measured load-cell benchmark. | 8 tests | [v0.1.0](releases/RE-CALCURVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7bf4d038abb78979f0e2424c8be774e102bc9ba2/releases/RE-CALCURVE-001/CalCurve-v0.1.0.zip) |
 
 | [WindCompass](projects/windcompass/README.md) | Distinguishes scalar and circular wind averages, flags gaps, and validates against genuine NOAA coastal station observations. | 8 tests | [v0.1.0](releases/RE-WIND-OBS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9e37621af5d71fc167cc8d93d165215c15ccc1d8/releases/RE-WIND-OBS-001/WindCompass-v0.1.0.zip) |
+
+| [SubgroupGuard](projects/subgroupguard/README.md) | Audits small production measurement groups against a frozen statistical baseline and reports separate mean and range signals. | 8 tests | [v0.1.0](releases/RE-PROC-STAT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b2fa77e0f9aebbeb10861d0ddebdaf209be80f3/releases/RE-PROC-STAT-001/SubgroupGuard-v0.1.0.zip) |
 
 ## First result: how much taper?
 

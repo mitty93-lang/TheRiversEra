@@ -1022,6 +1022,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9e37621af5d71fc167cc8d93d165215c15ccc1d8/releases/RE-WIND-OBS-001/WindCompass-v0.1.0.zip",
       "sha256": "a1f6408d5bbcf6472bfd2a76f088b2f244981ca31e882ce7e5302c8128285823",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-PROC-STAT-001",
+      "name": "SubgroupGuard",
+      "version": "0.1.0",
+      "source": "releases/RE-PROC-STAT-001/v0.1.0",
+      "archive": "releases/RE-PROC-STAT-001/SubgroupGuard-v0.1.0.zip",
+      "project_page": "projects/subgroupguard/README.md",
+      "version_page": "releases/RE-PROC-STAT-001/v0.1.0/README.md",
+      "evidence": "Audits small production measurement groups against a frozen statistical baseline and reports separate mean and range signals.",
+      "tests": 8,
+      "artifact_commit": "5b2fa77e0f9aebbeb10861d0ddebdaf209be80f3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b2fa77e0f9aebbeb10861d0ddebdaf209be80f3/releases/RE-PROC-STAT-001/SubgroupGuard-v0.1.0.zip",
+      "sha256": "701c0e6490f5e1862a08f120818b6ab2584ec47aea56cfafc17663a96280eacc",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
