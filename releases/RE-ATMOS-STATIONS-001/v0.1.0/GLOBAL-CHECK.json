@@ -1,0 +1,57 @@
+{
+  "inventory_sha256": "5f1545af3777836609732f2eadda6ae9f92a20e5d1514c06c97f6465ca12cdcd",
+  "station_count": 2931,
+  "unidentified_summary_rows": 1,
+  "mobile_excluded": 102,
+  "fixed_era_matches": 880,
+  "within_radius": 3,
+  "requested": {
+    "latitude": 39.8,
+    "longitude": -89.65,
+    "start": 2000,
+    "end": 2020,
+    "radius_km": 450.0,
+    "limit": 5
+  },
+  "stations": [
+    {
+      "id": "USM00074560",
+      "name": "LINCOLN; IL.",
+      "state": "IL",
+      "latitude": 40.1517,
+      "longitude": -89.3383,
+      "mobile": false,
+      "elevation_m": 179.2,
+      "first_year": 1995,
+      "last_year": 2026,
+      "soundings": 23612,
+      "distance_km": 47.273814
+    },
+    {
+      "id": "USM00074455",
+      "name": "QUAD CITY; IA.",
+      "state": "IA",
+      "latitude": 41.6114,
+      "longitude": -90.5817,
+      "mobile": false,
+      "elevation_m": 230.5,
+      "first_year": 1935,
+      "last_year": 2026,
+      "soundings": 25442,
+      "distance_km": 216.184562
+    },
+    {
+      "id": "USM00072440",
+      "name": "SPRINGFIELD/MUN.; MO.",
+      "state": "MO",
+      "latitude": 37.2347,
+      "longitude": -93.4014,
+      "mobile": false,
+      "elevation_m": 391.1,
+      "first_year": 1939,
+      "last_year": 2026,
+      "soundings": 34817,
+      "distance_km": 433.384334
+    }
+  ]
+}
