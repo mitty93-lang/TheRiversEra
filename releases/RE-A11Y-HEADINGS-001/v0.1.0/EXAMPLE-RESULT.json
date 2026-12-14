@@ -1,0 +1,112 @@
+{
+  "before": {
+    "source_sha256": "38ba4148877f1d87c35ff44602121c4062ade9e4d5e61dbba38e11c0ce6cf04a",
+    "heading_count": 4,
+    "level_one_count": 1,
+    "warning_count": 3,
+    "warnings": [
+      {
+        "line": 4,
+        "column": 1,
+        "rule": "skipped-level-descending",
+        "from_level": 1,
+        "to_level": 4
+      },
+      {
+        "line": 4,
+        "column": 22,
+        "rule": "aria-heading-level-review"
+      },
+      {
+        "line": 4,
+        "column": 60,
+        "rule": "empty-heading-candidate"
+      }
+    ],
+    "headings": [
+      {
+        "line": 3,
+        "column": 7,
+        "tag": "h1",
+        "level": 1,
+        "label": "",
+        "labelled_by": false,
+        "text": "Town Library"
+      },
+      {
+        "line": 4,
+        "column": 1,
+        "tag": "h4",
+        "level": 4,
+        "label": "",
+        "labelled_by": false,
+        "text": "Branch hours"
+      },
+      {
+        "line": 4,
+        "column": 22,
+        "tag": "div",
+        "level": null,
+        "label": "",
+        "labelled_by": false,
+        "text": "Book returns"
+      },
+      {
+        "line": 4,
+        "column": 60,
+        "tag": "h2",
+        "level": 2,
+        "label": "",
+        "labelled_by": false,
+        "text": ""
+      }
+    ]
+  },
+  "after": {
+    "source_sha256": "e04cd7b209da5c834a2b445e708cde23867feb53f6dd03f85c26f2eddb929a47",
+    "heading_count": 4,
+    "level_one_count": 1,
+    "warning_count": 0,
+    "warnings": [],
+    "headings": [
+      {
+        "line": 3,
+        "column": 7,
+        "tag": "h1",
+        "level": 1,
+        "label": "",
+        "labelled_by": false,
+        "text": "Town Library"
+      },
+      {
+        "line": 3,
+        "column": 28,
+        "tag": "h2",
+        "level": 2,
+        "label": "",
+        "labelled_by": false,
+        "text": "Opening hours"
+      },
+      {
+        "line": 4,
+        "column": 1,
+        "tag": "h3",
+        "level": 3,
+        "label": "",
+        "labelled_by": false,
+        "text": "Branch hours"
+      },
+      {
+        "line": 4,
+        "column": 22,
+        "tag": "h2",
+        "level": 2,
+        "label": "",
+        "labelled_by": false,
+        "text": "Book returns"
+      }
+    ]
+  },
+  "heading_count_change": 0,
+  "warning_count_change": -3
+}

@@ -1,0 +1,12 @@
+test_cli (test_outlineproof.OutlineTests.test_cli) ... ok
+test_empty_and_aria_reference (test_outlineproof.OutlineTests.test_empty_and_aria_reference) ... ok
+test_hidden_and_inert (test_outlineproof.OutlineTests.test_hidden_and_inert) ... ok
+test_native_and_aria_levels (test_outlineproof.OutlineTests.test_native_and_aria_levels) ... ok
+test_no_heading_and_multiple_h1 (test_outlineproof.OutlineTests.test_no_heading_and_multiple_h1) ... ok
+test_no_rendering_and_positions (test_outlineproof.OutlineTests.test_no_rendering_and_positions) ... ok
+test_structure (test_outlineproof.OutlineTests.test_structure) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.050s
+
+OK

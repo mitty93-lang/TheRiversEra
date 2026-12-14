@@ -1,0 +1,26 @@
+{
+  "before": {
+    "size": 24214,
+    "source_sha256": "9ec3dcb495bf107ad8e1dbc21adfea71e7591c8aa9bb8ba35719e49b719499cc",
+    "levels": [
+      1
+    ]
+  },
+  "after": {
+    "size": 13831,
+    "source_sha256": "87811f1426e5618c41132d8cd2a538458d3edb3fcaa2ae6e039cc30bc624ef72",
+    "levels": [
+      1,
+      2,
+      1,
+      2,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      3
+    ]
+  }
+}
