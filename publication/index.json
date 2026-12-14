@@ -1187,6 +1187,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abd7a0db7e9ef3ac4644a8c3884835ff89d6a9a5/releases/RE-A11Y-HEADINGS-001/OutlineProof-v0.1.0.zip",
       "sha256": "20954b5715f0ddb024a9635b5d6a784266adec3488efc35734e646884ee4bdc3",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-MATERIAL-MASS-001",
+      "name": "FormulaLedger",
+      "version": "0.1.0",
+      "source": "releases/RE-MATERIAL-MASS-001/v0.1.0",
+      "archive": "releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip",
+      "project_page": "projects/formulaledger/README.md",
+      "version_page": "releases/RE-MATERIAL-MASS-001/v0.1.0/README.md",
+      "evidence": "Audit formula weight arithmetic for ordinary materials using pinned NIST atomic-weight data.",
+      "tests": 7,
+      "artifact_commit": "471cdbcc186ec0614cd4d47ab184793f4cfaba27",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/471cdbcc186ec0614cd4d47ab184793f4cfaba27/releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip",
+      "sha256": "837c09cf9e3b946f0c4cad6c3115cc53d2c92ec39176d86298ab0145c2256ea8",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

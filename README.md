@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OutlineProof v0.1.0](releases/RE-A11Y-HEADINGS-001/v0.1.0/README.md) Review and compare static HTML heading structure for accessibility workflows. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abd7a0db7e9ef3ac4644a8c3884835ff89d6a9a5/releases/RE-A11Y-HEADINGS-001/OutlineProof-v0.1.0.zip).
+**Latest release:** [FormulaLedger v0.1.0](releases/RE-MATERIAL-MASS-001/v0.1.0/README.md) Audit formula weight arithmetic for ordinary materials using pinned NIST atomic-weight data. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/471cdbcc186ec0614cd4d47ab184793f4cfaba27/releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -137,6 +137,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [CountyBalance](projects/countybalance/README.md) | Reconcile same-vintage historical county and state population estimates with authentic Census files. | 7 tests | [v0.1.0](releases/RE-CIVIC-POP-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/43614c305a1a8371e488af4c362d7d7839950c05/releases/RE-CIVIC-POP-002/CountyBalance-v0.1.0.zip) |
 
 | [OutlineProof](projects/outlineproof/README.md) | Review and compare static HTML heading structure for accessibility workflows. | 7 tests | [v0.1.0](releases/RE-A11Y-HEADINGS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abd7a0db7e9ef3ac4644a8c3884835ff89d6a9a5/releases/RE-A11Y-HEADINGS-001/OutlineProof-v0.1.0.zip) |
+
+| [FormulaLedger](projects/formulaledger/README.md) | Audit formula weight arithmetic for ordinary materials using pinned NIST atomic-weight data. | 7 tests | [v0.1.0](releases/RE-MATERIAL-MASS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/471cdbcc186ec0614cd4d47ab184793f4cfaba27/releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip) |
 
 ## First result: how much taper?
 
