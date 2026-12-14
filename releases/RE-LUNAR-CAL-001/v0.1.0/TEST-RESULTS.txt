@@ -1,0 +1,11 @@
+test_bounds (test_phasecalendar.Checks.test_bounds) ... ok
+test_cli (test_phasecalendar.Checks.test_cli) ... ok
+test_count_and_ids (test_phasecalendar.Checks.test_count_and_ids) ... ok
+test_missing (test_phasecalendar.Checks.test_missing) ... ok
+test_official_rendered_september (test_phasecalendar.Checks.test_official_rendered_september) ... ok
+test_out_of_order (test_phasecalendar.Checks.test_out_of_order) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.044s
+
+OK
