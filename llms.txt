@@ -151,3 +151,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - TrackFolio: Summarize historical NOAA tropical cyclone tracks with explicit landfall and missing-value audit. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02dc87c29fd3eecb3f7c02081c0357ff89d0a430/releases/RE-TROPICAL-TRACK-001/TrackFolio-v0.1.0.zip
 
 - GaugeTandem: Compare paired historical USGS daily discharge with explicit missing and estimate qualifiers. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f376c35aef28e26760d3b975f76730d9954b68f8/releases/RE-HYDRO-PAIR-001/GaugeTandem-v0.1.0.zip
+
+- CountyBalance: Reconcile same-vintage historical county and state population estimates with authentic Census files. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/43614c305a1a8371e488af4c362d7d7839950c05/releases/RE-CIVIC-POP-002/CountyBalance-v0.1.0.zip

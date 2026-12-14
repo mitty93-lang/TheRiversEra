@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [GaugeTandem v0.1.0](releases/RE-HYDRO-PAIR-001/v0.1.0/README.md) Compare paired historical USGS daily discharge with explicit missing and estimate qualifiers. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f376c35aef28e26760d3b975f76730d9954b68f8/releases/RE-HYDRO-PAIR-001/GaugeTandem-v0.1.0.zip).
+**Latest release:** [CountyBalance v0.1.0](releases/RE-CIVIC-POP-002/v0.1.0/README.md) Reconcile same-vintage historical county and state population estimates with authentic Census files. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/43614c305a1a8371e488af4c362d7d7839950c05/releases/RE-CIVIC-POP-002/CountyBalance-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -133,6 +133,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [TrackFolio](projects/trackfolio/README.md) | Summarize historical NOAA tropical cyclone tracks with explicit landfall and missing-value audit. | 7 tests | [v0.1.0](releases/RE-TROPICAL-TRACK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02dc87c29fd3eecb3f7c02081c0357ff89d0a430/releases/RE-TROPICAL-TRACK-001/TrackFolio-v0.1.0.zip) |
 
 | [GaugeTandem](projects/gaugetandem/README.md) | Compare paired historical USGS daily discharge with explicit missing and estimate qualifiers. | 7 tests | [v0.1.0](releases/RE-HYDRO-PAIR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f376c35aef28e26760d3b975f76730d9954b68f8/releases/RE-HYDRO-PAIR-001/GaugeTandem-v0.1.0.zip) |
+
+| [CountyBalance](projects/countybalance/README.md) | Reconcile same-vintage historical county and state population estimates with authentic Census files. | 7 tests | [v0.1.0](releases/RE-CIVIC-POP-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/43614c305a1a8371e488af4c362d7d7839950c05/releases/RE-CIVIC-POP-002/CountyBalance-v0.1.0.zip) |
 
 ## First result: how much taper?
 

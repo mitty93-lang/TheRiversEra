@@ -1157,6 +1157,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f376c35aef28e26760d3b975f76730d9954b68f8/releases/RE-HYDRO-PAIR-001/GaugeTandem-v0.1.0.zip",
       "sha256": "3df1ab5d17c9e4b7b392e887487b7e219fba0642d073f6e1c414520e8981d47a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-CIVIC-POP-002",
+      "name": "CountyBalance",
+      "version": "0.1.0",
+      "source": "releases/RE-CIVIC-POP-002/v0.1.0",
+      "archive": "releases/RE-CIVIC-POP-002/CountyBalance-v0.1.0.zip",
+      "project_page": "projects/countybalance/README.md",
+      "version_page": "releases/RE-CIVIC-POP-002/v0.1.0/README.md",
+      "evidence": "Reconcile same-vintage historical county and state population estimates with authentic Census files.",
+      "tests": 7,
+      "artifact_commit": "43614c305a1a8371e488af4c362d7d7839950c05",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/43614c305a1a8371e488af4c362d7d7839950c05/releases/RE-CIVIC-POP-002/CountyBalance-v0.1.0.zip",
+      "sha256": "a94b4a9d5224dc92f7f992753dbd809f664304b4e98fa59f26c664cfed2ffcd9",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
