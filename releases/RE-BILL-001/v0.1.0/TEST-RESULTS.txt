@@ -1,0 +1,12 @@
+test_cli_matches_archived_result (test_degreebill.Tests.test_cli_matches_archived_result) ... ok
+test_cli_strict_returns_json_and_nonzero (test_degreebill.Tests.test_cli_strict_returns_json_and_nonzero) ... ok
+test_configurable_base_and_boundaries (test_degreebill.Tests.test_configurable_base_and_boundaries) ... ok
+test_duplicate_overlap_bad_dates (test_degreebill.Tests.test_duplicate_overlap_bad_dates) ... ok
+test_eia_hand_controls (test_degreebill.Tests.test_eia_hand_controls) ... ok
+test_missing_and_quality (test_degreebill.Tests.test_missing_and_quality) ... ok
+test_noaa_independent_reference (test_degreebill.Tests.test_noaa_independent_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.092s
+
+OK

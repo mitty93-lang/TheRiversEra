@@ -1,0 +1,48 @@
+{
+  "base_F": "65",
+  "bill_windows_sha256": "adab1828e8ab9ac1b94f50c8a67d84218f8f5e4dbd79299c08e31b5dce16671c",
+  "bills": [
+    {
+      "bill_id": "facility-jan",
+      "cooling_degree_days_F": "0",
+      "end_exclusive": "2024-02-01",
+      "exceptions": [],
+      "expected_days": 31,
+      "heating_degree_days_F": "1737/2",
+      "observed_only_cooling_degree_days_F": "0",
+      "observed_only_heating_degree_days_F": "1737/2",
+      "start": "2024-01-01",
+      "status": "complete",
+      "usable_days": 31
+    },
+    {
+      "bill_id": "facility-midwinter",
+      "cooling_degree_days_F": "0",
+      "end_exclusive": "2024-03-16",
+      "exceptions": [],
+      "expected_days": 30,
+      "heating_degree_days_F": "1235/2",
+      "observed_only_cooling_degree_days_F": "0",
+      "observed_only_heating_degree_days_F": "1235/2",
+      "start": "2024-02-15",
+      "status": "complete",
+      "usable_days": 30
+    },
+    {
+      "bill_id": "facility-july",
+      "cooling_degree_days_F": "454",
+      "end_exclusive": "2024-08-01",
+      "exceptions": [],
+      "expected_days": 31,
+      "heating_degree_days_F": "0",
+      "observed_only_cooling_degree_days_F": "454",
+      "observed_only_heating_degree_days_F": "0",
+      "start": "2024-07-01",
+      "status": "complete",
+      "usable_days": 31
+    }
+  ],
+  "schema": "degreebill/1",
+  "station": "USW00094728",
+  "weather_sha256": "f0948382b1eac64f5c3ff267ffb41934587b4f1da7ce7cb9fca7368866034db6"
+}

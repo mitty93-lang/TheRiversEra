@@ -1,0 +1,4 @@
+bill_id,start,end_exclusive
+facility-jan,2024-01-01,2024-02-01
+facility-midwinter,2024-02-15,2024-03-16
+facility-july,2024-07-01,2024-08-01
