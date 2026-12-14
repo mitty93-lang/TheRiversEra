@@ -93,3 +93,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - RemainderGrid v0.1.0: Solves and audits simultaneous integer remainder rules. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a932ec59a3703218691de56ecb408d6bce89e2db/releases/RE-MOD-001/RemainderGrid-v0.1.0.zip
 
 - PolyMoment: exact planar polygon geometry. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6da9fbef84f337f43c8e412e0f195399fcbacad4/releases/RE-CENTROID-001/PolyMoment-v0.1.0.zip
+
+- EditTrace: offline minimum text edits. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c0eb3d0ff58cdff8f0422a3762baa73a7debf291/releases/RE-EDIT-001/EditTrace-v0.1.0.zip

@@ -722,6 +722,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6da9fbef84f337f43c8e412e0f195399fcbacad4/releases/RE-CENTROID-001/PolyMoment-v0.1.0.zip",
       "sha256": "b5292afb8093452fc3a75c73184190658ae881d689fa1b750587f44be68b65ef",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-EDIT-001",
+      "name": "EditTrace",
+      "version": "0.1.0",
+      "source": "releases/RE-EDIT-001/v0.1.0",
+      "archive": "releases/RE-EDIT-001/EditTrace-v0.1.0.zip",
+      "project_page": "projects/edittrace/README.md",
+      "version_page": "releases/RE-EDIT-001/v0.1.0/README.md",
+      "evidence": "Computes and replays a minimum string-edit sequence offline.",
+      "tests": 6,
+      "artifact_commit": "c0eb3d0ff58cdff8f0422a3762baa73a7debf291",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c0eb3d0ff58cdff8f0422a3762baa73a7debf291/releases/RE-EDIT-001/EditTrace-v0.1.0.zip",
+      "sha256": "5c83fcf43e0d91fc53278a39fd563d7bd70ad536b6738b2638cf3141b534c008",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
