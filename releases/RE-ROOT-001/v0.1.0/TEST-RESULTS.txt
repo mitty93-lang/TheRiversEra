@@ -1,0 +1,11 @@
+test_cli (test_rootcensus.Tests.test_cli) ... ok
+test_constants (test_rootcensus.Tests.test_constants) ... ok
+test_independent_constructed_real_factors (test_rootcensus.Tests.test_independent_constructed_real_factors) ... ok
+test_invalid (test_rootcensus.Tests.test_invalid) ... ok
+test_nonreal (test_rootcensus.Tests.test_nonreal) ... ok
+test_two_irrational (test_rootcensus.Tests.test_two_irrational) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.080s
+
+OK

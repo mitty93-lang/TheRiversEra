@@ -1,0 +1,15 @@
+{
+  "distinct_open_interval_roots": 2,
+  "lower_signs": [
+    1,
+    -1,
+    1
+  ],
+  "upper_signs": [
+    1,
+    1,
+    1
+  ],
+  "lower_variations": 2,
+  "upper_variations": 0
+}
