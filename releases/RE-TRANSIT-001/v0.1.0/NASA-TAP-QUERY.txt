@@ -1,0 +1,4 @@
+Public source: https://exoplanetarchive.ipac.caltech.edu/TAP/sync
+Retrieval date (UTC): 2026-12-14
+Use format=csv and this ADQL query:
+select pl_name,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,pl_trandur,pl_trandurerr1,pl_tsystemref,ttv_flag,pl_refname from ps where pl_name in ('HD 189733 b','HD 209458 b','WASP-96 b','HAT-P-1 b') and default_flag=1 order by pl_name

@@ -1,0 +1,5 @@
+pl_name,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,pl_trandur,pl_trandurerr1,pl_tsystemref,ttv_flag,pl_refname
+"HAT-P-1 b",4.46529976000,0.00000055000,-0.00000055000,2453979.93202000,0.00024000,-0.00024000,2.8500000,0.0117600,"BJD-TDB",0,"<a refstr=NIKOLOV_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014MNRAS.437...46N/abstract target=ref>Nikolov et al. 2014</a>"
+"HD 189733 b",2.21857567000,0.00000015000,-0.00000015000,,,,,,,0,"<a refstr=STASSUN_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017AJ....153..136S/abstract target=ref>Stassun et al. 2017</a>"
+"HD 209458 b",3.52474859000,0.00000038000,-0.00000038000,,,,,,,0,"<a refstr=STASSUN_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017AJ....153..136S/abstract target=ref>Stassun et al. 2017</a>"
+"WASP-96 b",3.42526020000,0.00000270000,-0.00000270000,2456258.06210000,0.00020000,-0.00020000,2.4264000,0.0264000,"HJD-UTC",0,"<a refstr=HELLIER_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014MNRAS.440.1982H/abstract target=ref> Hellier et al. 2014 </a>"

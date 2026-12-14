@@ -1,0 +1,4 @@
+block_id,start_bjd_tdb,end_bjd_tdb
+full-candidate,2461387.73,2461388.00
+clipped-candidate,2461392.28,2461392.45
+empty-control,2461390.00,2461390.20

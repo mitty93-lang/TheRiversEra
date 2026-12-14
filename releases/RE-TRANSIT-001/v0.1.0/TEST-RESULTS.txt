@@ -1,0 +1,13 @@
+test_archive_and_real_control (test_transitwindow.Tests.test_archive_and_real_control) ... ok
+test_corner_enclosure_300_cases (test_transitwindow.Tests.test_corner_enclosure_300_cases) ... ok
+test_edge_envelope_hit_despite_midpoint_outside (test_transitwindow.Tests.test_edge_envelope_hit_despite_midpoint_outside) ... ok
+test_exact_cli (test_transitwindow.Tests.test_exact_cli) ... ok
+test_no_extrapolation_between_disjoint_windows (test_transitwindow.Tests.test_no_extrapolation_between_disjoint_windows) ... ok
+test_reject_invalid_block (test_transitwindow.Tests.test_reject_invalid_block) ... ok
+test_uncertainty_is_not_discarded (test_transitwindow.Tests.test_uncertainty_is_not_discarded) ... ok
+test_variation_row_excluded (test_transitwindow.Tests.test_variation_row_excluded) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.060s
+
+OK

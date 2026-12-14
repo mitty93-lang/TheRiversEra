@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "block_id": "clipped-candidate",
+      "results": [
+        {
+          "cycle": 1660,
+          "earliest_contact_bjd_tdb": "2461392.268848600",
+          "envelope_width_minutes": "175.026240000",
+          "latest_contact_bjd_tdb": "2461392.390394600",
+          "midpoint_bjd_tdb": "2461392.329621600",
+          "planet": "HAT-P-1 b",
+          "status": "partial-envelope"
+        }
+      ]
+    },
+    {
+      "block_id": "empty-control",
+      "results": []
+    },
+    {
+      "block_id": "full-candidate",
+      "results": [
+        {
+          "cycle": 1659,
+          "earliest_contact_bjd_tdb": "2461387.803549390",
+          "envelope_width_minutes": "175.024656000",
+          "latest_contact_bjd_tdb": "2461387.925094290",
+          "midpoint_bjd_tdb": "2461387.864321840",
+          "planet": "HAT-P-1 b",
+          "status": "full-envelope"
+        }
+      ]
+    }
+  ],
+  "blocks_sha256": "c2b08fef725303e9a5fda9cba40b74590ca2b07ba8e544a3d48861caefac98bb",
+  "eligible_planets": [
+    "HAT-P-1 b"
+  ],
+  "ephemeris_sha256": "fd6074fe3c39ae8f031f01762a7cdd05feba6823a9faaa4e6f46634e18283695",
+  "epoch_scale": "BJD_TDB",
+  "excluded": [
+    {
+      "planet": "HD 189733 b",
+      "reason": "not-explicit-bjd-tdb"
+    },
+    {
+      "planet": "HD 209458 b",
+      "reason": "not-explicit-bjd-tdb"
+    },
+    {
+      "planet": "WASP-96 b",
+      "reason": "not-explicit-bjd-tdb"
+    }
+  ],
+  "excursion_multiplier": "1",
+  "schema": "transitwindow/1"
+}
