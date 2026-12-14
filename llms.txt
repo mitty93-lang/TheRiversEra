@@ -195,3 +195,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - LoopCentroid: Exact area and centroid for closed cubic Bézier paths, with independent parabola verification. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1099c31456160130a36043f1887549c6537769f3/releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip
 
 - HeaderMesh: Offline review of explicit HTML table header links, verified against the W3C multi-level table. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/16a88db25e997d7b9546030c38834242f3d3aabf/releases/RE-TABLE-HEADERS-001/HeaderMesh-v0.1.0.zip
+
+- GridResidue: Exact equivalence groups for repeated positions on skewed integer grids. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip

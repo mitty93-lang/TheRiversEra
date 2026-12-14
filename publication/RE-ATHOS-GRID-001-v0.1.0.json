@@ -1,0 +1,20 @@
+{
+  "project_id": "RE-ATHOS-GRID-001",
+  "name": "GridResidue",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-GRID-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip",
+  "project_page": "projects/gridoresidue/README.md",
+  "version_page": "releases/RE-ATHOS-GRID-001/v0.1.0/README.md",
+  "evidence": "Exact equivalence groups for repeated positions on skewed integer grids.",
+  "tests": 6,
+  "artifact_commit": "f8da9bc669ba7ba525256ef5890c34182fe03487",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip",
+  "sha256": "1bc80ac8cbae14d6ac28cb72e13944682d7338d70b7ee68713c5ed69bf671b82",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-14T23:40:07Z",
+  "intake_scope": "ATHOS independent public mathematics",
+  "archive_bytes": 7180,
+  "expected_parent": "e0735f7201be2c6e877490e91b2a58f34361d8fe",
+  "reference": "https://docs.gap-system.org/doc/ref/chap25.html"
+}
