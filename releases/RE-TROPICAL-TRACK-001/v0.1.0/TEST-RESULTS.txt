@@ -1,0 +1,12 @@
+test_cli (test_trackfolio.TrackTests.test_cli) ... ok
+test_count_and_id_errors (test_trackfolio.TrackTests.test_count_and_id_errors) ... ok
+test_distance_benchmark (test_trackfolio.TrackTests.test_distance_benchmark) ... ok
+test_full_equals_excerpt (test_trackfolio.TrackTests.test_full_equals_excerpt) ... ok
+test_historical_missing (test_trackfolio.TrackTests.test_historical_missing) ... ok
+test_real_case (test_trackfolio.TrackTests.test_real_case) ... ok
+test_separate_official_atcf (test_trackfolio.TrackTests.test_separate_official_atcf) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.065s
+
+OK

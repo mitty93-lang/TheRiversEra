@@ -1,0 +1,79 @@
+{
+  "storm_id": "AL182012",
+  "name": "SANDY",
+  "archive_sha256": "11143136ef20d84fa32527605c5063a147604a5189001ff3f2547d7f2440a800",
+  "archive_storm_count": 1,
+  "fix_count": 45,
+  "first_fix": {
+    "datetime": "2012-10-21T18:00Z",
+    "latitude": 14.3,
+    "longitude": -77.4,
+    "event": null,
+    "status": "LO",
+    "wind_kt": 25,
+    "pressure_hpa": 1006
+  },
+  "last_fix": {
+    "datetime": "2012-10-31T12:00Z",
+    "latitude": 41.5,
+    "longitude": -80.7,
+    "event": null,
+    "status": "EX",
+    "wind_kt": 30,
+    "pressure_hpa": 995
+  },
+  "peak_wind_kt": 100,
+  "peak_fixes": [
+    {
+      "datetime": "2012-10-25T05:25Z",
+      "latitude": 20.0,
+      "longitude": -76.0,
+      "event": "L",
+      "status": "HU",
+      "wind_kt": 100,
+      "pressure_hpa": 954
+    },
+    {
+      "datetime": "2012-10-25T06:00Z",
+      "latitude": 20.1,
+      "longitude": -76.0,
+      "event": null,
+      "status": "HU",
+      "wind_kt": 100,
+      "pressure_hpa": 954
+    }
+  ],
+  "minimum_pressure_hpa": 940,
+  "missing_wind_fixes": 0,
+  "missing_pressure_fixes": 0,
+  "marked_landfalls": [
+    {
+      "datetime": "2012-10-24T19:00Z",
+      "latitude": 17.9,
+      "longitude": -76.6,
+      "event": "L",
+      "status": "HU",
+      "wind_kt": 75,
+      "pressure_hpa": 971
+    },
+    {
+      "datetime": "2012-10-25T05:25Z",
+      "latitude": 20.0,
+      "longitude": -76.0,
+      "event": "L",
+      "status": "HU",
+      "wind_kt": 100,
+      "pressure_hpa": 954
+    },
+    {
+      "datetime": "2012-10-29T23:30Z",
+      "latitude": 39.4,
+      "longitude": -74.4,
+      "event": "L",
+      "status": "EX",
+      "wind_kt": 70,
+      "pressure_hpa": 945
+    }
+  ],
+  "approx_track_km": 4316.059
+}
