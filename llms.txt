@@ -159,3 +159,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - FormulaLedger: Audit formula weight arithmetic for ordinary materials using pinned NIST atomic-weight data. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/471cdbcc186ec0614cd4d47ab184793f4cfaba27/releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip
 
 - GridCarbon: Audit historical EPA eGRID generation-weighted CO2 output rates and reconcile published regional data. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fbe7536cb82658caa76071234b5dac67451ab459/releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip
+
+- TagProvenance: Audit local language metadata against saved authoritative IANA registry evidence and legacy aliases. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1399f2f17f6001b425d23a32aa5a786858471237/releases/RE-LANGTAG-AUDIT-001/TagProvenance-v0.1.0.zip

@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [GridCarbon v0.1.0](releases/RE-GRID-EMISSIONS-001/v0.1.0/README.md) Audit historical EPA eGRID generation-weighted CO2 output rates and reconcile published regional data. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fbe7536cb82658caa76071234b5dac67451ab459/releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip).
+**Latest release:** [TagProvenance v0.1.0](releases/RE-LANGTAG-AUDIT-001/v0.1.0/README.md) Audit local language metadata against saved authoritative IANA registry evidence and legacy aliases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1399f2f17f6001b425d23a32aa5a786858471237/releases/RE-LANGTAG-AUDIT-001/TagProvenance-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -141,6 +141,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [FormulaLedger](projects/formulaledger/README.md) | Audit formula weight arithmetic for ordinary materials using pinned NIST atomic-weight data. | 7 tests | [v0.1.0](releases/RE-MATERIAL-MASS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/471cdbcc186ec0614cd4d47ab184793f4cfaba27/releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip) |
 
 | [GridCarbon](projects/gridcarbon/README.md) | Audit historical EPA eGRID generation-weighted CO2 output rates and reconcile published regional data. | 6 tests | [v0.1.0](releases/RE-GRID-EMISSIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fbe7536cb82658caa76071234b5dac67451ab459/releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip) |
+
+| [TagProvenance](projects/tagprovenance/README.md) | Audit local language metadata against saved authoritative IANA registry evidence and legacy aliases. | 7 tests | [v0.1.0](releases/RE-LANGTAG-AUDIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1399f2f17f6001b425d23a32aa5a786858471237/releases/RE-LANGTAG-AUDIT-001/TagProvenance-v0.1.0.zip) |
 
 ## First result: how much taper?
 

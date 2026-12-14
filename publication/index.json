@@ -1217,6 +1217,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fbe7536cb82658caa76071234b5dac67451ab459/releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip",
       "sha256": "b30e114984a0dca5206711f4c0c74927d68a9bfc48025c563ddec546e670a91c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-LANGTAG-AUDIT-001",
+      "name": "TagProvenance",
+      "version": "0.1.0",
+      "source": "releases/RE-LANGTAG-AUDIT-001/v0.1.0",
+      "archive": "releases/RE-LANGTAG-AUDIT-001/TagProvenance-v0.1.0.zip",
+      "project_page": "projects/tagprovenance/README.md",
+      "version_page": "releases/RE-LANGTAG-AUDIT-001/v0.1.0/README.md",
+      "evidence": "Audit local language metadata against saved authoritative IANA registry evidence and legacy aliases.",
+      "tests": 7,
+      "artifact_commit": "1399f2f17f6001b425d23a32aa5a786858471237",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1399f2f17f6001b425d23a32aa5a786858471237/releases/RE-LANGTAG-AUDIT-001/TagProvenance-v0.1.0.zip",
+      "sha256": "9846697671c13c9f9f3ba811092c6f3483b05b1b33ab65194f5bf31b76390f81",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
