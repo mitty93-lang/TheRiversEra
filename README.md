@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [DegreeBill v0.1.0](releases/RE-BILL-001/v0.1.0/README.md) Converts NOAA station exports into date-aligned, completeness-checked heating and cooling degree-day inputs for facility energy analysts. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8d6df88c5ec48e545ef3ae9017988b5176ab3b4/releases/RE-BILL-001/DegreeBill-v0.1.0.zip).
+**Latest release:** [CiteGate v0.1.0](releases/RE-CITE-001/v0.1.0/README.md) Audits scholarly citation claims against offline Crossref and DataCite snapshots and emits digest-bound release evidence. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd5731774550f04978587d8859f17e0d93bd649c/releases/RE-CITE-001/CiteGate-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -89,6 +89,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [GaussRibbon](projects/gaussribbon/README.md) | Audits polynomial integration error against exact analytic results with rational Gauss–Legendre moments. | 5 tests | [v0.1.0](releases/RE-QUAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89a7818454fbf3493c4f1a19b9dabf520712eb43/releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip) |
 
 | [DegreeBill](projects/degreebill/README.md) | Converts NOAA station exports into date-aligned, completeness-checked heating and cooling degree-day inputs for facility energy analysts. | 7 tests | [v0.1.0](releases/RE-BILL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8d6df88c5ec48e545ef3ae9017988b5176ab3b4/releases/RE-BILL-001/DegreeBill-v0.1.0.zip) |
+
+| [CiteGate](projects/citegate/README.md) | Audits scholarly citation claims against offline Crossref and DataCite snapshots and emits digest-bound release evidence. | 8 tests | [v0.1.0](releases/RE-CITE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd5731774550f04978587d8859f17e0d93bd649c/releases/RE-CITE-001/CiteGate-v0.1.0.zip) |
 
 ## First result: how much taper?
 

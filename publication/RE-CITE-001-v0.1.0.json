@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-CITE-001",
+  "name": "CiteGate",
+  "version": "0.1.0",
+  "source": "releases/RE-CITE-001/v0.1.0",
+  "archive": "releases/RE-CITE-001/CiteGate-v0.1.0.zip",
+  "project_page": "projects/citegate/README.md",
+  "version_page": "releases/RE-CITE-001/v0.1.0/README.md",
+  "evidence": "Audits scholarly citation claims against offline Crossref and DataCite snapshots and emits digest-bound release evidence.",
+  "tests": 8,
+  "artifact_commit": "bd5731774550f04978587d8859f17e0d93bd649c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd5731774550f04978587d8859f17e0d93bd649c/releases/RE-CITE-001/CiteGate-v0.1.0.zip",
+  "sha256": "616a54172428524fdb0a9eaab8bd3b984262e93dc085e40b8b9328940680373b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T04:50:00Z",
+  "archive_bytes": 8814,
+  "expected_parent": "8bdfa859b30985f3bf50fe309b54977ac03a6be4",
+  "reference": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
+}

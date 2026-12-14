@@ -827,6 +827,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8d6df88c5ec48e545ef3ae9017988b5176ab3b4/releases/RE-BILL-001/DegreeBill-v0.1.0.zip",
       "sha256": "87bd7b1221a4051947a253890d3a9f943470e8747c2039219095a1e7b4b6dbca",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-CITE-001",
+      "name": "CiteGate",
+      "version": "0.1.0",
+      "source": "releases/RE-CITE-001/v0.1.0",
+      "archive": "releases/RE-CITE-001/CiteGate-v0.1.0.zip",
+      "project_page": "projects/citegate/README.md",
+      "version_page": "releases/RE-CITE-001/v0.1.0/README.md",
+      "evidence": "Audits scholarly citation claims against offline Crossref and DataCite snapshots and emits digest-bound release evidence.",
+      "tests": 8,
+      "artifact_commit": "bd5731774550f04978587d8859f17e0d93bd649c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd5731774550f04978587d8859f17e0d93bd649c/releases/RE-CITE-001/CiteGate-v0.1.0.zip",
+      "sha256": "616a54172428524fdb0a9eaab8bd3b984262e93dc085e40b8b9328940680373b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
