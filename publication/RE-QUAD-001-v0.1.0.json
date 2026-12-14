@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-QUAD-001",
+  "name": "GaussRibbon",
+  "version": "0.1.0",
+  "source": "releases/RE-QUAD-001/v0.1.0",
+  "archive": "releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip",
+  "project_page": "projects/gaussribbon/README.md",
+  "version_page": "releases/RE-QUAD-001/v0.1.0/README.md",
+  "evidence": "Audits polynomial integration error against exact analytic results with rational Gauss\u2013Legendre moments.",
+  "tests": 5,
+  "artifact_commit": "89a7818454fbf3493c4f1a19b9dabf520712eb43",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89a7818454fbf3493c4f1a19b9dabf520712eb43/releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip",
+  "sha256": "eac794d67924816f2ada1c1c0d1634f0846aacab620f7d82e648e7665d35ea81",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T05:50:00Z",
+  "archive_bytes": 5839,
+  "expected_parent": "d97aabb1c62f1a8be61b2815289b733253fb5e18",
+  "reference": "https://dlmf.nist.gov/3.5#v"
+}
