@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** Four [ATHOS research tranches](projects/athosresearch02/README.md) containing 58 independently qualified historical items. These are separate from scheduled Rivers Era cycles.
+**Latest release:** [OscillatorNote v0.1.0](releases/RE-ATHOS-OSCILLATOR-001/v0.1.0/README.md) Reproduce exact gradient, update reversal, and discrete energy for a generic convex quadratic oscillator. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/108bd8d0bb94fdffa4048bc3792e589c9a0d891e/releases/RE-ATHOS-OSCILLATOR-001/OscillatorNote-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -157,6 +157,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [ATHOSResearch03](projects/athosresearch03/README.md) | Publish 15 independently qualified historical ATHOS math and classroom tools. | Extracted source and CLI qualification | [v0.1.0](releases/RE-ATHOS-RESEARCH-03/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-03/ATHOSResearch03-v0.1.0.zip) |
 | [ATHOSResearch04](projects/athosresearch04/README.md) | Publish 15 independently qualified historical ATHOS math and classroom tools. | Extracted source and CLI qualification | [v0.1.0](releases/RE-ATHOS-RESEARCH-04/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-04/ATHOSResearch04-v0.1.0.zip) |
 | [ATHOSResearch05](projects/athosresearch05/README.md) | Publish 13 independently qualified historical ATHOS math and classroom tools. | Extracted source and CLI qualification | [v0.1.0](releases/RE-ATHOS-RESEARCH-05/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-05/ATHOSResearch05-v0.1.0.zip) |
+| [OscillatorNote](projects/oscillatornote/README.md) | Reproduce exact gradient, update reversal, and discrete energy for a generic convex quadratic oscillator. | 4 tests | [v0.1.0](releases/RE-ATHOS-OSCILLATOR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/108bd8d0bb94fdffa4048bc3792e589c9a0d891e/releases/RE-ATHOS-OSCILLATOR-001/OscillatorNote-v0.1.0.zip) |
 
 ## First result: how much taper?
 

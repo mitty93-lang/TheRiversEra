@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-OSCILLATOR-001",
+  "name": "OscillatorNote",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-OSCILLATOR-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-OSCILLATOR-001/OscillatorNote-v0.1.0.zip",
+  "project_page": "projects/oscillatornote/README.md",
+  "version_page": "releases/RE-ATHOS-OSCILLATOR-001/v0.1.0/README.md",
+  "evidence": "Reproduce exact gradient, update reversal, and discrete energy for a generic convex quadratic oscillator.",
+  "tests": 4,
+  "artifact_commit": "108bd8d0bb94fdffa4048bc3792e589c9a0d891e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/108bd8d0bb94fdffa4048bc3792e589c9a0d891e/releases/RE-ATHOS-OSCILLATOR-001/OscillatorNote-v0.1.0.zip",
+  "sha256": "dee94d83de0c0e0eb32ff7c4fef9cd3ba038834032ba6f6f1c9ef7b44acb94e6",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "intake_scope": "Independently authored mathematical addendum to the historical record; no scheduled slot credit",
+  "archive_bytes": 5925,
+  "expected_parent": "797ad2e1b10a9ee81b21c638020c8b2b738871a8",
+  "reference": "https://github.com/mitty93-lang/TheRiversEra"
+}

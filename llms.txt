@@ -189,3 +189,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - ATHOSResearch04: Publish 15 independently qualified historical ATHOS math and classroom tools. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-04/ATHOSResearch04-v0.1.0.zip
 
 - ATHOSResearch05: Publish 13 independently qualified historical ATHOS math and classroom tools. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-05/ATHOSResearch05-v0.1.0.zip
+
+- OscillatorNote: Reproduce exact gradient, update reversal, and discrete energy for a generic convex quadratic oscillator. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/108bd8d0bb94fdffa4048bc3792e589c9a0d891e/releases/RE-ATHOS-OSCILLATOR-001/OscillatorNote-v0.1.0.zip
