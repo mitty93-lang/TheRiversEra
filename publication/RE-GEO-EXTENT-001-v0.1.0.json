@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-GEO-EXTENT-001",
+  "name": "WrapExtent",
+  "version": "0.1.0",
+  "source": "releases/RE-GEO-EXTENT-001/v0.1.0",
+  "archive": "releases/RE-GEO-EXTENT-001/WrapExtent-v0.1.0.zip",
+  "project_page": "projects/wrapextent/README.md",
+  "version_page": "releases/RE-GEO-EXTENT-001/v0.1.0/README.md",
+  "evidence": "Audit point-based GeoJSON bounding extents across the antimeridian.",
+  "tests": 7,
+  "artifact_commit": "8c6bba0af5eed734d7b06f59fd3b6d8d64f35bb2",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c6bba0af5eed734d7b06f59fd3b6d8d64f35bb2/releases/RE-GEO-EXTENT-001/WrapExtent-v0.1.0.zip",
+  "sha256": "e02cd5b677bdeeb00081b9bc77e6f162113aa984f884b89b0315369319bdf642",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T21:50:00Z",
+  "archive_bytes": 8017,
+  "expected_parent": "4d44ce72ea589239e95a09197bfddcf450ff2d98",
+  "reference": "https://datatracker.ietf.org/doc/html/rfc7946#section-5.2"
+}

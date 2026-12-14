@@ -173,3 +173,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - PriceBasis: Rebase historical BLS CPI-U tables with explicit month coverage and exact decimal comparisons. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69062fc1b9f62c7f0464ec84f0fdc1911d245ec5/releases/RE-PRICE-BASIS-001/PriceBasis-v0.1.0.zip
 
 - SpreadProof: Audit experimental measurements using exact rational summary statistics and floating-point stability checks. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/126a6dcf1d3e18b426ae756ab8a457126c25d0d4/releases/RE-NUMSTAB-001/SpreadProof-v0.1.0.zip
+
+- WrapExtent: Audit point-based GeoJSON bounding extents across the antimeridian. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c6bba0af5eed734d7b06f59fd3b6d8d64f35bb2/releases/RE-GEO-EXTENT-001/WrapExtent-v0.1.0.zip
