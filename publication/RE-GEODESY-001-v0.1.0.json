@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-GEODESY-001",
+  "name": "FrameAudit",
+  "version": "0.1.0",
+  "source": "releases/RE-GEODESY-001/v0.1.0",
+  "archive": "releases/RE-GEODESY-001/FrameAudit-v0.1.0.zip",
+  "project_page": "projects/frameaudit/README.md",
+  "version_page": "releases/RE-GEODESY-001/v0.1.0/README.md",
+  "evidence": "Audits WGS 84 coordinate handoffs for datum representation, residuals, swapped columns and kilometer versus meter discrepancies.",
+  "tests": 8,
+  "artifact_commit": "a389dd9126810c9b46ff9aee7ae5cd4496de596b",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a389dd9126810c9b46ff9aee7ae5cd4496de596b/releases/RE-GEODESY-001/FrameAudit-v0.1.0.zip",
+  "sha256": "994af7cac1285d82f11bf26577c9acc7c94c2a74979129a1da5edf3303bc0e52",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T07:50:00Z",
+  "archive_bytes": 8432,
+  "expected_parent": "870864e6a37a276a896b3dd06db528830c63b6dc",
+  "reference": "https://www.iogp.org/bookstore/wp-content/uploads/sites/2/woocommerce_uploads/2017/01/373-07-02.pdf#page=109"
+}

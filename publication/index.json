@@ -902,6 +902,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5b99b9f89047c622739ac60c35c748712e4ffeb/releases/RE-ATMOS-001/CarbonProof-v0.1.0.zip",
       "sha256": "491c902cb5bb6a4be54b0e8b89cbf3d78230bdca433d275444415d78146699df",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-GEODESY-001",
+      "name": "FrameAudit",
+      "version": "0.1.0",
+      "source": "releases/RE-GEODESY-001/v0.1.0",
+      "archive": "releases/RE-GEODESY-001/FrameAudit-v0.1.0.zip",
+      "project_page": "projects/frameaudit/README.md",
+      "version_page": "releases/RE-GEODESY-001/v0.1.0/README.md",
+      "evidence": "Audits WGS 84 coordinate handoffs for datum representation, residuals, swapped columns and kilometer versus meter discrepancies.",
+      "tests": 8,
+      "artifact_commit": "a389dd9126810c9b46ff9aee7ae5cd4496de596b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a389dd9126810c9b46ff9aee7ae5cd4496de596b/releases/RE-GEODESY-001/FrameAudit-v0.1.0.zip",
+      "sha256": "994af7cac1285d82f11bf26577c9acc7c94c2a74979129a1da5edf3303bc0e52",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
