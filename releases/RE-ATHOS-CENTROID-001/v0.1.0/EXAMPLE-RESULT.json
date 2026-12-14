@@ -1,0 +1,12 @@
+{
+  "centroid_xy": [
+    "1/2",
+    "1/10"
+  ],
+  "first_moments_xy": [
+    "-1/12",
+    "-1/60"
+  ],
+  "orientation": "cw",
+  "signed_area": "-1/6"
+}

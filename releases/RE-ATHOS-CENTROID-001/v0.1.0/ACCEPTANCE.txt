@@ -1,0 +1,2 @@
+Independent sliced parabola: area 1/6; centroid 1/2, 1/10.
+Isolated CLI: byte-compared expected JSON; degenerate exit 2 without stdout.

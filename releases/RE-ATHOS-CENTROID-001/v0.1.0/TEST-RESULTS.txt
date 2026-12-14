@@ -1,0 +1,11 @@
+test_degenerate (test_loopcentroid.TestCentroid.test_degenerate) ... ok
+test_graph_integrals (test_loopcentroid.TestCentroid.test_graph_integrals) ... ok
+test_no_float (test_loopcentroid.TestCentroid.test_no_float) ... ok
+test_reverse (test_loopcentroid.TestCentroid.test_reverse) ... ok
+test_scale_translate (test_loopcentroid.TestCentroid.test_scale_translate) ... ok
+test_unclosed (test_loopcentroid.TestCentroid.test_unclosed) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
