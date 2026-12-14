@@ -1,0 +1,65 @@
+{
+  "input_sha256": "eeffb641a7a3525dd3b0badc57ac1aa443fec98c91ef4aaf000dac1ec00aeec3",
+  "records": [
+    {
+      "id": "modern-foot",
+      "basis": "international",
+      "unit": "ft",
+      "si_unit": "m",
+      "si": "0.304800000000",
+      "exact_si": "381/1250",
+      "other_basis_si": "0.304800609601",
+      "other_minus_selected_si": "6.09601E-7"
+    },
+    {
+      "id": "legacy-foot",
+      "basis": "us-survey",
+      "unit": "ft",
+      "si_unit": "m",
+      "si": "0.304800609601",
+      "exact_si": "1200/3937",
+      "other_basis_si": "0.304800000000",
+      "other_minus_selected_si": "-6.09601E-7"
+    },
+    {
+      "id": "modern-acre",
+      "basis": "international",
+      "unit": "acre",
+      "si_unit": "m2",
+      "si": "4046.856422400000",
+      "exact_si": "316160658/78125",
+      "other_basis_si": "4046.872609874252",
+      "other_minus_selected_si": "0.016187474252"
+    },
+    {
+      "id": "legacy-acre",
+      "basis": "us-survey",
+      "unit": "acre",
+      "si_unit": "m2",
+      "si": "4046.872609874252",
+      "exact_si": "62726400000/15499969",
+      "other_basis_si": "4046.856422400000",
+      "other_minus_selected_si": "-0.016187474252"
+    },
+    {
+      "id": "modern-acre-foot",
+      "basis": "international",
+      "unit": "acre-ft",
+      "si_unit": "m3",
+      "si": "1233.481837547520",
+      "exact_si": "60228605349/48828125",
+      "other_basis_si": "1233.489238468149",
+      "other_minus_selected_si": "0.007400920629"
+    },
+    {
+      "id": "legacy-acre-foot",
+      "basis": "us-survey",
+      "unit": "acre-ft",
+      "si_unit": "m3",
+      "si": "1233.489238468149",
+      "exact_si": "75271680000000/61023377953",
+      "other_basis_si": "1233.481837547520",
+      "other_minus_selected_si": "-0.007400920629"
+    }
+  ]
+}

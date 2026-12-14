@@ -1,0 +1,11 @@
+test_ambiguity (test_foottrace.Tests.test_ambiguity) ... ok
+test_cli (test_foottrace.Tests.test_cli) ... ok
+test_dimensions (test_foottrace.Tests.test_dimensions) ... ok
+test_duplicate (test_foottrace.Tests.test_duplicate) ... ok
+test_exact (test_foottrace.Tests.test_exact) ... ok
+test_published (test_foottrace.Tests.test_published) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.062s
+
+OK

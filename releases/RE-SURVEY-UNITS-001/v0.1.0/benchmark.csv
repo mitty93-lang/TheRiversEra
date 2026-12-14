@@ -1,0 +1,7 @@
+id,value,unit,basis
+modern-foot,1,ft,international
+legacy-foot,1,ft,us-survey
+modern-acre,1,acre,international
+legacy-acre,1,acre,us-survey
+modern-acre-foot,1,acre-ft,international
+legacy-acre-foot,1,acre-ft,us-survey
