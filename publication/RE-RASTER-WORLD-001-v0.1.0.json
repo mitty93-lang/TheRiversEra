@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-RASTER-WORLD-001",
+  "name": "PixelAnchor",
+  "version": "0.1.0",
+  "source": "releases/RE-RASTER-WORLD-001/v0.1.0",
+  "archive": "releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip",
+  "project_page": "projects/pixelanchor/README.md",
+  "version_page": "releases/RE-RASTER-WORLD-001/v0.1.0/README.md",
+  "evidence": "Exact world-file footprints and inverse checks that expose center-to-corner raster offsets.",
+  "tests": 6,
+  "artifact_commit": "9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d/releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip",
+  "sha256": "a754082137d2ff1e5fc0d12558feedc7c7a88fd849f4f06ef28d7e6bfbbb1a43",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T23:50:00Z",
+  "archive_bytes": 7307,
+  "expected_parent": "7428974a41686d5c9ab4e6719ec17e6f73c1e66d",
+  "reference": "https://gdal.org/en/stable/drivers/raster/wld.html"
+}

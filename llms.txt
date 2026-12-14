@@ -197,3 +197,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - HeaderMesh: Offline review of explicit HTML table header links, verified against the W3C multi-level table. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/16a88db25e997d7b9546030c38834242f3d3aabf/releases/RE-TABLE-HEADERS-001/HeaderMesh-v0.1.0.zip
 
 - GridResidue: Exact equivalence groups for repeated positions on skewed integer grids. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip
+
+- PixelAnchor: Exact world-file footprints and inverse checks that expose center-to-corner raster offsets. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d/releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip

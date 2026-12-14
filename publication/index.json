@@ -1502,6 +1502,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip",
       "sha256": "1bc80ac8cbae14d6ac28cb72e13944682d7338d70b7ee68713c5ed69bf671b82",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-RASTER-WORLD-001",
+      "name": "PixelAnchor",
+      "version": "0.1.0",
+      "source": "releases/RE-RASTER-WORLD-001/v0.1.0",
+      "archive": "releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip",
+      "project_page": "projects/pixelanchor/README.md",
+      "version_page": "releases/RE-RASTER-WORLD-001/v0.1.0/README.md",
+      "evidence": "Exact world-file footprints and inverse checks that expose center-to-corner raster offsets.",
+      "tests": 6,
+      "artifact_commit": "9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d/releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip",
+      "sha256": "a754082137d2ff1e5fc0d12558feedc7c7a88fd849f4f06ef28d7e6bfbbb1a43",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
