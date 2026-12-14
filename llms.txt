@@ -157,3 +157,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - OutlineProof: Review and compare static HTML heading structure for accessibility workflows. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abd7a0db7e9ef3ac4644a8c3884835ff89d6a9a5/releases/RE-A11Y-HEADINGS-001/OutlineProof-v0.1.0.zip
 
 - FormulaLedger: Audit formula weight arithmetic for ordinary materials using pinned NIST atomic-weight data. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/471cdbcc186ec0614cd4d47ab184793f4cfaba27/releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip
+
+- GridCarbon: Audit historical EPA eGRID generation-weighted CO2 output rates and reconcile published regional data. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fbe7536cb82658caa76071234b5dac67451ab459/releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip

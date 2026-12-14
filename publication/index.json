@@ -1202,6 +1202,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/471cdbcc186ec0614cd4d47ab184793f4cfaba27/releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip",
       "sha256": "837c09cf9e3b946f0c4cad6c3115cc53d2c92ec39176d86298ab0145c2256ea8",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-GRID-EMISSIONS-001",
+      "name": "GridCarbon",
+      "version": "0.1.0",
+      "source": "releases/RE-GRID-EMISSIONS-001/v0.1.0",
+      "archive": "releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip",
+      "project_page": "projects/gridcarbon/README.md",
+      "version_page": "releases/RE-GRID-EMISSIONS-001/v0.1.0/README.md",
+      "evidence": "Audit historical EPA eGRID generation-weighted CO2 output rates and reconcile published regional data.",
+      "tests": 6,
+      "artifact_commit": "fbe7536cb82658caa76071234b5dac67451ab459",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fbe7536cb82658caa76071234b5dac67451ab459/releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip",
+      "sha256": "b30e114984a0dca5206711f4c0c74927d68a9bfc48025c563ddec546e670a91c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

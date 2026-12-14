@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [FormulaLedger v0.1.0](releases/RE-MATERIAL-MASS-001/v0.1.0/README.md) Audit formula weight arithmetic for ordinary materials using pinned NIST atomic-weight data. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/471cdbcc186ec0614cd4d47ab184793f4cfaba27/releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip).
+**Latest release:** [GridCarbon v0.1.0](releases/RE-GRID-EMISSIONS-001/v0.1.0/README.md) Audit historical EPA eGRID generation-weighted CO2 output rates and reconcile published regional data. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fbe7536cb82658caa76071234b5dac67451ab459/releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -139,6 +139,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [OutlineProof](projects/outlineproof/README.md) | Review and compare static HTML heading structure for accessibility workflows. | 7 tests | [v0.1.0](releases/RE-A11Y-HEADINGS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abd7a0db7e9ef3ac4644a8c3884835ff89d6a9a5/releases/RE-A11Y-HEADINGS-001/OutlineProof-v0.1.0.zip) |
 
 | [FormulaLedger](projects/formulaledger/README.md) | Audit formula weight arithmetic for ordinary materials using pinned NIST atomic-weight data. | 7 tests | [v0.1.0](releases/RE-MATERIAL-MASS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/471cdbcc186ec0614cd4d47ab184793f4cfaba27/releases/RE-MATERIAL-MASS-001/FormulaLedger-v0.1.0.zip) |
+
+| [GridCarbon](projects/gridcarbon/README.md) | Audit historical EPA eGRID generation-weighted CO2 output rates and reconcile published regional data. | 6 tests | [v0.1.0](releases/RE-GRID-EMISSIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fbe7536cb82658caa76071234b5dac67451ab459/releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip) |
 
 ## First result: how much taper?
 
