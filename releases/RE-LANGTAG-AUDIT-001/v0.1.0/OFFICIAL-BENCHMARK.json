@@ -1,0 +1,106 @@
+{
+  "registry_date": "2026-11-30",
+  "registry_sha256": "8e63b8727190f7cf5749eab38213958292d08d81da84efadf252ad2186aad113",
+  "results": [
+    {
+      "input": "i-klingon",
+      "status": "deprecated",
+      "suggestion": "tlh",
+      "findings": [
+        {
+          "type": "grandfathered",
+          "deprecated": "2004-02-24",
+          "preferred": "tlh"
+        }
+      ]
+    },
+    {
+      "input": "en-GB-oed",
+      "status": "deprecated",
+      "suggestion": "en-GB-oxendict",
+      "findings": [
+        {
+          "type": "grandfathered",
+          "deprecated": "2015-04-17",
+          "preferred": "en-GB-oxendict"
+        }
+      ]
+    },
+    {
+      "input": "iw-IL",
+      "status": "deprecated",
+      "suggestion": "he-IL",
+      "findings": [
+        {
+          "type": "language",
+          "subtag": "iw",
+          "issue": "deprecated",
+          "preferred": "he"
+        }
+      ]
+    },
+    {
+      "input": "EN-gb",
+      "status": "registered-core",
+      "suggestion": "en-GB",
+      "findings": []
+    },
+    {
+      "input": "en-Latn",
+      "status": "review",
+      "suggestion": null,
+      "findings": [
+        {
+          "type": "script",
+          "subtag": "Latn",
+          "issue": "review-suppress-script"
+        }
+      ]
+    },
+    {
+      "input": "zh-Hant-TW",
+      "status": "registered-whole-tag",
+      "suggestion": null,
+      "findings": [
+        {
+          "type": "redundant",
+          "deprecated": null,
+          "preferred": null
+        }
+      ]
+    },
+    {
+      "input": "sl-rozaj",
+      "status": "registered-whole-tag",
+      "suggestion": null,
+      "findings": [
+        {
+          "type": "redundant",
+          "deprecated": null,
+          "preferred": null
+        }
+      ]
+    },
+    {
+      "input": "x-synthic",
+      "status": "private-use",
+      "suggestion": null,
+      "findings": []
+    },
+    {
+      "input": "en-u-ca-gregory",
+      "status": "outside-core-profile",
+      "suggestion": null,
+      "findings": []
+    },
+    {
+      "input": "en_US",
+      "status": "invalid-tag-tokenization",
+      "suggestion": null,
+      "findings": []
+    }
+  ],
+  "rfc5646_sha256": "5d9515f053163c80e7294a84d18217dc83471acc7caa9773da2ac40deeec8228",
+  "rfc5646_bytes": 208592,
+  "registry_bytes": 733146
+}

@@ -1,0 +1,12 @@
+test_case_and_screen_reader_metadata (test_tagprovenance.TagTests.test_case_and_screen_reader_metadata) ... ok
+test_cli (test_tagprovenance.TagTests.test_cli) ... ok
+test_full_and_excerpt_controls (test_tagprovenance.TagTests.test_full_and_excerpt_controls) ... ok
+test_legacy_aliases (test_tagprovenance.TagTests.test_legacy_aliases) ... ok
+test_out_of_profile_private_and_invalid (test_tagprovenance.TagTests.test_out_of_profile_private_and_invalid) ... ok
+test_registry_dates (test_tagprovenance.TagTests.test_registry_dates) ... ok
+test_variant_prefix (test_tagprovenance.TagTests.test_variant_prefix) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.056s
+
+OK

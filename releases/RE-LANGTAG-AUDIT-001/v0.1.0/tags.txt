@@ -1,0 +1,10 @@
+i-klingon
+en-GB-oed
+iw-IL
+EN-gb
+en-Latn
+zh-Hant-TW
+sl-rozaj
+x-synthic
+en-u-ca-gregory
+en_US
