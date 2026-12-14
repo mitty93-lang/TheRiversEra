@@ -1,0 +1,12 @@
+test_bad_coords_and_json_duplicate (test_seismicledger.Tests.test_bad_coords_and_json_duplicate) ... ok
+test_cli_exact (test_seismicledger.Tests.test_cli_exact) ... ok
+test_duplicate_and_count_rejected (test_seismicledger.Tests.test_duplicate_and_count_rejected) ... ok
+test_empty_inputs_are_not_success (test_seismicledger.Tests.test_empty_inputs_are_not_success) ... ok
+test_geojson_modification_and_missing (test_seismicledger.Tests.test_geojson_modification_and_missing) ... ok
+test_historical_independent_time_control (test_seismicledger.Tests.test_historical_independent_time_control) ... ok
+test_real_export (test_seismicledger.Tests.test_real_export) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.095s
+
+OK

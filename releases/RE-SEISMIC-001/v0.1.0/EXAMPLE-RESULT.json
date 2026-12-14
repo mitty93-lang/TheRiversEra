@@ -1,0 +1,14 @@
+{
+  "compared_fields": 96,
+  "csv_events": 12,
+  "csv_only": [],
+  "csv_sha256": "812a77a155599a76a1ec57a71199fbea3cf2727780ae3270daab276ebf2c2a06",
+  "field_differences": {},
+  "geojson_events": 12,
+  "geojson_only": [],
+  "geojson_sha256": "f2ce607027142643c15d896d78b901480e7f41197336061b4b41b9cea0a3dc3d",
+  "schema": "seismicledger/1",
+  "shared_events": 12,
+  "status": "aligned",
+  "unavailable_fields": {}
+}
