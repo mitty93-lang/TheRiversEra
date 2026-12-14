@@ -1,0 +1,13 @@
+test_cli_fixture_and_strict_output (test_solarspan.Tests.test_cli_fixture_and_strict_output) ... ok
+test_daily_missing_and_mismatch (test_solarspan.Tests.test_daily_missing_and_mismatch) ... ok
+test_duplicate_key_rejected (test_solarspan.Tests.test_duplicate_key_rejected) ... ok
+test_fill_distinct_from_zero (test_solarspan.Tests.test_fill_distinct_from_zero) ... ok
+test_missing_hour_refuses_complete_day (test_solarspan.Tests.test_missing_hour_refuses_complete_day) ... ok
+test_real_nasa_overlapping_products (test_solarspan.Tests.test_real_nasa_overlapping_products) ... ok
+test_timezone_and_position_mismatch (test_solarspan.Tests.test_timezone_and_position_mismatch) ... ok
+test_wrong_hourly_unit (test_solarspan.Tests.test_wrong_hourly_unit) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.113s
+
+OK

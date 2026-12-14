@@ -1,0 +1,4 @@
+NASA POWER (Langley Research Center), API Version v2.10.5, source SYN1DEG.
+Retrieved 2026-12-14 UTC. Original files retained unchanged. Atlanta, GA, United States.
+https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=-84.388&latitude=33.749&start=20240617&end=20240623&time-standard=UTC&format=JSON
+https://power.larc.nasa.gov/api/temporal/daily/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=-84.388&latitude=33.749&start=20240617&end=20240623&time-standard=UTC&format=JSON

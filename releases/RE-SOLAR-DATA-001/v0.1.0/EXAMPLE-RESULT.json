@@ -1,0 +1,90 @@
+{
+  "all_days_match": true,
+  "daily": [
+    {
+      "accepted_hours": 24,
+      "daily_from_hourly_kwh_m2": "7.149590",
+      "date_utc": "2024-06-17",
+      "delta_kwh_m2": "-0.000010",
+      "missing_hours_utc": [],
+      "nasa_daily_kwh_m2": "7.149600",
+      "partial_hourly_kwh_m2": "7.149590",
+      "status": "match"
+    },
+    {
+      "accepted_hours": 24,
+      "daily_from_hourly_kwh_m2": "6.948770",
+      "date_utc": "2024-06-18",
+      "delta_kwh_m2": "0.000070",
+      "missing_hours_utc": [],
+      "nasa_daily_kwh_m2": "6.948700",
+      "partial_hourly_kwh_m2": "6.948770",
+      "status": "match"
+    },
+    {
+      "accepted_hours": 24,
+      "daily_from_hourly_kwh_m2": "6.402880",
+      "date_utc": "2024-06-19",
+      "delta_kwh_m2": "-0.000120",
+      "missing_hours_utc": [],
+      "nasa_daily_kwh_m2": "6.403000",
+      "partial_hourly_kwh_m2": "6.402880",
+      "status": "match"
+    },
+    {
+      "accepted_hours": 24,
+      "daily_from_hourly_kwh_m2": "7.423810",
+      "date_utc": "2024-06-20",
+      "delta_kwh_m2": "-0.000090",
+      "missing_hours_utc": [],
+      "nasa_daily_kwh_m2": "7.423900",
+      "partial_hourly_kwh_m2": "7.423810",
+      "status": "match"
+    },
+    {
+      "accepted_hours": 24,
+      "daily_from_hourly_kwh_m2": "7.933760",
+      "date_utc": "2024-06-21",
+      "delta_kwh_m2": "0.000060",
+      "missing_hours_utc": [],
+      "nasa_daily_kwh_m2": "7.933700",
+      "partial_hourly_kwh_m2": "7.933760",
+      "status": "match"
+    },
+    {
+      "accepted_hours": 24,
+      "daily_from_hourly_kwh_m2": "7.374710",
+      "date_utc": "2024-06-22",
+      "delta_kwh_m2": "0.000010",
+      "missing_hours_utc": [],
+      "nasa_daily_kwh_m2": "7.374700",
+      "partial_hourly_kwh_m2": "7.374710",
+      "status": "match"
+    },
+    {
+      "accepted_hours": 24,
+      "daily_from_hourly_kwh_m2": "7.596690",
+      "date_utc": "2024-06-23",
+      "delta_kwh_m2": "-0.000010",
+      "missing_hours_utc": [],
+      "nasa_daily_kwh_m2": "7.596700",
+      "partial_hourly_kwh_m2": "7.596690",
+      "status": "match"
+    }
+  ],
+  "daily_sha256": "f0a1d470a284721609fe782eba4eaa01f782e2cc623a730fb1bc4aa0ba4580ed",
+  "hourly_sha256": "8468af47b8afc82aceeea6d6ec1ff443ec74081e6df68b432b6702ba32b0ace4",
+  "matched_days": 7,
+  "parameter": "ALLSKY_SFC_SW_DWN",
+  "point_lon_lat": [
+    "-21097/250",
+    "33749/1000"
+  ],
+  "range_total_kwh_m2": "50.830210",
+  "schema": "solarspan/1",
+  "source_collections": [
+    "SYN1DEG"
+  ],
+  "temporal_basis": "UTC",
+  "tolerance_kwh_m2": "0.003000"
+}
