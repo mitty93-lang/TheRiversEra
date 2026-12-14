@@ -1007,6 +1007,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7bf4d038abb78979f0e2424c8be774e102bc9ba2/releases/RE-CALCURVE-001/CalCurve-v0.1.0.zip",
       "sha256": "d389abdc9fb88c0c7c27e9b360252c6e63351e4101a87d3e9923fb48bfd99b4b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-WIND-OBS-001",
+      "name": "WindCompass",
+      "version": "0.1.0",
+      "source": "releases/RE-WIND-OBS-001/v0.1.0",
+      "archive": "releases/RE-WIND-OBS-001/WindCompass-v0.1.0.zip",
+      "project_page": "projects/windcompass/README.md",
+      "version_page": "releases/RE-WIND-OBS-001/v0.1.0/README.md",
+      "evidence": "Distinguishes scalar and circular wind averages, flags gaps, and validates against genuine NOAA coastal station observations.",
+      "tests": 8,
+      "artifact_commit": "9e37621af5d71fc167cc8d93d165215c15ccc1d8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9e37621af5d71fc167cc8d93d165215c15ccc1d8/releases/RE-WIND-OBS-001/WindCompass-v0.1.0.zip",
+      "sha256": "a1f6408d5bbcf6472bfd2a76f088b2f244981ca31e882ce7e5302c8128285823",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
