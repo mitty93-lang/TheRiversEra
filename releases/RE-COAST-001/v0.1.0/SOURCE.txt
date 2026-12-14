@@ -1,0 +1,6 @@
+Provider: NOAA National Ocean Service Center for Operational Oceanographic Products and Services
+Retrieval date: 2026-12-14 UTC
+Station 9414290 (San Francisco), archived period 2024-02-04 to 2024-02-05 inclusive in GMT.
+Raw JSON, no changes.
+https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20240204&end_date=20240205&station=9414290&datum=MLLW&time_zone=gmt&units=metric&format=json&application=RiversEraResearch&product=water_level
+https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20240204&end_date=20240205&station=9414290&datum=MLLW&time_zone=gmt&units=metric&format=json&application=RiversEraResearch&product=predictions&interval=6

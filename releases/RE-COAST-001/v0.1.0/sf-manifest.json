@@ -1,0 +1,10 @@
+{
+  "datum": "MLLW",
+  "end_exclusive": "2024-02-06 00:00",
+  "observation_sha256": "8c31b266e3cb330fbf8cce482e476357a46cce7fa3df80ee7e6cdf40bc380611",
+  "prediction_sha256": "aad7509fe2353908253496206a8327956ad0befc16b65a372318719f703c09d4",
+  "start": "2024-02-04 00:00",
+  "station": "9414290",
+  "time_zone": "gmt",
+  "units": "metric"
+}

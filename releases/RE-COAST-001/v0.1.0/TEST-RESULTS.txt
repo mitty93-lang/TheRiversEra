@@ -1,0 +1,13 @@
+test_cli_strict_gate_and_exact_report (test_tidetrace.Tests.test_cli_strict_gate_and_exact_report) ... ok
+test_digest_and_station_gate (test_tidetrace.Tests.test_digest_and_station_gate) ... ok
+test_duplicate_refused (test_tidetrace.Tests.test_duplicate_refused) ... ok
+test_gap_breaks_run (test_tidetrace.Tests.test_gap_breaks_run) ... ok
+test_independent_actual_NOAA_join (test_tidetrace.Tests.test_independent_actual_NOAA_join) ... ok
+test_inferred_verified_and_prelim_counter_distinction (test_tidetrace.Tests.test_inferred_verified_and_prelim_counter_distinction) ... ok
+test_preliminary_excluded_by_default (test_tidetrace.Tests.test_preliminary_excluded_by_default) ... ok
+test_threshold_gte (test_tidetrace.Tests.test_threshold_gte) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.200s
+
+OK

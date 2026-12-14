@@ -1,0 +1,100 @@
+{
+  "above_threshold_runs": [
+    {
+      "elapsed_minutes": 0,
+      "end_utc": "2024-02-04T13:00Z",
+      "max_residual_m": "0.404000",
+      "observations": 1,
+      "start_utc": "2024-02-04T13:00Z"
+    },
+    {
+      "elapsed_minutes": 0,
+      "end_utc": "2024-02-04T13:18Z",
+      "max_residual_m": "0.401000",
+      "observations": 1,
+      "start_utc": "2024-02-04T13:18Z"
+    },
+    {
+      "elapsed_minutes": 6,
+      "end_utc": "2024-02-04T13:48Z",
+      "max_residual_m": "0.403000",
+      "observations": 2,
+      "start_utc": "2024-02-04T13:42Z"
+    },
+    {
+      "elapsed_minutes": 1554,
+      "end_utc": "2024-02-05T16:06Z",
+      "max_residual_m": "0.800000",
+      "observations": 260,
+      "start_utc": "2024-02-04T14:12Z"
+    },
+    {
+      "elapsed_minutes": 0,
+      "end_utc": "2024-02-05T16:18Z",
+      "max_residual_m": "0.404000",
+      "observations": 1,
+      "start_utc": "2024-02-05T16:18Z"
+    },
+    {
+      "elapsed_minutes": 48,
+      "end_utc": "2024-02-05T17:18Z",
+      "max_residual_m": "0.422000",
+      "observations": 9,
+      "start_utc": "2024-02-05T16:30Z"
+    },
+    {
+      "elapsed_minutes": 12,
+      "end_utc": "2024-02-05T17:42Z",
+      "max_residual_m": "0.417000",
+      "observations": 3,
+      "start_utc": "2024-02-05T17:30Z"
+    },
+    {
+      "elapsed_minutes": 6,
+      "end_utc": "2024-02-05T18:18Z",
+      "max_residual_m": "0.412000",
+      "observations": 2,
+      "start_utc": "2024-02-05T18:12Z"
+    },
+    {
+      "elapsed_minutes": 0,
+      "end_utc": "2024-02-05T18:54Z",
+      "max_residual_m": "0.401000",
+      "observations": 1,
+      "start_utc": "2024-02-05T18:54Z"
+    },
+    {
+      "elapsed_minutes": 0,
+      "end_utc": "2024-02-05T19:06Z",
+      "max_residual_m": "0.401000",
+      "observations": 1,
+      "start_utc": "2024-02-05T19:06Z"
+    },
+    {
+      "elapsed_minutes": 228,
+      "end_utc": "2024-02-05T23:54Z",
+      "max_residual_m": "0.527000",
+      "observations": 39,
+      "start_utc": "2024-02-05T20:06Z"
+    }
+  ],
+  "accepted_pairs": 480,
+  "allow_preliminary": true,
+  "complete": true,
+  "datum": "MLLW",
+  "exceptions": [],
+  "expected_points": 480,
+  "manifest_sha256": "247f6a10b6520156b5dfd351f645dd033b878d50da9f0799ceefbba5623574af",
+  "max_residual_m": "0.800000",
+  "max_utc": "2024-02-05T02:12Z",
+  "mean_residual_m": "0.461050",
+  "median_residual_m": "0.450000",
+  "observation_sha256": "8c31b266e3cb330fbf8cce482e476357a46cce7fa3df80ee7e6cdf40bc380611",
+  "prediction_sha256": "aad7509fe2353908253496206a8327956ad0befc16b65a372318719f703c09d4",
+  "preliminary_pairs": 480,
+  "schema": "tidetrace/1",
+  "station": "9414290",
+  "threshold_m": "0.400000",
+  "units": "meters",
+  "verified_pairs": 0
+}
