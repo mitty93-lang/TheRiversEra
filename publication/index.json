@@ -1052,6 +1052,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc7ba2b4d06f1acca177658f1fcc32df9958240d/releases/RE-TRANSPORT-ENERGY-001/MixMileage-v0.1.0.zip",
       "sha256": "ef01a9766b7eef6ff641134cc70530b93b15a88e86a7908290a6f2eb73db4322",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-RIVER-FLOW-001",
+      "name": "FlowLedger",
+      "version": "0.1.0",
+      "source": "releases/RE-RIVER-FLOW-001/v0.1.0",
+      "archive": "releases/RE-RIVER-FLOW-001/FlowLedger-v0.1.0.zip",
+      "project_page": "projects/flowledger/README.md",
+      "version_page": "releases/RE-RIVER-FLOW-001/v0.1.0/README.md",
+      "evidence": "Reconcile approved USGS daily river discharge, water volume, observation gaps, and strict rolling flow windows.",
+      "tests": 8,
+      "artifact_commit": "59992f530037a02a2db3ce6fb5a0488e091fe6db",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/59992f530037a02a2db3ce6fb5a0488e091fe6db/releases/RE-RIVER-FLOW-001/FlowLedger-v0.1.0.zip",
+      "sha256": "6044fe00ef067077606f95532a74a425ae6aa2930170aaf2dc4b48a5b1f2a914",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
