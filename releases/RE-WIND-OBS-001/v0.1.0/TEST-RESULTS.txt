@@ -1,0 +1,13 @@
+test_authentic_independent_complex_arithmetic (test_windcompass.Tests.test_authentic_independent_complex_arithmetic) ... ok
+test_bad_or_missing_input_distinct (test_windcompass.Tests.test_bad_or_missing_input_distinct) ... ok
+test_cli_exact_readback (test_windcompass.Tests.test_cli_exact_readback) ... ok
+test_duplicate_time_rejected (test_windcompass.Tests.test_duplicate_time_rejected) ... ok
+test_opposing_directions_not_reported_as_north (test_windcompass.Tests.test_opposing_directions_not_reported_as_north) ... ok
+test_station_or_digest_rejected (test_windcompass.Tests.test_station_or_digest_rejected) ... ok
+test_true_north_wrap (test_windcompass.Tests.test_true_north_wrap) ... ok
+test_wind_weighting_and_calm (test_windcompass.Tests.test_wind_weighting_and_calm) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.057s
+
+OK

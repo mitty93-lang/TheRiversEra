@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "calm_samples": 0,
+      "complete": true,
+      "direction_samples": 60,
+      "end_exclusive_utc": "2024-03-20T06:00Z",
+      "exceptions": [],
+      "expected_records": 60,
+      "scalar_samples": 60,
+      "start_utc": "2024-03-20T00:00Z",
+      "summary": {
+        "direction_coherence": 0.993047,
+        "resultant_from_true_deg": 227.200123,
+        "resultant_speed_m_s": 9.2652,
+        "scalar_mean_speed_m_s": 9.331667,
+        "unit_vector_from_true_deg": 227.123723
+      }
+    },
+    {
+      "calm_samples": 0,
+      "complete": true,
+      "direction_samples": 60,
+      "end_exclusive_utc": "2024-03-20T12:00Z",
+      "exceptions": [],
+      "expected_records": 60,
+      "scalar_samples": 60,
+      "start_utc": "2024-03-20T06:00Z",
+      "summary": {
+        "direction_coherence": 0.997857,
+        "resultant_from_true_deg": 235.002999,
+        "resultant_speed_m_s": 7.340415,
+        "scalar_mean_speed_m_s": 7.355,
+        "unit_vector_from_true_deg": 234.950805
+      }
+    },
+    {
+      "calm_samples": 0,
+      "complete": true,
+      "direction_samples": 60,
+      "end_exclusive_utc": "2024-03-20T18:00Z",
+      "exceptions": [],
+      "expected_records": 60,
+      "scalar_samples": 60,
+      "start_utc": "2024-03-20T12:00Z",
+      "summary": {
+        "direction_coherence": 0.987579,
+        "resultant_from_true_deg": 238.226469,
+        "resultant_speed_m_s": 6.196313,
+        "scalar_mean_speed_m_s": 6.271667,
+        "unit_vector_from_true_deg": 238.185563
+      }
+    },
+    {
+      "calm_samples": 0,
+      "complete": true,
+      "direction_samples": 60,
+      "end_exclusive_utc": "2024-03-21T00:00Z",
+      "exceptions": [],
+      "expected_records": 60,
+      "scalar_samples": 60,
+      "start_utc": "2024-03-20T18:00Z",
+      "summary": {
+        "direction_coherence": 0.988026,
+        "resultant_from_true_deg": 245.218305,
+        "resultant_speed_m_s": 7.358919,
+        "scalar_mean_speed_m_s": 7.44,
+        "unit_vector_from_true_deg": 244.456638
+      }
+    }
+  ],
+  "manifest_sha256": "475cce39e79a8b2bdb3250e69b874ad5615441321fea2972b43a581adf2436a1",
+  "observation_sha256": "2c2c0ef1f809e895d4b47b7798f3291d4f8396fa74440090ccbbd01c87edd230",
+  "schema": "windcompass/1",
+  "station": "8651370"
+}
