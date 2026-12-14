@@ -1,0 +1,171 @@
+[
+  {
+    "id": "residueweave",
+    "name": "ResidueWeave",
+    "summary": "Combine simultaneous integer remainder conditions, including moduli that share factors. This offline tool returns the smallest nonnegative solution and the exact repeat period, or the first incompatible constraint and shared factor. It is useful for checking classroom modular-arithmetic exercises; t",
+    "archive": "residueweave.zip",
+    "sha256": "cb4cb9d52b2f7f44b845244990d298ea6415ab401c89dbb63c0c3e38be12d2f9",
+    "bytes": 4399,
+    "entrypoint": [
+      "residueweave.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "trendguard",
+    "name": "TrendGuard",
+    "summary": "TrendGuard compares two exact ways to draw a line through a scattered set of observations. Least squares emphasizes large deviations. The median of pairwise slopes is less influenced by some isolated extreme points. Inspect both results before drawing a conclusion about a measurement trend.",
+    "archive": "trendguard.zip",
+    "sha256": "0879c291aac1dfd8b61dbc621cb9d74fe2fc7870493ddb41c577086312c31c0b",
+    "bytes": 4421,
+    "entrypoint": [
+      "trend.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "lensline",
+    "name": "LensLine",
+    "summary": "LensLine is a classroom worksheet for image formation with ideal thin lenses. Enter an object distance, focal lengths and lens spacing. The tool reports whether the image is real, virtual, on the final lens plane, or at infinity, plus the signed transverse magnification when it is finite.",
+    "archive": "lensline.zip",
+    "sha256": "bb39ec04509ecbdcd5c91c21ca3b494cffa48c30645d7384a33f3db7f0ae1250",
+    "bytes": 4527,
+    "entrypoint": [
+      "lensline.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "heatstrip",
+    "name": "HeatStrip",
+    "summary": "HeatStrip is a classroom model of an insulated one-dimensional strip. Enter an initial row of cell temperatures, choose a time-step ratio, and examine how a hot cell smooths out while the total stays unchanged apart from floating-point rounding.",
+    "archive": "heatstrip.zip",
+    "sha256": "83e6e0e43b9a125e730ebb76541491bcc50e51bf11924fa1c3d8554baaeeafb7",
+    "bytes": 4295,
+    "entrypoint": [
+      "heatstrip.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "latticecount",
+    "name": "LatticeCount",
+    "summary": "Count grid points inside a strictly convex polygon from integer vertex coordinates in boundary order. Run python3 lattice.py example.json. The sample triangle has one interior and nine boundary points. The worksheet uses Pick\u2019s theorem, exact shoelace area and the greatest common divisor of each edg",
+    "archive": "latticecount.zip",
+    "sha256": "1ad7308944f4b971465eed1c53948005bce79ccfbaaac7405c52760870c1cf3b",
+    "bytes": 3415,
+    "entrypoint": [
+      "lattice.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "chainmark",
+    "name": "ChainMark",
+    "summary": "ChainMark shows how the probability of being in each state changes when a classroom system follows the same stated transition rules each step. It uses exact fractions and lists the starting row and every later row. It is an educational model, not data fitting or a forecast of any live process.",
+    "archive": "chainmark.zip",
+    "sha256": "c8db79443c1f84ca785aa4369588a745dc6b08b8ebf6b0d8589edc50ae5d5fd7",
+    "bytes": 4105,
+    "entrypoint": [
+      "chainmark.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "chordarea",
+    "name": "ChordArea",
+    "summary": "ChordArea calculates the area of a circular cap and the length of its straight edge from a radius and cap height. It is a classroom geometry worksheet for half-disks, shallow cutouts and their complementary segments. For radius and height of 2 cm, the exact comparison is a 4 cm chord and area 2\u03c0 cm\u00b2",
+    "archive": "chordarea.zip",
+    "sha256": "dc772f9c55505bec510647458641034d1ec0ab3e4f8324e14506cda31574494f",
+    "bytes": 3828,
+    "entrypoint": [
+      "chordarea.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "radixwork",
+    "name": "RadixWork",
+    "summary": "RadixWork shows how a fraction appears as digits in bases 2 through 36. It reports where a repeating cycle starts, or how much of a bounded expansion was computed. In the example, 1/28 is 0.03(571428) in base 10.",
+    "archive": "radixwork.zip",
+    "sha256": "58eb46bebe9c9d0badd4c1dc542b3a12ab08a339e7de56cb662b3b45a2ebebeb",
+    "bytes": 4151,
+    "entrypoint": [
+      "radixwork.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "combindex",
+    "name": "CombIndex",
+    "summary": "CombIndex finds a numbered combination or determines the position of a chosen subset, using zero-based lexicographic order. It is a classroom guide to the binomial coefficient as a counting tool, including sets too large to enumerate in full. For five available values and subsets of size three, inde",
+    "archive": "combindex.zip",
+    "sha256": "4209acd7c04b2a553a061727894279cc694306dc322306a50ed591de44e8de8e",
+    "bytes": 3860,
+    "entrypoint": [
+      "combindex.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "cycleboard",
+    "name": "CycleBoard",
+    "summary": "CycleBoard plans start times for classroom sessions or shared training equipment when several groups are available and starts must follow repeating offsets. It brings the exact modular rules from ResidueSheet together with the overlapping availability calculation from SlotWeave. The scheduler receiv",
+    "archive": "cycleboard.zip",
+    "sha256": "6d8e9ffe42dc20456b50c3da79a266c2a3c727300ab95d7c6f0a74c9d2898ebd",
+    "bytes": 6925,
+    "entrypoint": [
+      "cycleboard.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "benchcal",
+    "name": "BenchCal",
+    "summary": "BenchCal supports a classroom bench-calibration workflow: check that a reference formula describes the expected kind of quantity, normalize compatible units, fit the small calibration table and test it against separately measured interior points. A lab instructor can share the exact tolerance and ge",
+    "archive": "benchcal.zip",
+    "sha256": "3cff6a73b7bf7ceab2ad9c427dac560bbe7ee181019576c03fa2f84dd734ffda",
+    "bytes": 7626,
+    "entrypoint": [
+      "benchcal.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "classcheck",
+    "name": "ClassCheck",
+    "summary": "ClassCheck checks a batch of exact combinatorics, repeating-fraction and modular-arithmetic submissions. Instructors define one local answer policy, use opaque student IDs, and get per-problem matches and per-student totals for submitted items. The software computes results from approved problem spe",
+    "archive": "classcheck.zip",
+    "sha256": "88cb9c06391ed18d446e3693e9472436180dc6a05ce20e91e786ae2ae1161bd4",
+    "bytes": 8029,
+    "entrypoint": [
+      "classcheck.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "heatbench",
+    "name": "HeatBench",
+    "summary": "HeatBench checks whether recorded water-mixing lab measurements behaved like the class's ideal heat-balance model. It adds trial-by-trial evidence review to the existing exact HeatMix model: late measurement median, stability range, sample sufficiency and mismatch from the proposed equilibrium. A te",
+    "archive": "heatbench.zip",
+    "sha256": "baf43870f32637c583912f90bbbee37eed7b0b11d7cb15d5e93dcc04bc4515cc",
+    "bytes": 5882,
+    "entrypoint": [
+      "heatbench.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  }
+]

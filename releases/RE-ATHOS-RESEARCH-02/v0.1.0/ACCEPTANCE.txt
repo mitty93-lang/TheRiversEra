@@ -1,0 +1,1 @@
+Each inner package was freshly extracted; source hashes, exact supported entry point, historical expected output and missing-file rejection independently exercised; proof scripts assert their mathematical results.

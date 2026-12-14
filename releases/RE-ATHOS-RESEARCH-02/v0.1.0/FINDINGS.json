@@ -1,0 +1,198 @@
+[
+  {
+    "id": "cupfill",
+    "name": "CupFill",
+    "summary": "CupFill is a geometry worksheet for a circular cup with straight sloping sides. It answers how much liquid sits below a given height, or how high the liquid must rise to occupy a chosen fraction of capacity.",
+    "archive": "cupfill.zip",
+    "sha256": "2423529250128938ddca04604370b2e5aaeb6bdf675d6b2936f6b8ee26d1b90d",
+    "bytes": 4547,
+    "entrypoint": [
+      "cupfill.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "residuesheet",
+    "name": "ResidueSheet",
+    "summary": "ResidueSheet turns several integer remainder rules into one rule. Use it to check homework about repeating patterns, understand when two cycles line up, or show why two constraints disagree. It prints each exact arithmetic step without external libraries or network access.",
+    "archive": "residuesheet.zip",
+    "sha256": "da3706d13cace2abbb6fb700af53e60fb0ec0b9ab62d9c125eb103f5664894f0",
+    "bytes": 3839,
+    "entrypoint": [
+      "residuesheet.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "thermoaudit",
+    "name": "ThermoAudit",
+    "summary": "ThermoAudit is a review tool for teaching labs that collect water-mixing temperatures. It combines HeatBench's measured-trial review with before/after probe checks so instructors can separate a suspect instrument from disagreement with the ideal heat-balance model. It reports both issues without sil",
+    "archive": "thermoaudit.zip",
+    "sha256": "54830cfe9ded5a085bf70cffa1a055fb545d6f0dceceb4e7ed80733db583b6bf",
+    "bytes": 8185,
+    "entrypoint": [
+      "thermoaudit.py",
+      "thermal-trials.json",
+      "probe-checks.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "signalcheck",
+    "name": "SignalCheck",
+    "summary": "SignalCheck is a laboratory intake check for batches of periodic readings. It validates actual CSV sample timestamps against a declared time grid before calculating signal frequencies. It pairs the previously tested HarmonicFold spectrum engine with batch review gates and exports a simple CSV of con",
+    "archive": "signalcheck.zip",
+    "sha256": "267ebf79a96d2e9124020ab8e80c35da69da2c49f8a519c238b3fad8282f6f65",
+    "bytes": 7577,
+    "entrypoint": [
+      "signalcheck.py",
+      "manifest.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "gridsurvey",
+    "name": "GridSurvey",
+    "summary": "GridSurvey lets a classroom or training workshop compare manually measured planar samples against exact graph-paper geometry. It converts the original grid scale to a physical area and centroid, flags readings outside a declared tolerance, and optionally links the result to boundary and interior lat",
+    "archive": "gridsurvey.zip",
+    "sha256": "20d20be0e2311f0d3a34a6b51c5384ec2ba9663f3ec637cdc8f3beb982d8ba87",
+    "bytes": 7872,
+    "entrypoint": [
+      "gridsurvey.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "massbalanceqa",
+    "name": "MassBalanceQA",
+    "summary": "MassBalanceQA reviews saved before-and-after weighing records from classroom transfer experiments. It subtracts each recorded container tare, carries the permitted measurement range through sums and differences, and distinguishes a closed balance, a clear discrepancy and a result the measurements ca",
+    "archive": "massbalanceqa.zip",
+    "sha256": "e3a0f3a2c004fe355dc4add780e416e0a9aabd05209bfbe2bbd0d05c3d397969",
+    "bytes": 6625,
+    "entrypoint": [
+      "massbalance.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "pendulumlab",
+    "name": "PendulumLab",
+    "summary": "PendulumLab reviews saved pendulum lab times. It combines the existing finite-angle PendulumSheet model with repeated observed cycle timestamps, then reports whether the measurement markers were consistent and how the observed period compares with both the simple and the finite-angle prediction. A c",
+    "archive": "pendulumlab.zip",
+    "sha256": "e3829f2290a7dce1fc06b9741a8d83aa2c0272fe4f5b17494e8cb77534d7ff31",
+    "bytes": 6280,
+    "entrypoint": [
+      "pendulumlab.py",
+      "demo.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "calrun",
+    "name": "CalRun",
+    "summary": "CalRun reviews a saved classroom instrument run before students report concentrations. It joins calibration standards, separately prepared check standards, blank groups, and sample replicates into one audit. A failed batch withholds all sample concentrations; a qualified batch can still hold individ",
+    "archive": "calrun.zip",
+    "sha256": "fe5a5da038e05adf128e3560d257cdef18a12e6cf4f98ff8a7a61392123a866c",
+    "bytes": 6009,
+    "entrypoint": [
+      "calrun.py",
+      "example.json"
+    ],
+    "unit_tests": 8
+  },
+  {
+    "id": "densitydesk",
+    "name": "DensityDesk",
+    "summary": "DensityDesk helps instructors and students review repeated water-displacement measurements before using density to compare an unknown against teaching reference blocks. It converts common mass and volume units, propagates declared absolute reading bounds through subtraction and division, and reports",
+    "archive": "densitydesk.zip",
+    "sha256": "92f6deb82829b1ccad97870f72534afbd406ca5cac68917c0e6f7390c657b7d5",
+    "bytes": 5829,
+    "entrypoint": [
+      "densitydesk.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "quadratdesk",
+    "name": "QuadratDesk",
+    "summary": "QuadratDesk turns a classroom quadrat count into a stratified density and total, while keeping observed counts, extrapolated totals, and sampling variance separate. Before using it, define disjoint strata of equal-area plots within each stratum, then choose plots independently by simple random sampl",
+    "archive": "quadratdesk.zip",
+    "sha256": "3526ccda6a9444bfaab9644b034b7c1977dd22fa2643cbda0ab0ac61c84d837d",
+    "bytes": 5169,
+    "entrypoint": [
+      "quadratdesk.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "lensbench",
+    "name": "LensBench",
+    "summary": "LensBench helps a classroom compare observed images on a screen with predictions from a fitted converging lens. Feed it the measurements from at least three calibration arrangements and at least one separately saved check arrangement. It converts units, calculates individual focal lengths, reports c",
+    "archive": "lensbench.zip",
+    "sha256": "5043467d743eec078e0d9ddf41d50af04db309506ac96540734c5b30f1a3c4db",
+    "bytes": 5024,
+    "entrypoint": [
+      "lensbench.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "countrecover",
+    "name": "CountRecover",
+    "summary": "CountRecover checks whether missing entries in a saved classroom count log can be reconstructed from independently recorded exact totals. It recovers up to two **known missing positions** in each row, verifies against a third control total, and holds runs whose unchanged values or declared controls ",
+    "archive": "countrecover.zip",
+    "sha256": "b5775902ec7677ba18f54305fd50a0d9cab3ce31fd544085f127f089bc29482d",
+    "bytes": 5022,
+    "entrypoint": [
+      "countrecover.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "cartlab",
+    "name": "CartLab",
+    "summary": "CartLab reviews saved classroom dynamics runs using masses and signed velocities before and after an event. It calculates bounded momentum change, shows energy change separately and tells the instructor which runs agree with the chosen momentum tolerance and which should be rechecked. It neither rea",
+    "archive": "cartlab.zip",
+    "sha256": "c6067ce073c66a972c97980e9d42d4ae803f28bc98e7821ed175d3515ee3afda",
+    "bytes": 5243,
+    "entrypoint": [
+      "cartlab.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "skymeasure",
+    "name": "SkyMeasure",
+    "summary": "SkyMeasure reviews saved aperture totals for a target, a comparison star and an independent check star. It subtracts sky background using the actual counted pixels, converts the flux ratio to a differential magnitude and holds a result if a star is saturated, background dominates, or the check star ",
+    "archive": "skymeasure.zip",
+    "sha256": "67668aafef0b524368c242c8e678ee5c2bc3f9612f341139e7baf368e0d04004",
+    "bytes": 4927,
+    "entrypoint": [
+      "skymeasure.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "covariance-workbench",
+    "name": "Covariance Workbench",
+    "summary": "Calculate a measurement result and its combined standard uncertainty when errors may be correlated. The tool reports exact rational variance components and checks whether the supplied covariance matrix is mathematically valid. It runs entirely offline and accepts data only.",
+    "archive": "covariance-workbench.zip",
+    "sha256": "cadcccc4f3e96be13cc4bda246fc004e9d7b7e95784604054cc0e7233016b0ad",
+    "bytes": 5670,
+    "entrypoint": [
+      "variance.py",
+      "example.json"
+    ],
+    "unit_tests": 10
+  }
+]

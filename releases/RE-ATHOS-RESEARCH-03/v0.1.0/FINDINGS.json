@@ -1,0 +1,197 @@
+[
+  {
+    "id": "draincurve",
+    "name": "DrainCurve",
+    "summary": "DrainCurve helps instructors review saved water-depth readings from a classroom tank drain. It fits a simple ideal model to one set of measurements, predicts depth at independently held-out times, and flags readings outside the stated tolerance. It reads saved data only and does not run pumps, valve",
+    "archive": "draincurve.zip",
+    "sha256": "e792d83d0eb1d0d6150d7b0b0c10bc7681264546907e8c828c6378f5705d5c31",
+    "bytes": 4880,
+    "entrypoint": [
+      "draincurve.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "quotaloom",
+    "name": "QuotaLoom",
+    "summary": "Split a fixed number of indivisible units, such as workshop time slots, among weighted categories. QuotaLoom prints each category's exact fractional quota, initial whole-unit floor, and any extra unit it receives. It conserves the total without floating-point rounding.",
+    "archive": "quotaloom.zip",
+    "sha256": "a10cc56264de293c19d627c919549953d36f86d0f238a92a24ffe980e966baf8",
+    "bytes": 4455,
+    "entrypoint": [
+      "quota.py",
+      "example.json"
+    ],
+    "unit_tests": 8
+  },
+  {
+    "id": "shadowdesk",
+    "name": "ShadowDesk",
+    "summary": "ShadowDesk helps a class review whether saved shadow measurements agree on an object's height. It compares two geometry estimates: recorded sunlight altitude and concurrent reference/subject shadow lengths. It checks each reference before combining usable intervals. It does not look up a location, i",
+    "archive": "shadowdesk.zip",
+    "sha256": "fcf689459a0e98d8861c0a9d228c359620a1afe2190da308fac9cd87cd1180b2",
+    "bytes": 5107,
+    "entrypoint": [
+      "shadowdesk.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "dilutiondesk",
+    "name": "DilutionDesk",
+    "summary": "DilutionDesk reviews saved dilution records for classroom colored-water exercises. It tracks each source's remaining volume, normalizes declared units, computes the concentration along a transfer chain and compares it with independently saved check readings. No instruments or stock systems are acces",
+    "archive": "dilutiondesk.zip",
+    "sha256": "c4ef39b0c3e5defa59d34c51df9f1dd60e74aa0a5c55a0d2823311c61ac70c0a",
+    "bytes": 5087,
+    "entrypoint": [
+      "dilutiondesk.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "spanproof",
+    "name": "SpanProof",
+    "summary": "Measure overlap and gaps in a collection of declared ranges. Useful for comparing chapter excerpts or workshop-room booking proposals without running a calendar or other service. The report splits the selected window into maximal equal-depth segments and gives total covered units, total gaps, total ",
+    "archive": "spanproof.zip",
+    "sha256": "47f1ef8f578e25eb4f42dab02f655337a36f1e86d6240f3e3dd0e7b236a4e539",
+    "bytes": 4528,
+    "entrypoint": [
+      "spanproof.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "beambalance",
+    "name": "BeamBalance",
+    "summary": "BeamBalance compares saved left and right support-force readings with a hand-checkable static model for tabletop classroom experiments. It accounts for the beam's tare and center of mass, computes force and moment balance, and reports whether each bounded reading is consistent, outside tolerance or ",
+    "archive": "beambalance.zip",
+    "sha256": "a4cf19fb3fe3a6d76723ba8df0d4e6dac42666ba310c39ff6ef23aa145c20645",
+    "bytes": 5022,
+    "entrypoint": [
+      "beambalance.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "rankaudit",
+    "name": "RankAudit",
+    "summary": "Compare whether two sets of paired scores put observations in a similar order. RankAudit calculates Spearman rank correlation, gives equal observations their average rank, and displays the integer terms used in the calculation. It can help review how two grading rubrics or editorial rating scales co",
+    "archive": "rankaudit.zip",
+    "sha256": "43b990bf5e8a159f451e0b3736b57b9e8ff87556028a7ace5c3cef59cb32b218",
+    "bytes": 4728,
+    "entrypoint": [
+      "rankaudit.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "stringbench",
+    "name": "StringBench",
+    "summary": "StringBench checks whether saved musical-string frequency readings align with one ideal harmonic series. It fits a fundamental to explicitly declared calibration harmonics, compares independent held-out harmonics to their predictions and reports the full range of replicate errors. One bad measuremen",
+    "archive": "stringbench.zip",
+    "sha256": "4618ad09830bb6082f3117939cd6b2d2b2cb3ed460bee1f29219282b87f49ee3",
+    "bytes": 4662,
+    "entrypoint": [
+      "stringbench.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "planarsheet",
+    "name": "PlanarSheet",
+    "summary": "Find the area and balance point of a flat polygon with uniform density. Useful for checking drawing worksheets or simple floor-plan geometry without software that rounds the coordinates. The report includes the polygon's orientation and exact rational area and centroid.",
+    "archive": "planarsheet.zip",
+    "sha256": "85dcebf3c7320ab66371816d3db1ba7ef2e64117a0993aa4319ef31ed26385b8",
+    "bytes": 4781,
+    "entrypoint": [
+      "planar.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "sievedesk",
+    "name": "SieveDesk",
+    "summary": "SieveDesk turns saved classroom sieve weights into a mass-balance and particle-size report. It subtracts each empty screen's tare, calculates passing percentages using recovered mass, and brackets requested percentiles between the actual measured openings. It reports brackets rather than inventing t",
+    "archive": "sievedesk.zip",
+    "sha256": "90e990a462bbe00f41cb1d1644cad825d49fef9584d0eabc16180252fbd71d10",
+    "bytes": 4983,
+    "entrypoint": [
+      "sievedesk.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "turnproof",
+    "name": "TurnProof",
+    "summary": "Calculate how many turns a simple board game takes on average from each square. Supply the squares and their move probabilities. The tool reports expected turns exactly, not by random simulation.",
+    "archive": "turnproof.zip",
+    "sha256": "10ad04f9a0c42567ca7bce3deaf7ebba5fe719192173dbcaa6d1731cd960e6ed",
+    "bytes": 4707,
+    "entrypoint": [
+      "turnproof.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "decaybench",
+    "name": "DecayBench",
+    "summary": "DecayBench reviews saved voltage-decay traces from a classroom simulator. It fits a single exponential from declared starting and baseline voltages, then compares independent saved test readings with the model. It never accesses a simulator, power source, circuit or instrument.",
+    "archive": "decaybench.zip",
+    "sha256": "6fde8585a39442a378c38558668944051e3a6e8b535b42bed59770eb1e73d970",
+    "bytes": 4685,
+    "entrypoint": [
+      "decaybench.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "dimensionsheet",
+    "name": "DimensionSheet",
+    "summary": "Check an inert mathematical formula for mismatched dimensions. Give each symbol dimensions such as length or time. DimensionSheet follows the formula structure without evaluating numerical expressions or running code. The example verifies that a mass multiplied by squared speed has dimensions M L\u00b2 T",
+    "archive": "dimensionsheet.zip",
+    "sha256": "741543030241c07a5de118252b83708577b7d09709e06f2069267b518598a89d",
+    "bytes": 4483,
+    "entrypoint": [
+      "dimension.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "bridgecheck",
+    "name": "BridgeCheck",
+    "summary": "Offline lab review for students and instructors working with saved readings from an ideal Wheatstone bridge. It reports the expected left-minus-right voltage, exact differences from the declared reference and inferred resistance for each physically admissible reading. No packages beyond Python 3.10+",
+    "archive": "bridgecheck.zip",
+    "sha256": "84735d7c0954b9f682ea1281f2eaed35cc96952b7430e08894434154d999f93b",
+    "bytes": 4533,
+    "entrypoint": [
+      "bridgecheck.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "pointcurve",
+    "name": "PointCurve",
+    "summary": "Interpolate between a small number of paired values. PointCurve fits the unique polynomial passing through all supplied points, evaluates it at the requested x values, and shows how much each interior observation disagrees with a fit that leaves that observation out.",
+    "archive": "pointcurve.zip",
+    "sha256": "ffbe72ee521d32e79c30e5f79152b752d0fa70225648bae1071e7022c6fc8e5e",
+    "bytes": 4623,
+    "entrypoint": [
+      "pointcurve.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  }
+]

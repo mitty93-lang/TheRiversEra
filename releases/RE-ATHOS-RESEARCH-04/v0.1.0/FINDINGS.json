@@ -1,0 +1,197 @@
+[
+  {
+    "id": "loadloop",
+    "name": "LoadLoop",
+    "summary": "Review a classroom spring experiment from saved force and extension observations. The tool estimates the spring constant from loading data, reports model residuals and measures loading-to-unloading differences at the same force. An instructor can spot where an exercise dataset departs from the ideal",
+    "archive": "loadloop.zip",
+    "sha256": "7c45ab3358e86e0f32c05f9cec5ab2bea8c30142694221b9dd81fdb695a416cd",
+    "bytes": 4555,
+    "entrypoint": [
+      "loadloop.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "heatmix",
+    "name": "HeatMix",
+    "summary": "Solve a classroom mixing worksheet for several portions of liquid water. Supply water masses in grams and starting temperatures in Celsius to obtain the ideal final temperature and each portion's mass-weighted temperature change. The example mixes three portions into 300 g at 40 \u00b0C.",
+    "archive": "heatmix.zip",
+    "sha256": "6e129cb6a5dcf92a9754ba13b495dac2b66b0ef3c81bef49f66160c9d3109828",
+    "bytes": 4251,
+    "entrypoint": [
+      "heatmix.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "pendulumsheet",
+    "name": "PendulumSheet",
+    "summary": "Compare the small-angle period of an ideal pendulum with the period predicted at finite swing amplitudes. The worksheet is analytical and has no hardware, sensing or control functions.",
+    "archive": "pendulumsheet.zip",
+    "sha256": "e64031e90dac32a7a21b3b2b9b3e24df976ee1b416bbbce81d03cf4d9c638115",
+    "bytes": 4474,
+    "entrypoint": [
+      "pendulum.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "phasegrid",
+    "name": "PhaseGrid",
+    "summary": "Review saved circular observations in a classroom experiment, such as hand-entered orientations or simulated phase. PhaseGrid treats 350\u00b0 and 10\u00b0 as nearby, calculates the weighted direction and concentration, and identifies a group that has no defensible mean or observations which exceed the suppli",
+    "archive": "phasegrid.zip",
+    "sha256": "a56602d7b70336f01e2a95d54684733e308c2f35b05892a8d4be98b5b51afd8c",
+    "bytes": 4697,
+    "entrypoint": [
+      "phasegrid.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "boundcheck",
+    "name": "BoundCheck",
+    "summary": "Carry exact measurement intervals through simple arithmetic. Give each starting value a lower and upper decimal endpoint, then list named addition, subtraction, multiplication or division steps. The example gives a rectangular area between 7.41 and 8.61 square units, then divides both exact bounds b",
+    "archive": "boundcheck.zip",
+    "sha256": "6672fa4afb1506fe9b53b2298b352b08939b386046a060b9925d3f838ac61d4f",
+    "bytes": 4840,
+    "entrypoint": [
+      "boundcheck.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "framelesson",
+    "name": "FrameLesson",
+    "summary": "Teach or check 2-D coordinate calibration from saved paired landmarks. The utility fits one rotation, uniform scale and translation on the declared training landmarks, then predicts separately held landmarks and reports squared geometric errors. It doesn't access equipment, change files, navigate or",
+    "archive": "framelesson.zip",
+    "sha256": "40a02e318b7eec5e97f50a0426f5959782f2810260737551b31579ac011a3e72",
+    "bytes": 5017,
+    "entrypoint": [
+      "framelesson.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "fluxledger",
+    "name": "FluxLedger",
+    "summary": "Check a classroom discretized conservation problem from a saved rectangular grid. The utility reports three different findings: local cell residuals, inconsistent values on shared faces, and global boundary flow versus declared sources. An apparently balanced boundary does not hide a local discrepan",
+    "archive": "fluxledger.zip",
+    "sha256": "cae242f4b07e1209270e1b4fc57587e0383b5e594b13dfe57eaef2adee9c8072",
+    "bytes": 4742,
+    "entrypoint": [
+      "fluxledger.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "ratiobound",
+    "name": "RatioBound",
+    "summary": "RatioBound finds the closest exact fraction whose denominator fits a limit, plus the closest allowable fractions on either side. Use it to choose easy-to-mark workshop proportions, convert a measured ratio to a usable fraction, or explain why a particular fraction rounds better than another.",
+    "archive": "ratiobound.zip",
+    "sha256": "6cebe1aec6aac1c2d1b70606dbfe16f1555ec11dbdc2a0ee3a128f4e09a42ffb",
+    "bytes": 4257,
+    "entrypoint": [
+      "ratio.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "refineorder",
+    "name": "RefineOrder",
+    "summary": "Check error reduction during a numerical-methods classroom experiment. Run `python refineorder.py example.json` with Python 3.10+. Enter an independently known reference and three or more saved estimates at strictly decreasing positive step sizes. Values use integers or exact rational strings. Relat",
+    "archive": "refineorder.zip",
+    "sha256": "30d05f07eab76884dd9e2f72fdf72465332dc8deff03382af2e6fcb1c684e36a",
+    "bytes": 4480,
+    "entrypoint": [
+      "refineorder.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "samplearea",
+    "name": "SampleArea",
+    "summary": "Estimate the accumulated area under an unevenly spaced series of samples. SampleArea lets students and analysts compare a straight-line estimate with an estimate that follows local curvature. Use it to inspect a classroom measurement series or understand how sampling changes a cumulative total.",
+    "archive": "samplearea.zip",
+    "sha256": "ccf9fcc9e783f323e7d525b317a58061fe5de718ac2c6910b5b8f1267780b77b",
+    "bytes": 4389,
+    "entrypoint": [
+      "area.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "walkmass",
+    "name": "WalkMass",
+    "summary": "Teach finite-state probability using exact rational arithmetic. Enter named states, an initial probability distribution, transition probabilities and a step count; the program prints every probability vector and the occupancy of selected states. Missing terms mean zero; every row and the starting ve",
+    "archive": "walkmass.zip",
+    "sha256": "c44f88f932c9452208dfe903120bdc6c3e2be951bbc0f8f051f71886c9fb1428",
+    "bytes": 4437,
+    "entrypoint": [
+      "walkmass.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "pairshift",
+    "name": "PairShift",
+    "summary": "Compute an exact sign-randomization comparison from saved paired integer observations. Use a classroom paired study in which signs of nonzero pair differences are exchangeable under the intended null. The tool computes the observed change, counts every equally weighted sign assignment via convolutio",
+    "archive": "pairshift.zip",
+    "sha256": "74eb52c31b004640b4d739de80e72d197b1d1bf6eff8e1b3c089447a9227c18b",
+    "bytes": 4267,
+    "entrypoint": [
+      "pairshift.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "harmonicfold",
+    "name": "HarmonicFold",
+    "summary": "HarmonicFold reveals which repeating waves are strongest in evenly spaced measurements. Give it a row of readings and the time between readings. It reports the average, the strongest nonzero frequency, and every one-sided frequency bin with its amplitude and normalized power.",
+    "archive": "harmonicfold.zip",
+    "sha256": "3466aa8c01cb05692a7da3ae90c55747c8fe3bcda9be82e63db611aebbf313a2",
+    "bytes": 4681,
+    "entrypoint": [
+      "spectrum.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "shiftmass",
+    "name": "ShiftMass",
+    "summary": "ShiftMass measures how much a one-dimensional distribution changes by showing the least movement needed to turn one set of weighted values into another. Use it to compare classroom measurement histograms even when samples sit at different positions. The receipt lists where each weight moves and how ",
+    "archive": "shiftmass.zip",
+    "sha256": "3c29f5819bffd944a0518474b758111bcf982cf8cafcb3d37c78e72c3ed788f2",
+    "bytes": 4454,
+    "entrypoint": [
+      "transport.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "matrixrelations",
+    "name": "MatrixRelations",
+    "summary": "MatrixRelations finds the independent exact linear dependencies in a small table of numbers. A dependency is a set of column weights that adds up to zero in every row. Use the worksheet to see where measurements or equations repeat information, or to work through a classroom example without rounding",
+    "archive": "matrixrelations.zip",
+    "sha256": "f8b8f85f4fa9709bc709abfa7b1d66259ece1d85856706069ce95fd50b1c1df5",
+    "bytes": 4497,
+    "entrypoint": [
+      "matrixlab.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  }
+]
