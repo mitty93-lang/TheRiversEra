@@ -1,0 +1,12 @@
+test_cli (test_chronoproof.ChronoTest.test_cli) ... ok
+test_iers_independent_mjd (test_chronoproof.ChronoTest.test_iers_independent_mjd) ... ok
+test_operational_difference (test_chronoproof.ChronoTest.test_operational_difference) ... ok
+test_original_offset (test_chronoproof.ChronoTest.test_original_offset) ... ok
+test_real_insertion (test_chronoproof.ChronoTest.test_real_insertion) ... ok
+test_reject_fake_and_outside (test_chronoproof.ChronoTest.test_reject_fake_and_outside) ... ok
+test_tamper (test_chronoproof.ChronoTest.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.034s
+
+OK

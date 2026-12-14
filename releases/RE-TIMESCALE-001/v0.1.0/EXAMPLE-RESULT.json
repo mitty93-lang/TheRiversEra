@@ -1,0 +1,35 @@
+{
+  "table_sha256": "cbff687cd829a25152838e5d7006ebe04640e4303f1c5645a8092d1b94c3c8dc",
+  "expires_utc": "2027-06-28T00:00:00+00:00",
+  "records": [
+    {
+      "utc": "2016-12-31T23:59:59Z",
+      "tai": "2017-01-01T00:00:35 TAI",
+      "tai_minus_utc_seconds": 36,
+      "tai_ns_since_proleptic_1900_tai": "3692217635000000000"
+    },
+    {
+      "utc": "2016-12-31T23:59:60Z",
+      "tai": "2017-01-01T00:00:36 TAI",
+      "tai_minus_utc_seconds": 36,
+      "tai_ns_since_proleptic_1900_tai": "3692217636000000000"
+    },
+    {
+      "utc": "2017-01-01T00:00:00Z",
+      "tai": "2017-01-01T00:00:37 TAI",
+      "tai_minus_utc_seconds": 37,
+      "tai_ns_since_proleptic_1900_tai": "3692217637000000000"
+    },
+    {
+      "utc": "2017-01-01T00:00:00.000000001Z",
+      "tai": "2017-01-01T00:00:37.000000001 TAI",
+      "tai_minus_utc_seconds": 37,
+      "tai_ns_since_proleptic_1900_tai": "3692217637000000001"
+    }
+  ],
+  "adjacent_elapsed_ns": [
+    "1000000000",
+    "1000000000",
+    "1"
+  ]
+}
