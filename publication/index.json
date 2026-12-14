@@ -932,6 +932,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a1b36216530549f3d8b2c2a4cbcb7129fd0b30d6/releases/RE-COAST-001/TideTrace-v0.1.0.zip",
       "sha256": "2beffcadd6ad6a2ab6f8c23ea65405b7e181211941f29d8455a693c031d1236c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ACOUST-002",
+      "name": "DecayReview",
+      "version": "0.1.0",
+      "source": "releases/RE-ACOUST-002/v0.1.0",
+      "archive": "releases/RE-ACOUST-002/DecayReview-v0.1.0.zip",
+      "project_page": "projects/decayreview/README.md",
+      "version_page": "releases/RE-ACOUST-002/v0.1.0/README.md",
+      "evidence": "Audits acoustic impulse recordings for broadband reverberation, clarity and fit reliability using calibrated decay controls.",
+      "tests": 8,
+      "artifact_commit": "99810767031dfd2f2bcfa107a158c8c7f574a776",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/99810767031dfd2f2bcfa107a158c8c7f574a776/releases/RE-ACOUST-002/DecayReview-v0.1.0.zip",
+      "sha256": "61ab81a398965f9e6391b132ed207cb4e3218dc964c27df4c3aedd887d74dfc5",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

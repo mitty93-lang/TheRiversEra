@@ -121,3 +121,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - FrameAudit: Audits WGS 84 coordinate handoffs for datum representation, residuals, swapped columns and kilometer versus meter discrepancies. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a389dd9126810c9b46ff9aee7ae5cd4496de596b/releases/RE-GEODESY-001/FrameAudit-v0.1.0.zip
 
 - TideTrace: Audits paired historical tide observations and predictions with NOAA quality flags, exact timestamp alignment and residual episodes. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a1b36216530549f3d8b2c2a4cbcb7129fd0b30d6/releases/RE-COAST-001/TideTrace-v0.1.0.zip
+
+- DecayReview: Audits acoustic impulse recordings for broadband reverberation, clarity and fit reliability using calibrated decay controls. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/99810767031dfd2f2bcfa107a158c8c7f574a776/releases/RE-ACOUST-002/DecayReview-v0.1.0.zip

@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [TideTrace v0.1.0](releases/RE-COAST-001/v0.1.0/README.md) Audits paired historical tide observations and predictions with NOAA quality flags, exact timestamp alignment and residual episodes. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a1b36216530549f3d8b2c2a4cbcb7129fd0b30d6/releases/RE-COAST-001/TideTrace-v0.1.0.zip).
+**Latest release:** [DecayReview v0.1.0](releases/RE-ACOUST-002/v0.1.0/README.md) Audits acoustic impulse recordings for broadband reverberation, clarity and fit reliability using calibrated decay controls. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/99810767031dfd2f2bcfa107a158c8c7f574a776/releases/RE-ACOUST-002/DecayReview-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -103,6 +103,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [FrameAudit](projects/frameaudit/README.md) | Audits WGS 84 coordinate handoffs for datum representation, residuals, swapped columns and kilometer versus meter discrepancies. | 8 tests | [v0.1.0](releases/RE-GEODESY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a389dd9126810c9b46ff9aee7ae5cd4496de596b/releases/RE-GEODESY-001/FrameAudit-v0.1.0.zip) |
 
 | [TideTrace](projects/tidetrace/README.md) | Audits paired historical tide observations and predictions with NOAA quality flags, exact timestamp alignment and residual episodes. | 8 tests | [v0.1.0](releases/RE-COAST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a1b36216530549f3d8b2c2a4cbcb7129fd0b30d6/releases/RE-COAST-001/TideTrace-v0.1.0.zip) |
+
+| [DecayReview](projects/decayreview/README.md) | Audits acoustic impulse recordings for broadband reverberation, clarity and fit reliability using calibrated decay controls. | 8 tests | [v0.1.0](releases/RE-ACOUST-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/99810767031dfd2f2bcfa107a158c8c7f574a776/releases/RE-ACOUST-002/DecayReview-v0.1.0.zip) |
 
 ## First result: how much taper?
 

@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ACOUST-002",
+  "name": "DecayReview",
+  "version": "0.1.0",
+  "source": "releases/RE-ACOUST-002/v0.1.0",
+  "archive": "releases/RE-ACOUST-002/DecayReview-v0.1.0.zip",
+  "project_page": "projects/decayreview/README.md",
+  "version_page": "releases/RE-ACOUST-002/v0.1.0/README.md",
+  "evidence": "Audits acoustic impulse recordings for broadband reverberation, clarity and fit reliability using calibrated decay controls.",
+  "tests": 8,
+  "artifact_commit": "99810767031dfd2f2bcfa107a158c8c7f574a776",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/99810767031dfd2f2bcfa107a158c8c7f574a776/releases/RE-ACOUST-002/DecayReview-v0.1.0.zip",
+  "sha256": "61ab81a398965f9e6391b132ed207cb4e3218dc964c27df4c3aedd887d74dfc5",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T08:50:00Z",
+  "archive_bytes": 11340,
+  "expected_parent": "1a58cabd9e9b56a1a838853b55a79472881be5d0",
+  "reference": "https://www.ee.columbia.edu/~dpwe/papers/Schro65-reverb.pdf"
+}
