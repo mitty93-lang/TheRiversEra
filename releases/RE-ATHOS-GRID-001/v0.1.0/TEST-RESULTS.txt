@@ -1,0 +1,11 @@
+test_basis_equivalence (test_gridoresidue.GridTest.test_basis_equivalence) ... ok
+test_coset_count_and_uniqueness (test_gridoresidue.GridTest.test_coset_count_and_uniqueness) ... ok
+test_golden (test_gridoresidue.GridTest.test_golden) ... ok
+test_independent_adjugate (test_gridoresidue.GridTest.test_independent_adjugate) ... ok
+test_invalid (test_gridoresidue.GridTest.test_invalid) ... ok
+test_singular (test_gridoresidue.GridTest.test_singular) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.133s
+
+OK
