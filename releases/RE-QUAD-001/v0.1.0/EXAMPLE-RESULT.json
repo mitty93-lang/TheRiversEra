@@ -1,0 +1,11 @@
+{
+  "absolute_error": "1/1400",
+  "analytic_integral": "2/7",
+  "bounds": [
+    "-1",
+    "1"
+  ],
+  "panels": 2,
+  "quadrature": "57/200",
+  "signed_error": "-1/1400"
+}

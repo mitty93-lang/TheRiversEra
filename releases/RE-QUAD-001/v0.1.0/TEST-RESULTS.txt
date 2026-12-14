@@ -1,0 +1,10 @@
+test_cli (test_gaussribbon.Tests.test_cli) ... ok
+test_degree_five (test_gaussribbon.Tests.test_degree_five) ... ok
+test_degree_six (test_gaussribbon.Tests.test_degree_six) ... ok
+test_direct_float_nodes (test_gaussribbon.Tests.test_direct_float_nodes) ... ok
+test_reject (test_gaussribbon.Tests.test_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.103s
+
+OK
