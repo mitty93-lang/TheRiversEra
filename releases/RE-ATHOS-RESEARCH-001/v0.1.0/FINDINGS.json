@@ -1,0 +1,130 @@
+[
+  {
+    "id": "runodds",
+    "name": "RunOdds",
+    "summary": "Exact probabilities for runs of successes in independent trials.",
+    "archive": "runodds.zip",
+    "sha256": "d82bd1eec3b924b04a7a96d917de2c1a4bdd9570c8b83c3522c0f2a67574d9e9",
+    "bytes": 4294,
+    "entrypoint": [
+      "runodds.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "rootbracket",
+    "name": "RootBracket",
+    "summary": "Rational bisection certificates for a continuous polynomial with opposite endpoint signs.",
+    "archive": "rootbracket.zip",
+    "sha256": "d43595efadb4f941de3a1229d10a74ba85c6c2469209af77b7f04622563b4bc7",
+    "bytes": 4573,
+    "entrypoint": [
+      "bracket.py",
+      "example.json"
+    ],
+    "unit_tests": 8
+  },
+  {
+    "id": "lotdraw",
+    "name": "LotDraw",
+    "summary": "Exact sampling-without-replacement counts for finite marked populations.",
+    "archive": "lotdraw.zip",
+    "sha256": "8647e3ca6b863f2c4225affa7dc3a34d9fc60a5e4d1242d4e14c6aba7757efcf",
+    "bytes": 4223,
+    "entrypoint": [
+      "lotdraw.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "curvesplit",
+    "name": "CurveSplit",
+    "summary": "Exact de Casteljau subdivision of a cubic B\u00e9zier curve.",
+    "archive": "curvesplit.zip",
+    "sha256": "4070c329d95a8c9a34bc2b071812943cf87804d185a0b86dfbc9fad8955edd33",
+    "bytes": 4220,
+    "entrypoint": [
+      "curve.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "diceaudit",
+    "name": "DiceAudit",
+    "summary": "Compare saved classroom counts with an exact independent dice distribution.",
+    "archive": "diceaudit.zip",
+    "sha256": "211e77ac4b7ff74c3db860d45099455d4985ea87b744acdc29c6134783186044",
+    "bytes": 4234,
+    "entrypoint": [
+      "diceaudit.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "urnposterior",
+    "name": "UrnPosterior",
+    "summary": "Calculate posterior origin weights from finite-population observations.",
+    "archive": "urnposterior.zip",
+    "sha256": "41fe6176ecff65242a95b2afc1454fa2613289382517ea1d2be3471bf51e7e45",
+    "bytes": 4761,
+    "entrypoint": [
+      "urnposterior.py",
+      "example.json"
+    ],
+    "unit_tests": 7
+  },
+  {
+    "id": "tilecount",
+    "name": "TileCount",
+    "summary": "Count domino tilings under small classroom grid constraints.",
+    "archive": "tilecount.zip",
+    "sha256": "18f8b067136ae970aed190ad572c648856a35a0e573406a798bf48857afb8292",
+    "bytes": 4085,
+    "entrypoint": [
+      "domino.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "treecounter",
+    "name": "TreeCounter",
+    "summary": "Count spanning trees in a mathematical graph.",
+    "archive": "treecounter.zip",
+    "sha256": "66779578cbcb0c6855a899101191694ef657f509f552fd9f7ccb742965739288",
+    "bytes": 4745,
+    "entrypoint": [
+      "treecount.py",
+      "example.json"
+    ],
+    "unit_tests": 6
+  },
+  {
+    "id": "bezier-area",
+    "name": "BezierArea",
+    "summary": "Integrate exact signed area between a cubic curve and its closing chord.",
+    "archive": "bezier-area.zip",
+    "sha256": "0aa89d1b7dd4567bf41ae7978c4f58d77110ab5377768176e0acca98d6083a40",
+    "bytes": 2954,
+    "entrypoint": [
+      "verify.py"
+    ],
+    "unit_tests": 0
+  },
+  {
+    "id": "gauss-moment",
+    "name": "GaussMoment",
+    "summary": "Reproduce exact polynomial quadrature moment identities.",
+    "archive": "gauss-moment.zip",
+    "sha256": "d7c9f045196b205f6a87d5e243b317b86dd553751c5346d0718933e100967603",
+    "bytes": 3115,
+    "entrypoint": [
+      "verify.py"
+    ],
+    "unit_tests": 0
+  }
+]
