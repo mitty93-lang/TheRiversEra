@@ -842,6 +842,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd5731774550f04978587d8859f17e0d93bd649c/releases/RE-CITE-001/CiteGate-v0.1.0.zip",
       "sha256": "616a54172428524fdb0a9eaab8bd3b984262e93dc085e40b8b9328940680373b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SEISMIC-001",
+      "name": "SeismicLedger",
+      "version": "0.1.0",
+      "source": "releases/RE-SEISMIC-001/v0.1.0",
+      "archive": "releases/RE-SEISMIC-001/SeismicLedger-v0.1.0.zip",
+      "project_page": "projects/seismicledger/README.md",
+      "version_page": "releases/RE-SEISMIC-001/v0.1.0/README.md",
+      "evidence": "Reconciles saved USGS earthquake CSV and GeoJSON into digest-bound disclosure of missing events and mismatched measurements.",
+      "tests": 7,
+      "artifact_commit": "f694669d0ed27d19e8d06eb1bd2de510f8761e1a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f694669d0ed27d19e8d06eb1bd2de510f8761e1a/releases/RE-SEISMIC-001/SeismicLedger-v0.1.0.zip",
+      "sha256": "ef24ff92092335048e8a16a2e145543c99bcca907114cb6aeb0feee8e99fc362",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

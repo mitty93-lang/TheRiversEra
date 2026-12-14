@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [CiteGate v0.1.0](releases/RE-CITE-001/v0.1.0/README.md) Audits scholarly citation claims against offline Crossref and DataCite snapshots and emits digest-bound release evidence. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd5731774550f04978587d8859f17e0d93bd649c/releases/RE-CITE-001/CiteGate-v0.1.0.zip).
+**Latest release:** [SeismicLedger v0.1.0](releases/RE-SEISMIC-001/v0.1.0/README.md) Reconciles saved USGS earthquake CSV and GeoJSON into digest-bound disclosure of missing events and mismatched measurements. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f694669d0ed27d19e8d06eb1bd2de510f8761e1a/releases/RE-SEISMIC-001/SeismicLedger-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -91,6 +91,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [DegreeBill](projects/degreebill/README.md) | Converts NOAA station exports into date-aligned, completeness-checked heating and cooling degree-day inputs for facility energy analysts. | 7 tests | [v0.1.0](releases/RE-BILL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8d6df88c5ec48e545ef3ae9017988b5176ab3b4/releases/RE-BILL-001/DegreeBill-v0.1.0.zip) |
 
 | [CiteGate](projects/citegate/README.md) | Audits scholarly citation claims against offline Crossref and DataCite snapshots and emits digest-bound release evidence. | 8 tests | [v0.1.0](releases/RE-CITE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd5731774550f04978587d8859f17e0d93bd649c/releases/RE-CITE-001/CiteGate-v0.1.0.zip) |
+
+| [SeismicLedger](projects/seismicledger/README.md) | Reconciles saved USGS earthquake CSV and GeoJSON into digest-bound disclosure of missing events and mismatched measurements. | 7 tests | [v0.1.0](releases/RE-SEISMIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f694669d0ed27d19e8d06eb1bd2de510f8761e1a/releases/RE-SEISMIC-001/SeismicLedger-v0.1.0.zip) |
 
 ## First result: how much taper?
 
