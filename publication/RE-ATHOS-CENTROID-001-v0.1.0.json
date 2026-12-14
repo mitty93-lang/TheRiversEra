@@ -1,0 +1,20 @@
+{
+  "project_id": "RE-ATHOS-CENTROID-001",
+  "name": "LoopCentroid",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-CENTROID-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip",
+  "project_page": "projects/loopcentroid/README.md",
+  "version_page": "releases/RE-ATHOS-CENTROID-001/v0.1.0/README.md",
+  "evidence": "Exact area and centroid for closed cubic B\u00e9zier paths, with independent parabola verification.",
+  "tests": 6,
+  "artifact_commit": "1099c31456160130a36043f1887549c6537769f3",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1099c31456160130a36043f1887549c6537769f3/releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip",
+  "sha256": "52aef2c05f3b72d5ac09ea7793404b22ea007101eca459fbede0966435fffe8a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-14T23:10:07Z",
+  "intake_scope": "ATHOS independent public mathematics",
+  "archive_bytes": 6806,
+  "expected_parent": "4c83f358ad15244ba9be68617572c77d41e2a9b6",
+  "reference": "https://sites.math.washington.edu/~king/coursedir/m324a10/as/centroid-green.pdf"
+}

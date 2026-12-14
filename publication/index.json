@@ -1457,6 +1457,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/108bd8d0bb94fdffa4048bc3792e589c9a0d891e/releases/RE-ATHOS-OSCILLATOR-001/OscillatorNote-v0.1.0.zip",
       "sha256": "dee94d83de0c0e0eb32ff7c4fef9cd3ba038834032ba6f6f1c9ef7b44acb94e6",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-CENTROID-001",
+      "name": "LoopCentroid",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-CENTROID-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip",
+      "project_page": "projects/loopcentroid/README.md",
+      "version_page": "releases/RE-ATHOS-CENTROID-001/v0.1.0/README.md",
+      "evidence": "Exact area and centroid for closed cubic B\u00e9zier paths, with independent parabola verification.",
+      "tests": 6,
+      "artifact_commit": "1099c31456160130a36043f1887549c6537769f3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1099c31456160130a36043f1887549c6537769f3/releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip",
+      "sha256": "52aef2c05f3b72d5ac09ea7793404b22ea007101eca459fbede0966435fffe8a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
