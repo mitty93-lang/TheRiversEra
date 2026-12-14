@@ -1,0 +1,13 @@
+test_analytic_clarity (test_decayreview.Tests.test_analytic_clarity) ... ok
+test_channel_and_clip (test_decayreview.Tests.test_channel_and_clip) ... ok
+test_closed_form_decay (test_decayreview.Tests.test_closed_form_decay) ... ok
+test_energy_record_gap (test_decayreview.Tests.test_energy_record_gap) ... ok
+test_input_too_short_and_invalid_timing (test_decayreview.Tests.test_input_too_short_and_invalid_timing) ... ok
+test_insufficient_dynamic_range_refused (test_decayreview.Tests.test_insufficient_dynamic_range_refused) ... ok
+test_public_analytic_fixture (test_decayreview.Tests.test_public_analytic_fixture) ... ok
+test_wav_export_cli_roundtrip (test_decayreview.Tests.test_wav_export_cli_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.717s
+
+OK

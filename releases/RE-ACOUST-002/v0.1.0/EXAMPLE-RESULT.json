@@ -1,0 +1,24 @@
+{
+  "bin_width_seconds": 0.005,
+  "bins": 400,
+  "clarity_approximate_boundary_ms": 80.0,
+  "clarity_db": 6.794,
+  "clip_scan": "not-available-from-energy-csv",
+  "clipped_samples": null,
+  "input_sha256": "f221a96c2e4a2865f179e2efb8dcbefadb890a87245f0168757c52f7d4dcdd9c",
+  "schema": "decayreview/1",
+  "t20": {
+    "fit_bins": 42,
+    "noise_margin_db": 137.325892,
+    "quality": "usable-fit",
+    "r2": 1.0,
+    "rt60_seconds": 0.63
+  },
+  "t30": {
+    "fit_bins": 63,
+    "noise_margin_db": 127.596207,
+    "quality": "usable-fit",
+    "r2": 1.0,
+    "rt60_seconds": 0.63
+  }
+}
