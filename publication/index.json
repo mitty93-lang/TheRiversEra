@@ -1337,6 +1337,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c6bba0af5eed734d7b06f59fd3b6d8d64f35bb2/releases/RE-GEO-EXTENT-001/WrapExtent-v0.1.0.zip",
       "sha256": "e02cd5b677bdeeb00081b9bc77e6f162113aa984f884b89b0315369319bdf642",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-UNICODE-NFC-001",
+      "name": "NFCInventory",
+      "version": "0.1.0",
+      "source": "releases/RE-UNICODE-NFC-001/v0.1.0",
+      "archive": "releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip",
+      "project_page": "projects/nfcinventory/README.md",
+      "version_page": "releases/RE-UNICODE-NFC-001/v0.1.0/README.md",
+      "evidence": "Find Unicode canonical composition collisions in archival name inventories without touching the file system.",
+      "tests": 6,
+      "artifact_commit": "f5817eaa83c64c307be347cb148182e3656a4d9f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip",
+      "sha256": "6466d21970b5378809d60280afd58e1e061096818cce6790caadfc14dc0f9395",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [WrapExtent v0.1.0](releases/RE-GEO-EXTENT-001/v0.1.0/README.md) Audit point-based GeoJSON bounding extents across the antimeridian. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c6bba0af5eed734d7b06f59fd3b6d8d64f35bb2/releases/RE-GEO-EXTENT-001/WrapExtent-v0.1.0.zip).
+**Latest release:** [NFCInventory v0.1.0](releases/RE-UNICODE-NFC-001/v0.1.0/README.md) Find Unicode canonical composition collisions in archival name inventories without touching the file system. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -150,6 +150,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [PriceBasis](projects/pricebasis/README.md) | Rebase historical BLS CPI-U tables with explicit month coverage and exact decimal comparisons. | 6 tests | [v0.1.0](releases/RE-PRICE-BASIS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69062fc1b9f62c7f0464ec84f0fdc1911d245ec5/releases/RE-PRICE-BASIS-001/PriceBasis-v0.1.0.zip) |
 | [SpreadProof](projects/spreadproof/README.md) | Audit experimental measurements using exact rational summary statistics and floating-point stability checks. | 6 tests | [v0.1.0](releases/RE-NUMSTAB-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/126a6dcf1d3e18b426ae756ab8a457126c25d0d4/releases/RE-NUMSTAB-001/SpreadProof-v0.1.0.zip) |
 | [WrapExtent](projects/wrapextent/README.md) | Audit point-based GeoJSON bounding extents across the antimeridian. | 7 tests | [v0.1.0](releases/RE-GEO-EXTENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c6bba0af5eed734d7b06f59fd3b6d8d64f35bb2/releases/RE-GEO-EXTENT-001/WrapExtent-v0.1.0.zip) |
+| [NFCInventory](projects/nfcinventory/README.md) | Find Unicode canonical composition collisions in archival name inventories without touching the file system. | 6 tests | [v0.1.0](releases/RE-UNICODE-NFC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip) |
 
 ## First result: how much taper?
 

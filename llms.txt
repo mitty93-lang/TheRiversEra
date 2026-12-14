@@ -175,3 +175,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - SpreadProof: Audit experimental measurements using exact rational summary statistics and floating-point stability checks. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/126a6dcf1d3e18b426ae756ab8a457126c25d0d4/releases/RE-NUMSTAB-001/SpreadProof-v0.1.0.zip
 
 - WrapExtent: Audit point-based GeoJSON bounding extents across the antimeridian. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c6bba0af5eed734d7b06f59fd3b6d8d64f35bb2/releases/RE-GEO-EXTENT-001/WrapExtent-v0.1.0.zip
+
+- NFCInventory: Find Unicode canonical composition collisions in archival name inventories without touching the file system. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip

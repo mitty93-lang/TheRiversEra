@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-UNICODE-NFC-001",
+  "name": "NFCInventory",
+  "version": "0.1.0",
+  "source": "releases/RE-UNICODE-NFC-001/v0.1.0",
+  "archive": "releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip",
+  "project_page": "projects/nfcinventory/README.md",
+  "version_page": "releases/RE-UNICODE-NFC-001/v0.1.0/README.md",
+  "evidence": "Find Unicode canonical composition collisions in archival name inventories without touching the file system.",
+  "tests": 6,
+  "artifact_commit": "f5817eaa83c64c307be347cb148182e3656a4d9f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip",
+  "sha256": "6466d21970b5378809d60280afd58e1e061096818cce6790caadfc14dc0f9395",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T22:20:00Z",
+  "archive_bytes": 7488,
+  "expected_parent": "67d0346dd36b3e776da15e18bdfe48c6fc78746e",
+  "reference": "https://www.unicode.org/Public/15.0.0/ucd/NormalizationTest.txt"
+}
