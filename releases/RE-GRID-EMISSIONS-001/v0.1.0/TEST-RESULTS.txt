@@ -1,0 +1,11 @@
+test_cli (test_gridcarbon.GridTests.test_cli) ... ok
+test_epa_pdf_all_and_national (test_gridcarbon.GridTests.test_epa_pdf_all_and_national) ... ok
+test_independent_weighting (test_gridcarbon.GridTests.test_independent_weighting) ... ok
+test_single_region (test_gridcarbon.GridTests.test_single_region) ... ok
+test_wrong_published_rate (test_gridcarbon.GridTests.test_wrong_published_rate) ... ok
+test_zero_duplicate_and_year (test_gridcarbon.GridTests.test_zero_duplicate_and_year) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.062s
+
+OK

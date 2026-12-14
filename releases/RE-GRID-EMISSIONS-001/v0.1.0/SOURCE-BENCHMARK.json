@@ -1,0 +1,41 @@
+{
+  "national": {
+    "USCO2AN": "1607676335.942",
+    "USCO2RTA": "767.209",
+    "USNGENAN": "4190970937.357",
+    "pdf_lb_per_mwh": "767.2"
+  },
+  "pdf_bytes": 410720,
+  "pdf_sha256": "113fe8e8741c3ff6e8c533b4a5d442fecfa1bf919eb41a55bb4e86d9fb656cea",
+  "pdf_subregion_lb_per_mwh": {
+    "AKGD": "899.6",
+    "AKMS": "520.5",
+    "AZNM": "703.7",
+    "CAMX": "428.5",
+    "ERCT": "733.9",
+    "FRCC": "782.3",
+    "HIMS": "1123.4",
+    "HIOA": "1489.5",
+    "MROE": "1397.3",
+    "MROW": "920.1",
+    "NEWE": "539.3",
+    "NWPP": "631.7",
+    "NYCW": "864.5",
+    "NYLI": "1180.7",
+    "NYUP": "242.1",
+    "PRMS": "1543.1",
+    "RFCE": "596.9",
+    "RFCM": "970.6",
+    "RFCW": "911.4",
+    "RMPA": "1036.6",
+    "SPNO": "862.0",
+    "SPSO": "872.0",
+    "SRMV": "739.7",
+    "SRMW": "1239.8",
+    "SRSO": "842.3",
+    "SRTV": "898.1",
+    "SRVC": "593.4"
+  },
+  "workbook_bytes": 21213301,
+  "workbook_sha256": "895cd81dd8662406189ad8adf5a2578dcb362cdb5cff7cca81b10ee6bd2447c6"
+}

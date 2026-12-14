@@ -1,0 +1,255 @@
+{
+  "source_sha256": "66b13cd43af3ae79deb3816ab33b5354a97d97c2877891cd4e29d903a0a48fb2",
+  "year": 2023,
+  "selected_subregions": 27,
+  "generation_mwh": "4190970937.357",
+  "co2_short_tons": "1607676335.942",
+  "generation_weighted_lb_per_mwh": "767.209489",
+  "generation_weighted_kg_per_mwh": "348.000370",
+  "unweighted_mean_lb_per_mwh": "872.705786",
+  "subregions": [
+    {
+      "subregion": "AKGD",
+      "generation_mwh": "5096872.779",
+      "co2_short_tons": "2292658.457",
+      "recalculated_lb_per_mwh": "899.633386",
+      "published_lb_per_mwh": "899.633",
+      "delta_lb_per_mwh": "0.000386",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "AKMS",
+      "generation_mwh": "1582032.382",
+      "co2_short_tons": "411710.53",
+      "recalculated_lb_per_mwh": "520.483063",
+      "published_lb_per_mwh": "520.483",
+      "delta_lb_per_mwh": "0.000063",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "AZNM",
+      "generation_mwh": "175554659.519",
+      "co2_short_tons": "61769179.175",
+      "recalculated_lb_per_mwh": "703.703101",
+      "published_lb_per_mwh": "703.703",
+      "delta_lb_per_mwh": "0.000101",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "CAMX",
+      "generation_mwh": "220986983.331",
+      "co2_short_tons": "47342486.547",
+      "recalculated_lb_per_mwh": "428.464028",
+      "published_lb_per_mwh": "428.464",
+      "delta_lb_per_mwh": "0.000028",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "ERCT",
+      "generation_mwh": "477137386.101",
+      "co2_short_tons": "175076531.801",
+      "recalculated_lb_per_mwh": "733.862141",
+      "published_lb_per_mwh": "733.862",
+      "delta_lb_per_mwh": "0.000141",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "FRCC",
+      "generation_mwh": "250055523.983",
+      "co2_short_tons": "97804509.086",
+      "recalculated_lb_per_mwh": "782.262335",
+      "published_lb_per_mwh": "782.262",
+      "delta_lb_per_mwh": "0.000335",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "HIMS",
+      "generation_mwh": "2611612.997",
+      "co2_short_tons": "1466905.376",
+      "recalculated_lb_per_mwh": "1123.371172",
+      "published_lb_per_mwh": "1123.371",
+      "delta_lb_per_mwh": "0.000172",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "HIOA",
+      "generation_mwh": "6547004.736",
+      "co2_short_tons": "4876037.845",
+      "recalculated_lb_per_mwh": "1489.547676",
+      "published_lb_per_mwh": "1489.548",
+      "delta_lb_per_mwh": "-0.000324",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "MROE",
+      "generation_mwh": "24520967.706",
+      "co2_short_tons": "17131736.788",
+      "recalculated_lb_per_mwh": "1397.313270",
+      "published_lb_per_mwh": "1397.313",
+      "delta_lb_per_mwh": "0.000270",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "MROW",
+      "generation_mwh": "240934538.663",
+      "co2_short_tons": "110845559.8",
+      "recalculated_lb_per_mwh": "920.130094",
+      "published_lb_per_mwh": "920.13",
+      "delta_lb_per_mwh": "0.000094",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "NEWE",
+      "generation_mwh": "102716862.75",
+      "co2_short_tons": "27696321.951",
+      "recalculated_lb_per_mwh": "539.275075",
+      "published_lb_per_mwh": "539.275",
+      "delta_lb_per_mwh": "0.000075",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "NWPP",
+      "generation_mwh": "269253053.412",
+      "co2_short_tons": "85048260.979",
+      "recalculated_lb_per_mwh": "631.734793",
+      "published_lb_per_mwh": "631.735",
+      "delta_lb_per_mwh": "-0.000207",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "NYCW",
+      "generation_mwh": "34602268.097",
+      "co2_short_tons": "14956294.376",
+      "recalculated_lb_per_mwh": "864.469019",
+      "published_lb_per_mwh": "864.469",
+      "delta_lb_per_mwh": "0.000019",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "NYLI",
+      "generation_mwh": "9823461.808",
+      "co2_short_tons": "5799143.141",
+      "recalculated_lb_per_mwh": "1180.671998",
+      "published_lb_per_mwh": "1180.672",
+      "delta_lb_per_mwh": "-0.000002",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "NYUP",
+      "generation_mwh": "85283183.254",
+      "co2_short_tons": "10323051.399",
+      "recalculated_lb_per_mwh": "242.088792",
+      "published_lb_per_mwh": "242.089",
+      "delta_lb_per_mwh": "-0.000208",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "PRMS",
+      "generation_mwh": "17501153.122",
+      "co2_short_tons": "13502782.48",
+      "recalculated_lb_per_mwh": "1543.073463",
+      "published_lb_per_mwh": "1543.073",
+      "delta_lb_per_mwh": "0.000463",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "RFCE",
+      "generation_mwh": "284874108.51",
+      "co2_short_tons": "85021258.145",
+      "recalculated_lb_per_mwh": "596.904075",
+      "published_lb_per_mwh": "596.904",
+      "delta_lb_per_mwh": "0.000075",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "RFCM",
+      "generation_mwh": "91629481.603",
+      "co2_short_tons": "44468548.656",
+      "recalculated_lb_per_mwh": "970.616615",
+      "published_lb_per_mwh": "970.617",
+      "delta_lb_per_mwh": "-0.000385",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "RFCW",
+      "generation_mwh": "524352082.167",
+      "co2_short_tons": "238953647.793",
+      "recalculated_lb_per_mwh": "911.424426",
+      "published_lb_per_mwh": "911.424",
+      "delta_lb_per_mwh": "0.000426",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "RMPA",
+      "generation_mwh": "67674810.481",
+      "co2_short_tons": "35075879.989",
+      "recalculated_lb_per_mwh": "1036.600760",
+      "published_lb_per_mwh": "1036.601",
+      "delta_lb_per_mwh": "-0.000240",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "SPNO",
+      "generation_mwh": "73458953.049",
+      "co2_short_tons": "31660769.923",
+      "recalculated_lb_per_mwh": "861.998943",
+      "published_lb_per_mwh": "861.999",
+      "delta_lb_per_mwh": "-0.000057",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "SPSO",
+      "generation_mwh": "158074959.653",
+      "co2_short_tons": "68923985.645",
+      "recalculated_lb_per_mwh": "872.041793",
+      "published_lb_per_mwh": "872.042",
+      "delta_lb_per_mwh": "-0.000207",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "SRMV",
+      "generation_mwh": "176359169.826",
+      "co2_short_tons": "65228228.092",
+      "recalculated_lb_per_mwh": "739.720290",
+      "published_lb_per_mwh": "739.72",
+      "delta_lb_per_mwh": "0.000290",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "SRMW",
+      "generation_mwh": "105391939.282",
+      "co2_short_tons": "65334512.753",
+      "recalculated_lb_per_mwh": "1239.838895",
+      "published_lb_per_mwh": "1239.839",
+      "delta_lb_per_mwh": "-0.000105",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "SRSO",
+      "generation_mwh": "256144699.488",
+      "co2_short_tons": "107879089.335",
+      "recalculated_lb_per_mwh": "842.329274",
+      "published_lb_per_mwh": "842.329",
+      "delta_lb_per_mwh": "0.000274",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "SRTV",
+      "generation_mwh": "209324307.73",
+      "co2_short_tons": "93994898.715",
+      "recalculated_lb_per_mwh": "898.079155",
+      "published_lb_per_mwh": "898.079",
+      "delta_lb_per_mwh": "0.000155",
+      "matches_within_point_one_lb_per_mwh": true
+    },
+    {
+      "subregion": "SRVC",
+      "generation_mwh": "319478860.928",
+      "co2_short_tons": "94792347.165",
+      "recalculated_lb_per_mwh": "593.418587",
+      "published_lb_per_mwh": "593.419",
+      "delta_lb_per_mwh": "-0.000413",
+      "matches_within_point_one_lb_per_mwh": true
+    }
+  ]
+}
