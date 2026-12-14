@@ -153,3 +153,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - GaugeTandem: Compare paired historical USGS daily discharge with explicit missing and estimate qualifiers. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f376c35aef28e26760d3b975f76730d9954b68f8/releases/RE-HYDRO-PAIR-001/GaugeTandem-v0.1.0.zip
 
 - CountyBalance: Reconcile same-vintage historical county and state population estimates with authentic Census files. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/43614c305a1a8371e488af4c362d7d7839950c05/releases/RE-CIVIC-POP-002/CountyBalance-v0.1.0.zip
+
+- OutlineProof: Review and compare static HTML heading structure for accessibility workflows. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abd7a0db7e9ef3ac4644a8c3884835ff89d6a9a5/releases/RE-A11Y-HEADINGS-001/OutlineProof-v0.1.0.zip
