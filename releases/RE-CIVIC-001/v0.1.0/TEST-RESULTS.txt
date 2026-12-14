@@ -1,0 +1,13 @@
+test_access_unknown_not_guaranteed (test_directbound.Tests.test_access_unknown_not_guaranteed) ... ok
+test_actual_feed_and_independent_departures (test_directbound.Tests.test_actual_feed_and_independent_departures) ... ok
+test_after_midnight_loop_and_frequency (test_directbound.Tests.test_after_midnight_loop_and_frequency) ... ok
+test_bad_range_and_unknown_stop (test_directbound.Tests.test_bad_range_and_unknown_stop) ... ok
+test_cli_exact (test_directbound.Tests.test_cli_exact) ... ok
+test_departure_slice (test_directbound.Tests.test_departure_slice) ... ok
+test_gtfs_calendar_override (test_directbound.Tests.test_gtfs_calendar_override) ... ok
+test_require_trip_inactive_day (test_directbound.Tests.test_require_trip_inactive_day) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.131s
+
+OK

@@ -1,0 +1,119 @@
+{
+  "active_service_ids": [
+    "13_1"
+  ],
+  "agency_timezones": [
+    "America/Chicago"
+  ],
+  "destination": {
+    "id": "0:1111",
+    "name": "Ingleside HEB"
+  },
+  "excluded_trip_counts": {},
+  "feed_sha256": "a50673c904afc445ee90d2072d996ded54a0835e7a4aa7671cdb4a2183396a73",
+  "origin": {
+    "id": "0:1406",
+    "name": "11th @ Sandcastle"
+  },
+  "rides": [
+    {
+      "arrival_seconds": 30600,
+      "departure_seconds": 27900,
+      "ride_seconds": 2700,
+      "route_id": "95",
+      "service_arrival": "08:30:00",
+      "service_departure": "07:45:00",
+      "service_id": "13_1",
+      "timing_is_approximate": false,
+      "trip_id": "13_1262139",
+      "wheelchair_status": "unknown"
+    },
+    {
+      "arrival_seconds": 36600,
+      "departure_seconds": 33900,
+      "ride_seconds": 2700,
+      "route_id": "95",
+      "service_arrival": "10:10:00",
+      "service_departure": "09:25:00",
+      "service_id": "13_1",
+      "timing_is_approximate": false,
+      "trip_id": "13_1262138",
+      "wheelchair_status": "unknown"
+    },
+    {
+      "arrival_seconds": 42600,
+      "departure_seconds": 39900,
+      "ride_seconds": 2700,
+      "route_id": "95",
+      "service_arrival": "11:50:00",
+      "service_departure": "11:05:00",
+      "service_id": "13_1",
+      "timing_is_approximate": false,
+      "trip_id": "13_1262137",
+      "wheelchair_status": "unknown"
+    },
+    {
+      "arrival_seconds": 59400,
+      "departure_seconds": 56700,
+      "ride_seconds": 2700,
+      "route_id": "95",
+      "service_arrival": "16:30:00",
+      "service_departure": "15:45:00",
+      "service_id": "13_1",
+      "timing_is_approximate": false,
+      "trip_id": "13_1262145",
+      "wheelchair_status": "unknown"
+    },
+    {
+      "arrival_seconds": 65400,
+      "departure_seconds": 62700,
+      "ride_seconds": 2700,
+      "route_id": "95",
+      "service_arrival": "18:10:00",
+      "service_departure": "17:25:00",
+      "service_id": "13_1",
+      "timing_is_approximate": false,
+      "trip_id": "13_1262144",
+      "wheelchair_status": "unknown"
+    },
+    {
+      "arrival_seconds": 71400,
+      "departure_seconds": 68700,
+      "ride_seconds": 2700,
+      "route_id": "95",
+      "service_arrival": "19:50:00",
+      "service_departure": "19:05:00",
+      "service_id": "13_1",
+      "timing_is_approximate": false,
+      "trip_id": "13_1262143",
+      "wheelchair_status": "unknown"
+    },
+    {
+      "arrival_seconds": 77400,
+      "departure_seconds": 74700,
+      "ride_seconds": 2700,
+      "route_id": "95",
+      "service_arrival": "21:30:00",
+      "service_departure": "20:45:00",
+      "service_id": "13_1",
+      "timing_is_approximate": false,
+      "trip_id": "13_1262149",
+      "wheelchair_status": "unknown"
+    },
+    {
+      "arrival_seconds": 83100,
+      "departure_seconds": 80400,
+      "ride_seconds": 2700,
+      "route_id": "95",
+      "service_arrival": "23:05:00",
+      "service_departure": "22:20:00",
+      "service_id": "13_1",
+      "timing_is_approximate": false,
+      "trip_id": "13_1262150",
+      "wheelchair_status": "unknown"
+    }
+  ],
+  "schema": "directbound/1",
+  "service_date": "2026-08-24",
+  "trip_count": 8
+}
