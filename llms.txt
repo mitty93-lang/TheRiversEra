@@ -95,3 +95,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - PolyMoment: exact planar polygon geometry. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6da9fbef84f337f43c8e412e0f195399fcbacad4/releases/RE-CENTROID-001/PolyMoment-v0.1.0.zip
 
 - EditTrace: offline minimum text edits. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c0eb3d0ff58cdff8f0422a3762baa73a7debf291/releases/RE-EDIT-001/EditTrace-v0.1.0.zip
+
+- QuantileBench: Compares three sample percentile conventions using exact arithmetic. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55502624477a68012fe47878754b0b49a1be7e5c/releases/RE-QUANT-001/QuantileBench-v0.1.0.zip

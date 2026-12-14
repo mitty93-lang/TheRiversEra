@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-QUANT-001",
+  "name": "QuantileBench",
+  "version": "0.1.0",
+  "source": "releases/RE-QUANT-001/v0.1.0",
+  "archive": "releases/RE-QUANT-001/QuantileBench-v0.1.0.zip",
+  "project_page": "projects/quantilebench/README.md",
+  "version_page": "releases/RE-QUANT-001/v0.1.0/README.md",
+  "evidence": "Compares three sample percentile conventions using exact arithmetic.",
+  "tests": 6,
+  "artifact_commit": "55502624477a68012fe47878754b0b49a1be7e5c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55502624477a68012fe47878754b0b49a1be7e5c/releases/RE-QUANT-001/QuantileBench-v0.1.0.zip",
+  "sha256": "b8c09042e75562fd31033a35a298abed51679cee46e1779a0e5790264146d23d",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T02:20:00Z",
+  "archive_bytes": 5112,
+  "expected_parent": "de924ff7388e71eca9ba8873a0a965d2f6c448be",
+  "reference": "https://doi.org/10.1080/00031305.1996.10473566"
+}
