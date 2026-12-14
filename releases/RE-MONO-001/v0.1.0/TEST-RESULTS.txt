@@ -1,0 +1,15 @@
+test_certifier_detects_perturbations (test_monofit.MonoTests.test_certifier_detects_perturbations) ... ok
+test_cli (test_monofit.MonoTests.test_cli) ... ok
+test_equal_means_merge (test_monofit.MonoTests.test_equal_means_merge) ... ok
+test_exhaustive_small_profiles (test_monofit.MonoTests.test_exhaustive_small_profiles) ... ok
+test_fraction_not_rounded (test_monofit.MonoTests.test_fraction_not_rounded) ... ok
+test_malformed_inputs (test_monofit.MonoTests.test_malformed_inputs) ... ok
+test_positive_weight_scale_invariance (test_monofit.MonoTests.test_positive_weight_scale_invariance) ... ok
+test_reverse_order_duality (test_monofit.MonoTests.test_reverse_order_duality) ... ok
+test_single_and_long_descending (test_monofit.MonoTests.test_single_and_long_descending) ... ok
+test_weighted_closed_form (test_monofit.MonoTests.test_weighted_closed_form) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.203s
+
+OK

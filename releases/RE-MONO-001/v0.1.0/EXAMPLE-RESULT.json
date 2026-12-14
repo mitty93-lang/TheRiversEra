@@ -1,0 +1,49 @@
+{
+  "direction": "up",
+  "optimality_certificate": "exact",
+  "weighted_squared_error_decimal": "3.50",
+  "blocks": [
+    {
+      "first_point": "sample A",
+      "last_point": "sample B",
+      "weight_exact": "4",
+      "fitted_exact": "17/2"
+    },
+    {
+      "first_point": "sample C",
+      "last_point": "sample D",
+      "weight_exact": "2",
+      "fitted_exact": "21/2"
+    }
+  ],
+  "rows": [
+    {
+      "point": "sample A",
+      "observed_exact": "10",
+      "weight_exact": "1",
+      "fitted_exact": "17/2",
+      "fitted_decimal": "8.5"
+    },
+    {
+      "point": "sample B",
+      "observed_exact": "8",
+      "weight_exact": "3",
+      "fitted_exact": "17/2",
+      "fitted_decimal": "8.5"
+    },
+    {
+      "point": "sample C",
+      "observed_exact": "11",
+      "weight_exact": "1",
+      "fitted_exact": "21/2",
+      "fitted_decimal": "10.5"
+    },
+    {
+      "point": "sample D",
+      "observed_exact": "10",
+      "weight_exact": "1",
+      "fitted_exact": "21/2",
+      "fitted_decimal": "10.5"
+    }
+  ]
+}
