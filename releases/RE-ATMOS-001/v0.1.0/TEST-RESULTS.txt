@@ -1,0 +1,13 @@
+test_cli_exact_archive (test_carbonproof.Tests.test_cli_exact_archive) ... ok
+test_duplicate_month_fails (test_carbonproof.Tests.test_duplicate_month_fails) ... ok
+test_full_independent_decimal_ledger (test_carbonproof.Tests.test_full_independent_decimal_ledger) ... ok
+test_incomplete_period (test_carbonproof.Tests.test_incomplete_period) ... ok
+test_published_control_2025 (test_carbonproof.Tests.test_published_control_2025) ... ok
+test_relocation_and_historical_labels (test_carbonproof.Tests.test_relocation_and_historical_labels) ... ok
+test_tampered_annual_strict_exit (test_carbonproof.Tests.test_tampered_annual_strict_exit) ... ok
+test_unpublished_complete_window_distinguished (test_carbonproof.Tests.test_unpublished_complete_window_distinguished) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.233s
+
+OK

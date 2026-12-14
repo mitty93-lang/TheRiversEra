@@ -1,0 +1,3902 @@
+{
+  "annual_sha256": "955404e3b4f010509f20df6af9af6f50db09ac7f78dc961cb674fa8f756211bc",
+  "monthly_sha256": "163cadae3baa6dec7d3ae066108b50d1018a78447b1b6fc2b6e3936465549d16",
+  "observed_only": false,
+  "rounding_tolerance_ppm_per_year": "3/200",
+  "schema": "carbonproof/1",
+  "series": "NOAA Mauna Loa published record",
+  "status_counts": {
+    "difference": 0,
+    "incomplete-month-window": 0,
+    "match": 67,
+    "unpublished-year": 0
+  },
+  "years": [
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "0.9400",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.9375",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "315.2100",
+          "month": "1958-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "315.4300",
+          "month": "1958-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "315.5200",
+          "month": "1959-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "315.8400",
+          "month": "1959-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.6900",
+          "month": "1959-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.3500",
+          "month": "1959-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.3800",
+          "month": "1960-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.3300",
+          "month": "1960-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1959
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "0.5000",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.4975",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.6900",
+          "month": "1959-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.3500",
+          "month": "1959-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.3800",
+          "month": "1960-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.3300",
+          "month": "1960-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.8900",
+          "month": "1960-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.9600",
+          "month": "1960-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.8400",
+          "month": "1961-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "317.0500",
+          "month": "1961-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1960
+    },
+    {
+      "difference_ppm_per_year": "-0.0050",
+      "published_ppm_per_year": "0.9600",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.9550",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.8900",
+          "month": "1960-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.9600",
+          "month": "1960-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "316.8400",
+          "month": "1961-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "317.0500",
+          "month": "1961-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.0000",
+          "month": "1961-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "317.7800",
+          "month": "1961-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "317.8900",
+          "month": "1962-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "317.8900",
+          "month": "1962-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1961
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "0.6500",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.6500",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.0000",
+          "month": "1961-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "317.7800",
+          "month": "1961-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "317.8900",
+          "month": "1962-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "317.8900",
+          "month": "1962-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.5900",
+          "month": "1962-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.4700",
+          "month": "1962-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.6900",
+          "month": "1963-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.4100",
+          "month": "1963-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1962
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "0.7100",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.7100",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.5900",
+          "month": "1962-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.4700",
+          "month": "1962-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.6900",
+          "month": "1963-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.4100",
+          "month": "1963-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.9800",
+          "month": "1963-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.1300",
+          "month": "1963-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.5200",
+          "month": "1964-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.3700",
+          "month": "1964-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1963
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "0.3100",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.3125",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "318.9800",
+          "month": "1963-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.1300",
+          "month": "1963-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.5200",
+          "month": "1964-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.3700",
+          "month": "1964-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.5900",
+          "month": "1964-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.4900",
+          "month": "1964-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.3800",
+          "month": "1965-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.7900",
+          "month": "1965-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1964
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.0600",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.0625",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.5900",
+          "month": "1964-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.4900",
+          "month": "1964-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.3800",
+          "month": "1965-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "319.7900",
+          "month": "1965-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "320.7900",
+          "month": "1965-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "320.2000",
+          "month": "1965-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "320.5700",
+          "month": "1966-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "320.9400",
+          "month": "1966-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1965
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.2800",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.2825",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "320.7900",
+          "month": "1965-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "320.2000",
+          "month": "1965-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "320.5700",
+          "month": "1966-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "320.9400",
+          "month": "1966-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "321.7100",
+          "month": "1966-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "321.8100",
+          "month": "1966-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.2800",
+          "month": "1967-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "321.8300",
+          "month": "1967-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1966
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "0.6900",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.6900",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "321.7100",
+          "month": "1966-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "321.8100",
+          "month": "1966-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.2800",
+          "month": "1967-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "321.8300",
+          "month": "1967-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.6600",
+          "month": "1967-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.7400",
+          "month": "1967-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.5100",
+          "month": "1968-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.4800",
+          "month": "1968-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1967
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.0600",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.0625",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.6600",
+          "month": "1967-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.7400",
+          "month": "1967-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.5100",
+          "month": "1968-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "322.4800",
+          "month": "1968-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "323.2600",
+          "month": "1968-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "323.6800",
+          "month": "1968-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "323.9500",
+          "month": "1969-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "323.7500",
+          "month": "1969-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1968
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "1.3500",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.3475",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "323.2600",
+          "month": "1968-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "323.6800",
+          "month": "1968-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "323.9500",
+          "month": "1969-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "323.7500",
+          "month": "1969-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "324.8000",
+          "month": "1969-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "324.9100",
+          "month": "1969-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "325.0100",
+          "month": "1970-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "325.3100",
+          "month": "1970-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1969
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "1.0000",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.9975",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "324.8000",
+          "month": "1969-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "324.9100",
+          "month": "1969-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "325.0100",
+          "month": "1970-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "325.3100",
+          "month": "1970-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "325.9600",
+          "month": "1970-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "325.9300",
+          "month": "1970-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.1200",
+          "month": "1971-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.0100",
+          "month": "1971-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1970
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "0.8000",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.8025",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "325.9600",
+          "month": "1970-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "325.9300",
+          "month": "1970-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.1200",
+          "month": "1971-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.0100",
+          "month": "1971-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.7500",
+          "month": "1971-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.8100",
+          "month": "1971-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.7100",
+          "month": "1972-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.9600",
+          "month": "1972-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1971
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "1.7400",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.7400",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.7500",
+          "month": "1971-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.8100",
+          "month": "1971-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.7100",
+          "month": "1972-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "326.9600",
+          "month": "1972-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "328.4600",
+          "month": "1972-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "328.3500",
+          "month": "1972-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "328.4900",
+          "month": "1973-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "328.8900",
+          "month": "1973-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1972
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "1.1800",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.1800",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "328.4600",
+          "month": "1972-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "328.3500",
+          "month": "1972-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "328.4900",
+          "month": "1973-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "328.8900",
+          "month": "1973-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "330.1300",
+          "month": "1973-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "329.4500",
+          "month": "1973-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "329.3000",
+          "month": "1974-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "330.0300",
+          "month": "1974-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1973
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "0.9600",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.9575",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "330.1300",
+          "month": "1973-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "329.4500",
+          "month": "1973-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "329.3000",
+          "month": "1974-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "historical-coverage-unspecified",
+          "deseasonalized_ppm": "330.0300",
+          "month": "1974-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "330.5000",
+          "month": "1974-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "330.5500",
+          "month": "1974-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "330.8400",
+          "month": "1975-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "330.8500",
+          "month": "1975-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1974
+    },
+    {
+      "difference_ppm_per_year": "0.0050",
+      "published_ppm_per_year": "1.0900",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.0950",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "330.5000",
+          "month": "1974-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "330.5500",
+          "month": "1974-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "330.8400",
+          "month": "1975-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "330.8500",
+          "month": "1975-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "331.5700",
+          "month": "1975-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "interpolated-or-no-valid-coverage",
+          "deseasonalized_ppm": "331.7400",
+          "month": "1975-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "331.6700",
+          "month": "1976-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.1400",
+          "month": "1976-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1975
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "0.7900",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.7925",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "331.5700",
+          "month": "1975-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "interpolated-or-no-valid-coverage",
+          "deseasonalized_ppm": "331.7400",
+          "month": "1975-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "331.6700",
+          "month": "1976-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.1400",
+          "month": "1976-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.3500",
+          "month": "1976-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.5900",
+          "month": "1976-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.7700",
+          "month": "1977-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.5800",
+          "month": "1977-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1976
+    },
+    {
+      "difference_ppm_per_year": "-0.0050",
+      "published_ppm_per_year": "2.1500",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.1450",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.3500",
+          "month": "1976-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.5900",
+          "month": "1976-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.7700",
+          "month": "1977-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "332.5800",
+          "month": "1977-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "334.6800",
+          "month": "1977-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "334.5800",
+          "month": "1977-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "335.0100",
+          "month": "1978-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "334.6000",
+          "month": "1978-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1977
+    },
+    {
+      "difference_ppm_per_year": "-0.0075",
+      "published_ppm_per_year": "1.3100",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.3025",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "334.6800",
+          "month": "1977-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "334.5800",
+          "month": "1977-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "335.0100",
+          "month": "1978-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "334.6000",
+          "month": "1978-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "335.9900",
+          "month": "1978-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "335.8700",
+          "month": "1978-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "336.2200",
+          "month": "1979-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "336.0000",
+          "month": "1979-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1978
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "1.8300",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.8300",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "335.9900",
+          "month": "1978-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "335.8700",
+          "month": "1978-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "336.2200",
+          "month": "1979-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "336.0000",
+          "month": "1979-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "337.5900",
+          "month": "1979-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "337.8300",
+          "month": "1979-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "338.1300",
+          "month": "1980-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "337.8500",
+          "month": "1980-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1979
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "1.6800",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.6800",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "337.5900",
+          "month": "1979-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "337.8300",
+          "month": "1979-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "338.1300",
+          "month": "1980-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "337.8500",
+          "month": "1980-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "339.4600",
+          "month": "1980-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "339.2600",
+          "month": "1980-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "339.4200",
+          "month": "1981-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "339.9800",
+          "month": "1981-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1980
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.4300",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.4325",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "339.4600",
+          "month": "1980-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "339.2600",
+          "month": "1980-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "339.4200",
+          "month": "1981-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "339.9800",
+          "month": "1981-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "340.7500",
+          "month": "1981-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "340.8500",
+          "month": "1981-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.0900",
+          "month": "1982-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.1600",
+          "month": "1982-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1981
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "0.8600",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.8600",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "340.7500",
+          "month": "1981-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "340.8500",
+          "month": "1981-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.0900",
+          "month": "1982-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.1600",
+          "month": "1982-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.5900",
+          "month": "1982-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.7000",
+          "month": "1982-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.7500",
+          "month": "1983-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "342.2500",
+          "month": "1983-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1982
+    },
+    {
+      "difference_ppm_per_year": "0.0050",
+      "published_ppm_per_year": "2.3600",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.3650",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.5900",
+          "month": "1982-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.7000",
+          "month": "1982-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "341.7500",
+          "month": "1983-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "342.2500",
+          "month": "1983-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "343.9200",
+          "month": "1983-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "344.1200",
+          "month": "1983-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "344.3200",
+          "month": "1984-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "344.3900",
+          "month": "1984-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1983
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.5100",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.5125",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "343.9200",
+          "month": "1983-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "344.1200",
+          "month": "1983-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "344.3200",
+          "month": "1984-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "344.3900",
+          "month": "1984-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "345.4100",
+          "month": "1984-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "345.8800",
+          "month": "1984-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "345.5900",
+          "month": "1985-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "345.9200",
+          "month": "1985-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1984
+    },
+    {
+      "difference_ppm_per_year": "-0.0050",
+      "published_ppm_per_year": "1.2200",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.2150",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "345.4100",
+          "month": "1984-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "345.8800",
+          "month": "1984-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "345.5900",
+          "month": "1985-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "345.9200",
+          "month": "1985-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "346.8200",
+          "month": "1985-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "347.0400",
+          "month": "1985-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "346.8200",
+          "month": "1986-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "346.9800",
+          "month": "1986-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1985
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "1.4700",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.4700",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "346.8200",
+          "month": "1985-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "347.0400",
+          "month": "1985-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "346.8200",
+          "month": "1986-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "346.9800",
+          "month": "1986-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "348.2800",
+          "month": "1986-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "348.3600",
+          "month": "1986-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "348.6600",
+          "month": "1987-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "348.2400",
+          "month": "1987-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1986
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "2.0600",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.0575",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "348.2800",
+          "month": "1986-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "348.3600",
+          "month": "1986-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "348.6600",
+          "month": "1987-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "348.2400",
+          "month": "1987-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "350.1500",
+          "month": "1987-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "350.1400",
+          "month": "1987-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "350.4900",
+          "month": "1988-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "350.9900",
+          "month": "1988-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1987
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "2.2400",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.2400",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "350.1500",
+          "month": "1987-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "350.1400",
+          "month": "1987-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "350.4900",
+          "month": "1988-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "350.9900",
+          "month": "1988-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "352.5300",
+          "month": "1988-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "352.5200",
+          "month": "1988-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "352.9900",
+          "month": "1989-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "352.6900",
+          "month": "1989-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1988
+    },
+    {
+      "difference_ppm_per_year": "-0.0050",
+      "published_ppm_per_year": "1.2400",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.2350",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "352.5300",
+          "month": "1988-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "352.5200",
+          "month": "1988-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "352.9900",
+          "month": "1989-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "352.6900",
+          "month": "1989-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "353.6800",
+          "month": "1989-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "353.8400",
+          "month": "1989-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "353.7800",
+          "month": "1990-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "354.3700",
+          "month": "1990-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1989
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "1.2000",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.1975",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "353.6800",
+          "month": "1989-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "353.8400",
+          "month": "1989-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "353.7800",
+          "month": "1990-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "354.3700",
+          "month": "1990-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "355.1800",
+          "month": "1990-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "355.2600",
+          "month": "1990-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "354.9100",
+          "month": "1991-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "355.1100",
+          "month": "1991-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1990
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "1.0500",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.0475",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "355.1800",
+          "month": "1990-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "355.2600",
+          "month": "1990-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "354.9100",
+          "month": "1991-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "355.1100",
+          "month": "1991-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "355.8700",
+          "month": "1991-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.0200",
+          "month": "1991-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.2900",
+          "month": "1992-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.4700",
+          "month": "1992-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1991
+    },
+    {
+      "difference_ppm_per_year": "-0.0075",
+      "published_ppm_per_year": "0.4900",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.4825",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "355.8700",
+          "month": "1991-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.0200",
+          "month": "1991-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.2900",
+          "month": "1992-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.4700",
+          "month": "1992-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.4800",
+          "month": "1992-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.5000",
+          "month": "1992-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "357.0600",
+          "month": "1993-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.5400",
+          "month": "1993-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1992
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.3600",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.3625",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.4800",
+          "month": "1992-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.5000",
+          "month": "1992-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "357.0600",
+          "month": "1993-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "356.5400",
+          "month": "1993-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "357.6500",
+          "month": "1993-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "357.9200",
+          "month": "1993-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "358.2500",
+          "month": "1994-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "358.2100",
+          "month": "1994-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1993
+    },
+    {
+      "difference_ppm_per_year": "0.0050",
+      "published_ppm_per_year": "1.9500",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.9550",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "357.6500",
+          "month": "1993-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "357.9200",
+          "month": "1993-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "358.2500",
+          "month": "1994-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "358.2100",
+          "month": "1994-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "359.8000",
+          "month": "1994-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "359.9600",
+          "month": "1994-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "359.9100",
+          "month": "1995-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "360.1800",
+          "month": "1995-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1994
+    },
+    {
+      "difference_ppm_per_year": "-0.0050",
+      "published_ppm_per_year": "2.0100",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.0050",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "359.8000",
+          "month": "1994-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "359.9600",
+          "month": "1994-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "359.9100",
+          "month": "1995-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "360.1800",
+          "month": "1995-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "361.7500",
+          "month": "1995-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "361.6700",
+          "month": "1995-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "361.9800",
+          "month": "1996-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "362.4700",
+          "month": "1996-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1995
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.2400",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.2425",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "361.7500",
+          "month": "1995-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "361.6700",
+          "month": "1995-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "361.9800",
+          "month": "1996-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "362.4700",
+          "month": "1996-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "363.1800",
+          "month": "1996-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "363.2300",
+          "month": "1996-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "363.0300",
+          "month": "1997-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "363.4000",
+          "month": "1997-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1996
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "1.9100",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.9075",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "363.1800",
+          "month": "1996-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "363.2300",
+          "month": "1996-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "363.0300",
+          "month": "1997-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "363.4000",
+          "month": "1997-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "364.7100",
+          "month": "1997-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "365.2800",
+          "month": "1997-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "365.1900",
+          "month": "1998-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "365.2900",
+          "month": "1998-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1997
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "2.9700",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.9675",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "364.7100",
+          "month": "1997-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "365.2800",
+          "month": "1997-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "365.1900",
+          "month": "1998-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "365.2900",
+          "month": "1998-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "367.7000",
+          "month": "1998-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.0500",
+          "month": "1998-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.1300",
+          "month": "1999-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.4600",
+          "month": "1999-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1998
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "0.9200",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "0.9200",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "367.7000",
+          "month": "1998-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.0500",
+          "month": "1998-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.1300",
+          "month": "1999-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.4600",
+          "month": "1999-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.8600",
+          "month": "1999-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.9300",
+          "month": "1999-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "369.2400",
+          "month": "2000-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.9900",
+          "month": "2000-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 1999
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "1.6200",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.6175",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.8600",
+          "month": "1999-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.9300",
+          "month": "1999-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "369.2400",
+          "month": "2000-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "368.9900",
+          "month": "2000-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "370.4800",
+          "month": "2000-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "370.4600",
+          "month": "2000-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "370.6000",
+          "month": "2001-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "370.9500",
+          "month": "2001-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2000
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.6200",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.6225",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "370.4800",
+          "month": "2000-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "370.4600",
+          "month": "2000-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "370.6000",
+          "month": "2001-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "370.9500",
+          "month": "2001-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "371.9200",
+          "month": "2001-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "372.0900",
+          "month": "2001-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "372.4800",
+          "month": "2002-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "372.4900",
+          "month": "2002-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2001
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "2.5100",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.5075",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "371.9200",
+          "month": "2001-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "372.0900",
+          "month": "2001-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "372.4800",
+          "month": "2002-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "372.4900",
+          "month": "2002-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "374.5200",
+          "month": "2002-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "374.7200",
+          "month": "2002-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "374.8200",
+          "month": "2003-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "374.9500",
+          "month": "2003-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2002
+    },
+    {
+      "difference_ppm_per_year": "0.0050",
+      "published_ppm_per_year": "2.2600",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.2650",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "374.5200",
+          "month": "2002-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "374.7200",
+          "month": "2002-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "374.8200",
+          "month": "2003-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "374.9500",
+          "month": "2003-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "376.9900",
+          "month": "2003-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "376.9300",
+          "month": "2003-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "376.9600",
+          "month": "2004-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "377.1900",
+          "month": "2004-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2003
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.5900",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.5925",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "376.9900",
+          "month": "2003-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "376.9300",
+          "month": "2003-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "376.9600",
+          "month": "2004-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "377.1900",
+          "month": "2004-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "378.4900",
+          "month": "2004-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "378.4800",
+          "month": "2004-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "378.3700",
+          "month": "2005-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "379.1000",
+          "month": "2005-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2004
+    },
+    {
+      "difference_ppm_per_year": "-0.0075",
+      "published_ppm_per_year": "2.5700",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.5625",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "378.4900",
+          "month": "2004-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "378.4800",
+          "month": "2004-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "378.3700",
+          "month": "2005-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "379.1000",
+          "month": "2005-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "380.6900",
+          "month": "2005-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "381.0900",
+          "month": "2005-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "381.3300",
+          "month": "2006-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "381.5800",
+          "month": "2006-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2005
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.6900",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.6925",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "380.6900",
+          "month": "2005-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "381.0900",
+          "month": "2005-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "381.3300",
+          "month": "2006-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "381.5800",
+          "month": "2006-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "382.5200",
+          "month": "2006-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "382.8400",
+          "month": "2006-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "382.8800",
+          "month": "2007-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "383.2200",
+          "month": "2007-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2006
+    },
+    {
+      "difference_ppm_per_year": "-0.0075",
+      "published_ppm_per_year": "2.3200",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.3125",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "382.5200",
+          "month": "2006-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "382.8400",
+          "month": "2006-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "382.8800",
+          "month": "2007-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "383.2200",
+          "month": "2007-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "384.9000",
+          "month": "2007-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "385.0700",
+          "month": "2007-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "385.5400",
+          "month": "2008-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "385.2000",
+          "month": "2008-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2007
+    },
+    {
+      "difference_ppm_per_year": "0.0050",
+      "published_ppm_per_year": "1.5400",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.5450",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "384.9000",
+          "month": "2007-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "385.0700",
+          "month": "2007-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "385.5400",
+          "month": "2008-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "385.2000",
+          "month": "2008-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "386.5800",
+          "month": "2008-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "386.6400",
+          "month": "2008-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "386.8600",
+          "month": "2009-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "386.8100",
+          "month": "2009-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2008
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "2.0000",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.9975",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "386.5800",
+          "month": "2008-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "386.6400",
+          "month": "2008-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "386.8600",
+          "month": "2009-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "386.8100",
+          "month": "2009-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "388.3600",
+          "month": "2009-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "388.4300",
+          "month": "2009-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "388.6200",
+          "month": "2010-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "389.4700",
+          "month": "2010-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2009
+    },
+    {
+      "difference_ppm_per_year": "0.0050",
+      "published_ppm_per_year": "2.3000",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.3050",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "388.3600",
+          "month": "2009-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "388.4300",
+          "month": "2009-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "388.6200",
+          "month": "2010-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "389.4700",
+          "month": "2010-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "390.9900",
+          "month": "2010-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "390.8000",
+          "month": "2010-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "391.1900",
+          "month": "2011-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "391.1200",
+          "month": "2011-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2010
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "1.9200",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.9175",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "390.9900",
+          "month": "2010-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "390.8000",
+          "month": "2010-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "391.1900",
+          "month": "2011-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "391.1200",
+          "month": "2011-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "392.6400",
+          "month": "2011-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "392.8600",
+          "month": "2011-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "393.0700",
+          "month": "2012-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "393.2000",
+          "month": "2012-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2011
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "2.6500",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.6500",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "392.6400",
+          "month": "2011-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "392.8600",
+          "month": "2011-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "393.0700",
+          "month": "2012-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "393.2000",
+          "month": "2012-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "395.2500",
+          "month": "2012-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "395.2700",
+          "month": "2012-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "395.6200",
+          "month": "2013-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "396.2300",
+          "month": "2013-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2012
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "1.9900",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.9875",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "395.2500",
+          "month": "2012-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "395.2700",
+          "month": "2012-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "395.6200",
+          "month": "2013-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "396.2300",
+          "month": "2013-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "397.3500",
+          "month": "2013-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "397.7800",
+          "month": "2013-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "397.7400",
+          "month": "2014-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "397.4500",
+          "month": "2014-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2013
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "2.1700",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.1675",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "397.3500",
+          "month": "2013-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "397.7800",
+          "month": "2013-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "397.7400",
+          "month": "2014-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "397.4500",
+          "month": "2014-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "399.4900",
+          "month": "2014-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "399.8100",
+          "month": "2014-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "399.9200",
+          "month": "2015-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "399.7700",
+          "month": "2015-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "difference_ppm_per_year": "0.0050",
+      "published_ppm_per_year": "2.9500",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.9550",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "399.4900",
+          "month": "2014-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "399.8100",
+          "month": "2014-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "399.9200",
+          "month": "2015-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "399.7700",
+          "month": "2015-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "402.2400",
+          "month": "2015-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "402.7200",
+          "month": "2015-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "402.4500",
+          "month": "2016-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "403.4000",
+          "month": "2016-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "difference_ppm_per_year": "-0.0050",
+      "published_ppm_per_year": "3.0300",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "3.0250",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "402.2400",
+          "month": "2015-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "402.7200",
+          "month": "2015-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "402.4500",
+          "month": "2016-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "403.4000",
+          "month": "2016-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "405.7400",
+          "month": "2016-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "405.3300",
+          "month": "2016-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "406.0400",
+          "month": "2017-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "405.8000",
+          "month": "2017-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "1.9000",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.9000",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "405.7400",
+          "month": "2016-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "405.3300",
+          "month": "2016-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "406.0400",
+          "month": "2017-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "405.8000",
+          "month": "2017-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "407.3600",
+          "month": "2017-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "407.7100",
+          "month": "2017-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "407.8300",
+          "month": "2018-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "407.6100",
+          "month": "2018-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "difference_ppm_per_year": "-0.0050",
+      "published_ppm_per_year": "2.8500",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.8450",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "407.3600",
+          "month": "2017-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "407.7100",
+          "month": "2017-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "407.8300",
+          "month": "2018-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "407.6100",
+          "month": "2018-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "410.2400",
+          "month": "2018-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "409.9900",
+          "month": "2018-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "410.6900",
+          "month": "2019-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "410.9700",
+          "month": "2019-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "2.4900",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.4875",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "410.2400",
+          "month": "2018-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "409.9900",
+          "month": "2018-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "410.6900",
+          "month": "2019-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "410.9700",
+          "month": "2019-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "412.5000",
+          "month": "2019-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "412.7100",
+          "month": "2019-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "413.2200",
+          "month": "2020-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "413.4100",
+          "month": "2020-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "difference_ppm_per_year": "0.0050",
+      "published_ppm_per_year": "2.3000",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.3050",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "412.5000",
+          "month": "2019-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "412.7100",
+          "month": "2019-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "413.2200",
+          "month": "2020-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "413.4100",
+          "month": "2020-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "415.1200",
+          "month": "2020-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "414.9100",
+          "month": "2020-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "415.2300",
+          "month": "2021-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "415.8000",
+          "month": "2021-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2020
+    },
+    {
+      "difference_ppm_per_year": "0.0050",
+      "published_ppm_per_year": "2.3500",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.3550",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "415.1200",
+          "month": "2020-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "414.9100",
+          "month": "2020-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "415.2300",
+          "month": "2021-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "415.8000",
+          "month": "2021-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "416.9300",
+          "month": "2021-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "417.3700",
+          "month": "2021-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "417.8600",
+          "month": "2022-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "418.3200",
+          "month": "2022-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "1.8400",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "1.8425",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "416.9300",
+          "month": "2021-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "417.3700",
+          "month": "2021-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "417.8600",
+          "month": "2022-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "418.3200",
+          "month": "2022-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "419.5100",
+          "month": "2022-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "419.7900",
+          "month": "2022-12",
+          "relocation_period": true
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "419.2000",
+          "month": "2023-01",
+          "relocation_period": true
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "419.3500",
+          "month": "2023-02",
+          "relocation_period": true
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "difference_ppm_per_year": "0.0000",
+      "published_ppm_per_year": "3.3200",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "3.3200",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "419.5100",
+          "month": "2022-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "419.7900",
+          "month": "2022-12",
+          "relocation_period": true
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "419.2000",
+          "month": "2023-01",
+          "relocation_period": true
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "419.3500",
+          "month": "2023-02",
+          "relocation_period": true
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "422.4400",
+          "month": "2023-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "422.5800",
+          "month": "2023-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "422.5200",
+          "month": "2024-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "423.5900",
+          "month": "2024-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2023
+    },
+    {
+      "difference_ppm_per_year": "0.0025",
+      "published_ppm_per_year": "3.3300",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "3.3325",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "422.4400",
+          "month": "2023-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "422.5800",
+          "month": "2023-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "422.5200",
+          "month": "2024-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "423.5900",
+          "month": "2024-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "425.8300",
+          "month": "2024-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "426.1300",
+          "month": "2024-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "426.3700",
+          "month": "2025-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "426.1300",
+          "month": "2025-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "difference_ppm_per_year": "-0.0025",
+      "published_ppm_per_year": "2.2300",
+      "published_uncertainty_ppm_per_year": "0.1100",
+      "reconstructed_ppm_per_year": "2.2275",
+      "status": "match",
+      "window_months": [
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "425.8300",
+          "month": "2024-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "426.1300",
+          "month": "2024-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "426.3700",
+          "month": "2025-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "426.1300",
+          "month": "2025-02",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "428.4400",
+          "month": "2025-11",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "428.2100",
+          "month": "2025-12",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "428.3300",
+          "month": "2026-01",
+          "relocation_period": false
+        },
+        {
+          "coverage": "observed",
+          "deseasonalized_ppm": "428.3900",
+          "month": "2026-02",
+          "relocation_period": false
+        }
+      ],
+      "year": 2025
+    }
+  ]
+}
