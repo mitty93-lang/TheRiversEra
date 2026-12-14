@@ -1,0 +1,1 @@
+Clean archive acceptance: actual inventory + Unicode vector CLI matched; malformed inventory exited 2 with no report.

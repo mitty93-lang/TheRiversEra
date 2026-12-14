@@ -1,0 +1,11 @@
+test_bad_input (test_nfcinventory.Checks.test_bad_input) ... ok
+test_canonical_and_exact (test_nfcinventory.Checks.test_canonical_and_exact) ... ok
+test_independent_node (test_nfcinventory.Checks.test_independent_node) ... ok
+test_mismatch_control (test_nfcinventory.Checks.test_mismatch_control) ... ok
+test_no_case_or_compatibility_folding (test_nfcinventory.Checks.test_no_case_or_compatibility_folding) ... ok
+test_projected_official_vectors (test_nfcinventory.Checks.test_projected_official_vectors) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
