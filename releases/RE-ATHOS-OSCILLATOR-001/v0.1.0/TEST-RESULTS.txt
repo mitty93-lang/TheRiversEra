@@ -1,0 +1,9 @@
+test_independent_update (test_oscillator.Oscillator.test_independent_update) ... ok
+test_invalid (test_oscillator.Oscillator.test_invalid) ... ok
+test_reference (test_oscillator.Oscillator.test_reference) ... ok
+test_signed_reverse (test_oscillator.Oscillator.test_signed_reverse) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

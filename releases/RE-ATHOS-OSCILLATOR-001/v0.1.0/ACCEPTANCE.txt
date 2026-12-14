@@ -1,0 +1,1 @@
+Clean isolated archive: ordinary exact oscillator workflow passes; negative stiffness exits 2 and emits no success report.
