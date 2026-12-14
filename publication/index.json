@@ -1277,6 +1277,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7228fd73cf3e12c3d4da23c71601e6f9ef976c28/releases/RE-REMOTE-PIXEL-001/PixelUnits-v0.1.0.zip",
       "sha256": "3ffb66b38d4610e1ab2eef6b683ab6312735df5899fdd1dcdd9f02f1f0692a13",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ENSO-ARCHIVE-001",
+      "name": "SeasonWeave",
+      "version": "0.1.0",
+      "source": "releases/RE-ENSO-ARCHIVE-001/v0.1.0",
+      "archive": "releases/RE-ENSO-ARCHIVE-001/SeasonWeave-v0.1.0.zip",
+      "project_page": "projects/seasonweave/README.md",
+      "version_page": "releases/RE-ENSO-ARCHIVE-001/v0.1.0/README.md",
+      "evidence": "Reconstruct historical NOAA ocean temperature anomaly episodes from local archival records.",
+      "tests": 6,
+      "artifact_commit": "eb9a2b0d9fe1d1e09058bc94edd9b1b3a8c82a2f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb9a2b0d9fe1d1e09058bc94edd9b1b3a8c82a2f/releases/RE-ENSO-ARCHIVE-001/SeasonWeave-v0.1.0.zip",
+      "sha256": "e9862be88ac5f5beb439bfce296dc8ad6e0cf42003f37b2b9591ba1720b11d17",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
