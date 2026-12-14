@@ -1,0 +1,1 @@
+Independent USGS daily-series AWK control: 688460 cfs-day units, 59482944000 cubic feet

@@ -1,0 +1,13 @@
+test_cli (test_flowledger.FlowTest.test_cli) ... ok
+test_missing_and_duplicate (test_flowledger.FlowTest.test_missing_and_duplicate) ... ok
+test_no_station (test_flowledger.FlowTest.test_no_station) ... ok
+test_nonnumeric_and_bounds (test_flowledger.FlowTest.test_nonnumeric_and_bounds) ... ok
+test_peak (test_flowledger.FlowTest.test_peak) ... ok
+test_provisional (test_flowledger.FlowTest.test_provisional) ... ok
+test_reference (test_flowledger.FlowTest.test_reference) ... ok
+test_rolling (test_flowledger.FlowTest.test_rolling) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK
