@@ -91,3 +91,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - MonoFit v0.1.0: Fits ordered data under a monotone constraint and checks exact optimality. Project: projects/monofit/README.md; release: releases/RE-MONO-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72af05f4d0d21fc95398b514c251a1c86a01cb9f/releases/RE-MONO-001/MonoFit-v0.1.0.zip
 
 - RemainderGrid v0.1.0: Solves and audits simultaneous integer remainder rules. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a932ec59a3703218691de56ecb408d6bce89e2db/releases/RE-MOD-001/RemainderGrid-v0.1.0.zip
+
+- PolyMoment: exact planar polygon geometry. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6da9fbef84f337f43c8e412e0f195399fcbacad4/releases/RE-CENTROID-001/PolyMoment-v0.1.0.zip

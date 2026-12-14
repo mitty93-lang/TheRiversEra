@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [RemainderGrid v0.1.0](releases/RE-MOD-001/v0.1.0/README.md) solves simultaneous remainder rules. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a932ec59a3703218691de56ecb408d6bce89e2db/releases/RE-MOD-001/RemainderGrid-v0.1.0.zip).
+**Latest release:** [PolyMoment v0.1.0](releases/RE-CENTROID-001/v0.1.0/README.md) calculates exact planar area and centroid. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6da9fbef84f337f43c8e412e0f195399fcbacad4/releases/RE-CENTROID-001/PolyMoment-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -73,6 +73,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [MonoFit](projects/monofit/README.md) | Fits ordered data under a monotone constraint and checks exact optimality. | 10 tests; 162 enumerated control cases and 5000-point stress check | [v0.1.0](releases/RE-MONO-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72af05f4d0d21fc95398b514c251a1c86a01cb9f/releases/RE-MONO-001/MonoFit-v0.1.0.zip) |
 
 | [RemainderGrid](projects/remaindergrid/README.md) | Solves and audits simultaneous integer remainder rules. | 8 tests; 13,824 exhaustive systems | [v0.1.0](releases/RE-MOD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a932ec59a3703218691de56ecb408d6bce89e2db/releases/RE-MOD-001/RemainderGrid-v0.1.0.zip) |
+
+| [PolyMoment](projects/polymoment/README.md) | Exact planar area and centroid | 7 tests, analytic controls | [v0.1.0](releases/RE-CENTROID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6da9fbef84f337f43c8e412e0f195399fcbacad4/releases/RE-CENTROID-001/PolyMoment-v0.1.0.zip) |
 
 ## First result: how much taper?
 

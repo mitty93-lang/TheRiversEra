@@ -707,6 +707,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a932ec59a3703218691de56ecb408d6bce89e2db/releases/RE-MOD-001/RemainderGrid-v0.1.0.zip",
       "sha256": "7b203daf36702cce7ddbd71ecaecda2cb13c51b762a23a47d08d28247afdb2af",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-CENTROID-001",
+      "name": "PolyMoment",
+      "version": "0.1.0",
+      "source": "releases/RE-CENTROID-001/v0.1.0",
+      "archive": "releases/RE-CENTROID-001/PolyMoment-v0.1.0.zip",
+      "project_page": "projects/polymoment/README.md",
+      "version_page": "releases/RE-CENTROID-001/v0.1.0/README.md",
+      "evidence": "Measures exact planar area and centroid and rejects self-intersecting boundaries.",
+      "tests": 7,
+      "artifact_commit": "6da9fbef84f337f43c8e412e0f195399fcbacad4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6da9fbef84f337f43c8e412e0f195399fcbacad4/releases/RE-CENTROID-001/PolyMoment-v0.1.0.zip",
+      "sha256": "b5292afb8093452fc3a75c73184190658ae881d689fa1b750587f44be68b65ef",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
