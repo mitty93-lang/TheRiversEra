@@ -1,0 +1,47 @@
+{
+  "issue_count": 0,
+  "tables": [
+    {
+      "checks": [
+        {
+          "headers": [
+            {
+              "id": "period",
+              "text": "Period 2026"
+            },
+            {
+              "id": "quarter",
+              "text": "Quarter"
+            },
+            {
+              "id": "value",
+              "text": "Count"
+            }
+          ],
+          "issues": [],
+          "kind": "td",
+          "line": 4,
+          "row": 2
+        },
+        {
+          "headers": [
+            {
+              "id": "period",
+              "text": "Period 2026"
+            },
+            {
+              "id": "value",
+              "text": "Count"
+            }
+          ],
+          "issues": [],
+          "kind": "td",
+          "line": 4,
+          "row": 2
+        }
+      ],
+      "line": 2,
+      "table": 1
+    }
+  ]
+}

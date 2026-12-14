@@ -1,0 +1,1 @@
+Offline saved UTF-8 HTML. Positive sample byte-compared; malformed bytes exit 2/no stdout; issues fixture exit 1/4 findings.
