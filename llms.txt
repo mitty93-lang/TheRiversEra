@@ -87,3 +87,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - SeatLedger v0.1.0: Reproduces historical equal-proportions apportionment and traces the seat-priority calculation. Project: projects/seatledger/README.md; release: releases/RE-APPORT-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27a16e148636cd4318e15696c27478dafe775891/releases/RE-APPORT-001/SeatLedger-v0.1.0.zip
 
 - PlanckBands v0.1.0: Computes ideal stellar wavelength peaks and energy fractions in declared wavelength bands. Project: projects/planckbands/README.md; release: releases/RE-RAD-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c5809a0c05d0d1b3f18c3ae1d854284db95b9a32/releases/RE-RAD-001/PlanckBands-v0.1.0.zip
+
+- MonoFit v0.1.0: Fits ordered data under a monotone constraint and checks exact optimality. Project: projects/monofit/README.md; release: releases/RE-MONO-001/v0.1.0/README.md; source ZIP: https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72af05f4d0d21fc95398b514c251a1c86a01cb9f/releases/RE-MONO-001/MonoFit-v0.1.0.zip

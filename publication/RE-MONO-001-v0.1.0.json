@@ -1,0 +1,28 @@
+{
+  "project_id": "RE-MONO-001",
+  "name": "MonoFit",
+  "version": "0.1.0",
+  "source": "releases/RE-MONO-001/v0.1.0",
+  "archive": "releases/RE-MONO-001/MonoFit-v0.1.0.zip",
+  "tests": 10,
+  "sha256": "901b84193fa4cbe2f55c02902b9c07c5782d12ca6ec76771efbdb005eaa4dc1b",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "artifact_commit": "72af05f4d0d21fc95398b514c251a1c86a01cb9f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72af05f4d0d21fc95398b514c251a1c86a01cb9f/releases/RE-MONO-001/MonoFit-v0.1.0.zip",
+  "project_page": "projects/monofit/README.md",
+  "version_page": "releases/RE-MONO-001/v0.1.0/README.md",
+  "evidence": "Fits ordered data under a monotone constraint and checks exact optimality.",
+  "scheduled_for": "2026-12-14T00:20:00Z",
+  "expected_parent": "334a86204a1935a047f60224ff0828445ecca7cf",
+  "source_manifest_sha256": "011b881f957be3ccc9e39a32a311010f2c2d052b0c2e749f53f7f718667951ab",
+  "archive_bytes": 7882,
+  "extracted_tests": 10,
+  "reproduced_zip": true,
+  "example_stdout_sha256": "72c03c8b0b3d2a61a14c81d874b55f1e70b91303e57395286d7c23132475845e",
+  "independent_problem_instances": 162,
+  "references": [
+    "https://doi.org/10.1214/aoms/1177728423",
+    "https://doi.org/10.1007/BF01580873"
+  ]
+}

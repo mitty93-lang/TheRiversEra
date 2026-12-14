@@ -677,6 +677,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c5809a0c05d0d1b3f18c3ae1d854284db95b9a32/releases/RE-RAD-001/PlanckBands-v0.1.0.zip",
       "sha256": "ef05641ee15cb167c2c91e785df53a4b9a09a3f20bcadf583ece0447697c909e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-MONO-001",
+      "name": "MonoFit",
+      "version": "0.1.0",
+      "source": "releases/RE-MONO-001/v0.1.0",
+      "archive": "releases/RE-MONO-001/MonoFit-v0.1.0.zip",
+      "project_page": "projects/monofit/README.md",
+      "version_page": "releases/RE-MONO-001/v0.1.0/README.md",
+      "evidence": "Fits ordered data under a monotone constraint and checks exact optimality.",
+      "tests": 10,
+      "artifact_commit": "72af05f4d0d21fc95398b514c251a1c86a01cb9f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72af05f4d0d21fc95398b514c251a1c86a01cb9f/releases/RE-MONO-001/MonoFit-v0.1.0.zip",
+      "sha256": "901b84193fa4cbe2f55c02902b9c07c5782d12ca6ec76771efbdb005eaa4dc1b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
