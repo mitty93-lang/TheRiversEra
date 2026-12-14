@@ -99,3 +99,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - QuantileBench: Compares three sample percentile conventions using exact arithmetic. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55502624477a68012fe47878754b0b49a1be7e5c/releases/RE-QUANT-001/QuantileBench-v0.1.0.zip
 
 - WeekLedger: Converts Gregorian dates and ISO week dates offline and checks year boundaries. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/496c494a6567051eb908da1bdf65b32e2c99c980/releases/RE-WEEK-001/WeekLedger-v0.1.0.zip
+
+- RootCensus: Counts distinct polynomial roots by exact signs without approximating their locations. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2a9ed4ff659066fd72f7200d1b5f71b1689d562c/releases/RE-ROOT-001/RootCensus-v0.1.0.zip

@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [WeekLedger v0.1.0](releases/RE-WEEK-001/v0.1.0/README.md) Converts Gregorian dates and ISO week dates offline and checks year boundaries. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/496c494a6567051eb908da1bdf65b32e2c99c980/releases/RE-WEEK-001/WeekLedger-v0.1.0.zip).
+**Latest release:** [RootCensus v0.1.0](releases/RE-ROOT-001/v0.1.0/README.md) Counts distinct polynomial roots by exact signs without approximating their locations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2a9ed4ff659066fd72f7200d1b5f71b1689d562c/releases/RE-ROOT-001/RootCensus-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -81,6 +81,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [QuantileBench](projects/quantilebench/README.md) | Compares three sample percentile conventions using exact arithmetic. | 6 tests | [v0.1.0](releases/RE-QUANT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55502624477a68012fe47878754b0b49a1be7e5c/releases/RE-QUANT-001/QuantileBench-v0.1.0.zip) |
 
 | [WeekLedger](projects/weekledger/README.md) | Converts Gregorian dates and ISO week dates offline and checks year boundaries. | 5 tests | [v0.1.0](releases/RE-WEEK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/496c494a6567051eb908da1bdf65b32e2c99c980/releases/RE-WEEK-001/WeekLedger-v0.1.0.zip) |
+
+| [RootCensus](projects/rootcensus/README.md) | Counts distinct polynomial roots by exact signs without approximating their locations. | 6 tests | [v0.1.0](releases/RE-ROOT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2a9ed4ff659066fd72f7200d1b5f71b1689d562c/releases/RE-ROOT-001/RootCensus-v0.1.0.zip) |
 
 ## First result: how much taper?
 

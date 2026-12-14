@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ROOT-001",
+  "name": "RootCensus",
+  "version": "0.1.0",
+  "source": "releases/RE-ROOT-001/v0.1.0",
+  "archive": "releases/RE-ROOT-001/RootCensus-v0.1.0.zip",
+  "project_page": "projects/rootcensus/README.md",
+  "version_page": "releases/RE-ROOT-001/v0.1.0/README.md",
+  "evidence": "Counts distinct polynomial roots by exact signs without approximating their locations.",
+  "tests": 6,
+  "artifact_commit": "2a9ed4ff659066fd72f7200d1b5f71b1689d562c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2a9ed4ff659066fd72f7200d1b5f71b1689d562c/releases/RE-ROOT-001/RootCensus-v0.1.0.zip",
+  "sha256": "873973bd0e82bbdc9260660effce8e05b18da29ae4a9db850cbf6ff83e4ce278",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T03:20:00Z",
+  "archive_bytes": 5248,
+  "expected_parent": "740395ca2e78e6b536775cc2d31478232281bf66",
+  "reference": "https://pnp.mathematik.uni-stuttgart.de/igt/eiserm/enseignement/Sturm-memoire-transcrit.pdf"
+}

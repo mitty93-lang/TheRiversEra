@@ -767,6 +767,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/496c494a6567051eb908da1bdf65b32e2c99c980/releases/RE-WEEK-001/WeekLedger-v0.1.0.zip",
       "sha256": "2e409724e2dca559c285c783f97c02fc61e812730b6a70b4472257b65abffb8c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ROOT-001",
+      "name": "RootCensus",
+      "version": "0.1.0",
+      "source": "releases/RE-ROOT-001/v0.1.0",
+      "archive": "releases/RE-ROOT-001/RootCensus-v0.1.0.zip",
+      "project_page": "projects/rootcensus/README.md",
+      "version_page": "releases/RE-ROOT-001/v0.1.0/README.md",
+      "evidence": "Counts distinct polynomial roots by exact signs without approximating their locations.",
+      "tests": 6,
+      "artifact_commit": "2a9ed4ff659066fd72f7200d1b5f71b1689d562c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2a9ed4ff659066fd72f7200d1b5f71b1689d562c/releases/RE-ROOT-001/RootCensus-v0.1.0.zip",
+      "sha256": "873973bd0e82bbdc9260660effce8e05b18da29ae4a9db850cbf6ff83e4ce278",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
