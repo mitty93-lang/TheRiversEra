@@ -1,0 +1,10 @@
+test_bad_input (test_fractionbasis.Tests.test_bad_input) ... ok
+test_cli (test_fractionbasis.Tests.test_cli) ... ok
+test_conservation_zero (test_fractionbasis.Tests.test_conservation_zero) ... ok
+test_independent_mass_ratios (test_fractionbasis.Tests.test_independent_mass_ratios) ... ok
+test_manual_amount (test_fractionbasis.Tests.test_manual_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.039s
+
+OK
