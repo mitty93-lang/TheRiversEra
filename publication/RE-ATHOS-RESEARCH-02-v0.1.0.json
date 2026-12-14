@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-02",
+  "name": "ATHOSResearch02",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-02/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-02/ATHOSResearch02-v0.1.0.zip",
+  "project_page": "projects/athosresearch02/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-02/v0.1.0/README.md",
+  "evidence": "Publish 15 independently qualified historical ATHOS math and classroom tools.",
+  "tests": 2,
+  "artifact_commit": "311259f83c93d3a4d231bbc05e1c6b27483be5a5",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-02/ATHOSResearch02-v0.1.0.zip",
+  "sha256": "f443dc97531e7e01062067fce449286a649b593eebee5730599286585864e934",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "intake_scope": "Explicit historical ATHOS backfill; no scheduled slot credit",
+  "archive_bytes": 93222,
+  "expected_parent": "0361da1f443917572263a553c9d94ee7e2ebf42a",
+  "historical_items": 15
+}

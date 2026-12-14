@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [ATHOSResearch v0.1.0](releases/RE-ATHOS-RESEARCH-001/v0.1.0/README.md) Publish the first verified ATHOS mathematics tranche with ten independently reproducible findings and teaching tools. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3877aa2461b9b2f2307d855044aa4b2751f435c/releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip).
+**Latest release:** Four [ATHOS research tranches](projects/athosresearch02/README.md) containing 58 independently qualified historical items. These are separate from scheduled Rivers Era cycles.
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -153,6 +153,10 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [NFCInventory](projects/nfcinventory/README.md) | Find Unicode canonical composition collisions in archival name inventories without touching the file system. | 6 tests | [v0.1.0](releases/RE-UNICODE-NFC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip) |
 | [BreezeBand](projects/breezeband/README.md) | Summarize historical measured winds by Beaufort band with explicit missing values. | 6 tests | [v0.1.0](releases/RE-WIND-BINS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0957e7af604436b8ee9ddf796c4ad4aa0d2ad7cb/releases/RE-WIND-BINS-001/BreezeBand-v0.1.0.zip) |
 | [ATHOSResearch](projects/athosresearch/README.md) | Publish the first verified ATHOS mathematics tranche with ten independently reproducible findings and teaching tools. | 2 tests | [v0.1.0](releases/RE-ATHOS-RESEARCH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3877aa2461b9b2f2307d855044aa4b2751f435c/releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip) |
+| [ATHOSResearch02](projects/athosresearch02/README.md) | Publish 15 independently qualified historical ATHOS math and classroom tools. | Extracted source and CLI qualification | [v0.1.0](releases/RE-ATHOS-RESEARCH-02/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-02/ATHOSResearch02-v0.1.0.zip) |
+| [ATHOSResearch03](projects/athosresearch03/README.md) | Publish 15 independently qualified historical ATHOS math and classroom tools. | Extracted source and CLI qualification | [v0.1.0](releases/RE-ATHOS-RESEARCH-03/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-03/ATHOSResearch03-v0.1.0.zip) |
+| [ATHOSResearch04](projects/athosresearch04/README.md) | Publish 15 independently qualified historical ATHOS math and classroom tools. | Extracted source and CLI qualification | [v0.1.0](releases/RE-ATHOS-RESEARCH-04/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-04/ATHOSResearch04-v0.1.0.zip) |
+| [ATHOSResearch05](projects/athosresearch05/README.md) | Publish 13 independently qualified historical ATHOS math and classroom tools. | Extracted source and CLI qualification | [v0.1.0](releases/RE-ATHOS-RESEARCH-05/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-05/ATHOSResearch05-v0.1.0.zip) |
 
 ## First result: how much taper?
 

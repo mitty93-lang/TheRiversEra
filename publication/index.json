@@ -1382,6 +1382,66 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3877aa2461b9b2f2307d855044aa4b2751f435c/releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip",
       "sha256": "92f0d6c532aa7b33009038bc7ce3e4abab7a5d94fe73821958d4389e142d186d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-02",
+      "name": "ATHOSResearch02",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-02/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-02/ATHOSResearch02-v0.1.0.zip",
+      "project_page": "projects/athosresearch02/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-02/v0.1.0/README.md",
+      "evidence": "Publish 15 independently qualified historical ATHOS math and classroom tools.",
+      "tests": 2,
+      "artifact_commit": "311259f83c93d3a4d231bbc05e1c6b27483be5a5",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-02/ATHOSResearch02-v0.1.0.zip",
+      "sha256": "f443dc97531e7e01062067fce449286a649b593eebee5730599286585864e934",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-03",
+      "name": "ATHOSResearch03",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-03/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-03/ATHOSResearch03-v0.1.0.zip",
+      "project_page": "projects/athosresearch03/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/README.md",
+      "evidence": "Publish 15 independently qualified historical ATHOS math and classroom tools.",
+      "tests": 2,
+      "artifact_commit": "311259f83c93d3a4d231bbc05e1c6b27483be5a5",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-03/ATHOSResearch03-v0.1.0.zip",
+      "sha256": "92ead5179ce28e1d972ea3275dd5e83e4cfe0a5d63929f80c63a1e1ad4be39be",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-04",
+      "name": "ATHOSResearch04",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-04/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-04/ATHOSResearch04-v0.1.0.zip",
+      "project_page": "projects/athosresearch04/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-04/v0.1.0/README.md",
+      "evidence": "Publish 15 independently qualified historical ATHOS math and classroom tools.",
+      "tests": 2,
+      "artifact_commit": "311259f83c93d3a4d231bbc05e1c6b27483be5a5",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-04/ATHOSResearch04-v0.1.0.zip",
+      "sha256": "b815bf9c334a1b9f5f64481dee0e1648eb51f2d2da3a12fd0b1c31c3752f30fd",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-05",
+      "name": "ATHOSResearch05",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-05/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-05/ATHOSResearch05-v0.1.0.zip",
+      "project_page": "projects/athosresearch05/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-05/v0.1.0/README.md",
+      "evidence": "Publish 13 independently qualified historical ATHOS math and classroom tools.",
+      "tests": 2,
+      "artifact_commit": "311259f83c93d3a4d231bbc05e1c6b27483be5a5",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-05/ATHOSResearch05-v0.1.0.zip",
+      "sha256": "9f72d39e374b104ee9b5031f4e45255050e816ebe47c37408bc9395f7e76fd6d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

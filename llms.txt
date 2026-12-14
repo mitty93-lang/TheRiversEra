@@ -181,3 +181,11 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - BreezeBand: Summarize historical measured winds by Beaufort band with explicit missing values. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0957e7af604436b8ee9ddf796c4ad4aa0d2ad7cb/releases/RE-WIND-BINS-001/BreezeBand-v0.1.0.zip
 
 - ATHOSResearch: Publish the first verified ATHOS mathematics tranche with ten independently reproducible findings and teaching tools. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3877aa2461b9b2f2307d855044aa4b2751f435c/releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip
+
+- ATHOSResearch02: Publish 15 independently qualified historical ATHOS math and classroom tools. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-02/ATHOSResearch02-v0.1.0.zip
+
+- ATHOSResearch03: Publish 15 independently qualified historical ATHOS math and classroom tools. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-03/ATHOSResearch03-v0.1.0.zip
+
+- ATHOSResearch04: Publish 15 independently qualified historical ATHOS math and classroom tools. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-04/ATHOSResearch04-v0.1.0.zip
+
+- ATHOSResearch05: Publish 13 independently qualified historical ATHOS math and classroom tools. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-05/ATHOSResearch05-v0.1.0.zip
