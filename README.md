@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [FrameAudit v0.1.0](releases/RE-GEODESY-001/v0.1.0/README.md) Audits WGS 84 coordinate handoffs for datum representation, residuals, swapped columns and kilometer versus meter discrepancies. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a389dd9126810c9b46ff9aee7ae5cd4496de596b/releases/RE-GEODESY-001/FrameAudit-v0.1.0.zip).
+**Latest release:** [TideTrace v0.1.0](releases/RE-COAST-001/v0.1.0/README.md) Audits paired historical tide observations and predictions with NOAA quality flags, exact timestamp alignment and residual episodes. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a1b36216530549f3d8b2c2a4cbcb7129fd0b30d6/releases/RE-COAST-001/TideTrace-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -101,6 +101,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [CarbonProof](projects/carbonproof/README.md) | Rebuilds and verifies NOAA Mauna Loa annual CO2 growth from archived monthly source records, exposing incomplete and revised values. | 8 tests | [v0.1.0](releases/RE-ATMOS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5b99b9f89047c622739ac60c35c748712e4ffeb/releases/RE-ATMOS-001/CarbonProof-v0.1.0.zip) |
 
 | [FrameAudit](projects/frameaudit/README.md) | Audits WGS 84 coordinate handoffs for datum representation, residuals, swapped columns and kilometer versus meter discrepancies. | 8 tests | [v0.1.0](releases/RE-GEODESY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a389dd9126810c9b46ff9aee7ae5cd4496de596b/releases/RE-GEODESY-001/FrameAudit-v0.1.0.zip) |
+
+| [TideTrace](projects/tidetrace/README.md) | Audits paired historical tide observations and predictions with NOAA quality flags, exact timestamp alignment and residual episodes. | 8 tests | [v0.1.0](releases/RE-COAST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a1b36216530549f3d8b2c2a4cbcb7129fd0b30d6/releases/RE-COAST-001/TideTrace-v0.1.0.zip) |
 
 ## First result: how much taper?
 
