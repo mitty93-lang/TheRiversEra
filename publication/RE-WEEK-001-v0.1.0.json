@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-WEEK-001",
+  "name": "WeekLedger",
+  "version": "0.1.0",
+  "source": "releases/RE-WEEK-001/v0.1.0",
+  "archive": "releases/RE-WEEK-001/WeekLedger-v0.1.0.zip",
+  "project_page": "projects/weekledger/README.md",
+  "version_page": "releases/RE-WEEK-001/v0.1.0/README.md",
+  "evidence": "Converts Gregorian dates and ISO week dates offline and checks year boundaries.",
+  "tests": 5,
+  "artifact_commit": "496c494a6567051eb908da1bdf65b32e2c99c980",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/496c494a6567051eb908da1bdf65b32e2c99c980/releases/RE-WEEK-001/WeekLedger-v0.1.0.zip",
+  "sha256": "2e409724e2dca559c285c783f97c02fc61e812730b6a70b4472257b65abffb8c",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T02:50:00Z",
+  "archive_bytes": 5049,
+  "expected_parent": "5b38b9b270ab47d9da106c93d7f3c478b4c7024c",
+  "reference": "https://www.loc.gov/standards/datetime/iso-tc154-wg5_n0038_iso_wd_8601-1_2016-02-16.pdf#page=17"
+}

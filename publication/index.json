@@ -752,6 +752,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55502624477a68012fe47878754b0b49a1be7e5c/releases/RE-QUANT-001/QuantileBench-v0.1.0.zip",
       "sha256": "b8c09042e75562fd31033a35a298abed51679cee46e1779a0e5790264146d23d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-WEEK-001",
+      "name": "WeekLedger",
+      "version": "0.1.0",
+      "source": "releases/RE-WEEK-001/v0.1.0",
+      "archive": "releases/RE-WEEK-001/WeekLedger-v0.1.0.zip",
+      "project_page": "projects/weekledger/README.md",
+      "version_page": "releases/RE-WEEK-001/v0.1.0/README.md",
+      "evidence": "Converts Gregorian dates and ISO week dates offline and checks year boundaries.",
+      "tests": 5,
+      "artifact_commit": "496c494a6567051eb908da1bdf65b32e2c99c980",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/496c494a6567051eb908da1bdf65b32e2c99c980/releases/RE-WEEK-001/WeekLedger-v0.1.0.zip",
+      "sha256": "2e409724e2dca559c285c783f97c02fc61e812730b6a70b4472257b65abffb8c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
