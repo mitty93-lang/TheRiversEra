@@ -1,0 +1,19 @@
+{
+  "weights": {
+    "url": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ascii=ascii2",
+    "bytes": 64263,
+    "sha256": "01f6e826d30d2e0a84363dd41ac80eb7392c0af25ef4fa449cfa3808650f0d60"
+  },
+  "calcite": {
+    "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=B6004659",
+    "bytes": 15507,
+    "sha256": "8614597ea171aae030023763269248e123b551f88da2fcd81317ba374c42fbbf",
+    "published_molecular_weight": "100.087"
+  },
+  "quartz": {
+    "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C14808607",
+    "bytes": 15567,
+    "sha256": "b9070688042549285a7567600d763688979aa774f7793455aa1a912a4f9d9576",
+    "published_molecular_weight": "60.0843"
+  }
+}

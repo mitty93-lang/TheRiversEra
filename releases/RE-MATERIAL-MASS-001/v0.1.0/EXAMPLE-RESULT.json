@@ -1,0 +1,129 @@
+{
+  "table_sha256": "b5c845e5e0acf2f0a03fc6e3a032f8b94ee82b066ed8a57082f48d80a3920b13",
+  "results": [
+    {
+      "formula": "CaCO3",
+      "low_g_per_mol": "100.08469",
+      "high_g_per_mol": "100.08891",
+      "elements": [
+        {
+          "symbol": "C",
+          "atoms": 1,
+          "kind": "standard-interval",
+          "source_value": "[12.0096,12.0116]",
+          "low_contribution": "12.0096",
+          "high_contribution": "12.0116"
+        },
+        {
+          "symbol": "Ca",
+          "atoms": 1,
+          "kind": "central-value",
+          "source_value": "40.078(4)",
+          "low_contribution": "40.078",
+          "high_contribution": "40.078"
+        },
+        {
+          "symbol": "O",
+          "atoms": 3,
+          "kind": "standard-interval",
+          "source_value": "[15.99903,15.99977]",
+          "low_contribution": "47.99709",
+          "high_contribution": "47.99931"
+        }
+      ]
+    },
+    {
+      "formula": "SiO2",
+      "low_g_per_mol": "60.08206",
+      "high_g_per_mol": "60.08554",
+      "elements": [
+        {
+          "symbol": "O",
+          "atoms": 2,
+          "kind": "standard-interval",
+          "source_value": "[15.99903,15.99977]",
+          "low_contribution": "31.99806",
+          "high_contribution": "31.99954"
+        },
+        {
+          "symbol": "Si",
+          "atoms": 1,
+          "kind": "standard-interval",
+          "source_value": "[28.084,28.086]",
+          "low_contribution": "28.084",
+          "high_contribution": "28.086"
+        }
+      ]
+    },
+    {
+      "formula": "CaSO4\u00b72H2O",
+      "low_g_per_mol": "172.16254",
+      "high_g_per_mol": "172.18506",
+      "elements": [
+        {
+          "symbol": "Ca",
+          "atoms": 1,
+          "kind": "central-value",
+          "source_value": "40.078(4)",
+          "low_contribution": "40.078",
+          "high_contribution": "40.078"
+        },
+        {
+          "symbol": "H",
+          "atoms": 4,
+          "kind": "standard-interval",
+          "source_value": "[1.00784,1.00811]",
+          "low_contribution": "4.03136",
+          "high_contribution": "4.03244"
+        },
+        {
+          "symbol": "O",
+          "atoms": 6,
+          "kind": "standard-interval",
+          "source_value": "[15.99903,15.99977]",
+          "low_contribution": "95.99418",
+          "high_contribution": "95.99862"
+        },
+        {
+          "symbol": "S",
+          "atoms": 1,
+          "kind": "standard-interval",
+          "source_value": "[32.059,32.076]",
+          "low_contribution": "32.059",
+          "high_contribution": "32.076"
+        }
+      ]
+    },
+    {
+      "formula": "Ca(OH)2",
+      "low_g_per_mol": "74.09174",
+      "high_g_per_mol": "74.09376",
+      "elements": [
+        {
+          "symbol": "Ca",
+          "atoms": 1,
+          "kind": "central-value",
+          "source_value": "40.078(4)",
+          "low_contribution": "40.078",
+          "high_contribution": "40.078"
+        },
+        {
+          "symbol": "H",
+          "atoms": 2,
+          "kind": "standard-interval",
+          "source_value": "[1.00784,1.00811]",
+          "low_contribution": "2.01568",
+          "high_contribution": "2.01622"
+        },
+        {
+          "symbol": "O",
+          "atoms": 2,
+          "kind": "standard-interval",
+          "source_value": "[15.99903,15.99977]",
+          "low_contribution": "31.99806",
+          "high_contribution": "31.99954"
+        }
+      ]
+    }
+  ]
+}

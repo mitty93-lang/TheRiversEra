@@ -1,0 +1,12 @@
+test_cli (test_formulaledger.FormulaTests.test_cli) ... ok
+test_group_and_hydrate (test_formulaledger.FormulaTests.test_group_and_hydrate) ... ok
+test_independent_decimal_mass (test_formulaledger.FormulaTests.test_independent_decimal_mass) ... ok
+test_malformed_and_limits (test_formulaledger.FormulaTests.test_malformed_and_limits) ... ok
+test_nist_webbook_controls (test_formulaledger.FormulaTests.test_nist_webbook_controls) ... ok
+test_no_duplicate_weights (test_formulaledger.FormulaTests.test_no_duplicate_weights) ... ok
+test_unavailable_elements (test_formulaledger.FormulaTests.test_unavailable_elements) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.057s
+
+OK
