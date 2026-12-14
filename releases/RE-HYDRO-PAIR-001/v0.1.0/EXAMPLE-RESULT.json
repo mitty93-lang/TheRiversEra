@@ -1,0 +1,430 @@
+{
+  "left_site": "01638500",
+  "right_site": "01646500",
+  "source_sha256": [
+    "99ee2e9f27628bc99c1aaefec78ac37f7c27190ffd3614b20e27514850e00769",
+    "0bf902e25456091c7d338d0092bcc5d9d05ddcbea1c4bbf3d44a3ccf9c32ef9e"
+  ],
+  "flow_unit": "ft3/s",
+  "expected_days": 29,
+  "paired_days": 29,
+  "excluded_days": 0,
+  "include_approved_estimates": false,
+  "paired_days_with_estimates": 0,
+  "paired_left_mean_cfs": 15761.034483,
+  "paired_right_mean_cfs": 17609.655172,
+  "paired_mean_right_minus_left_cfs": 1848.62069,
+  "mean_absolute_difference_cfs": 2200.344828,
+  "greatest_absolute_difference": {
+    "date": "2024-02-01",
+    "right_minus_left_cfs": 6000.0
+  },
+  "observations": [
+    {
+      "date": "2024-02-01",
+      "left_flow_cfs": 28600.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 34600.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 6000.0
+    },
+    {
+      "date": "2024-02-02",
+      "left_flow_cfs": 23100.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 26900.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 3800.0
+    },
+    {
+      "date": "2024-02-03",
+      "left_flow_cfs": 19400.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 22300.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 2900.0
+    },
+    {
+      "date": "2024-02-04",
+      "left_flow_cfs": 16600.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 18700.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 2100.0
+    },
+    {
+      "date": "2024-02-05",
+      "left_flow_cfs": 13900.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 16000.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 2100.0
+    },
+    {
+      "date": "2024-02-06",
+      "left_flow_cfs": 12100.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 13900.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1800.0
+    },
+    {
+      "date": "2024-02-07",
+      "left_flow_cfs": 10900.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 12500.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1600.0
+    },
+    {
+      "date": "2024-02-08",
+      "left_flow_cfs": 9830.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 11400.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1570.0
+    },
+    {
+      "date": "2024-02-09",
+      "left_flow_cfs": 8620.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 10400.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1780.0
+    },
+    {
+      "date": "2024-02-10",
+      "left_flow_cfs": 7960.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 9420.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1460.0
+    },
+    {
+      "date": "2024-02-11",
+      "left_flow_cfs": 7500.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 8890.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1390.0
+    },
+    {
+      "date": "2024-02-12",
+      "left_flow_cfs": 7080.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 8370.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1290.0
+    },
+    {
+      "date": "2024-02-13",
+      "left_flow_cfs": 9380.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 11300.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1920.0
+    },
+    {
+      "date": "2024-02-14",
+      "left_flow_cfs": 24300.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 21000.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": -3300.0
+    },
+    {
+      "date": "2024-02-15",
+      "left_flow_cfs": 34000.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 37700.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 3700.0
+    },
+    {
+      "date": "2024-02-16",
+      "left_flow_cfs": 26100.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 31900.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 5800.0
+    },
+    {
+      "date": "2024-02-17",
+      "left_flow_cfs": 21100.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 24800.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 3700.0
+    },
+    {
+      "date": "2024-02-18",
+      "left_flow_cfs": 18300.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 20700.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 2400.0
+    },
+    {
+      "date": "2024-02-19",
+      "left_flow_cfs": 16100.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 18100.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 2000.0
+    },
+    {
+      "date": "2024-02-20",
+      "left_flow_cfs": 14200.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 16000.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1800.0
+    },
+    {
+      "date": "2024-02-21",
+      "left_flow_cfs": 12600.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 14300.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1700.0
+    },
+    {
+      "date": "2024-02-22",
+      "left_flow_cfs": 11400.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 13000.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1600.0
+    },
+    {
+      "date": "2024-02-23",
+      "left_flow_cfs": 11500.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 12500.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1000.0
+    },
+    {
+      "date": "2024-02-24",
+      "left_flow_cfs": 16600.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 14800.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": -1800.0
+    },
+    {
+      "date": "2024-02-25",
+      "left_flow_cfs": 18200.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 19000.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 800.0
+    },
+    {
+      "date": "2024-02-26",
+      "left_flow_cfs": 16500.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 17700.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1200.0
+    },
+    {
+      "date": "2024-02-27",
+      "left_flow_cfs": 14700.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 15900.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1200.0
+    },
+    {
+      "date": "2024-02-28",
+      "left_flow_cfs": 13400.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 14600.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 1200.0
+    },
+    {
+      "date": "2024-02-29",
+      "left_flow_cfs": 13100.0,
+      "left_qualifiers": [
+        "A"
+      ],
+      "left_status": "approved",
+      "right_flow_cfs": 14000.0,
+      "right_qualifiers": [
+        "A"
+      ],
+      "right_status": "approved",
+      "paired_delta_cfs": 900.0
+    }
+  ]
+}

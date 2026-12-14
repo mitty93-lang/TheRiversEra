@@ -1,0 +1,12 @@
+test_absent_and_null (test_gaugetandem.GaugeTests.test_absent_and_null) ... ok
+test_all_official_fields (test_gaugetandem.GaugeTests.test_all_official_fields) ... ok
+test_cli (test_gaugetandem.GaugeTests.test_cli) ... ok
+test_duplicate_wrong_site_unknown_qualifier (test_gaugetandem.GaugeTests.test_duplicate_wrong_site_unknown_qualifier) ... ok
+test_estimated (test_gaugetandem.GaugeTests.test_estimated) ... ok
+test_provisional_never_paired (test_gaugetandem.GaugeTests.test_provisional_never_paired) ... ok
+test_signed (test_gaugetandem.GaugeTests.test_signed) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.073s
+
+OK
