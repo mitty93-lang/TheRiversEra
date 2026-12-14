@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [FootTrace v0.1.0](releases/RE-SURVEY-UNITS-001/v0.1.0/README.md) Audit archival survey-foot and international-foot conversions with explicit units and exact fractions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/acaf1c9977c07eacee7f0ebce25ead0667020cd8/releases/RE-SURVEY-UNITS-001/FootTrace-v0.1.0.zip).
+**Latest release:** [PhaseCalendar v0.1.0](releases/RE-LUNAR-CAL-001/v0.1.0/README.md) Convert saved USNO lunar phase archives into deterministic local calendars. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1455b1e2deebce5f839e7df531c954877ea4ea79/releases/RE-LUNAR-CAL-001/PhaseCalendar-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -144,6 +144,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 | [TagProvenance](projects/tagprovenance/README.md) | Audit local language metadata against saved authoritative IANA registry evidence and legacy aliases. | 7 tests | [v0.1.0](releases/RE-LANGTAG-AUDIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1399f2f17f6001b425d23a32aa5a786858471237/releases/RE-LANGTAG-AUDIT-001/TagProvenance-v0.1.0.zip) |
 | [FootTrace](projects/foottrace/README.md) | Audit archival survey-foot and international-foot conversions with explicit units and exact fractions. | 6 tests | [v0.1.0](releases/RE-SURVEY-UNITS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/acaf1c9977c07eacee7f0ebce25ead0667020cd8/releases/RE-SURVEY-UNITS-001/FootTrace-v0.1.0.zip) |
+| [PhaseCalendar](projects/phasecalendar/README.md) | Convert saved USNO lunar phase archives into deterministic local calendars. | 6 tests | [v0.1.0](releases/RE-LUNAR-CAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1455b1e2deebce5f839e7df531c954877ea4ea79/releases/RE-LUNAR-CAL-001/PhaseCalendar-v0.1.0.zip) |
 
 ## First result: how much taper?
 

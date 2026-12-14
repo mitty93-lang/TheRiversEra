@@ -1247,6 +1247,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/acaf1c9977c07eacee7f0ebce25ead0667020cd8/releases/RE-SURVEY-UNITS-001/FootTrace-v0.1.0.zip",
       "sha256": "590270f67453608efc7d717962304458c1ac229eed02bbdb19438260c5e7010b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-LUNAR-CAL-001",
+      "name": "PhaseCalendar",
+      "version": "0.1.0",
+      "source": "releases/RE-LUNAR-CAL-001/v0.1.0",
+      "archive": "releases/RE-LUNAR-CAL-001/PhaseCalendar-v0.1.0.zip",
+      "project_page": "projects/phasecalendar/README.md",
+      "version_page": "releases/RE-LUNAR-CAL-001/v0.1.0/README.md",
+      "evidence": "Convert saved USNO lunar phase archives into deterministic local calendars.",
+      "tests": 6,
+      "artifact_commit": "1455b1e2deebce5f839e7df531c954877ea4ea79",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1455b1e2deebce5f839e7df531c954877ea4ea79/releases/RE-LUNAR-CAL-001/PhaseCalendar-v0.1.0.zip",
+      "sha256": "00f0ac1895a94ffe385a523e4b344ed1849a28b75f93ae0c504c1ca2e44c238a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
