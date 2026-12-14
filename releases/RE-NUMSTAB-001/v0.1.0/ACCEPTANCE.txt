@@ -1,0 +1,1 @@
+Clean exact archive verified both actual NIST workflows and a malformed reading rejected with exit 2/no stdout.

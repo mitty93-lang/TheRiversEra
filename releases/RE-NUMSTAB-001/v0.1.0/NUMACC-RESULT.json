@@ -1,0 +1,10 @@
+{
+  "input_sha256": "ca310dc767f5130f980f8280bbe69e26ba414a4d85a89fc11b6c767b828e5fe4",
+  "count": 1001,
+  "mean": "10000000.2",
+  "sample_variance": "0.01",
+  "sample_stddev": "0.1",
+  "lag1_autocorrelation": "-0.999",
+  "naive_float_stddev": null,
+  "naive_float_negative_variance": true
+}

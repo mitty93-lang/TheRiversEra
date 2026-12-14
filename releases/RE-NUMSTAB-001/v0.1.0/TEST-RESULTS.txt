@@ -1,0 +1,11 @@
+test_constant (test_spreadproof.T.test_constant) ... ok
+test_exact_small (test_spreadproof.T.test_exact_small) ... ok
+test_expected (test_spreadproof.T.test_expected) ... ok
+test_generated_stress_control (test_spreadproof.T.test_generated_stress_control) ... ok
+test_malformed (test_spreadproof.T.test_malformed) ... ok
+test_observed_NIST (test_spreadproof.T.test_observed_NIST) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+OK
