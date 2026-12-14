@@ -1,0 +1,13 @@
+test_cli_exact_and_review_exit (test_subgroupguard.Tests.test_cli_exact_and_review_exit) ... ok
+test_conform_to_NIST_independent_Decimal (test_subgroupguard.Tests.test_conform_to_NIST_independent_Decimal) ... ok
+test_group_reuse_rejected (test_subgroupguard.Tests.test_group_reuse_rejected) ... ok
+test_holdout_doesnt_change_baseline (test_subgroupguard.Tests.test_holdout_doesnt_change_baseline) ... ok
+test_phase_leakage_rejected (test_subgroupguard.Tests.test_phase_leakage_rejected) ... ok
+test_primary_source_unmodified_values (test_subgroupguard.Tests.test_primary_source_unmodified_values) ... ok
+test_ragged_groups_rejected (test_subgroupguard.Tests.test_ragged_groups_rejected) ... ok
+test_zero_variation_refused (test_subgroupguard.Tests.test_zero_variation_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.079s
+
+OK

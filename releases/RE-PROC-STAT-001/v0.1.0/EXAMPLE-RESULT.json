@@ -1,0 +1,172 @@
+{
+  "baseline_groups": 12,
+  "baseline_signal_groups": 0,
+  "groups": [
+    {
+      "group": "day-01",
+      "mean": "23.580000",
+      "phase": "baseline",
+      "range": "2.100000",
+      "signals": []
+    },
+    {
+      "group": "day-02",
+      "mean": "23.080000",
+      "phase": "baseline",
+      "range": "1.300000",
+      "signals": []
+    },
+    {
+      "group": "day-03",
+      "mean": "23.380000",
+      "phase": "baseline",
+      "range": "2.400000",
+      "signals": []
+    },
+    {
+      "group": "day-04",
+      "mean": "23.320000",
+      "phase": "baseline",
+      "range": "1.700000",
+      "signals": []
+    },
+    {
+      "group": "day-05",
+      "mean": "23.920000",
+      "phase": "baseline",
+      "range": "2.400000",
+      "signals": []
+    },
+    {
+      "group": "day-06",
+      "mean": "23.160000",
+      "phase": "baseline",
+      "range": "1.800000",
+      "signals": []
+    },
+    {
+      "group": "day-07",
+      "mean": "23.400000",
+      "phase": "baseline",
+      "range": "1.000000",
+      "signals": []
+    },
+    {
+      "group": "day-08",
+      "mean": "23.460000",
+      "phase": "baseline",
+      "range": "0.400000",
+      "signals": []
+    },
+    {
+      "group": "day-09",
+      "mean": "24.020000",
+      "phase": "baseline",
+      "range": "1.800000",
+      "signals": []
+    },
+    {
+      "group": "day-10",
+      "mean": "23.260000",
+      "phase": "baseline",
+      "range": "1.300000",
+      "signals": []
+    },
+    {
+      "group": "day-11",
+      "mean": "24.140000",
+      "phase": "baseline",
+      "range": "0.900000",
+      "signals": []
+    },
+    {
+      "group": "day-12",
+      "mean": "23.620000",
+      "phase": "baseline",
+      "range": "1.400000",
+      "signals": []
+    },
+    {
+      "group": "day-13",
+      "mean": "23.320000",
+      "phase": "review",
+      "range": "2.700000",
+      "signals": []
+    },
+    {
+      "group": "day-14",
+      "mean": "23.340000",
+      "phase": "review",
+      "range": "1.900000",
+      "signals": []
+    },
+    {
+      "group": "day-15",
+      "mean": "23.520000",
+      "phase": "review",
+      "range": "1.500000",
+      "signals": []
+    },
+    {
+      "group": "day-16",
+      "mean": "23.920000",
+      "phase": "review",
+      "range": "2.700000",
+      "signals": []
+    },
+    {
+      "group": "day-17",
+      "mean": "23.760000",
+      "phase": "review",
+      "range": "0.800000",
+      "signals": []
+    },
+    {
+      "group": "day-18",
+      "mean": "24.460000",
+      "phase": "review",
+      "range": "3.500000",
+      "signals": [
+        "mean-high",
+        "range-high"
+      ]
+    },
+    {
+      "group": "day-19",
+      "mean": "24.500000",
+      "phase": "review",
+      "range": "4.300000",
+      "signals": [
+        "mean-high",
+        "range-high"
+      ]
+    },
+    {
+      "group": "day-20",
+      "mean": "25.360000",
+      "phase": "review",
+      "range": "5.100000",
+      "signals": [
+        "mean-high",
+        "range-high"
+      ]
+    }
+  ],
+  "input_sha256": "48751e6654f8f266597d412bc4719f49675e10338e2130b4533fefa955b376d5",
+  "limits": {
+    "mean": {
+      "center": "23.528333",
+      "lower": "22.638792",
+      "upper": "24.417875"
+    },
+    "range": {
+      "center": "1.541667",
+      "lower": "0.000000",
+      "upper": "3.260625"
+    }
+  },
+  "review_groups": 8,
+  "review_signal_groups": 3,
+  "schema": "subgroupguard/1",
+  "subgroup_size": 5
+}
