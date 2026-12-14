@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-MOD-001",
+  "name": "RemainderGrid",
+  "version": "0.1.0",
+  "source": "releases/RE-MOD-001/v0.1.0",
+  "archive": "releases/RE-MOD-001/RemainderGrid-v0.1.0.zip",
+  "project_page": "projects/remaindergrid/README.md",
+  "version_page": "releases/RE-MOD-001/v0.1.0/README.md",
+  "evidence": "Solves and audits simultaneous integer remainder rules.",
+  "tests": 8,
+  "artifact_commit": "a932ec59a3703218691de56ecb408d6bce89e2db",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a932ec59a3703218691de56ecb408d6bce89e2db/releases/RE-MOD-001/RemainderGrid-v0.1.0.zip",
+  "sha256": "7b203daf36702cce7ddbd71ecaecda2cb13c51b762a23a47d08d28247afdb2af",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T00:50:00Z",
+  "expected_parent": "e2be00427e52ab037ecabc6d2497fd3c65a3888d",
+  "archive_bytes": 5428,
+  "independent_test_systems": 13824
+}

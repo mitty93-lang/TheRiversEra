@@ -692,6 +692,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72af05f4d0d21fc95398b514c251a1c86a01cb9f/releases/RE-MONO-001/MonoFit-v0.1.0.zip",
       "sha256": "901b84193fa4cbe2f55c02902b9c07c5782d12ca6ec76771efbdb005eaa4dc1b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-MOD-001",
+      "name": "RemainderGrid",
+      "version": "0.1.0",
+      "source": "releases/RE-MOD-001/v0.1.0",
+      "archive": "releases/RE-MOD-001/RemainderGrid-v0.1.0.zip",
+      "project_page": "projects/remaindergrid/README.md",
+      "version_page": "releases/RE-MOD-001/v0.1.0/README.md",
+      "evidence": "Solves and audits simultaneous integer remainder rules.",
+      "tests": 8,
+      "artifact_commit": "a932ec59a3703218691de56ecb408d6bce89e2db",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a932ec59a3703218691de56ecb408d6bce89e2db/releases/RE-MOD-001/RemainderGrid-v0.1.0.zip",
+      "sha256": "7b203daf36702cce7ddbd71ecaecda2cb13c51b762a23a47d08d28247afdb2af",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

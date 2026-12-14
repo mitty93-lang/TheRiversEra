@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [MonoFit v0.1.0](releases/RE-MONO-001/v0.1.0/README.md) fits ordered observations under an explicit upward or downward constraint. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72af05f4d0d21fc95398b514c251a1c86a01cb9f/releases/RE-MONO-001/MonoFit-v0.1.0.zip).
+**Latest release:** [RemainderGrid v0.1.0](releases/RE-MOD-001/v0.1.0/README.md) solves simultaneous remainder rules. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a932ec59a3703218691de56ecb408d6bce89e2db/releases/RE-MOD-001/RemainderGrid-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -71,6 +71,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [PlanckBands](projects/planckbands/README.md) | Computes ideal stellar wavelength peaks and energy fractions in declared wavelength bands. | 10 tests; NIST constants, NASA example and independent analytic series | [v0.1.0](releases/RE-RAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c5809a0c05d0d1b3f18c3ae1d854284db95b9a32/releases/RE-RAD-001/PlanckBands-v0.1.0.zip) |
 
 | [MonoFit](projects/monofit/README.md) | Fits ordered data under a monotone constraint and checks exact optimality. | 10 tests; 162 enumerated control cases and 5000-point stress check | [v0.1.0](releases/RE-MONO-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72af05f4d0d21fc95398b514c251a1c86a01cb9f/releases/RE-MONO-001/MonoFit-v0.1.0.zip) |
+
+| [RemainderGrid](projects/remaindergrid/README.md) | Solves and audits simultaneous integer remainder rules. | 8 tests; 13,824 exhaustive systems | [v0.1.0](releases/RE-MOD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a932ec59a3703218691de56ecb408d6bce89e2db/releases/RE-MOD-001/RemainderGrid-v0.1.0.zip) |
 
 ## First result: how much taper?
 
