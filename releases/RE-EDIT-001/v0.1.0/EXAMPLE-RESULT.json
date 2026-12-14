@@ -1,0 +1,40 @@
+{
+  "distance": 3,
+  "steps": [
+    [
+      "substitute",
+      "k",
+      "s"
+    ],
+    [
+      "keep",
+      "i",
+      "i"
+    ],
+    [
+      "keep",
+      "t",
+      "t"
+    ],
+    [
+      "keep",
+      "t",
+      "t"
+    ],
+    [
+      "substitute",
+      "e",
+      "i"
+    ],
+    [
+      "keep",
+      "n",
+      "n"
+    ],
+    [
+      "insert",
+      "",
+      "g"
+    ]
+  ]
+}

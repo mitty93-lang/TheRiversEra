@@ -1,0 +1,11 @@
+test_cli (test_edittrace.Tests.test_cli) ... ok
+test_empty (test_edittrace.Tests.test_empty) ... ok
+test_graph_and_replay (test_edittrace.Tests.test_graph_and_replay) ... ok
+test_known (test_edittrace.Tests.test_known) ... ok
+test_limits (test_edittrace.Tests.test_limits) ... ok
+test_unicode (test_edittrace.Tests.test_unicode) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.081s
+
+OK
