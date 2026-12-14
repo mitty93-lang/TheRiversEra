@@ -1,0 +1,19 @@
+{
+  "message": {
+    "DOI": "10.3133/sir20235108",
+    "published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "US Geological Survey",
+    "title": [
+      "Bathymetric contour maps, surface area and capacity tables, and bathymetric change maps for selected water-supply lakes in northeastern Missouri, 2021"
+    ],
+    "type": "report-component"
+  },
+  "message-type": "work",
+  "status": "ok"
+}

@@ -1,0 +1,23 @@
+{
+  "data": {
+    "attributes": {
+      "doi": "10.24432/c5rk5g",
+      "publicationYear": 2017,
+      "publisher": "UCI Machine Learning Repository",
+      "titles": [
+        {
+          "title": "Beijing Multi-Site Air Quality"
+        }
+      ],
+      "types": {
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "resourceTypeGeneral": "Dataset",
+        "ris": "DATA",
+        "schemaOrg": "Dataset"
+      }
+    },
+    "id": "10.24432/c5rk5g",
+    "type": "dois"
+  }
+}

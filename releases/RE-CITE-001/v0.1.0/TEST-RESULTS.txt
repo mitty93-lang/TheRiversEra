@@ -1,0 +1,13 @@
+test_cli_exact_report (test_citegate.Tests.test_cli_exact_report) ... ok
+test_doi_normalization (test_citegate.Tests.test_doi_normalization) ... ok
+test_duplicate_doi (test_citegate.Tests.test_duplicate_doi) ... ok
+test_duplicate_json_key (test_citegate.Tests.test_duplicate_json_key) ... ok
+test_exact_sources (test_citegate.Tests.test_exact_sources) ... ok
+test_lost_metadata_not_match (test_citegate.Tests.test_lost_metadata_not_match) ... ok
+test_missing_snapshot (test_citegate.Tests.test_missing_snapshot) ... ok
+test_wrong_field_and_unused_strict (test_citegate.Tests.test_wrong_field_and_unused_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.076s
+
+OK

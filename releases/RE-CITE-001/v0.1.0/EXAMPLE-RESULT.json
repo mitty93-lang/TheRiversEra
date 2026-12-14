@@ -1,0 +1,63 @@
+{
+  "claims_sha256": "d9c0c83c57e69317c94e85c6115f2f4eab1ffc1e87429f8446c1fd3f9122967e",
+  "results": [
+    {
+      "agency": "datacite",
+      "doi": "10.24432/c5rk5g",
+      "fields": {
+        "publisher": {
+          "claim": "UCI Machine Learning Repository",
+          "registry": "UCI Machine Learning Repository",
+          "status": "match"
+        },
+        "title": {
+          "claim": "Beijing Multi-Site Air Quality",
+          "registry": "Beijing Multi-Site Air Quality",
+          "status": "match"
+        },
+        "type": {
+          "claim": "Dataset",
+          "registry": "Dataset",
+          "status": "match"
+        },
+        "year": {
+          "claim": 2017,
+          "registry": 2017,
+          "status": "match"
+        }
+      },
+      "snapshot_sha256": "1516d800980dec8af0d91a9b8472329f70a6605d41209e0f4b14dd5c948acf61",
+      "status": "matched"
+    },
+    {
+      "agency": "crossref",
+      "doi": "10.3133/sir20235108",
+      "fields": {
+        "publisher": {
+          "claim": "US Geological Survey",
+          "registry": "US Geological Survey",
+          "status": "match"
+        },
+        "title": {
+          "claim": "Bathymetric contour maps, surface area and capacity tables, and bathymetric change maps for selected water-supply lakes in northeastern Missouri, 2021",
+          "registry": "Bathymetric contour maps, surface area and capacity tables, and bathymetric change maps for selected water-supply lakes in northeastern Missouri, 2021",
+          "status": "match"
+        },
+        "type": {
+          "claim": "report-component",
+          "registry": "report-component",
+          "status": "match"
+        },
+        "year": {
+          "claim": 2023,
+          "registry": 2023,
+          "status": "match"
+        }
+      },
+      "snapshot_sha256": "72ba72d1c44d1cec72f1a63e414d4bfa6ac5f5cab72d62e335e70e9faad94f66",
+      "status": "matched"
+    }
+  ],
+  "schema": "citegate/1",
+  "unused_snapshots": []
+}
