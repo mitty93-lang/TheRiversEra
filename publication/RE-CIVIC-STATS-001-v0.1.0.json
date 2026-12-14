@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-CIVIC-STATS-001",
+  "name": "TenureLens",
+  "version": "0.1.0",
+  "source": "releases/RE-CIVIC-STATS-001/v0.1.0",
+  "archive": "releases/RE-CIVIC-STATS-001/TenureLens-v0.1.0.zip",
+  "project_page": "projects/tenurelens/README.md",
+  "version_page": "releases/RE-CIVIC-STATS-001/v0.1.0/README.md",
+  "evidence": "Teaches ACS renter-share estimates and their 90% sampling uncertainty using authentic Census tenure records.",
+  "tests": 8,
+  "artifact_commit": "3482e6fd29670f55856536024c067cdf3a44b93e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3482e6fd29670f55856536024c067cdf3a44b93e/releases/RE-CIVIC-STATS-001/TenureLens-v0.1.0.zip",
+  "sha256": "15285bc526a139f98bf8db4e54fefbacbb40b5a1ba60b44d1c7792cb2a2957ea",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T10:20:00Z",
+  "archive_bytes": 10165,
+  "expected_parent": "96fd1c64bcb95576402f82bfc54b95feb45ce1ff",
+  "reference": "https://www2.census.gov/programs-surveys/acs/tech_docs/statistical_testing/2025_Instructions_for_Stat_Testing_ACS.pdf#page=4"
+}
