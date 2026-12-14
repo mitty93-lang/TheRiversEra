@@ -1,0 +1,13 @@
+test_bad_modulus (test_remaindergrid.RemainderTests.test_bad_modulus) ... ok
+test_big_integer (test_remaindergrid.RemainderTests.test_big_integer) ... ok
+test_cli (test_remaindergrid.RemainderTests.test_cli) ... ok
+test_conflict_cli_and_witness (test_remaindergrid.RemainderTests.test_conflict_cli_and_witness) ... ok
+test_exhaustive_independent_scan (test_remaindergrid.RemainderTests.test_exhaustive_independent_scan) ... ok
+test_non_coprime (test_remaindergrid.RemainderTests.test_non_coprime) ... ok
+test_redundancy (test_remaindergrid.RemainderTests.test_redundancy) ... ok
+test_stanford_pair (test_remaindergrid.RemainderTests.test_stanford_pair) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.176s
+
+OK

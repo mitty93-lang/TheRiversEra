@@ -1,0 +1,23 @@
+{
+  "status": "consistent",
+  "remainder": 17,
+  "modulus": 35,
+  "steps": [
+    {
+      "prior_modulus": 1,
+      "new_modulus": 5,
+      "gcd": 1,
+      "difference": 2,
+      "remainder": 2,
+      "modulus": 5
+    },
+    {
+      "prior_modulus": 5,
+      "new_modulus": 7,
+      "gcd": 1,
+      "difference": 1,
+      "remainder": 17,
+      "modulus": 35
+    }
+  ]
+}
