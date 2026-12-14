@@ -147,3 +147,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - CurveWitness: Reconcile historical U.S. Treasury yield curve CSV and XML with exact maturity and date matching. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f61146a00503fb8dda3cdb91b7e0970f51d3f1d/releases/RE-ECON-DATA-002/CurveWitness-v0.1.0.zip
 
 - ChronoProof: Reconstruct historical UTC-to-TAI timestamps and exact elapsed intervals through authenticated-source leap-second records. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8bd3a2d1a0be8dbb4e376882a4dfa42525167bd3/releases/RE-TIMESCALE-001/ChronoProof-v0.1.0.zip
+
+- TrackFolio: Summarize historical NOAA tropical cyclone tracks with explicit landfall and missing-value audit. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02dc87c29fd3eecb3f7c02081c0357ff89d0a430/releases/RE-TROPICAL-TRACK-001/TrackFolio-v0.1.0.zip

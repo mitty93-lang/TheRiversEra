@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-TROPICAL-TRACK-001",
+  "name": "TrackFolio",
+  "version": "0.1.0",
+  "source": "releases/RE-TROPICAL-TRACK-001/v0.1.0",
+  "archive": "releases/RE-TROPICAL-TRACK-001/TrackFolio-v0.1.0.zip",
+  "project_page": "projects/trackfolio/README.md",
+  "version_page": "releases/RE-TROPICAL-TRACK-001/v0.1.0/README.md",
+  "evidence": "Summarize historical NOAA tropical cyclone tracks with explicit landfall and missing-value audit.",
+  "tests": 7,
+  "artifact_commit": "02dc87c29fd3eecb3f7c02081c0357ff89d0a430",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02dc87c29fd3eecb3f7c02081c0357ff89d0a430/releases/RE-TROPICAL-TRACK-001/TrackFolio-v0.1.0.zip",
+  "sha256": "896578f4963652b2c61cb598941e886e54f612786d4ff69e29c02175525cb49c",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T15:20:00Z",
+  "archive_bytes": 11768,
+  "expected_parent": "1d0372796bcec71872ac30944be6f3060cf9f909",
+  "reference": "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt"
+}
