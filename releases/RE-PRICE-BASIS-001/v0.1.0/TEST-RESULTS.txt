@@ -1,0 +1,11 @@
+test_actual (test_pricebasis.T.test_actual) ... ok
+test_duplicate (test_pricebasis.T.test_duplicate) ... ok
+test_gap (test_pricebasis.T.test_gap) ... ok
+test_independent_basis (test_pricebasis.T.test_independent_basis) ... ok
+test_missing_base_or_bad_series (test_pricebasis.T.test_missing_base_or_bad_series) ... ok
+test_snapshot (test_pricebasis.T.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
