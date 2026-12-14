@@ -123,3 +123,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - TideTrace: Audits paired historical tide observations and predictions with NOAA quality flags, exact timestamp alignment and residual episodes. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a1b36216530549f3d8b2c2a4cbcb7129fd0b30d6/releases/RE-COAST-001/TideTrace-v0.1.0.zip
 
 - DecayReview: Audits acoustic impulse recordings for broadband reverberation, clarity and fit reliability using calibrated decay controls. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/99810767031dfd2f2bcfa107a158c8c7f574a776/releases/RE-ACOUST-002/DecayReview-v0.1.0.zip
+
+- ConstantLock: Pins published scientific constants and audits model dependencies across NIST CODATA vintages with exact decimal and provenance checks. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5310ac96df51fad6346ab418370997cdc9c8b013/releases/RE-METROLOGY-002/ConstantLock-v0.1.0.zip

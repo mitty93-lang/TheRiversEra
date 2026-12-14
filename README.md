@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [DecayReview v0.1.0](releases/RE-ACOUST-002/v0.1.0/README.md) Audits acoustic impulse recordings for broadband reverberation, clarity and fit reliability using calibrated decay controls. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/99810767031dfd2f2bcfa107a158c8c7f574a776/releases/RE-ACOUST-002/DecayReview-v0.1.0.zip).
+**Latest release:** [ConstantLock v0.1.0](releases/RE-METROLOGY-002/v0.1.0/README.md) Pins published scientific constants and audits model dependencies across NIST CODATA vintages with exact decimal and provenance checks. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5310ac96df51fad6346ab418370997cdc9c8b013/releases/RE-METROLOGY-002/ConstantLock-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -105,6 +105,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [TideTrace](projects/tidetrace/README.md) | Audits paired historical tide observations and predictions with NOAA quality flags, exact timestamp alignment and residual episodes. | 8 tests | [v0.1.0](releases/RE-COAST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a1b36216530549f3d8b2c2a4cbcb7129fd0b30d6/releases/RE-COAST-001/TideTrace-v0.1.0.zip) |
 
 | [DecayReview](projects/decayreview/README.md) | Audits acoustic impulse recordings for broadband reverberation, clarity and fit reliability using calibrated decay controls. | 8 tests | [v0.1.0](releases/RE-ACOUST-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/99810767031dfd2f2bcfa107a158c8c7f574a776/releases/RE-ACOUST-002/DecayReview-v0.1.0.zip) |
+
+| [ConstantLock](projects/constantlock/README.md) | Pins published scientific constants and audits model dependencies across NIST CODATA vintages with exact decimal and provenance checks. | 8 tests | [v0.1.0](releases/RE-METROLOGY-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5310ac96df51fad6346ab418370997cdc9c8b013/releases/RE-METROLOGY-002/ConstantLock-v0.1.0.zip) |
 
 ## First result: how much taper?
 

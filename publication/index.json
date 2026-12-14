@@ -947,6 +947,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/99810767031dfd2f2bcfa107a158c8c7f574a776/releases/RE-ACOUST-002/DecayReview-v0.1.0.zip",
       "sha256": "61ab81a398965f9e6391b132ed207cb4e3218dc964c27df4c3aedd887d74dfc5",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-METROLOGY-002",
+      "name": "ConstantLock",
+      "version": "0.1.0",
+      "source": "releases/RE-METROLOGY-002/v0.1.0",
+      "archive": "releases/RE-METROLOGY-002/ConstantLock-v0.1.0.zip",
+      "project_page": "projects/constantlock/README.md",
+      "version_page": "releases/RE-METROLOGY-002/v0.1.0/README.md",
+      "evidence": "Pins published scientific constants and audits model dependencies across NIST CODATA vintages with exact decimal and provenance checks.",
+      "tests": 8,
+      "artifact_commit": "5310ac96df51fad6346ab418370997cdc9c8b013",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5310ac96df51fad6346ab418370997cdc9c8b013/releases/RE-METROLOGY-002/ConstantLock-v0.1.0.zip",
+      "sha256": "a50c70e63a8649722154f6fea888cd4fa5c7e836d0290f71b6cc21f74a511581",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
