@@ -1,0 +1,1 @@
+Clean unpack acceptance: manifest matches; isolated CLI reproduces exact reference and rejects missing season with exit 2 and no report.
