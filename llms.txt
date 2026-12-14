@@ -161,3 +161,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - GridCarbon: Audit historical EPA eGRID generation-weighted CO2 output rates and reconcile published regional data. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fbe7536cb82658caa76071234b5dac67451ab459/releases/RE-GRID-EMISSIONS-001/GridCarbon-v0.1.0.zip
 
 - TagProvenance: Audit local language metadata against saved authoritative IANA registry evidence and legacy aliases. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1399f2f17f6001b425d23a32aa5a786858471237/releases/RE-LANGTAG-AUDIT-001/TagProvenance-v0.1.0.zip
+
+- FootTrace: Audit archival survey-foot and international-foot conversions. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/acaf1c9977c07eacee7f0ebce25ead0667020cd8/releases/RE-SURVEY-UNITS-001/FootTrace-v0.1.0.zip
