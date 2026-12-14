@@ -1,0 +1,13 @@
+test_duplicate_lock_json_refused (test_constantlock.Tests.test_duplicate_lock_json_refused) ... ok
+test_exact_public_CLI_and_strict_modes (test_constantlock.Tests.test_exact_public_CLI_and_strict_modes) ... ok
+test_exact_reference_values (test_constantlock.Tests.test_exact_reference_values) ... ok
+test_missing_requested_quantity_and_duplicate_refused (test_constantlock.Tests.test_missing_requested_quantity_and_duplicate_refused) ... ok
+test_official_fixture_whole_table (test_constantlock.Tests.test_official_fixture_whole_table) ... ok
+test_same_vintage_same_bytes (test_constantlock.Tests.test_same_vintage_same_bytes) ... ok
+test_scientific_revision_deltas (test_constantlock.Tests.test_scientific_revision_deltas) ... ok
+test_unit_and_truncation_change_not_numeric_delta (test_constantlock.Tests.test_unit_and_truncation_change_not_numeric_delta) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.165s
+
+OK

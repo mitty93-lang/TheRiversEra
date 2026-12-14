@@ -1,0 +1,135 @@
+{
+  "candidate_sha256": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+  "candidate_year": 2022,
+  "lock_sha256": "64326e2226036d018c37bc8436fdb918d3bd6df73167c7b3bd2a983094ccc858",
+  "locked_year": 2018,
+  "quantities": [
+    {
+      "candidate": {
+        "exact_definition": false,
+        "printed_truncated": false,
+        "uncertainty": "1.5E-15",
+        "unit": "m^3 kg^-1 s^-2",
+        "value": "6.6743E-11"
+      },
+      "changed_fields": [],
+      "locked": {
+        "exact_definition": false,
+        "printed_truncated": false,
+        "uncertainty": "1.5E-15",
+        "unit": "m^3 kg^-1 s^-2",
+        "value": "6.6743E-11"
+      },
+      "printed_value_delta": null,
+      "quantity": "Newtonian constant of gravitation",
+      "status": "match"
+    },
+    {
+      "candidate": {
+        "exact_definition": true,
+        "printed_truncated": false,
+        "uncertainty": null,
+        "unit": "J Hz^-1",
+        "value": "6.62607015E-34"
+      },
+      "changed_fields": [],
+      "locked": {
+        "exact_definition": true,
+        "printed_truncated": false,
+        "uncertainty": null,
+        "unit": "J Hz^-1",
+        "value": "6.62607015E-34"
+      },
+      "printed_value_delta": null,
+      "quantity": "Planck constant",
+      "status": "match"
+    },
+    {
+      "candidate": {
+        "exact_definition": false,
+        "printed_truncated": false,
+        "uncertainty": "2.8E-40",
+        "unit": "kg",
+        "value": "9.1093837139E-31"
+      },
+      "changed_fields": [
+        "value"
+      ],
+      "locked": {
+        "exact_definition": false,
+        "printed_truncated": false,
+        "uncertainty": "2.8E-40",
+        "unit": "kg",
+        "value": "9.1093837015E-31"
+      },
+      "printed_value_delta": "1.24E-39",
+      "quantity": "electron mass",
+      "status": "changed"
+    },
+    {
+      "candidate": {
+        "exact_definition": false,
+        "printed_truncated": false,
+        "uncertainty": "1.1E-12",
+        "unit": "",
+        "value": "0.0072973525643"
+      },
+      "changed_fields": [
+        "value"
+      ],
+      "locked": {
+        "exact_definition": false,
+        "printed_truncated": false,
+        "uncertainty": "1.1E-12",
+        "unit": "",
+        "value": "0.0072973525693"
+      },
+      "printed_value_delta": "-5E-12",
+      "quantity": "fine-structure constant",
+      "status": "changed"
+    },
+    {
+      "candidate": {
+        "exact_definition": true,
+        "printed_truncated": true,
+        "uncertainty": null,
+        "unit": "J mol^-1 K^-1",
+        "value": "8.314462618"
+      },
+      "changed_fields": [],
+      "locked": {
+        "exact_definition": true,
+        "printed_truncated": true,
+        "uncertainty": null,
+        "unit": "J mol^-1 K^-1",
+        "value": "8.314462618"
+      },
+      "printed_value_delta": null,
+      "quantity": "molar gas constant",
+      "status": "match"
+    },
+    {
+      "candidate": {
+        "exact_definition": true,
+        "printed_truncated": false,
+        "uncertainty": null,
+        "unit": "m s^-1",
+        "value": "299792458"
+      },
+      "changed_fields": [],
+      "locked": {
+        "exact_definition": true,
+        "printed_truncated": false,
+        "uncertainty": null,
+        "unit": "m s^-1",
+        "value": "299792458"
+      },
+      "printed_value_delta": null,
+      "quantity": "speed of light in vacuum",
+      "status": "match"
+    }
+  ],
+  "review_count": 2,
+  "schema": "constantlock-audit/1",
+  "whole_source_matches": false
+}

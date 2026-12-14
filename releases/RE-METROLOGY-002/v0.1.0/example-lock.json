@@ -1,0 +1,49 @@
+{
+  "codata_year": 2018,
+  "constants": {
+    "Newtonian constant of gravitation": {
+      "exact_definition": false,
+      "printed_truncated": false,
+      "uncertainty": "1.5E-15",
+      "unit": "m^3 kg^-1 s^-2",
+      "value": "6.6743E-11"
+    },
+    "Planck constant": {
+      "exact_definition": true,
+      "printed_truncated": false,
+      "uncertainty": null,
+      "unit": "J Hz^-1",
+      "value": "6.62607015E-34"
+    },
+    "electron mass": {
+      "exact_definition": false,
+      "printed_truncated": false,
+      "uncertainty": "2.8E-40",
+      "unit": "kg",
+      "value": "9.1093837015E-31"
+    },
+    "fine-structure constant": {
+      "exact_definition": false,
+      "printed_truncated": false,
+      "uncertainty": "1.1E-12",
+      "unit": "",
+      "value": "0.0072973525693"
+    },
+    "molar gas constant": {
+      "exact_definition": true,
+      "printed_truncated": true,
+      "uncertainty": null,
+      "unit": "J mol^-1 K^-1",
+      "value": "8.314462618"
+    },
+    "speed of light in vacuum": {
+      "exact_definition": true,
+      "printed_truncated": false,
+      "uncertainty": null,
+      "unit": "m s^-1",
+      "value": "299792458"
+    }
+  },
+  "schema": "constantlock/1",
+  "source_sha256": "8c47c05db62c4d314a5244db51a47b4831616e55a8d357ced373a8620ff43be1"
+}
