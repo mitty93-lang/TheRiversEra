@@ -1,0 +1,5 @@
+U.S. Census Bureau, American Community Survey 2023 1-year table-based summary file B25003 (Tenure).
+Original (retrieved 2026-12-14 UTC): https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b25003.dat
+Original archive SHA-256: 92fcc05c45c28592796fcbb17a935dac383ab1cd62e0bbd6a7595a48afe209ed
+The included derived fixture retains the source header and every unchanged row whose GEO_ID matches ^0500000US17[0-9]{3}|.
+All residual county rows in other states and alternate geography levels were removed.

@@ -1,0 +1,13 @@
+test_acs_reference_formula_hand_controls (test_tenurelens.Tests.test_acs_reference_formula_hand_controls) ... ok
+test_actual_Cook_County (test_tenurelens.Tests.test_actual_Cook_County) ... ok
+test_actual_archive_rows_and_independent_Decimal (test_tenurelens.Tests.test_actual_archive_rows_and_independent_Decimal) ... ok
+test_census_negative_radicand_fallback (test_tenurelens.Tests.test_census_negative_radicand_fallback) ... ok
+test_cli_exact_archive (test_tenurelens.Tests.test_cli_exact_archive) ... ok
+test_clipping_preserves_unclipped_interval (test_tenurelens.Tests.test_clipping_preserves_unclipped_interval) ... ok
+test_duplicates_and_bad_schema (test_tenurelens.Tests.test_duplicates_and_bad_schema) ... ok
+test_suppression_and_zero_denom (test_tenurelens.Tests.test_suppression_and_zero_denom) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.088s
+
+OK
