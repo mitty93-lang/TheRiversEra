@@ -1,0 +1,11 @@
+test_exponent_decimal (test_pixelanchor.TestAnchor.test_exponent_decimal) ... ok
+test_gdal_golden (test_pixelanchor.TestAnchor.test_gdal_golden) ... ok
+test_proper_edge_inclusion (test_pixelanchor.TestAnchor.test_proper_edge_inclusion) ... ok
+test_reject_lengths_nonfinite_and_dimensions (test_pixelanchor.TestAnchor.test_reject_lengths_nonfinite_and_dimensions) ... ok
+test_reject_singular (test_pixelanchor.TestAnchor.test_reject_singular) ... ok
+test_rotated_exact_against_forward_construction (test_pixelanchor.TestAnchor.test_rotated_exact_against_forward_construction) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK

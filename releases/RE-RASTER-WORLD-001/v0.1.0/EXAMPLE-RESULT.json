@@ -1,0 +1,56 @@
+{
+  "bounding_box_xy": [
+    "440720",
+    "3751200",
+    "440900",
+    "3751320"
+  ],
+  "center_to_outer_origin_xy": [
+    "-30",
+    "30"
+  ],
+  "outer_corners_xy": [
+    [
+      "440720",
+      "3751320"
+    ],
+    [
+      "440900",
+      "3751320"
+    ],
+    [
+      "440900",
+      "3751200"
+    ],
+    [
+      "440720",
+      "3751200"
+    ]
+  ],
+  "pixel_area_square_map_units": "3600",
+  "pixel_corner_transform": [
+    "440720",
+    "60",
+    "0",
+    "3751320",
+    "0",
+    "-60"
+  ],
+  "upper_left_center_xy": [
+    "440750",
+    "3751290"
+  ],
+  "world_points": [
+    {
+      "inside_outer_edges": true,
+      "pixel_center_index": [
+        "0",
+        "0"
+      ],
+      "world_xy": [
+        "440750",
+        "3751290"
+      ]
+    }
+  ]
+}

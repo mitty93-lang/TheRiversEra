@@ -1,0 +1,2 @@
+Official GDAL coefficients; independent known upper-left outer corner 440720,3751320.
+Clean package: exact positive output and singular affine exit 2 with no stdout.
