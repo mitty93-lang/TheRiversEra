@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [RootCensus v0.1.0](releases/RE-ROOT-001/v0.1.0/README.md) Counts distinct polynomial roots by exact signs without approximating their locations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2a9ed4ff659066fd72f7200d1b5f71b1689d562c/releases/RE-ROOT-001/RootCensus-v0.1.0.zip).
+**Latest release:** [FractionBasis v0.1.0](releases/RE-FRACTION-001/v0.1.0/README.md) Converts recorded composition tables between mass and amount fractions using exact arithmetic. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f28b69ee2eda10c7e50d9c81ccc83821662af286/releases/RE-FRACTION-001/FractionBasis-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -83,6 +83,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [WeekLedger](projects/weekledger/README.md) | Converts Gregorian dates and ISO week dates offline and checks year boundaries. | 5 tests | [v0.1.0](releases/RE-WEEK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/496c494a6567051eb908da1bdf65b32e2c99c980/releases/RE-WEEK-001/WeekLedger-v0.1.0.zip) |
 
 | [RootCensus](projects/rootcensus/README.md) | Counts distinct polynomial roots by exact signs without approximating their locations. | 6 tests | [v0.1.0](releases/RE-ROOT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2a9ed4ff659066fd72f7200d1b5f71b1689d562c/releases/RE-ROOT-001/RootCensus-v0.1.0.zip) |
+
+| [FractionBasis](projects/fractionbasis/README.md) | Converts recorded composition tables between mass and amount fractions using exact arithmetic. | 5 tests | [v0.1.0](releases/RE-FRACTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f28b69ee2eda10c7e50d9c81ccc83821662af286/releases/RE-FRACTION-001/FractionBasis-v0.1.0.zip) |
 
 ## First result: how much taper?
 
