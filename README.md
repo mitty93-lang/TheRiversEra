@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [FluxChron v0.1.0](releases/RE-GEOMAG-001/v0.1.0/README.md) Review historical geomagnetic Kp episodes, completeness, and daily Ap from authentic GFZ archives. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66a062ac6a04c93441455b1a3d099c6320444c4e/releases/RE-GEOMAG-001/FluxChron-v0.1.0.zip).
+**Latest release:** [CurveWitness v0.1.0](releases/RE-ECON-DATA-002/v0.1.0/README.md) Reconcile historical U.S. Treasury yield curve CSV and XML with exact maturity and date matching. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f61146a00503fb8dda3cdb91b7e0970f51d3f1d/releases/RE-ECON-DATA-002/CurveWitness-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -125,6 +125,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [SondeScope](projects/sondescope/README.md) | Shortlist historical radiosonde stations by NOAA inventory archive years and geodesic proximity. | 7 tests | [v0.1.0](releases/RE-ATMOS-STATIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c58bb1ac3e427e3eb5f81b32dfc6df4d298662a/releases/RE-ATMOS-STATIONS-001/SondeScope-v0.1.0.zip) |
 
 | [FluxChron](projects/fluxchron/README.md) | Review historical geomagnetic Kp episodes, completeness, and daily Ap from authentic GFZ archives. | 7 tests | [v0.1.0](releases/RE-GEOMAG-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66a062ac6a04c93441455b1a3d099c6320444c4e/releases/RE-GEOMAG-001/FluxChron-v0.1.0.zip) |
+
+| [CurveWitness](projects/curvewitness/README.md) | Reconcile historical U.S. Treasury yield curve CSV and XML with exact maturity and date matching. | 7 tests | [v0.1.0](releases/RE-ECON-DATA-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f61146a00503fb8dda3cdb91b7e0970f51d3f1d/releases/RE-ECON-DATA-002/CurveWitness-v0.1.0.zip) |
 
 ## First result: how much taper?
 
