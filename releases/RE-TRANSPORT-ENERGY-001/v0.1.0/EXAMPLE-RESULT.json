@@ -1,0 +1,110 @@
+{
+  "city_distance_fraction": "0.700000",
+  "distance_miles": "1000.000000",
+  "label_review_count": 0,
+  "record_count": 4,
+  "schema": "mixmileage/1",
+  "source_sha256": "e35dfa4597afca37a36b92c4ad11a22f16a3d7bdca6e89102a43a9566abb557b",
+  "vehicles": [
+    {
+      "city_us_mpg": "30",
+      "fuel": "gasoline",
+      "highway_us_mpg": "38",
+      "id": "corolla-av-18",
+      "label": "2020 Toyota Corolla AV 1.8L",
+      "published_label_check": {
+        "consistent_with_rounding": true,
+        "epa_city_fraction": "0.55",
+        "mixed_using_printed_inputs_us_mpg": "33.139535",
+        "possible_mix_given_integer_label_rounding_us_mpg": [
+          "32.632743",
+          "33.646132"
+        ],
+        "published_combined_us_mpg": "33"
+      },
+      "scenario": {
+        "arithmetic_mpg_not_valid": "32.400000",
+        "city_us_gallons": "23.333333",
+        "highway_us_gallons": "7.894737",
+        "litres_per_100_km": "7.345298",
+        "mixed_us_mpg": "32.022472",
+        "total_us_gallons": "31.228070"
+      }
+    },
+    {
+      "city_us_mpg": "29",
+      "fuel": "gasoline",
+      "highway_us_mpg": "39",
+      "id": "corolla-m6-18",
+      "label": "2020 Toyota Corolla M-6 1.8L",
+      "published_label_check": {
+        "consistent_with_rounding": true,
+        "epa_city_fraction": "0.55",
+        "mixed_using_printed_inputs_us_mpg": "32.782609",
+        "possible_mix_given_integer_label_rounding_us_mpg": [
+          "32.272059",
+          "33.292857"
+        ],
+        "published_combined_us_mpg": "33"
+      },
+      "scenario": {
+        "arithmetic_mpg_not_valid": "32.000000",
+        "city_us_gallons": "24.137931",
+        "highway_us_gallons": "7.692308",
+        "litres_per_100_km": "7.486936",
+        "mixed_us_mpg": "31.416667",
+        "total_us_gallons": "31.830239"
+      }
+    },
+    {
+      "city_us_mpg": "31",
+      "fuel": "gasoline",
+      "highway_us_mpg": "40",
+      "id": "corolla-avs10-20",
+      "label": "2020 Toyota Corolla AV-S10 2.0L",
+      "published_label_check": {
+        "consistent_with_rounding": true,
+        "epa_city_fraction": "0.55",
+        "mixed_using_printed_inputs_us_mpg": "34.492350",
+        "possible_mix_given_integer_label_rounding_us_mpg": [
+          "33.984485",
+          "35.000000"
+        ],
+        "published_combined_us_mpg": "34"
+      },
+      "scenario": {
+        "arithmetic_mpg_not_valid": "33.700000",
+        "city_us_gallons": "22.580645",
+        "highway_us_gallons": "7.500000",
+        "litres_per_100_km": "7.075406",
+        "mixed_us_mpg": "33.243968",
+        "total_us_gallons": "30.080645"
+      }
+    },
+    {
+      "city_us_mpg": "29",
+      "fuel": "gasoline",
+      "highway_us_mpg": "36",
+      "id": "corolla-m6-20",
+      "label": "2020 Toyota Corolla M-6 2.0L",
+      "published_label_check": {
+        "consistent_with_rounding": true,
+        "epa_city_fraction": "0.55",
+        "mixed_using_printed_inputs_us_mpg": "31.780822",
+        "possible_mix_given_integer_label_rounding_us_mpg": [
+          "31.275116",
+          "32.286357"
+        ],
+        "published_combined_us_mpg": "32"
+      },
+      "scenario": {
+        "arithmetic_mpg_not_valid": "31.100000",
+        "city_us_gallons": "24.137931",
+        "highway_us_gallons": "8.333333",
+        "litres_per_100_km": "7.637715",
+        "mixed_us_mpg": "30.796460",
+        "total_us_gallons": "32.471264"
+      }
+    }
+  ]
+}

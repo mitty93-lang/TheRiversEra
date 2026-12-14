@@ -1,0 +1,5 @@
+id,label,fuel,city_us_mpg,highway_us_mpg,published_combined_us_mpg
+corolla-av-18,2020 Toyota Corolla AV 1.8L,gasoline,30,38,33
+corolla-m6-18,2020 Toyota Corolla M-6 1.8L,gasoline,29,39,33
+corolla-avs10-20,2020 Toyota Corolla AV-S10 2.0L,gasoline,31,40,34
+corolla-m6-20,2020 Toyota Corolla M-6 2.0L,gasoline,29,36,32

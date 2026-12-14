@@ -1,0 +1,13 @@
+test_EPA_harmonic_example (test_mixmileage.Tests.test_EPA_harmonic_example) ... ok
+test_cli_exact_archive (test_mixmileage.Tests.test_cli_exact_archive) ... ok
+test_combined_label_rounding_not_false_defect (test_mixmileage.Tests.test_combined_label_rounding_not_false_defect) ... ok
+test_electric_and_duplicate_configuration_refused (test_mixmileage.Tests.test_electric_and_duplicate_configuration_refused) ... ok
+test_label_consistency_strict_exit (test_mixmileage.Tests.test_label_consistency_strict_exit) ... ok
+test_label_fixture_from_published_guide (test_mixmileage.Tests.test_label_fixture_from_published_guide) ... ok
+test_pure_city_and_highway_endpoints (test_mixmileage.Tests.test_pure_city_and_highway_endpoints) ... ok
+test_unit_conversion_from_terms (test_mixmileage.Tests.test_unit_conversion_from_terms) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.109s
+
+OK
