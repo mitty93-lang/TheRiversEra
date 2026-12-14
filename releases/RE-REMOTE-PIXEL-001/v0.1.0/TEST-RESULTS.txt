@@ -1,0 +1,11 @@
+test_bounds (test_pixelunits.Tests.test_bounds) ... ok
+test_duplicate (test_pixelunits.Tests.test_duplicate) ... ok
+test_expected (test_pixelunits.Tests.test_expected) ... ok
+test_independent_exact (test_pixelunits.Tests.test_independent_exact) ... ok
+test_usgs (test_pixelunits.Tests.test_usgs) ... ok
+test_wrong_product (test_pixelunits.Tests.test_wrong_product) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

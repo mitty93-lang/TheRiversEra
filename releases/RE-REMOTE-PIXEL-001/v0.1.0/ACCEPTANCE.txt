@@ -1,0 +1,1 @@
+Extract ZIP into a new empty directory; run actual CLI with packaged USGS reference, compare output, then reject out-of-range DN with exit 2 and no stdout.

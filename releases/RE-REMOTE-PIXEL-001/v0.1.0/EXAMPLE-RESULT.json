@@ -1,0 +1,30 @@
+{
+  "source_sha256": "fc705f255ea92776e65b32a17eb01c17fe74f5715d475b0de2ad3fcce16078eb",
+  "fill_samples": 1,
+  "records": [
+    {
+      "sample": "usgs-reflectance",
+      "product": "surface-reflectance",
+      "dn": 18639,
+      "status": "scaled",
+      "value": "0.3125725",
+      "unit": "1"
+    },
+    {
+      "sample": "usgs-temperature",
+      "product": "surface-temperature",
+      "dn": 44947,
+      "status": "scaled",
+      "value": "302.62974494",
+      "unit": "K"
+    },
+    {
+      "sample": "documented-fill",
+      "product": "surface-temperature",
+      "dn": 0,
+      "status": "fill",
+      "value": null,
+      "unit": "K"
+    }
+  ]
+}
