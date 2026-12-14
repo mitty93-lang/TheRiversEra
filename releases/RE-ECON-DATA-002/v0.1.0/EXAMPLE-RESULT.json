@@ -1,0 +1,30 @@
+{
+  "csv_sha256": "12be0c93ad6ccd6de60fbfdc09040771c1706ccbc7ba90b91af2bd236dcd6186",
+  "xml_sha256": "4ba99c66c23b680cc513ff7803bcf903a613d8013072552a781e26286d275587",
+  "start": "2024-12-01",
+  "end": "2024-12-31",
+  "aligned_dates": 21,
+  "only_csv": [],
+  "only_xml": [],
+  "shared_tenors_months": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    12,
+    24,
+    36,
+    60,
+    84,
+    120,
+    240,
+    360
+  ],
+  "csv_only_tenors": [],
+  "xml_only_tenors": [],
+  "compared_numeric": 273,
+  "both_null": 0,
+  "one_null": [],
+  "numeric_mismatches": []
+}

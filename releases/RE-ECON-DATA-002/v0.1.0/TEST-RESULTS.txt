@@ -1,0 +1,12 @@
+test_basis_points (test_curvewitness.TestCurve.test_basis_points) ... ok
+test_cli (test_curvewitness.TestCurve.test_cli) ... ok
+test_duplicate_and_dtd (test_curvewitness.TestCurve.test_duplicate_and_dtd) ... ok
+test_exact_real_month (test_curvewitness.TestCurve.test_exact_real_month) ... ok
+test_four_digit_date_and_empty_range (test_curvewitness.TestCurve.test_four_digit_date_and_empty_range) ... ok
+test_independent_rendered_row (test_curvewitness.TestCurve.test_independent_rendered_row) ... ok
+test_null_and_missing (test_curvewitness.TestCurve.test_null_and_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.138s
+
+OK
