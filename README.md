@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [LoopCentroid v0.1.0](releases/RE-ATHOS-CENTROID-001/v0.1.0/README.md) Exact area and centroid for closed cubic Bézier paths, with independent parabola verification. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1099c31456160130a36043f1887549c6537769f3/releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip).
+**Latest release:** [HeaderMesh v0.1.0](releases/RE-TABLE-HEADERS-001/v0.1.0/README.md) Offline review of explicit HTML table header links, verified against the W3C multi-level table. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/16a88db25e997d7b9546030c38834242f3d3aabf/releases/RE-TABLE-HEADERS-001/HeaderMesh-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -159,6 +159,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [ATHOSResearch05](projects/athosresearch05/README.md) | Publish 13 independently qualified historical ATHOS math and classroom tools. | Extracted source and CLI qualification | [v0.1.0](releases/RE-ATHOS-RESEARCH-05/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-05/ATHOSResearch05-v0.1.0.zip) |
 | [OscillatorNote](projects/oscillatornote/README.md) | Reproduce exact gradient, update reversal, and discrete energy for a generic convex quadratic oscillator. | 4 tests | [v0.1.0](releases/RE-ATHOS-OSCILLATOR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/108bd8d0bb94fdffa4048bc3792e589c9a0d891e/releases/RE-ATHOS-OSCILLATOR-001/OscillatorNote-v0.1.0.zip) |
 | [LoopCentroid](projects/loopcentroid/README.md) | Exact area and centroid for closed cubic Bézier paths, with independent parabola verification. | 6 tests | [v0.1.0](releases/RE-ATHOS-CENTROID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1099c31456160130a36043f1887549c6537769f3/releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip) |
+| [HeaderMesh](projects/headermesh/README.md) | Offline review of explicit HTML table header links, verified against the W3C multi-level table. | 7 tests | [v0.1.0](releases/RE-TABLE-HEADERS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/16a88db25e997d7b9546030c38834242f3d3aabf/releases/RE-TABLE-HEADERS-001/HeaderMesh-v0.1.0.zip) |
 
 ## First result: how much taper?
 
