@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [TrackFolio v0.1.0](releases/RE-TROPICAL-TRACK-001/v0.1.0/README.md) Summarize historical NOAA tropical cyclone tracks with explicit landfall and missing-value audit. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02dc87c29fd3eecb3f7c02081c0357ff89d0a430/releases/RE-TROPICAL-TRACK-001/TrackFolio-v0.1.0.zip).
+**Latest release:** [GaugeTandem v0.1.0](releases/RE-HYDRO-PAIR-001/v0.1.0/README.md) Compare paired historical USGS daily discharge with explicit missing and estimate qualifiers. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f376c35aef28e26760d3b975f76730d9954b68f8/releases/RE-HYDRO-PAIR-001/GaugeTandem-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -131,6 +131,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [ChronoProof](projects/chronoproof/README.md) | Reconstruct historical UTC-to-TAI timestamps and exact elapsed intervals through authenticated-source leap-second records. | 7 tests | [v0.1.0](releases/RE-TIMESCALE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8bd3a2d1a0be8dbb4e376882a4dfa42525167bd3/releases/RE-TIMESCALE-001/ChronoProof-v0.1.0.zip) |
 
 | [TrackFolio](projects/trackfolio/README.md) | Summarize historical NOAA tropical cyclone tracks with explicit landfall and missing-value audit. | 7 tests | [v0.1.0](releases/RE-TROPICAL-TRACK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02dc87c29fd3eecb3f7c02081c0357ff89d0a430/releases/RE-TROPICAL-TRACK-001/TrackFolio-v0.1.0.zip) |
+
+| [GaugeTandem](projects/gaugetandem/README.md) | Compare paired historical USGS daily discharge with explicit missing and estimate qualifiers. | 7 tests | [v0.1.0](releases/RE-HYDRO-PAIR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f376c35aef28e26760d3b975f76730d9954b68f8/releases/RE-HYDRO-PAIR-001/GaugeTandem-v0.1.0.zip) |
 
 ## First result: how much taper?
 

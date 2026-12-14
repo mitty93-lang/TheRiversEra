@@ -1142,6 +1142,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02dc87c29fd3eecb3f7c02081c0357ff89d0a430/releases/RE-TROPICAL-TRACK-001/TrackFolio-v0.1.0.zip",
       "sha256": "896578f4963652b2c61cb598941e886e54f612786d4ff69e29c02175525cb49c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-HYDRO-PAIR-001",
+      "name": "GaugeTandem",
+      "version": "0.1.0",
+      "source": "releases/RE-HYDRO-PAIR-001/v0.1.0",
+      "archive": "releases/RE-HYDRO-PAIR-001/GaugeTandem-v0.1.0.zip",
+      "project_page": "projects/gaugetandem/README.md",
+      "version_page": "releases/RE-HYDRO-PAIR-001/v0.1.0/README.md",
+      "evidence": "Compare paired historical USGS daily discharge with explicit missing and estimate qualifiers.",
+      "tests": 7,
+      "artifact_commit": "f376c35aef28e26760d3b975f76730d9954b68f8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f376c35aef28e26760d3b975f76730d9954b68f8/releases/RE-HYDRO-PAIR-001/GaugeTandem-v0.1.0.zip",
+      "sha256": "3df1ab5d17c9e4b7b392e887487b7e219fba0642d073f6e1c414520e8981d47a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
