@@ -1367,6 +1367,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0957e7af604436b8ee9ddf796c4ad4aa0d2ad7cb/releases/RE-WIND-BINS-001/BreezeBand-v0.1.0.zip",
       "sha256": "720267c480f6664984622bff95f55bfcf805b1e366de477af598a8606bd7c085",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001",
+      "name": "ATHOSResearch",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip",
+      "project_page": "projects/athosresearch/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001/v0.1.0/README.md",
+      "evidence": "Publish the first verified ATHOS mathematics tranche with ten independently reproducible findings and teaching tools.",
+      "tests": 2,
+      "artifact_commit": "e3877aa2461b9b2f2307d855044aa4b2751f435c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3877aa2461b9b2f2307d855044aa4b2751f435c/releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip",
+      "sha256": "92f0d6c532aa7b33009038bc7ce3e4abab7a5d94fe73821958d4389e142d186d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

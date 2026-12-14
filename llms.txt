@@ -179,3 +179,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - NFCInventory: Find Unicode canonical composition collisions in archival name inventories without touching the file system. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip
 
 - BreezeBand: Summarize historical measured winds by Beaufort band with explicit missing values. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0957e7af604436b8ee9ddf796c4ad4aa0d2ad7cb/releases/RE-WIND-BINS-001/BreezeBand-v0.1.0.zip
+
+- ATHOSResearch: Publish the first verified ATHOS mathematics tranche with ten independently reproducible findings and teaching tools. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3877aa2461b9b2f2307d855044aa4b2751f435c/releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip

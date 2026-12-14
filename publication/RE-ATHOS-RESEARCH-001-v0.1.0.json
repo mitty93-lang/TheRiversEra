@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-001",
+  "name": "ATHOSResearch",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip",
+  "project_page": "projects/athosresearch/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-001/v0.1.0/README.md",
+  "evidence": "Publish the first verified ATHOS mathematics tranche with ten independently reproducible findings and teaching tools.",
+  "tests": 2,
+  "artifact_commit": "e3877aa2461b9b2f2307d855044aa4b2751f435c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3877aa2461b9b2f2307d855044aa4b2751f435c/releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip",
+  "sha256": "92f0d6c532aa7b33009038bc7ce3e4abab7a5d94fe73821958d4389e142d186d",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "intake_scope": "Explicit historical ATHOS research backfill; not a scheduled Rivers Era slot",
+  "archive_bytes": 44826,
+  "expected_parent": "348928ba87fe84bf7944abc0d677fe12f47ce173",
+  "reference": "https://github.com/mitty93-lang/TheRiversEra"
+}

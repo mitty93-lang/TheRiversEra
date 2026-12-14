@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [BreezeBand v0.1.0](releases/RE-WIND-BINS-001/v0.1.0/README.md) Summarize historical measured winds by Beaufort band with explicit missing values. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0957e7af604436b8ee9ddf796c4ad4aa0d2ad7cb/releases/RE-WIND-BINS-001/BreezeBand-v0.1.0.zip).
+**Latest release:** [ATHOSResearch v0.1.0](releases/RE-ATHOS-RESEARCH-001/v0.1.0/README.md) Publish the first verified ATHOS mathematics tranche with ten independently reproducible findings and teaching tools. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3877aa2461b9b2f2307d855044aa4b2751f435c/releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -152,6 +152,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [WrapExtent](projects/wrapextent/README.md) | Audit point-based GeoJSON bounding extents across the antimeridian. | 7 tests | [v0.1.0](releases/RE-GEO-EXTENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c6bba0af5eed734d7b06f59fd3b6d8d64f35bb2/releases/RE-GEO-EXTENT-001/WrapExtent-v0.1.0.zip) |
 | [NFCInventory](projects/nfcinventory/README.md) | Find Unicode canonical composition collisions in archival name inventories without touching the file system. | 6 tests | [v0.1.0](releases/RE-UNICODE-NFC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip) |
 | [BreezeBand](projects/breezeband/README.md) | Summarize historical measured winds by Beaufort band with explicit missing values. | 6 tests | [v0.1.0](releases/RE-WIND-BINS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0957e7af604436b8ee9ddf796c4ad4aa0d2ad7cb/releases/RE-WIND-BINS-001/BreezeBand-v0.1.0.zip) |
+| [ATHOSResearch](projects/athosresearch/README.md) | Publish the first verified ATHOS mathematics tranche with ten independently reproducible findings and teaching tools. | 2 tests | [v0.1.0](releases/RE-ATHOS-RESEARCH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3877aa2461b9b2f2307d855044aa4b2751f435c/releases/RE-ATHOS-RESEARCH-001/ATHOSResearch-v0.1.0.zip) |
 
 ## First result: how much taper?
 
