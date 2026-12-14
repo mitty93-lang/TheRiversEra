@@ -1,0 +1,13 @@
+test_NIST_residual_reference (test_calcurve.Tests.test_NIST_residual_reference) ... ok
+test_authentic_csv_transcription_exact (test_calcurve.Tests.test_authentic_csv_transcription_exact) ... ok
+test_certified_coefficients_and_se (test_calcurve.Tests.test_certified_coefficients_and_se) ... ok
+test_cli_exact_output_and_gate (test_calcurve.Tests.test_cli_exact_output_and_gate) ... ok
+test_exact_curve_and_valid_range (test_calcurve.Tests.test_exact_curve_and_valid_range) ... ok
+test_independent_Cramer_exact (test_calcurve.Tests.test_independent_Cramer_exact) ... ok
+test_invalid_and_degrees_of_freedom (test_calcurve.Tests.test_invalid_and_degrees_of_freedom) ... ok
+test_rank_deficiency (test_calcurve.Tests.test_rank_deficiency) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.072s
+
+OK

@@ -1,0 +1,43 @@
+{
+  "coefficient_exact_fractions": [
+    "51191/76000000",
+    "58418321/79800000000000",
+    "-1081/342000000000000000"
+  ],
+  "coefficient_order": "ascending powers in original x units",
+  "coefficient_standard_errors": [
+    "0.00010793861203307695",
+    "1.5781739998165866e-10",
+    "4.8665284999203584e-17"
+  ],
+  "coefficients": [
+    "0.00067356578947368421",
+    "7.3205916040100251e-7",
+    "-3.1608187134502924e-15"
+  ],
+  "degree": 2,
+  "input_sha256": "399060267c09abb64c6e339cdc594b4befd86c3bf59f45786de9bee6ddebd829",
+  "max_absolute_residual": "0.00044684022556390977",
+  "observations": 40,
+  "predictions": [
+    {
+      "estimated_y": "1.1999658515037594",
+      "status": "interpolated",
+      "x": "1650000"
+    },
+    {
+      "estimated_y": null,
+      "status": "outside-calibration-range",
+      "x": "3100000"
+    }
+  ],
+  "r_squared": "0.99999990017853716",
+  "residual_degrees_of_freedom": 37,
+  "residual_standard_deviation": "0.00020517742407618463",
+  "schema": "calcurve/1",
+  "sum_squared_residuals": "0.0000015576176879699248",
+  "x_range": [
+    "150000",
+    "3000000"
+  ]
+}
