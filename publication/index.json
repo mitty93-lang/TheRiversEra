@@ -812,6 +812,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89a7818454fbf3493c4f1a19b9dabf520712eb43/releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip",
       "sha256": "eac794d67924816f2ada1c1c0d1634f0846aacab620f7d82e648e7665d35ea81",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-BILL-001",
+      "name": "DegreeBill",
+      "version": "0.1.0",
+      "source": "releases/RE-BILL-001/v0.1.0",
+      "archive": "releases/RE-BILL-001/DegreeBill-v0.1.0.zip",
+      "project_page": "projects/degreebill/README.md",
+      "version_page": "releases/RE-BILL-001/v0.1.0/README.md",
+      "evidence": "Converts NOAA station exports into date-aligned, completeness-checked heating and cooling degree-day inputs for facility energy analysts.",
+      "tests": 7,
+      "artifact_commit": "e8d6df88c5ec48e545ef3ae9017988b5176ab3b4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8d6df88c5ec48e545ef3ae9017988b5176ab3b4/releases/RE-BILL-001/DegreeBill-v0.1.0.zip",
+      "sha256": "87bd7b1221a4051947a253890d3a9f943470e8747c2039219095a1e7b4b6dbca",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

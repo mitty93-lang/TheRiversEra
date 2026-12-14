@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [GaussRibbon v0.1.0](releases/RE-QUAD-001/v0.1.0/README.md) Audits polynomial integration error against exact analytic results with rational Gauss–Legendre moments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89a7818454fbf3493c4f1a19b9dabf520712eb43/releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip).
+**Latest release:** [DegreeBill v0.1.0](releases/RE-BILL-001/v0.1.0/README.md) Converts NOAA station exports into date-aligned, completeness-checked heating and cooling degree-day inputs for facility energy analysts. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8d6df88c5ec48e545ef3ae9017988b5176ab3b4/releases/RE-BILL-001/DegreeBill-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -87,6 +87,8 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [FractionBasis](projects/fractionbasis/README.md) | Converts recorded composition tables between mass and amount fractions using exact arithmetic. | 5 tests | [v0.1.0](releases/RE-FRACTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f28b69ee2eda10c7e50d9c81ccc83821662af286/releases/RE-FRACTION-001/FractionBasis-v0.1.0.zip) |
 
 | [GaussRibbon](projects/gaussribbon/README.md) | Audits polynomial integration error against exact analytic results with rational Gauss–Legendre moments. | 5 tests | [v0.1.0](releases/RE-QUAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89a7818454fbf3493c4f1a19b9dabf520712eb43/releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip) |
+
+| [DegreeBill](projects/degreebill/README.md) | Converts NOAA station exports into date-aligned, completeness-checked heating and cooling degree-day inputs for facility energy analysts. | 7 tests | [v0.1.0](releases/RE-BILL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8d6df88c5ec48e545ef3ae9017988b5176ab3b4/releases/RE-BILL-001/DegreeBill-v0.1.0.zip) |
 
 ## First result: how much taper?
 
