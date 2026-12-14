@@ -1262,6 +1262,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1455b1e2deebce5f839e7df531c954877ea4ea79/releases/RE-LUNAR-CAL-001/PhaseCalendar-v0.1.0.zip",
       "sha256": "00f0ac1895a94ffe385a523e4b344ed1849a28b75f93ae0c504c1ca2e44c238a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-REMOTE-PIXEL-001",
+      "name": "PixelUnits",
+      "version": "0.1.0",
+      "source": "releases/RE-REMOTE-PIXEL-001/v0.1.0",
+      "archive": "releases/RE-REMOTE-PIXEL-001/PixelUnits-v0.1.0.zip",
+      "project_page": "projects/pixelunits/README.md",
+      "version_page": "releases/RE-REMOTE-PIXEL-001/v0.1.0/README.md",
+      "evidence": "Audit archived Landsat sample scaling and preserve fill as missing data.",
+      "tests": 6,
+      "artifact_commit": "7228fd73cf3e12c3d4da23c71601e6f9ef976c28",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7228fd73cf3e12c3d4da23c71601e6f9ef976c28/releases/RE-REMOTE-PIXEL-001/PixelUnits-v0.1.0.zip",
+      "sha256": "3ffb66b38d4610e1ab2eef6b683ab6312735df5899fdd1dcdd9f02f1f0692a13",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

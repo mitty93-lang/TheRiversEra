@@ -165,3 +165,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - FootTrace: Audit archival survey-foot and international-foot conversions. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/acaf1c9977c07eacee7f0ebce25ead0667020cd8/releases/RE-SURVEY-UNITS-001/FootTrace-v0.1.0.zip
 
 - PhaseCalendar: Convert saved USNO lunar phase archives into deterministic local calendars. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1455b1e2deebce5f839e7df531c954877ea4ea79/releases/RE-LUNAR-CAL-001/PhaseCalendar-v0.1.0.zip
+
+- PixelUnits: Audit archived Landsat sample scaling and preserve fill as missing data. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7228fd73cf3e12c3d4da23c71601e6f9ef976c28/releases/RE-REMOTE-PIXEL-001/PixelUnits-v0.1.0.zip
