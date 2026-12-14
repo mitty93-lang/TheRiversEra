@@ -169,3 +169,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - PixelUnits: Audit archived Landsat sample scaling and preserve fill as missing data. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7228fd73cf3e12c3d4da23c71601e6f9ef976c28/releases/RE-REMOTE-PIXEL-001/PixelUnits-v0.1.0.zip
 
 - SeasonWeave: Reconstruct historical NOAA ocean temperature anomaly episodes from local archival records. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb9a2b0d9fe1d1e09058bc94edd9b1b3a8c82a2f/releases/RE-ENSO-ARCHIVE-001/SeasonWeave-v0.1.0.zip
+
+- PriceBasis: Rebase historical BLS CPI-U tables with explicit month coverage and exact decimal comparisons. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69062fc1b9f62c7f0464ec84f0fdc1911d245ec5/releases/RE-PRICE-BASIS-001/PriceBasis-v0.1.0.zip

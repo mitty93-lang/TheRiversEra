@@ -1292,6 +1292,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb9a2b0d9fe1d1e09058bc94edd9b1b3a8c82a2f/releases/RE-ENSO-ARCHIVE-001/SeasonWeave-v0.1.0.zip",
       "sha256": "e9862be88ac5f5beb439bfce296dc8ad6e0cf42003f37b2b9591ba1720b11d17",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-PRICE-BASIS-001",
+      "name": "PriceBasis",
+      "version": "0.1.0",
+      "source": "releases/RE-PRICE-BASIS-001/v0.1.0",
+      "archive": "releases/RE-PRICE-BASIS-001/PriceBasis-v0.1.0.zip",
+      "project_page": "projects/pricebasis/README.md",
+      "version_page": "releases/RE-PRICE-BASIS-001/v0.1.0/README.md",
+      "evidence": "Rebase historical BLS CPI-U tables with explicit month coverage and exact decimal comparisons.",
+      "tests": 6,
+      "artifact_commit": "69062fc1b9f62c7f0464ec84f0fdc1911d245ec5",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69062fc1b9f62c7f0464ec84f0fdc1911d245ec5/releases/RE-PRICE-BASIS-001/PriceBasis-v0.1.0.zip",
+      "sha256": "a59eeb0982df2afc878d3327a080a4880eabe3db509f4cf57380118e98be9711",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

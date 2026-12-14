@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-PRICE-BASIS-001",
+  "name": "PriceBasis",
+  "version": "0.1.0",
+  "source": "releases/RE-PRICE-BASIS-001/v0.1.0",
+  "archive": "releases/RE-PRICE-BASIS-001/PriceBasis-v0.1.0.zip",
+  "project_page": "projects/pricebasis/README.md",
+  "version_page": "releases/RE-PRICE-BASIS-001/v0.1.0/README.md",
+  "evidence": "Rebase historical BLS CPI-U tables with explicit month coverage and exact decimal comparisons.",
+  "tests": 6,
+  "artifact_commit": "69062fc1b9f62c7f0464ec84f0fdc1911d245ec5",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69062fc1b9f62c7f0464ec84f0fdc1911d245ec5/releases/RE-PRICE-BASIS-001/PriceBasis-v0.1.0.zip",
+  "sha256": "a59eeb0982df2afc878d3327a080a4880eabe3db509f4cf57380118e98be9711",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T20:50:00Z",
+  "archive_bytes": 6705,
+  "expected_parent": "f615729ab652bd4cf80d77a4fc3cdba11b1db790",
+  "reference": "https://www.bls.gov/cpi/tables/supplemental-files/historical-cpi-u-202412.pdf"
+}

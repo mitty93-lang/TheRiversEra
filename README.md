@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [SeasonWeave v0.1.0](releases/RE-ENSO-ARCHIVE-001/v0.1.0/README.md) Reconstruct historical NOAA ocean temperature anomaly episodes from local archival records. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb9a2b0d9fe1d1e09058bc94edd9b1b3a8c82a2f/releases/RE-ENSO-ARCHIVE-001/SeasonWeave-v0.1.0.zip).
+**Latest release:** [PriceBasis v0.1.0](releases/RE-PRICE-BASIS-001/v0.1.0/README.md) Rebase historical BLS CPI-U tables with explicit month coverage and exact decimal comparisons. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69062fc1b9f62c7f0464ec84f0fdc1911d245ec5/releases/RE-PRICE-BASIS-001/PriceBasis-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -147,6 +147,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [PhaseCalendar](projects/phasecalendar/README.md) | Convert saved USNO lunar phase archives into deterministic local calendars. | 6 tests | [v0.1.0](releases/RE-LUNAR-CAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1455b1e2deebce5f839e7df531c954877ea4ea79/releases/RE-LUNAR-CAL-001/PhaseCalendar-v0.1.0.zip) |
 | [PixelUnits](projects/pixelunits/README.md) | Audit archived Landsat sample scaling and preserve fill as missing data. | 6 tests | [v0.1.0](releases/RE-REMOTE-PIXEL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7228fd73cf3e12c3d4da23c71601e6f9ef976c28/releases/RE-REMOTE-PIXEL-001/PixelUnits-v0.1.0.zip) |
 | [SeasonWeave](projects/seasonweave/README.md) | Reconstruct historical NOAA ocean temperature anomaly episodes from local archival records. | 6 tests | [v0.1.0](releases/RE-ENSO-ARCHIVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb9a2b0d9fe1d1e09058bc94edd9b1b3a8c82a2f/releases/RE-ENSO-ARCHIVE-001/SeasonWeave-v0.1.0.zip) |
+| [PriceBasis](projects/pricebasis/README.md) | Rebase historical BLS CPI-U tables with explicit month coverage and exact decimal comparisons. | 6 tests | [v0.1.0](releases/RE-PRICE-BASIS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69062fc1b9f62c7f0464ec84f0fdc1911d245ec5/releases/RE-PRICE-BASIS-001/PriceBasis-v0.1.0.zip) |
 
 ## First result: how much taper?
 
