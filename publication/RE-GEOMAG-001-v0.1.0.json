@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-GEOMAG-001",
+  "name": "FluxChron",
+  "version": "0.1.0",
+  "source": "releases/RE-GEOMAG-001/v0.1.0",
+  "archive": "releases/RE-GEOMAG-001/FluxChron-v0.1.0.zip",
+  "project_page": "projects/fluxchron/README.md",
+  "version_page": "releases/RE-GEOMAG-001/v0.1.0/README.md",
+  "evidence": "Review historical geomagnetic Kp episodes, completeness, and daily Ap from authentic GFZ archives.",
+  "tests": 7,
+  "artifact_commit": "66a062ac6a04c93441455b1a3d099c6320444c4e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66a062ac6a04c93441455b1a3d099c6320444c4e/releases/RE-GEOMAG-001/FluxChron-v0.1.0.zip",
+  "sha256": "215ae2f6551324313e0f5219d47e1f126baa3a3951c339f73261beabd9a0a8c7",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T13:50:00Z",
+  "archive_bytes": 8931,
+  "expected_parent": "57203c318df0057dcf968929d11c199e01277308",
+  "reference": "https://doi.org/10.5880/Kp.0001"
+}
