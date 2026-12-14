@@ -1,0 +1,12 @@
+test_cli (test_countybalance.Counts.test_cli) ... ok
+test_exact_official_totals (test_countybalance.Counts.test_exact_official_totals) ... ok
+test_inconsistent_reference (test_countybalance.Counts.test_inconsistent_reference) ... ok
+test_independent_population_and_ranking (test_countybalance.Counts.test_independent_population_and_ranking) ... ok
+test_lost_and_duplicate_rows (test_countybalance.Counts.test_lost_and_duplicate_rows) ... ok
+test_no_reference_and_missing_state (test_countybalance.Counts.test_no_reference_and_missing_state) ... ok
+test_vintage_columns (test_countybalance.Counts.test_vintage_columns) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.122s
+
+OK

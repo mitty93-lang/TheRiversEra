@@ -1,0 +1,749 @@
+{
+  "state_fips": "17",
+  "state": "Illinois",
+  "start_year": 2020,
+  "end_year": 2024,
+  "unit": "persons",
+  "source_sha256": "405416634faab0809bc253f6d1e932698f104b07242fbb440b0cb79eb1f2e0c7",
+  "reference_sha256": "d8d5042f87892968d783fdbddba058e24fdfa57aca2a00baf0611ba48245705b",
+  "counties": 102,
+  "state_totals": [
+    12799088,
+    12710158
+  ],
+  "county_sums": [
+    12799088,
+    12710158
+  ],
+  "county_minus_state": [
+    0,
+    0
+  ],
+  "state_reference_totals": [
+    12799088,
+    12710158
+  ],
+  "reference_matches_state": true,
+  "reconciled": true,
+  "state_change": -88930,
+  "state_change_percent": -0.694815,
+  "growing_counties": 15,
+  "declining_counties": 87,
+  "unchanged_counties": 0,
+  "county_details": [
+    {
+      "fips": "17031",
+      "county": "Cook County",
+      "start": 5267072,
+      "end": 5182617,
+      "change": -84455
+    },
+    {
+      "fips": "17197",
+      "county": "Will County",
+      "start": 696909,
+      "end": 708583,
+      "change": 11674
+    },
+    {
+      "fips": "17093",
+      "county": "Kendall County",
+      "start": 132351,
+      "end": 143171,
+      "change": 10820
+    },
+    {
+      "fips": "17019",
+      "county": "Champaign County",
+      "start": 206252,
+      "end": 212374,
+      "change": 6122
+    },
+    {
+      "fips": "17111",
+      "county": "McHenry County",
+      "start": 309973,
+      "end": 315959,
+      "change": 5986
+    },
+    {
+      "fips": "17163",
+      "county": "St. Clair County",
+      "start": 257070,
+      "end": 251149,
+      "change": -5921
+    },
+    {
+      "fips": "17043",
+      "county": "DuPage County",
+      "start": 931508,
+      "end": 937142,
+      "change": 5634
+    },
+    {
+      "fips": "17097",
+      "county": "Lake County",
+      "start": 713426,
+      "end": 718604,
+      "change": 5178
+    },
+    {
+      "fips": "17089",
+      "county": "Kane County",
+      "start": 516403,
+      "end": 520997,
+      "change": 4594
+    },
+    {
+      "fips": "17115",
+      "county": "Macon County",
+      "start": 103764,
+      "end": 100737,
+      "change": -3027
+    },
+    {
+      "fips": "17183",
+      "county": "Vermilion County",
+      "start": 74010,
+      "end": 71106,
+      "change": -2904
+    },
+    {
+      "fips": "17119",
+      "county": "Madison County",
+      "start": 265749,
+      "end": 263017,
+      "change": -2732
+    },
+    {
+      "fips": "17143",
+      "county": "Peoria County",
+      "start": 181512,
+      "end": 179630,
+      "change": -1882
+    },
+    {
+      "fips": "17167",
+      "county": "Sangamon County",
+      "start": 196223,
+      "end": 194345,
+      "change": -1878
+    },
+    {
+      "fips": "17161",
+      "county": "Rock Island County",
+      "start": 144360,
+      "end": 142731,
+      "change": -1629
+    },
+    {
+      "fips": "17001",
+      "county": "Adams County",
+      "start": 65622,
+      "end": 64109,
+      "change": -1513
+    },
+    {
+      "fips": "17177",
+      "county": "Stephenson County",
+      "start": 44573,
+      "end": 43088,
+      "change": -1485
+    },
+    {
+      "fips": "17179",
+      "county": "Tazewell County",
+      "start": 131296,
+      "end": 129821,
+      "change": -1475
+    },
+    {
+      "fips": "17063",
+      "county": "Grundy County",
+      "start": 52535,
+      "end": 53835,
+      "change": 1300
+    },
+    {
+      "fips": "17121",
+      "county": "Marion County",
+      "start": 37657,
+      "end": 36437,
+      "change": -1220
+    },
+    {
+      "fips": "17201",
+      "county": "Winnebago County",
+      "start": 284963,
+      "end": 283790,
+      "change": -1173
+    },
+    {
+      "fips": "17095",
+      "county": "Knox County",
+      "start": 49806,
+      "end": 48716,
+      "change": -1090
+    },
+    {
+      "fips": "17057",
+      "county": "Fulton County",
+      "start": 33554,
+      "end": 32510,
+      "change": -1044
+    },
+    {
+      "fips": "17117",
+      "county": "Macoupin County",
+      "start": 44924,
+      "end": 43895,
+      "change": -1029
+    },
+    {
+      "fips": "17099",
+      "county": "LaSalle County",
+      "start": 109409,
+      "end": 108390,
+      "change": -1019
+    },
+    {
+      "fips": "17073",
+      "county": "Henry County",
+      "start": 49178,
+      "end": 48177,
+      "change": -1001
+    },
+    {
+      "fips": "17091",
+      "county": "Kankakee County",
+      "start": 107403,
+      "end": 106410,
+      "change": -993
+    },
+    {
+      "fips": "17037",
+      "county": "DeKalb County",
+      "start": 100368,
+      "end": 101335,
+      "change": 967
+    },
+    {
+      "fips": "17195",
+      "county": "Whiteside County",
+      "start": 55574,
+      "end": 54657,
+      "change": -917
+    },
+    {
+      "fips": "17165",
+      "county": "Saline County",
+      "start": 23741,
+      "end": 22826,
+      "change": -915
+    },
+    {
+      "fips": "17075",
+      "county": "Iroquois County",
+      "start": 26966,
+      "end": 26067,
+      "change": -899
+    },
+    {
+      "fips": "17081",
+      "county": "Jefferson County",
+      "start": 37000,
+      "end": 36107,
+      "change": -893
+    },
+    {
+      "fips": "17137",
+      "county": "Morgan County",
+      "start": 33494,
+      "end": 32618,
+      "change": -876
+    },
+    {
+      "fips": "17113",
+      "county": "McLean County",
+      "start": 171236,
+      "end": 172069,
+      "change": 833
+    },
+    {
+      "fips": "17011",
+      "county": "Bureau County",
+      "start": 33225,
+      "end": 32486,
+      "change": -739
+    },
+    {
+      "fips": "17021",
+      "county": "Christian County",
+      "start": 33982,
+      "end": 33247,
+      "change": -735
+    },
+    {
+      "fips": "17055",
+      "county": "Franklin County",
+      "start": 37717,
+      "end": 37033,
+      "change": -684
+    },
+    {
+      "fips": "17029",
+      "county": "Coles County",
+      "start": 47084,
+      "end": 46423,
+      "change": -661
+    },
+    {
+      "fips": "17135",
+      "county": "Montgomery County",
+      "start": 28242,
+      "end": 27615,
+      "change": -627
+    },
+    {
+      "fips": "17145",
+      "county": "Perry County",
+      "start": 20892,
+      "end": 20272,
+      "change": -620
+    },
+    {
+      "fips": "17187",
+      "county": "Warren County",
+      "start": 16832,
+      "end": 16217,
+      "change": -615
+    },
+    {
+      "fips": "17003",
+      "county": "Alexander County",
+      "start": 5172,
+      "end": 4594,
+      "change": -578
+    },
+    {
+      "fips": "17085",
+      "county": "Jo Daviess County",
+      "start": 22098,
+      "end": 21528,
+      "change": -570
+    },
+    {
+      "fips": "17067",
+      "county": "Hancock County",
+      "start": 17558,
+      "end": 17008,
+      "change": -550
+    },
+    {
+      "fips": "17103",
+      "county": "Lee County",
+      "start": 34063,
+      "end": 33544,
+      "change": -519
+    },
+    {
+      "fips": "17061",
+      "county": "Greene County",
+      "start": 11935,
+      "end": 11417,
+      "change": -518
+    },
+    {
+      "fips": "17125",
+      "county": "Mason County",
+      "start": 13053,
+      "end": 12543,
+      "change": -510
+    },
+    {
+      "fips": "17127",
+      "county": "Massac County",
+      "start": 14137,
+      "end": 13627,
+      "change": -510
+    },
+    {
+      "fips": "17101",
+      "county": "Lawrence County",
+      "start": 15283,
+      "end": 14801,
+      "change": -482
+    },
+    {
+      "fips": "17109",
+      "county": "McDonough County",
+      "start": 27116,
+      "end": 26662,
+      "change": -454
+    },
+    {
+      "fips": "17025",
+      "county": "Clay County",
+      "start": 13273,
+      "end": 12821,
+      "change": -452
+    },
+    {
+      "fips": "17159",
+      "county": "Richland County",
+      "start": 15805,
+      "end": 15362,
+      "change": -443
+    },
+    {
+      "fips": "17105",
+      "county": "Livingston County",
+      "start": 35816,
+      "end": 35375,
+      "change": -441
+    },
+    {
+      "fips": "17193",
+      "county": "White County",
+      "start": 13814,
+      "end": 13395,
+      "change": -419
+    },
+    {
+      "fips": "17141",
+      "county": "Ogle County",
+      "start": 51762,
+      "end": 51345,
+      "change": -417
+    },
+    {
+      "fips": "17181",
+      "county": "Union County",
+      "start": 17298,
+      "end": 16886,
+      "change": -412
+    },
+    {
+      "fips": "17045",
+      "county": "Edgar County",
+      "start": 16808,
+      "end": 16398,
+      "change": -410
+    },
+    {
+      "fips": "17107",
+      "county": "Logan County",
+      "start": 27905,
+      "end": 27518,
+      "change": -387
+    },
+    {
+      "fips": "17149",
+      "county": "Pike County",
+      "start": 14637,
+      "end": 14258,
+      "change": -379
+    },
+    {
+      "fips": "17023",
+      "county": "Clark County",
+      "start": 15448,
+      "end": 15076,
+      "change": -372
+    },
+    {
+      "fips": "17173",
+      "county": "Shelby County",
+      "start": 20907,
+      "end": 20542,
+      "change": -365
+    },
+    {
+      "fips": "17083",
+      "county": "Jersey County",
+      "start": 21492,
+      "end": 21150,
+      "change": -342
+    },
+    {
+      "fips": "17131",
+      "county": "Mercer County",
+      "start": 15632,
+      "end": 15292,
+      "change": -340
+    },
+    {
+      "fips": "17185",
+      "county": "Wabash County",
+      "start": 11315,
+      "end": 10979,
+      "change": -336
+    },
+    {
+      "fips": "17051",
+      "county": "Fayette County",
+      "start": 21485,
+      "end": 21157,
+      "change": -328
+    },
+    {
+      "fips": "17129",
+      "county": "Menard County",
+      "start": 12272,
+      "end": 11963,
+      "change": -309
+    },
+    {
+      "fips": "17153",
+      "county": "Pulaski County",
+      "start": 5179,
+      "end": 4879,
+      "change": -300
+    },
+    {
+      "fips": "17071",
+      "county": "Henderson County",
+      "start": 6335,
+      "end": 6048,
+      "change": -287
+    },
+    {
+      "fips": "17005",
+      "county": "Bond County",
+      "start": 16856,
+      "end": 16576,
+      "change": -280
+    },
+    {
+      "fips": "17017",
+      "county": "Cass County",
+      "start": 12976,
+      "end": 12713,
+      "change": -263
+    },
+    {
+      "fips": "17059",
+      "county": "Gallatin County",
+      "start": 4945,
+      "end": 4690,
+      "change": -255
+    },
+    {
+      "fips": "17033",
+      "county": "Crawford County",
+      "start": 18637,
+      "end": 18388,
+      "change": -249
+    },
+    {
+      "fips": "17015",
+      "county": "Carroll County",
+      "start": 15678,
+      "end": 15444,
+      "change": -234
+    },
+    {
+      "fips": "17191",
+      "county": "Wayne County",
+      "start": 16161,
+      "end": 15928,
+      "change": -233
+    },
+    {
+      "fips": "17047",
+      "county": "Edwards County",
+      "start": 6209,
+      "end": 5984,
+      "change": -225
+    },
+    {
+      "fips": "17189",
+      "county": "Washington County",
+      "start": 13731,
+      "end": 13535,
+      "change": -196
+    },
+    {
+      "fips": "17171",
+      "county": "Scott County",
+      "start": 5074,
+      "end": 4880,
+      "change": -194
+    },
+    {
+      "fips": "17157",
+      "county": "Randolph County",
+      "start": 30084,
+      "end": 29903,
+      "change": -181
+    },
+    {
+      "fips": "17013",
+      "county": "Calhoun County",
+      "start": 4403,
+      "end": 4224,
+      "change": -179
+    },
+    {
+      "fips": "17065",
+      "county": "Hamilton County",
+      "start": 7993,
+      "end": 7818,
+      "change": -175
+    },
+    {
+      "fips": "17027",
+      "county": "Clinton County",
+      "start": 36913,
+      "end": 37087,
+      "change": 174
+    },
+    {
+      "fips": "17079",
+      "county": "Jasper County",
+      "start": 9255,
+      "end": 9092,
+      "change": -163
+    },
+    {
+      "fips": "17123",
+      "county": "Marshall County",
+      "start": 11710,
+      "end": 11552,
+      "change": -158
+    },
+    {
+      "fips": "17039",
+      "county": "De Witt County",
+      "start": 15464,
+      "end": 15319,
+      "change": -145
+    },
+    {
+      "fips": "17035",
+      "county": "Cumberland County",
+      "start": 10437,
+      "end": 10305,
+      "change": -132
+    },
+    {
+      "fips": "17139",
+      "county": "Moultrie County",
+      "start": 14492,
+      "end": 14365,
+      "change": -127
+    },
+    {
+      "fips": "17169",
+      "county": "Schuyler County",
+      "start": 6870,
+      "end": 6750,
+      "change": -120
+    },
+    {
+      "fips": "17203",
+      "county": "Woodford County",
+      "start": 38407,
+      "end": 38290,
+      "change": -117
+    },
+    {
+      "fips": "17175",
+      "county": "Stark County",
+      "start": 5388,
+      "end": 5272,
+      "change": -116
+    },
+    {
+      "fips": "17049",
+      "county": "Effingham County",
+      "start": 34707,
+      "end": 34602,
+      "change": -105
+    },
+    {
+      "fips": "17069",
+      "county": "Hardin County",
+      "start": 3646,
+      "end": 3550,
+      "change": -96
+    },
+    {
+      "fips": "17009",
+      "county": "Brown County",
+      "start": 6237,
+      "end": 6307,
+      "change": 70
+    },
+    {
+      "fips": "17077",
+      "county": "Jackson County",
+      "start": 53264,
+      "end": 53199,
+      "change": -65
+    },
+    {
+      "fips": "17053",
+      "county": "Ford County",
+      "start": 13511,
+      "end": 13451,
+      "change": -60
+    },
+    {
+      "fips": "17199",
+      "county": "Williamson County",
+      "start": 67121,
+      "end": 67064,
+      "change": -57
+    },
+    {
+      "fips": "17147",
+      "county": "Piatt County",
+      "start": 16683,
+      "end": 16628,
+      "change": -55
+    },
+    {
+      "fips": "17151",
+      "county": "Pope County",
+      "start": 3758,
+      "end": 3703,
+      "change": -55
+    },
+    {
+      "fips": "17041",
+      "county": "Douglas County",
+      "start": 19780,
+      "end": 19824,
+      "change": 44
+    },
+    {
+      "fips": "17007",
+      "county": "Boone County",
+      "start": 53339,
+      "end": 53313,
+      "change": -26
+    },
+    {
+      "fips": "17133",
+      "county": "Monroe County",
+      "start": 34953,
+      "end": 34969,
+      "change": 16
+    },
+    {
+      "fips": "17087",
+      "county": "Johnson County",
+      "start": 13322,
+      "end": 13320,
+      "change": -2
+    },
+    {
+      "fips": "17155",
+      "county": "Putnam County",
+      "start": 5631,
+      "end": 5633,
+      "change": 2
+    }
+  ]
+}
