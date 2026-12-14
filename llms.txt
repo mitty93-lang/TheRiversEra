@@ -177,3 +177,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - WrapExtent: Audit point-based GeoJSON bounding extents across the antimeridian. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c6bba0af5eed734d7b06f59fd3b6d8d64f35bb2/releases/RE-GEO-EXTENT-001/WrapExtent-v0.1.0.zip
 
 - NFCInventory: Find Unicode canonical composition collisions in archival name inventories without touching the file system. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip
+
+- BreezeBand: Summarize historical measured winds by Beaufort band with explicit missing values. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0957e7af604436b8ee9ddf796c4ad4aa0d2ad7cb/releases/RE-WIND-BINS-001/BreezeBand-v0.1.0.zip

@@ -1352,6 +1352,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f5817eaa83c64c307be347cb148182e3656a4d9f/releases/RE-UNICODE-NFC-001/NFCInventory-v0.1.0.zip",
       "sha256": "6466d21970b5378809d60280afd58e1e061096818cce6790caadfc14dc0f9395",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-WIND-BINS-001",
+      "name": "BreezeBand",
+      "version": "0.1.0",
+      "source": "releases/RE-WIND-BINS-001/v0.1.0",
+      "archive": "releases/RE-WIND-BINS-001/BreezeBand-v0.1.0.zip",
+      "project_page": "projects/breezeband/README.md",
+      "version_page": "releases/RE-WIND-BINS-001/v0.1.0/README.md",
+      "evidence": "Summarize historical measured winds by Beaufort band with explicit missing values.",
+      "tests": 6,
+      "artifact_commit": "0957e7af604436b8ee9ddf796c4ad4aa0d2ad7cb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0957e7af604436b8ee9ddf796c4ad4aa0d2ad7cb/releases/RE-WIND-BINS-001/BreezeBand-v0.1.0.zip",
+      "sha256": "720267c480f6664984622bff95f55bfcf805b1e366de477af598a8606bd7c085",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
