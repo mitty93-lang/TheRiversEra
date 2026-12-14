@@ -1,0 +1,13 @@
+test_cli_exact (test_frameaudit.Tests.test_cli_exact) ... ok
+test_duplicate_identifier_rejected (test_frameaudit.Tests.test_duplicate_identifier_rejected) ... ok
+test_independent_bowring_and_roundtrips (test_frameaudit.Tests.test_independent_bowring_and_roundtrips) ... ok
+test_invalid_row_audited_without_silencing_good_coordinate (test_frameaudit.Tests.test_invalid_row_audited_without_silencing_good_coordinate) ... ok
+test_poles_equator_and_centre (test_frameaudit.Tests.test_poles_equator_and_centre) ... ok
+test_published_epsg_geographic (test_frameaudit.Tests.test_published_epsg_geographic) ... ok
+test_published_epsg_xyz (test_frameaudit.Tests.test_published_epsg_xyz) ... ok
+test_swapped_and_scaled_patterns (test_frameaudit.Tests.test_swapped_and_scaled_patterns) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.054s
+
+OK

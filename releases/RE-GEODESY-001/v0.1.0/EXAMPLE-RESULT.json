@@ -1,0 +1,32 @@
+{
+  "geographic_crs": "EPSG:4979",
+  "input_sha256": "e5835cfaff3552da6c0dc6f3afbc29a262c79cbcb39598641336c23339ce6d00",
+  "mode": "audit",
+  "points": [
+    {
+      "expected_xyz_m": [
+        3771793.967641783,
+        140253.34189961312,
+        5124304.349350536
+      ],
+      "id": "IOGP-9602",
+      "reported_xyz_m": [
+        3771793.968,
+        140253.342,
+        5124304.349
+      ],
+      "residual_norm_m": 0.0005111479974961563,
+      "residual_xyz_m": [
+        0.00035821693018078804,
+        0.00010038688196800649,
+        -0.0003505358472466469
+      ],
+      "status": "match",
+      "verified_alternative_patterns": []
+    }
+  ],
+  "review_count": 0,
+  "schema": "frameaudit/1",
+  "tolerance_m": 0.02,
+  "xyz_crs": "EPSG:4978"
+}
