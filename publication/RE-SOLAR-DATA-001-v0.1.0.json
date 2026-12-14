@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-SOLAR-DATA-001",
+  "name": "SolarSpan",
+  "version": "0.1.0",
+  "source": "releases/RE-SOLAR-DATA-001/v0.1.0",
+  "archive": "releases/RE-SOLAR-DATA-001/SolarSpan-v0.1.0.zip",
+  "project_page": "projects/solarspan/README.md",
+  "version_page": "releases/RE-SOLAR-DATA-001/v0.1.0/README.md",
+  "evidence": "Verifies solar model inputs by aligning NASA POWER hourly and daily energy data and exposing missing hours or mismatched metadata.",
+  "tests": 8,
+  "artifact_commit": "330e652abee19c27d4e800d610242756c0c00a79",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/330e652abee19c27d4e800d610242756c0c00a79/releases/RE-SOLAR-DATA-001/SolarSpan-v0.1.0.zip",
+  "sha256": "d0231370cc0bef6a0107ad8bd05fc33227916c2b13aba4311087f46bdbcc4dc6",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T09:50:00Z",
+  "archive_bytes": 10813,
+  "expected_parent": "08fc3328ef1a9ec3e42a5aa477484027daa0912d",
+  "reference": "https://power.larc.nasa.gov/docs/services/api/temporal/hourly/"
+}
