@@ -135,3 +135,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - WindCompass: Distinguishes scalar and circular wind averages, flags gaps, and validates against genuine NOAA coastal station observations. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9e37621af5d71fc167cc8d93d165215c15ccc1d8/releases/RE-WIND-OBS-001/WindCompass-v0.1.0.zip
 
 - SubgroupGuard: Audits small production measurement groups against a frozen statistical baseline and reports separate mean and range signals. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b2fa77e0f9aebbeb10861d0ddebdaf209be80f3/releases/RE-PROC-STAT-001/SubgroupGuard-v0.1.0.zip
+
+- MixMileage: Compares liquid-fuel label consumption using real distance-based trip mixes without arithmetic averaging of MPG. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc7ba2b4d06f1acca177658f1fcc32df9958240d/releases/RE-TRANSPORT-ENERGY-001/MixMileage-v0.1.0.zip

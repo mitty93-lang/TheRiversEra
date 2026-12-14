@@ -1037,6 +1037,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b2fa77e0f9aebbeb10861d0ddebdaf209be80f3/releases/RE-PROC-STAT-001/SubgroupGuard-v0.1.0.zip",
       "sha256": "701c0e6490f5e1862a08f120818b6ab2584ec47aea56cfafc17663a96280eacc",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-TRANSPORT-ENERGY-001",
+      "name": "MixMileage",
+      "version": "0.1.0",
+      "source": "releases/RE-TRANSPORT-ENERGY-001/v0.1.0",
+      "archive": "releases/RE-TRANSPORT-ENERGY-001/MixMileage-v0.1.0.zip",
+      "project_page": "projects/mixmileage/README.md",
+      "version_page": "releases/RE-TRANSPORT-ENERGY-001/v0.1.0/README.md",
+      "evidence": "Compares liquid-fuel label consumption using real distance-based trip mixes without arithmetic averaging of MPG.",
+      "tests": 8,
+      "artifact_commit": "bc7ba2b4d06f1acca177658f1fcc32df9958240d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc7ba2b4d06f1acca177658f1fcc32df9958240d/releases/RE-TRANSPORT-ENERGY-001/MixMileage-v0.1.0.zip",
+      "sha256": "ef01a9766b7eef6ff641134cc70530b93b15a88e86a7908290a6f2eb73db4322",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

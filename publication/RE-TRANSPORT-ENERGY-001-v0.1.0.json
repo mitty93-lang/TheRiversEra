@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-TRANSPORT-ENERGY-001",
+  "name": "MixMileage",
+  "version": "0.1.0",
+  "source": "releases/RE-TRANSPORT-ENERGY-001/v0.1.0",
+  "archive": "releases/RE-TRANSPORT-ENERGY-001/MixMileage-v0.1.0.zip",
+  "project_page": "projects/mixmileage/README.md",
+  "version_page": "releases/RE-TRANSPORT-ENERGY-001/v0.1.0/README.md",
+  "evidence": "Compares liquid-fuel label consumption using real distance-based trip mixes without arithmetic averaging of MPG.",
+  "tests": 8,
+  "artifact_commit": "bc7ba2b4d06f1acca177658f1fcc32df9958240d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc7ba2b4d06f1acca177658f1fcc32df9958240d/releases/RE-TRANSPORT-ENERGY-001/MixMileage-v0.1.0.zip",
+  "sha256": "ef01a9766b7eef6ff641134cc70530b93b15a88e86a7908290a6f2eb73db4322",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-14T12:20:00Z",
+  "archive_bytes": 8495,
+  "expected_parent": "119ea9dfa01ca594efe7590dec0064a16ae39da4",
+  "reference": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=101"
+}
