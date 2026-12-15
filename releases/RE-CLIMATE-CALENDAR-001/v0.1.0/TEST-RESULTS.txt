@@ -1,0 +1,9 @@
+test_allleap_year_boundary (test_modelcalendaraudit.CalendarTest.test_allleap_year_boundary) ... ok
+test_cf_invalid_gregorian_day (test_modelcalendaraudit.CalendarTest.test_cf_invalid_gregorian_day) ... ok
+test_golden (test_modelcalendaraudit.CalendarTest.test_golden) ... ok
+test_noleap_independent_grid (test_modelcalendaraudit.CalendarTest.test_noleap_independent_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
