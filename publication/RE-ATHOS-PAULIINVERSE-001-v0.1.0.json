@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-PAULIINVERSE-001",
+  "name": "PauliInverse",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-PAULIINVERSE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-PAULIINVERSE-001/PauliInverse-v0.1.0.zip",
+  "project_page": "projects/pauliinverse/README.md",
+  "version_page": "releases/RE-ATHOS-PAULIINVERSE-001/v0.1.0/README.md",
+  "evidence": "Certifies sharp rational Pauli probability bounds from complete or missing axis fidelity intervals. Independently checked on 64 observation boxes with exact witnesses.",
+  "tests": 3,
+  "artifact_commit": "b50fab62aad42aaf6952ecbc3bc3c5183c4670a6",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b50fab62aad42aaf6952ecbc3bc3c5183c4670a6/releases/RE-ATHOS-PAULIINVERSE-001/PauliInverse-v0.1.0.zip",
+  "sha256": "d167d8df4324b7631a6e26a766219613b4d7f9e8b5bb96040e9911f13dec7fc0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T18:40:07Z",
+  "archive_bytes": 6907,
+  "expected_parent": "a6b08b6f732c36a25ffb8fe38523d9a6d9e870b0",
+  "reference": "https://doi.org/10.1103/PhysRevLett.70.1895"
+}

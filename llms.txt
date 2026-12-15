@@ -319,3 +319,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - ScanCycle: Derives and verifies optimal synthetic switch-scan menu order with unequal dwell times and independent retries. Cross-checked against every order in 160 configurations. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip
 
 - BetaStorage: Couples circular orbit eclipse geometry to the verified EclipseBuffer storage engine to quantify steady load limits under altitude and beta variation. Includes 40 independent ray comparisons. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be4fb13c07e7d8533e57dd3ca5efc434e01abb5d/releases/RE-SPACE-BETASTORAGE-001/BetaStorage-v0.1.0.zip
+
+- PauliInverse: Certifies sharp rational Pauli probability bounds from complete or missing axis fidelity intervals. Independently checked on 64 observation boxes with exact witnesses. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b50fab62aad42aaf6952ecbc3bc3c5183c4670a6/releases/RE-ATHOS-PAULIINVERSE-001/PauliInverse-v0.1.0.zip
