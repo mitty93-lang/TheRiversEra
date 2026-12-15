@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-PARTITIONS-001",
+  "name": "PartitionWitness",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-PARTITIONS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip",
+  "project_page": "projects/partitionwitness/README.md",
+  "version_page": "releases/RE-ATHOS-PARTITIONS-001/v0.1.0/README.md",
+  "evidence": "Exact integer partition counts with allowed sizes and distinct-mode controls.",
+  "tests": 3,
+  "artifact_commit": "0e4894801cc9f257b7eb91f35c793708e17d8525",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e4894801cc9f257b7eb91f35c793708e17d8525/releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip",
+  "sha256": "a8b3282a534ff4468922ef29c1b24aec38170db44f9dd2078507597cd07bdd7a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T12:10:07Z",
+  "archive_bytes": 5497,
+  "expected_parent": "d4e2f3fd9bfc1c4d70229e9feac65304ded3166e",
+  "reference": "https://dlmf.nist.gov/26.2"
+}

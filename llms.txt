@@ -259,3 +259,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - TriBandProof: Exact tridiagonal solving with strict diagonal dominance and verified residuals. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2897f93d398f942f1304bff36a5927b114a94056/releases/RE-ATHOS-TRIBAND-001/TriBandProof-v0.1.0.zip
 
 - GrainMassBalance: Check saved grain weights against exact water-only mass balance. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1cc92054c4b9faba1c4b5d07ddf17bc9bd90d130/releases/RE-GRAIN-MASS-001/GrainMassBalance-v0.1.0.zip
+
+- PartitionWitness: Exact integer partition counts with allowed sizes and distinct-mode controls. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e4894801cc9f257b7eb91f35c793708e17d8525/releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip
