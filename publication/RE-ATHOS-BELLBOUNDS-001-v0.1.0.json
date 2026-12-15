@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-BELLBOUNDS-001",
+  "name": "BellBounds",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-BELLBOUNDS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip",
+  "project_page": "projects/bellbounds/README.md",
+  "version_page": "releases/RE-ATHOS-BELLBOUNDS-001/v0.1.0/README.md",
+  "evidence": "Gives sharp teleportation fidelity bounds and exact witness distributions from two classical error marginals. Verified against 875 independently enumerated marginal and Bell-resource settings.",
+  "tests": 3,
+  "artifact_commit": "55eb5018ef0ebeae524afced957ec5dd21029ca5",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip",
+  "sha256": "9e05e5a3b98a224fbca49059d0d5f7dba0bf4cf2cc4962450f4b9ddd53cc5a36",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T17:10:07Z",
+  "archive_bytes": 6777,
+  "expected_parent": "2dc0ccad8507801e373fc3ce994cbd69a36a40af",
+  "reference": "https://doi.org/10.1103/PhysRevLett.70.1895"
+}

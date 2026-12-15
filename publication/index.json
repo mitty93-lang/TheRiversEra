@@ -2312,6 +2312,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip",
       "sha256": "8446a5cf2daffff273b923bbf33ecb708ad725541f33c1fed6b6e1769342e158",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-BELLBOUNDS-001",
+      "name": "BellBounds",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-BELLBOUNDS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip",
+      "project_page": "projects/bellbounds/README.md",
+      "version_page": "releases/RE-ATHOS-BELLBOUNDS-001/v0.1.0/README.md",
+      "evidence": "Gives sharp teleportation fidelity bounds and exact witness distributions from two classical error marginals. Verified against 875 independently enumerated marginal and Bell-resource settings.",
+      "tests": 3,
+      "artifact_commit": "55eb5018ef0ebeae524afced957ec5dd21029ca5",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip",
+      "sha256": "9e05e5a3b98a224fbca49059d0d5f7dba0bf4cf2cc4962450f4b9ddd53cc5a36",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

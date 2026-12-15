@@ -307,3 +307,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - **OrbitCapacity v0.1.0**. Calculate the minimum capacity for fixed demand in an ideal reservoir. [Source](releases/RE-ATHOS-ORBIT-CAPACITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc6debc622b5142b4cac19faccfa61a931e1e7e6/releases/RE-ATHOS-ORBIT-CAPACITY-001/OrbitCapacity-v0.1.0.zip).
 
 - BellSignal: Separates Bell resource noise, correlated classical correction flips and classical erasure in simulated state transfer. Verified against 336 independent gate and projection cases. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip
+
+- BellBounds: Gives sharp teleportation fidelity bounds and exact witness distributions from two classical error marginals. Verified against 875 independently enumerated marginal and Bell-resource settings. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip
