@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-VARPART-001",
+  "name": "VariancePartition",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-VARPART-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-VARPART-001/VariancePartition-v0.1.0.zip",
+  "project_page": "projects/variancepartition/README.md",
+  "version_page": "releases/RE-ATHOS-VARPART-001/v0.1.0/README.md",
+  "evidence": "Exact within and between-group sums of squares for observed measurement groups.",
+  "tests": 3,
+  "artifact_commit": "4a5d91c175ee5f12288eed8e8e58b3dcdd681024",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a5d91c175ee5f12288eed8e8e58b3dcdd681024/releases/RE-ATHOS-VARPART-001/VariancePartition-v0.1.0.zip",
+  "sha256": "9b646b09f90e388b450de08da462341490f3086c087758ca09d8f0a9c984654b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T11:10:07Z",
+  "archive_bytes": 6020,
+  "expected_parent": "b5859589c8b87ffed479e14f55cd866cd7520c30",
+  "reference": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc423.htm"
+}

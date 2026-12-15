@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OvernightStops v0.1.0](releases/RE-GTFS-NIGHT-001/v0.1.0/README.md) Audit saved transit stop times without losing the GTFS service day at midnight. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip).
+**Latest release:** [VariancePartition v0.1.0](releases/RE-ATHOS-VARPART-001/v0.1.0/README.md) Exact within and between-group sums of squares for observed measurement groups. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a5d91c175ee5f12288eed8e8e58b3dcdd681024/releases/RE-ATHOS-VARPART-001/VariancePartition-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [VariancePartition](projects/variancepartition/README.md) | Exact within and between-group sums of squares for observed measurement groups. | 3 tests | [v0.1.0](releases/RE-ATHOS-VARPART-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a5d91c175ee5f12288eed8e8e58b3dcdd681024/releases/RE-ATHOS-VARPART-001/VariancePartition-v0.1.0.zip) |
 | [OvernightStops](projects/overnightstops/README.md) | Audit saved transit stop times without losing the GTFS service day at midnight. | 4 tests | [v0.1.0](releases/RE-GTFS-NIGHT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip) |
 | [RemainderAudit](projects/remainderaudit/README.md) | Exact generalized congruence solutions and explicit inconsistency evidence. | 3 tests | [v0.1.0](releases/RE-ATHOS-CONGRUENCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/691d0103e741b8467ed144c8880958fa933ba0fc/releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip) |
 | [RingDocket](projects/ringdocket/README.md) | Archived GeoJSON geography closure, winding and antimeridian-review audit. | 4 tests | [v0.1.0](releases/RE-GEOJSON-RINGS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89cbc68d8ca034da15feb93a538f9bb6f58d7660/releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip) |
@@ -46,7 +47,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (126 entries)</summary>
+<summary>Expand complete project directory (127 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -223,6 +224,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [RingDocket](projects/ringdocket/README.md) | Archived GeoJSON geography closure, winding and antimeridian-review audit. | 4 tests | [v0.1.0](releases/RE-GEOJSON-RINGS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89cbc68d8ca034da15feb93a538f9bb6f58d7660/releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip) |
 | [RemainderAudit](projects/remainderaudit/README.md) | Exact generalized congruence solutions and explicit inconsistency evidence. | 3 tests | [v0.1.0](releases/RE-ATHOS-CONGRUENCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/691d0103e741b8467ed144c8880958fa933ba0fc/releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip) |
 | [OvernightStops](projects/overnightstops/README.md) | Audit saved transit stop times without losing the GTFS service day at midnight. | 4 tests | [v0.1.0](releases/RE-GTFS-NIGHT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip) |
+| [VariancePartition](projects/variancepartition/README.md) | Exact within and between-group sums of squares for observed measurement groups. | 3 tests | [v0.1.0](releases/RE-ATHOS-VARPART-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a5d91c175ee5f12288eed8e8e58b3dcdd681024/releases/RE-ATHOS-VARPART-001/VariancePartition-v0.1.0.zip) |
 
 </details>
 

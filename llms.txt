@@ -251,3 +251,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - RemainderAudit: Exact generalized congruence solutions and explicit inconsistency evidence. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/691d0103e741b8467ed144c8880958fa933ba0fc/releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip
 
 - OvernightStops: Audit saved transit stop times without losing the GTFS service day at midnight. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip
+
+- VariancePartition: Exact within and between-group sums of squares for observed measurement groups. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a5d91c175ee5f12288eed8e8e58b3dcdd681024/releases/RE-ATHOS-VARPART-001/VariancePartition-v0.1.0.zip
