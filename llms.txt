@@ -349,3 +349,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ChoiRange](projects/choirange/README.md): Certifies the full Choi negativity range under an unknown mixture of two simulated Pauli channels. Compared with independently assembled partial transposes on 64 exact cases.
 
 - [OutageDocket](projects/outagedocket/README.md): Sweeps every start of a recovery outage through the original dual-tank HabitatWater simulation to find the smallest robust initial fill. Independently verified 81 forward-grid scenarios.
+
+- [SwapRelay](projects/swaprelay/README.md): Simulates two-link entanglement swapping and separates conditional fidelity from heralded yield against a direct reference. Independently verified 1024 exact projection comparisons.

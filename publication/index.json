@@ -2627,6 +2627,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/591e1e013075dd96af5bda7cfd7830b70a5960d6/releases/RE-HABITAT-OUTAGEDOCKET-001/OutageDocket-v0.1.0.zip",
       "sha256": "abfe25f7c7187ab9b6e22d88329bdbdeacb8442429cfc9729d63bb5a8cd48938",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-QUANTUM-SWAPRELAY-001",
+      "name": "SwapRelay",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-SWAPRELAY-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-SWAPRELAY-001/SwapRelay-v0.1.0.zip",
+      "project_page": "projects/swaprelay/README.md",
+      "version_page": "releases/RE-QUANTUM-SWAPRELAY-001/v0.1.0/README.md",
+      "evidence": "Simulates two-link entanglement swapping and separates conditional fidelity from heralded yield against a direct reference. Independently verified 1024 exact projection comparisons.",
+      "tests": 2,
+      "artifact_commit": "f9b3096e666aa3f3380f6900c2dfbc64a137dedc",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f9b3096e666aa3f3380f6900c2dfbc64a137dedc/releases/RE-QUANTUM-SWAPRELAY-001/SwapRelay-v0.1.0.zip",
+      "sha256": "b6c341e85f94cadb37168d60ec0f949ae9e45e09bac544ae49b6f2374e01a0d5",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

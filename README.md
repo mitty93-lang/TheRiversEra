@@ -28,6 +28,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [SwapRelay](projects/swaprelay/README.md) | Simulates two-link entanglement swapping and separates conditional fidelity from heralded yield against a direct reference. Independently verified 1024 exact projection comparisons. | 2 tests | [v0.1.0](releases/RE-QUANTUM-SWAPRELAY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f9b3096e666aa3f3380f6900c2dfbc64a137dedc/releases/RE-QUANTUM-SWAPRELAY-001/SwapRelay-v0.1.0.zip) |
 | [OutageDocket](projects/outagedocket/README.md) | Sweeps every start of a recovery outage through the original dual-tank HabitatWater simulation to find the smallest robust initial fill. Independently verified 81 forward-grid scenarios. | 1 tests | [v0.1.0](releases/RE-HABITAT-OUTAGEDOCKET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/591e1e013075dd96af5bda7cfd7830b70a5960d6/releases/RE-HABITAT-OUTAGEDOCKET-001/OutageDocket-v0.1.0.zip) |
 | [ChoiRange](projects/choirange/README.md) | Certifies the full Choi negativity range under an unknown mixture of two simulated Pauli channels. Compared with independently assembled partial transposes on 64 exact cases. | 1 tests | [v0.1.0](releases/RE-ATHOS-CHOIRANGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4cbdbe61f3c6f59bddfdf303d54d45bdb2ffa95e/releases/RE-ATHOS-CHOIRANGE-001/ChoiRange-v0.1.0.zip) |
 | [TankMargin](projects/tankmargin/README.md) | Computes minimum potable tank capacity and starting fill for fixed recovered water, delivery and demand using inverse inventory balance. Independently checked on 2187 forward inventory scenarios. | 2 tests | [v0.1.0](releases/RE-HABITAT-TANKMARGIN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/64860b8424533b6d5ebf66ddcf8b6192ccfcebd4/releases/RE-HABITAT-TANKMARGIN-001/TankMargin-v0.1.0.zip) |
@@ -100,7 +101,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (174 entries)</summary>
+<summary>Expand complete project directory (175 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -322,6 +323,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [TankMargin](projects/tankmargin/README.md) | Computes minimum potable tank capacity and starting fill for fixed recovered water, delivery and demand using inverse inventory balance. Independently checked on 2187 forward inventory scenarios. | 2 tests | [v0.1.0](releases/RE-HABITAT-TANKMARGIN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/64860b8424533b6d5ebf66ddcf8b6192ccfcebd4/releases/RE-HABITAT-TANKMARGIN-001/TankMargin-v0.1.0.zip) |
 | [ChoiRange](projects/choirange/README.md) | Certifies the full Choi negativity range under an unknown mixture of two simulated Pauli channels. Compared with independently assembled partial transposes on 64 exact cases. | 1 tests | [v0.1.0](releases/RE-ATHOS-CHOIRANGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4cbdbe61f3c6f59bddfdf303d54d45bdb2ffa95e/releases/RE-ATHOS-CHOIRANGE-001/ChoiRange-v0.1.0.zip) |
 | [OutageDocket](projects/outagedocket/README.md) | Sweeps every start of a recovery outage through the original dual-tank HabitatWater simulation to find the smallest robust initial fill. Independently verified 81 forward-grid scenarios. | 1 tests | [v0.1.0](releases/RE-HABITAT-OUTAGEDOCKET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/591e1e013075dd96af5bda7cfd7830b70a5960d6/releases/RE-HABITAT-OUTAGEDOCKET-001/OutageDocket-v0.1.0.zip) |
+| [SwapRelay](projects/swaprelay/README.md) | Simulates two-link entanglement swapping and separates conditional fidelity from heralded yield against a direct reference. Independently verified 1024 exact projection comparisons. | 2 tests | [v0.1.0](releases/RE-QUANTUM-SWAPRELAY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f9b3096e666aa3f3380f6900c2dfbc64a137dedc/releases/RE-QUANTUM-SWAPRELAY-001/SwapRelay-v0.1.0.zip) |
 
 </details>
 
