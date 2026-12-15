@@ -1,0 +1,7 @@
+test_all_initial_states (test_recoverybound.Reference.test_all_initial_states) ... ok
+test_grid_boundary_against_exhaustive (test_recoverybound.Reference.test_grid_boundary_against_exhaustive) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.021s
+
+OK
