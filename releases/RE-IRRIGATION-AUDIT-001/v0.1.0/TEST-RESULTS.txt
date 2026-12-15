@@ -1,0 +1,9 @@
+test_independent_deviation_identity (test_catchuniform.UniformityTests.test_independent_deviation_identity) ... ok
+test_published (test_catchuniform.UniformityTests.test_published) ... ok
+test_relative_overall_variation (test_catchuniform.UniformityTests.test_relative_overall_variation) ... ok
+test_zero_and_incomplete_rejection (test_catchuniform.UniformityTests.test_zero_and_incomplete_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.016s
+
+OK
