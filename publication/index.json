@@ -1532,6 +1532,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786/releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip",
       "sha256": "36ab9a5f90448be09ced26008a42770c05df692e548a1051bc650240737fe162",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-RESISTOR-STOCK-001",
+      "name": "ResistorBin",
+      "version": "0.1.0",
+      "source": "releases/RE-RESISTOR-STOCK-001/v0.1.0",
+      "archive": "releases/RE-RESISTOR-STOCK-001/ResistorBin-v0.1.0.zip",
+      "project_page": "projects/resistorbin/README.md",
+      "version_page": "releases/RE-RESISTOR-STOCK-001/v0.1.0/README.md",
+      "evidence": "Stock-aware resistor matching by exact worst-case tolerance for passive bench work.",
+      "tests": 6,
+      "artifact_commit": "7aa2df3802b081f69013f8580ac15b77f2b7ba2c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7aa2df3802b081f69013f8580ac15b77f2b7ba2c/releases/RE-RESISTOR-STOCK-001/ResistorBin-v0.1.0.zip",
+      "sha256": "83c2a218db5f139cb19bc6cbd8b22d5eb7477367c673273d07c47802ff21c32c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

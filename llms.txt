@@ -201,3 +201,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - PixelAnchor: Exact world-file footprints and inverse checks that expose center-to-corner raster offsets. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d/releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip
 
 - BernsteinBounds: Exact polynomial extrema enclosures with explicit depth-limit status. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786/releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip
+
+- ResistorBin: Stock-aware resistor matching by exact worst-case tolerance for passive bench work. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7aa2df3802b081f69013f8580ac15b77f2b7ba2c/releases/RE-RESISTOR-STOCK-001/ResistorBin-v0.1.0.zip
