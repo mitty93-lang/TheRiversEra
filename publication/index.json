@@ -2267,6 +2267,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7a1d4031710146f40bd33a77147465bf3dd7bcf/releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip",
       "sha256": "fc913f377ed0e41eed7a2ac17f7585de0a3e39027e3624ad76bebfdc705c4f8c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RETENTION-001",
+      "name": "RetentionLoop",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RETENTION-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-RETENTION-001/RetentionLoop-v0.1.0.zip",
+      "project_page": "projects/retentionloop/README.md",
+      "version_page": "releases/RE-ATHOS-RETENTION-001/v0.1.0/README.md",
+      "evidence": "Proves exact minimum periodic storage capacity with time-varying carryover loss and curtailment. Verified against 1,032 independent exact saturation-branch feasibility cases.",
+      "tests": 3,
+      "artifact_commit": "a80ec522a4bcd3a3664a7b882c3ee19cfe466b5a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a80ec522a4bcd3a3664a7b882c3ee19cfe466b5a/releases/RE-ATHOS-RETENTION-001/RetentionLoop-v0.1.0.zip",
+      "sha256": "992c442eab2f1e373b4031b186fe88f6b27a5ce30ccd0f9179a4581781c4cbed",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -301,3 +301,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - CyclicReserve: Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip
 
 - EclipseBuffer: Extends SunLedger collection traces with finite charge/discharge rates, efficiencies and protected reserve. NASA timeline fixture sustains 672.030 W with 1,568,070 J usable storage; 1,536 state comparisons. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7a1d4031710146f40bd33a77147465bf3dd7bcf/releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip
+
+- RetentionLoop: Proves exact minimum periodic storage capacity with time-varying carryover loss and curtailment. Verified against 1,032 independent exact saturation-branch feasibility cases. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a80ec522a4bcd3a3664a7b882c3ee19cfe466b5a/releases/RE-ATHOS-RETENTION-001/RetentionLoop-v0.1.0.zip
