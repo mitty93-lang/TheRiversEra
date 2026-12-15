@@ -1,0 +1,8 @@
+test_brute (test_intervalyield.ExactTest.test_brute) ... ok
+test_exact (test_intervalyield.ExactTest.test_exact) ... ok
+test_invalid (test_intervalyield.ExactTest.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.082s
+
+OK
