@@ -2192,6 +2192,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/80a885d4d83685a133afb01d0944e315f5dae320/releases/RE-ARCHIVE-EPUB-001/FolioLinks-v0.1.0.zip",
       "sha256": "4e80f35ec1e183e253df0f4fe0aa8ab72709aeb942b4a0b0167c9a98f867f020",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-TREE-001",
+      "name": "TreeCofactor",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-TREE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-TREE-001/TreeCofactor-v0.1.0.zip",
+      "project_page": "projects/treecofactor/README.md",
+      "version_page": "releases/RE-ATHOS-TREE-001/v0.1.0/README.md",
+      "evidence": "Computes exact spanning-tree total weight and per-edge shares for abstract graph examples using a Kirchhoff cofactor. Independently compared 504 cofactor roots against exhaustive subsets.",
+      "tests": 3,
+      "artifact_commit": "5b33fef28067cece8ae0cc13b3b13d0d1fc793a4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b33fef28067cece8ae0cc13b3b13d0d1fc793a4/releases/RE-ATHOS-TREE-001/TreeCofactor-v0.1.0.zip",
+      "sha256": "bc43b0994d4fcab8e35482ddd991ee076ddb12756152dc72b29a64d8b9f8b1bb",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
