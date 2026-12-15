@@ -1,0 +1,8 @@
+test_independent_counts (test_grayledger.GrayTests.test_independent_counts) ... ok
+test_negatives_and_whitespace (test_grayledger.GrayTests.test_negatives_and_whitespace) ... ok
+test_published_fixture (test_grayledger.GrayTests.test_published_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK

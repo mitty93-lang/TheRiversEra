@@ -1,0 +1,30 @@
+{
+  "width": 3,
+  "height": 2,
+  "maxval": 65535,
+  "bytes_per_sample": 2,
+  "raster_sha256": "efc360f5d920b705dfebe0c25c4a4e85a7f08ca1d095877664ef549e9f9a78cc",
+  "min_sample": 0,
+  "max_sample": 65535,
+  "mean_sample_exact": "21849/2",
+  "black_samples": 2,
+  "maxval_samples": 1,
+  "histogram_16": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
+}
