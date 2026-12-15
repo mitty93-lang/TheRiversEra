@@ -13,6 +13,8 @@ The Rivers Era develops and tests ambitious technologies through coherent resear
 
 [PauliShot](../projects/paulishot/README.md) extends the quantum information programme to simultaneous confidence bounds from finite simulated axis shot counts.
 
+[SwitchHoldout](../projects/switchholdout/README.md) adds independent synthetic validation before a revision-bound assistive text replay.
+
 ## Orbital energy and storage feasibility
 
 **Next evidence priority.** SunLedger establishes the time-varying energy supply and load assumptions. [OrbitReserve](../projects/orbitreserve/README.md), [OrbitLoadCeiling](../projects/orbitloadceiling/README.md) and [OrbitWitness](../projects/orbitwitness/README.md) provide ideal-storage mathematical reference cases. Those results answer reserve and demand questions under their stated ideal assumptions; they do not qualify an engineering storage design.

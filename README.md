@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [ReserveEnvelope v0.1.0](releases/RE-ATHOS-ROBUSTRESERVE-001/v0.1.0/README.md) Proves exact ideal periodic reserve capacity under a budgeted set of adverse energy deviations. Checks 144 independently enumerated uncertainty and reachable-state cases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/191da8030a6512923d39038e9021746896232ba2/releases/RE-ATHOS-ROBUSTRESERVE-001/ReserveEnvelope-v0.1.0.zip).
+**Latest release:** [SwitchHoldout v0.1.0](releases/RE-ACCESS-HOLDOUT-001/v0.1.0/README.md) Adds separate synthetic holdout qualification to the SwitchReview editing workflow with exact simultaneous error bounds and no replay on failed qualification. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b5b965036deb25f8f32b40db325895520873a9d/releases/RE-ACCESS-HOLDOUT-001/SwitchHoldout-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -24,6 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [SwitchHoldout](projects/switchholdout/README.md) | Adds separate synthetic holdout qualification to the SwitchReview editing workflow with exact simultaneous error bounds and no replay on failed qualification. | 3 tests | [v0.1.0](releases/RE-ACCESS-HOLDOUT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b5b965036deb25f8f32b40db325895520873a9d/releases/RE-ACCESS-HOLDOUT-001/SwitchHoldout-v0.1.0.zip) |
 | [ReserveEnvelope](projects/reserveenvelope/README.md) | Proves exact ideal periodic reserve capacity under a budgeted set of adverse energy deviations. Checks 144 independently enumerated uncertainty and reachable-state cases. | 3 tests | [v0.1.0](releases/RE-ATHOS-ROBUSTRESERVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/191da8030a6512923d39038e9021746896232ba2/releases/RE-ATHOS-ROBUSTRESERVE-001/ReserveEnvelope-v0.1.0.zip) |
 | [ChargeFront](projects/chargefront/README.md) | Certifies minimum charge power and usable capacity feasibility for variable periodic generation and demand traces. Includes 1250 independent state comparisons. | 4 tests | [v0.1.0](releases/RE-SPACE-CHARGEFRONT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d79395cb07ee2acf2f978f2a63c2531fb150272/releases/RE-SPACE-CHARGEFRONT-001/ChargeFront-v0.1.0.zip) |
 | [TetherBudget](projects/tetherbudget/README.md) | Certifies the largest safety factor on a bounded grid for an ideal static tether mass and terminal tension budget. Checked with 120 independent high-precision calculations. | 3 tests | [v0.1.0](releases/RE-ATHOS-TETHERBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/50d5a9f3181efc674d968878b6fa1dd95fb96684/releases/RE-ATHOS-TETHERBUDGET-001/TetherBudget-v0.1.0.zip) |
@@ -89,7 +90,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (165 entries)</summary>
+<summary>Expand complete project directory (166 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -302,6 +303,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [TetherBudget](projects/tetherbudget/README.md) | Certifies the largest safety factor on a bounded grid for an ideal static tether mass and terminal tension budget. Checked with 120 independent high-precision calculations. | 3 tests | [v0.1.0](releases/RE-ATHOS-TETHERBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/50d5a9f3181efc674d968878b6fa1dd95fb96684/releases/RE-ATHOS-TETHERBUDGET-001/TetherBudget-v0.1.0.zip) |
 | [ChargeFront](projects/chargefront/README.md) | Certifies minimum charge power and usable capacity feasibility for variable periodic generation and demand traces. Includes 1250 independent state comparisons. | 4 tests | [v0.1.0](releases/RE-SPACE-CHARGEFRONT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d79395cb07ee2acf2f978f2a63c2531fb150272/releases/RE-SPACE-CHARGEFRONT-001/ChargeFront-v0.1.0.zip) |
 | [ReserveEnvelope](projects/reserveenvelope/README.md) | Proves exact ideal periodic reserve capacity under a budgeted set of adverse energy deviations. Checks 144 independently enumerated uncertainty and reachable-state cases. | 3 tests | [v0.1.0](releases/RE-ATHOS-ROBUSTRESERVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/191da8030a6512923d39038e9021746896232ba2/releases/RE-ATHOS-ROBUSTRESERVE-001/ReserveEnvelope-v0.1.0.zip) |
+| [SwitchHoldout](projects/switchholdout/README.md) | Adds separate synthetic holdout qualification to the SwitchReview editing workflow with exact simultaneous error bounds and no replay on failed qualification. | 3 tests | [v0.1.0](releases/RE-ACCESS-HOLDOUT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b5b965036deb25f8f32b40db325895520873a9d/releases/RE-ACCESS-HOLDOUT-001/SwitchHoldout-v0.1.0.zip) |
 
 </details>
 
