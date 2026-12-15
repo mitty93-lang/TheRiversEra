@@ -1712,6 +1712,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/043a6018f7eb8f986e67bac3058e50c9be2c978b/releases/RE-ATHOS-CLIP-001/WindowClip-v0.1.0.zip",
       "sha256": "bd5dc3e4ba576e844adfb092b51496b42feb9a360c573c4864992a3dc80ea84d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SVG-SCALE-001",
+      "name": "SVGViewAudit",
+      "version": "0.1.0",
+      "source": "releases/RE-SVG-SCALE-001/v0.1.0",
+      "archive": "releases/RE-SVG-SCALE-001/SVGViewAudit-v0.1.0.zip",
+      "project_page": "projects/svgviewaudit/README.md",
+      "version_page": "releases/RE-SVG-SCALE-001/v0.1.0/README.md",
+      "evidence": "Inspect declared SVG viewport size, transform and layout-fit behavior without rendering.",
+      "tests": 4,
+      "artifact_commit": "a5e791c06ce83b7c77a2134d0e2cdbbed06f62af",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5e791c06ce83b7c77a2134d0e2cdbbed06f62af/releases/RE-SVG-SCALE-001/SVGViewAudit-v0.1.0.zip",
+      "sha256": "df37556e0649cce7a962fa074d0596e52badec37e27f7d2bf855dd7d1d959a32",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

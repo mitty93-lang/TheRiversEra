@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-SVG-SCALE-001",
+  "name": "SVGViewAudit",
+  "version": "0.1.0",
+  "source": "releases/RE-SVG-SCALE-001/v0.1.0",
+  "archive": "releases/RE-SVG-SCALE-001/SVGViewAudit-v0.1.0.zip",
+  "project_page": "projects/svgviewaudit/README.md",
+  "version_page": "releases/RE-SVG-SCALE-001/v0.1.0/README.md",
+  "evidence": "Inspect declared SVG viewport size, transform and layout-fit behavior without rendering.",
+  "tests": 4,
+  "artifact_commit": "a5e791c06ce83b7c77a2134d0e2cdbbed06f62af",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5e791c06ce83b7c77a2134d0e2cdbbed06f62af/releases/RE-SVG-SCALE-001/SVGViewAudit-v0.1.0.zip",
+  "sha256": "df37556e0649cce7a962fa074d0596e52badec37e27f7d2bf855dd7d1d959a32",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T07:50:00Z",
+  "archive_bytes": 6737,
+  "expected_parent": "9b67ed551a7d178dac657d3c2e3a40882790f809",
+  "reference": "https://www.w3.org/TR/SVG/coords.html#ComputingAViewportsTransform"
+}
