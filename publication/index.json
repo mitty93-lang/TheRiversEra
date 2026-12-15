@@ -120,7 +120,7 @@
       "license": "MIT",
       "artifact_commit": "7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-BUILD-001/AirLoopPlanner-v0.1.0.zip",
-      "evidence": "Models indoor CO₂ dilution under baseline and staged airflow with identical occupancy."
+      "evidence": "Models indoor CO\u2082 dilution under baseline and staged airflow with identical occupancy."
     },
     {
       "project_id": "RE-SPACE-003",
@@ -806,7 +806,7 @@
       "archive": "releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip",
       "project_page": "projects/gaussribbon/README.md",
       "version_page": "releases/RE-QUAD-001/v0.1.0/README.md",
-      "evidence": "Audits polynomial integration error against exact analytic results with rational Gauss–Legendre moments.",
+      "evidence": "Audits polynomial integration error against exact analytic results with rational Gauss\u2013Legendre moments.",
       "tests": 5,
       "artifact_commit": "89a7818454fbf3493c4f1a19b9dabf520712eb43",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89a7818454fbf3493c4f1a19b9dabf520712eb43/releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip",
@@ -1466,7 +1466,7 @@
       "archive": "releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip",
       "project_page": "projects/loopcentroid/README.md",
       "version_page": "releases/RE-ATHOS-CENTROID-001/v0.1.0/README.md",
-      "evidence": "Exact area and centroid for closed cubic Bézier paths, with independent parabola verification.",
+      "evidence": "Exact area and centroid for closed cubic B\u00e9zier paths, with independent parabola verification.",
       "tests": 6,
       "artifact_commit": "1099c31456160130a36043f1887549c6537769f3",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1099c31456160130a36043f1887549c6537769f3/releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip",
@@ -2296,6 +2296,21 @@
       "artifact_commit": "cc6debc622b5142b4cac19faccfa61a931e1e7e6",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc6debc622b5142b4cac19faccfa61a931e1e7e6/releases/RE-ATHOS-ORBIT-CAPACITY-001/OrbitCapacity-v0.1.0.zip",
       "sha256": "b4238bb52cec8690563a237c0f21cc0ea9d53f1b0e2db96a16f456a56af196b2",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-QUANTUM-CORRECTION-001",
+      "name": "BellSignal",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-CORRECTION-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip",
+      "project_page": "projects/bellsignal/README.md",
+      "version_page": "releases/RE-QUANTUM-CORRECTION-001/v0.1.0/README.md",
+      "evidence": "Separates Bell resource noise, correlated classical correction flips and classical erasure in simulated state transfer. Verified against 336 independent gate and projection cases.",
+      "tests": 3,
+      "artifact_commit": "e99c8cf9ac79db23dddcbcc2035621e6064484eb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip",
+      "sha256": "8446a5cf2daffff273b923bbf33ecb708ad725541f33c1fed6b6e1769342e158",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]

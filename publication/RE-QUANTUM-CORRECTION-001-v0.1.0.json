@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-QUANTUM-CORRECTION-001",
+  "name": "BellSignal",
+  "version": "0.1.0",
+  "source": "releases/RE-QUANTUM-CORRECTION-001/v0.1.0",
+  "archive": "releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip",
+  "project_page": "projects/bellsignal/README.md",
+  "version_page": "releases/RE-QUANTUM-CORRECTION-001/v0.1.0/README.md",
+  "evidence": "Separates Bell resource noise, correlated classical correction flips and classical erasure in simulated state transfer. Verified against 336 independent gate and projection cases.",
+  "tests": 3,
+  "artifact_commit": "e99c8cf9ac79db23dddcbcc2035621e6064484eb",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip",
+  "sha256": "8446a5cf2daffff273b923bbf33ecb708ad725541f33c1fed6b6e1769342e158",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T16:50:00Z",
+  "archive_bytes": 7740,
+  "expected_parent": "09ab86b4cb1adeaa0b2c724893bf1c6b7ae3f561",
+  "reference": "https://doi.org/10.1103/PhysRevLett.70.1895"
+}

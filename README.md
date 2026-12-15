@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [RetentionLoop v0.1.0](releases/RE-ATHOS-RETENTION-001/v0.1.0/README.md) Proves exact minimum periodic storage capacity with time-varying carryover loss and curtailment. Verified against 1,032 independent exact saturation-branch feasibility cases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a80ec522a4bcd3a3664a7b882c3ee19cfe466b5a/releases/RE-ATHOS-RETENTION-001/RetentionLoop-v0.1.0.zip).
+**Latest release:** [BellSignal v0.1.0](releases/RE-QUANTUM-CORRECTION-001/v0.1.0/README.md) Separates Bell resource noise, correlated classical correction flips and classical erasure in simulated state transfer. Verified against 336 independent gate and projection cases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -24,6 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [BellSignal](projects/bellsignal/README.md) | Separates Bell resource noise, correlated classical correction flips and classical erasure in simulated state transfer. Verified against 336 independent gate and projection cases. | 3 tests | [v0.1.0](releases/RE-QUANTUM-CORRECTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip) |
 | [RetentionLoop](projects/retentionloop/README.md) | Proves exact minimum periodic storage capacity with time-varying carryover loss and curtailment. Verified against 1,032 independent exact saturation-branch feasibility cases. | 3 tests | [v0.1.0](releases/RE-ATHOS-RETENTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a80ec522a4bcd3a3664a7b882c3ee19cfe466b5a/releases/RE-ATHOS-RETENTION-001/RetentionLoop-v0.1.0.zip) |
 | [EclipseBuffer](projects/eclipsebuffer/README.md) | Extends SunLedger collection traces with finite charge/discharge rates, efficiencies and protected reserve. NASA timeline fixture sustains 672.030 W with 1,568,070 J usable storage; 1,536 state comparisons. | 3 tests | [v0.1.0](releases/RE-SPACE-STORAGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7a1d4031710146f40bd33a77147465bf3dd7bcf/releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip) |
 | [CyclicReserve](projects/cyclicreserve/README.md) | Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules. | 3 tests | [v0.1.0](releases/RE-ATHOS-CYCLIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip) |
@@ -77,7 +78,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (151 entries)</summary>
+<summary>Expand complete project directory (153 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -277,6 +278,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [CyclicReserve](projects/cyclicreserve/README.md) | Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules. | 3 tests | [v0.1.0](releases/RE-ATHOS-CYCLIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip) |
 | [EclipseBuffer](projects/eclipsebuffer/README.md) | Extends SunLedger collection traces with finite charge/discharge rates, efficiencies and protected reserve. NASA timeline fixture sustains 672.030 W with 1,568,070 J usable storage; 1,536 state comparisons. | 3 tests | [v0.1.0](releases/RE-SPACE-STORAGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7a1d4031710146f40bd33a77147465bf3dd7bcf/releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip) |
 | [RetentionLoop](projects/retentionloop/README.md) | Proves exact minimum periodic storage capacity with time-varying carryover loss and curtailment. Verified against 1,032 independent exact saturation-branch feasibility cases. | 3 tests | [v0.1.0](releases/RE-ATHOS-RETENTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a80ec522a4bcd3a3664a7b882c3ee19cfe466b5a/releases/RE-ATHOS-RETENTION-001/RetentionLoop-v0.1.0.zip) |
+| [BellSignal](projects/bellsignal/README.md) | Separates Bell resource noise, correlated classical correction flips and classical erasure in simulated state transfer. Verified against 336 independent gate and projection cases. | 3 tests | [v0.1.0](releases/RE-QUANTUM-CORRECTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip) |
 
 </details>
 
