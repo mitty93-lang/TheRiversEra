@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [ResistorBin v0.1.0](releases/RE-RESISTOR-STOCK-001/v0.1.0/README.md) Stock-aware resistor matching by exact worst-case tolerance for passive bench work. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7aa2df3802b081f69013f8580ac15b77f2b7ba2c/releases/RE-RESISTOR-STOCK-001/ResistorBin-v0.1.0.zip).
+**Latest release:** [AbsorptionDesk v0.1.0](releases/RE-ATHOS-ABSORB-001/v0.1.0/README.md) Exact terminal probabilities and completion-time moments for finite transition models. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -164,6 +164,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [PixelAnchor](projects/pixelanchor/README.md) | Exact world-file footprints and inverse checks that expose center-to-corner raster offsets. | 6 tests | [v0.1.0](releases/RE-RASTER-WORLD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d/releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip) |
 | [BernsteinBounds](projects/bernsteinbounds/README.md) | Exact polynomial extrema enclosures with explicit depth-limit status. | 6 tests | [v0.1.0](releases/RE-ATHOS-RANGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786/releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip) |
 | [ResistorBin](projects/resistorbin/README.md) | Stock-aware resistor matching by exact worst-case tolerance for passive bench work. | 6 tests | [v0.1.0](releases/RE-RESISTOR-STOCK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7aa2df3802b081f69013f8580ac15b77f2b7ba2c/releases/RE-RESISTOR-STOCK-001/ResistorBin-v0.1.0.zip) |
+| [AbsorptionDesk](projects/absorptiondesk/README.md) | Exact terminal probabilities and completion-time moments for finite transition models. | 6 tests | [v0.1.0](releases/RE-ATHOS-ABSORB-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip) |
 
 ## First result: how much taper?
 

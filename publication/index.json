@@ -1547,6 +1547,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7aa2df3802b081f69013f8580ac15b77f2b7ba2c/releases/RE-RESISTOR-STOCK-001/ResistorBin-v0.1.0.zip",
       "sha256": "83c2a218db5f139cb19bc6cbd8b22d5eb7477367c673273d07c47802ff21c32c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ABSORB-001",
+      "name": "AbsorptionDesk",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-ABSORB-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip",
+      "project_page": "projects/absorptiondesk/README.md",
+      "version_page": "releases/RE-ATHOS-ABSORB-001/v0.1.0/README.md",
+      "evidence": "Exact terminal probabilities and completion-time moments for finite transition models.",
+      "tests": 6,
+      "artifact_commit": "9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip",
+      "sha256": "99e4fd4f72d0a1d7274ad94902ffae8f3dfdb3deccda7322117eae2265b160f4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "project_id": "RE-ATHOS-ABSORB-001",
+  "name": "AbsorptionDesk",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-ABSORB-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip",
+  "project_page": "projects/absorptiondesk/README.md",
+  "version_page": "releases/RE-ATHOS-ABSORB-001/v0.1.0/README.md",
+  "evidence": "Exact terminal probabilities and completion-time moments for finite transition models.",
+  "tests": 6,
+  "artifact_commit": "9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip",
+  "sha256": "99e4fd4f72d0a1d7274ad94902ffae8f3dfdb3deccda7322117eae2265b160f4",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T00:40:07Z",
+  "intake_scope": "ATHOS independent public mathematics",
+  "archive_bytes": 7449,
+  "expected_parent": "9d9d13ce68037c2176aca2eb7e9fbcde511d7361",
+  "reference": "https://www.stat.yale.edu/~jtc5/251/readings/ProbabilityBook_GrinsteadSnell.pdf#page=423"
+}
