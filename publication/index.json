@@ -1607,6 +1607,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/63bd44463f8837418b45707f76ad4e88aced2629/releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip",
       "sha256": "c233a1ae5f6054d561f26f0e487a7bc7e78196f1484ca6933a9d8725ae271469",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-NTC-LOOKUP-001",
+      "name": "ThermistorLedger",
+      "version": "0.1.0",
+      "source": "releases/RE-NTC-LOOKUP-001/v0.1.0",
+      "archive": "releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip",
+      "project_page": "projects/thermistorledger/README.md",
+      "version_page": "releases/RE-NTC-LOOKUP-001/v0.1.0/README.md",
+      "evidence": "Offline resistance-to-temperature screening against a supplied NTC reference table.",
+      "tests": 4,
+      "artifact_commit": "cd925505a26b0f8a3fed9ca236ae4138e5dc8517",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd925505a26b0f8a3fed9ca236ae4138e5dc8517/releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip",
+      "sha256": "76f68d52f8ef66b95af8da89971c811984ce44b95709f29bb08efd5350b5dd0c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

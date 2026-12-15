@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [TriangleTransfer v0.1.0](releases/RE-ATHOS-BARYCENTRIC-001/v0.1.0/README.md) Exact barycentric interpolation with explicit boundary and out-of-triangle classification. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/63bd44463f8837418b45707f76ad4e88aced2629/releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip).
+**Latest release:** [ThermistorLedger v0.1.0](releases/RE-NTC-LOOKUP-001/v0.1.0/README.md) Offline resistance-to-temperature screening against a supplied NTC reference table. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd925505a26b0f8a3fed9ca236ae4138e5dc8517/releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [ThermistorLedger](projects/thermistorledger/README.md) | Offline resistance-to-temperature screening against a supplied NTC reference table. | 4 tests | [v0.1.0](releases/RE-NTC-LOOKUP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd925505a26b0f8a3fed9ca236ae4138e5dc8517/releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip) |
 | [TriangleTransfer](projects/triangletransfer/README.md) | Exact barycentric interpolation with explicit boundary and out-of-triangle classification. | 3 tests | [v0.1.0](releases/RE-ATHOS-BARYCENTRIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/63bd44463f8837418b45707f76ad4e88aced2629/releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip) |
 | [AcousticLedger](projects/acousticledger/README.md) | Duration-weighted sound energy from saved intervals, with explicit treatment of gaps. | 3 tests | [v0.1.0](releases/RE-ACOUSTIC-LEDGER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d38927d6b4776df5589059c5dffb972be5cd723e/releases/RE-ACOUSTIC-LEDGER-001/AcousticLedger-v0.1.0.zip) |
 | [IntervalYield](projects/intervalyield/README.md) | Exact weighted scheduling for one shared room or instrument. | 3 tests | [v0.1.0](releases/RE-ATHOS-INTERVAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip) |
@@ -26,7 +27,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (106 entries)</summary>
+<summary>Expand complete project directory (107 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -184,6 +185,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [IntervalYield](projects/intervalyield/README.md) | Exact weighted scheduling for one shared room or instrument. | 3 tests | [v0.1.0](releases/RE-ATHOS-INTERVAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip) |
 | [AcousticLedger](projects/acousticledger/README.md) | Duration-weighted sound energy from saved intervals, with explicit treatment of gaps. | 3 tests | [v0.1.0](releases/RE-ACOUSTIC-LEDGER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d38927d6b4776df5589059c5dffb972be5cd723e/releases/RE-ACOUSTIC-LEDGER-001/AcousticLedger-v0.1.0.zip) |
 | [TriangleTransfer](projects/triangletransfer/README.md) | Exact barycentric interpolation with explicit boundary and out-of-triangle classification. | 3 tests | [v0.1.0](releases/RE-ATHOS-BARYCENTRIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/63bd44463f8837418b45707f76ad4e88aced2629/releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip) |
+| [ThermistorLedger](projects/thermistorledger/README.md) | Offline resistance-to-temperature screening against a supplied NTC reference table. | 4 tests | [v0.1.0](releases/RE-NTC-LOOKUP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd925505a26b0f8a3fed9ca236ae4138e5dc8517/releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip) |
 
 </details>
 

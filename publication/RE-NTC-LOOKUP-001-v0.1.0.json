@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-NTC-LOOKUP-001",
+  "name": "ThermistorLedger",
+  "version": "0.1.0",
+  "source": "releases/RE-NTC-LOOKUP-001/v0.1.0",
+  "archive": "releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip",
+  "project_page": "projects/thermistorledger/README.md",
+  "version_page": "releases/RE-NTC-LOOKUP-001/v0.1.0/README.md",
+  "evidence": "Offline resistance-to-temperature screening against a supplied NTC reference table.",
+  "tests": 4,
+  "artifact_commit": "cd925505a26b0f8a3fed9ca236ae4138e5dc8517",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd925505a26b0f8a3fed9ca236ae4138e5dc8517/releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip",
+  "sha256": "76f68d52f8ef66b95af8da89971c811984ce44b95709f29bb08efd5350b5dd0c",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T06:20:00Z",
+  "archive_bytes": 7088,
+  "expected_parent": "39319606deb5b51cd6da84c86c684a1b4623250d",
+  "reference": "https://www.sensit.cz/Download.aspx?param=jx3godhnp7M1LWTdfUhReAYjUz0y87G8D6DymM3Ud9qluJ9AdBgcB3ZaPGxMsYURzuYhZRSIFcuoTPJPrWrOIyvn%2BBf7hGFG1L0eQOvRR1zens%2BNaYOv5%2Bn%2FDDOItlUCv9g99zwDyQGtO4w4HnmZE3rhanduj%2F0RBJSbJR9k%2FDbDFisW999ZG7CJHe%2BOwvrDfqfEfkvlr7fyY%2F50YpwuFeugNMXy1GfSZ3Ojyou5DploLP36hJfVowdUK4AnMk%2BVk1srYw2iRGdGVM80mUK9fCqMktayatmACdzGg3p3VaHGWmOO938GHHGxk6KF1aIdp6eUte2aRdade9We49FypYwyLPd%2BGixsPoJmO7rBgUAPGvwubyLNyaB0l3RmTYVY7LSNDGR0uYVez%2Ffh4eY3Jo4tzCznykvrQf457T3GYBFKfy4VvOWk5zmh2TkwWQBJpOPBUCl4biycwNqelfltUXPomYxfj6PR1uDqSPr7NLRALtHH2Ls9Ly1DGJuuDWTKWLO8IIdzX0e60WwNZN%2FWVg%3D%3D&tname=SiteContent.aspx#page=1"
+}
