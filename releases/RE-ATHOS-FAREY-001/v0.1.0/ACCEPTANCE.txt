@@ -1,0 +1,1 @@
+52 complete enumerated sequences, all neighboring determinants and denominator sums, and 840 independently enumerated interval comparisons.

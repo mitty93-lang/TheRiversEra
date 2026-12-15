@@ -1,0 +1,8 @@
+test_complete_and_neighbor_determinants (test_fareywitness.FareyTests.test_complete_and_neighbor_determinants) ... ok
+test_intervals_against_enumeration (test_fareywitness.FareyTests.test_intervals_against_enumeration) ... ok
+test_invalid (test_fareywitness.FareyTests.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.255s
+
+OK
