@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ARCHIVE-WAV-001",
+  "name": "PCMLedger",
+  "version": "0.1.0",
+  "source": "releases/RE-ARCHIVE-WAV-001/v0.1.0",
+  "archive": "releases/RE-ARCHIVE-WAV-001/PCMLedger-v0.1.0.zip",
+  "project_page": "projects/pcmledger/README.md",
+  "version_page": "releases/RE-ARCHIVE-WAV-001/v0.1.0/README.md",
+  "evidence": "Reviews PCM WAVE file structure, complete frames and exact rational duration without exporting or playing audio. Validated against 108 independently read WAVE fixtures and systematic truncation checks.",
+  "tests": 3,
+  "artifact_commit": "5f25e00386642261284e3ac7fb381bcb072a6414",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f25e00386642261284e3ac7fb381bcb072a6414/releases/RE-ARCHIVE-WAV-001/PCMLedger-v0.1.0.zip",
+  "sha256": "d38526013a9a6d32b772a6542ed8669039152ea0d7ccdaf2f8004c1978d7889e",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T14:50:00Z",
+  "archive_bytes": 6591,
+  "expected_parent": "7faf6ec4c08f388daa6adccc89acb4025662a0df",
+  "reference": "https://mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Docs/riffmci.pdf"
+}

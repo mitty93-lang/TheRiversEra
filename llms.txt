@@ -283,3 +283,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - BagDocket: Verifies the SHA-256 payload manifest and Payload-Oxum on local BagIt ZIP handoffs without extraction or showing file contents. Includes 40 independent payload inventory controls. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/79be5e5071acb0fb11f7f8e9b88022df5e392df8/releases/RE-ARCHIVE-BAG-001/BagDocket-v0.1.0.zip
 
 - ZigzagWitness: Counts and retrieves exact lexicographic alternating permutations without enumeration. Validated against 16 independent secant coefficients and exhaustive ranking through size 8 in both directions. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8000f68f1052e6934f7fa9248a8ee42ce17413af/releases/RE-ATHOS-ZIGZAG-001/ZigzagWitness-v0.1.0.zip
+
+- PCMLedger: Reviews PCM WAVE file structure, complete frames and exact rational duration without exporting or playing audio. Validated against 108 independently read WAVE fixtures and systematic truncation checks. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f25e00386642261284e3ac7fb381bcb072a6414/releases/RE-ARCHIVE-WAV-001/PCMLedger-v0.1.0.zip
