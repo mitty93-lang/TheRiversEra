@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ARCHIVE-PGM-001",
+  "name": "GrayLedger",
+  "version": "0.1.0",
+  "source": "releases/RE-ARCHIVE-PGM-001/v0.1.0",
+  "archive": "releases/RE-ARCHIVE-PGM-001/GrayLedger-v0.1.0.zip",
+  "project_page": "projects/grayledger/README.md",
+  "version_page": "releases/RE-ARCHIVE-PGM-001/v0.1.0/README.md",
+  "evidence": "Audits binary Netpbm grayscale raster sample depth, exact range and mean, histogram and byte digest without editing or rendering. Validated against 144 independent histogram comparisons.",
+  "tests": 3,
+  "artifact_commit": "afdf655dc3a7e73f692ba7d051f5bb87bd2062dd",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afdf655dc3a7e73f692ba7d051f5bb87bd2062dd/releases/RE-ARCHIVE-PGM-001/GrayLedger-v0.1.0.zip",
+  "sha256": "456ce3e5135fce14bb29e7172d194c9c5e05d1d53e7c89ccbbace49226072488",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T15:50:00Z",
+  "archive_bytes": 6617,
+  "expected_parent": "bd346478554b7f3dba27401b0b92adf8d412d453",
+  "reference": "https://netpbm.sourceforge.net/doc/pgm.html"
+}
