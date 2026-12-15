@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-STURM-001",
+  "name": "RootWitness",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-STURM-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-STURM-001/RootWitness-v0.1.0.zip",
+  "project_page": "projects/rootwitness/README.md",
+  "version_page": "releases/RE-ATHOS-STURM-001/v0.1.0/README.md",
+  "evidence": "Exact distinct polynomial root counts on a rational interval.",
+  "tests": 3,
+  "artifact_commit": "a154494b88b6dd3e74ff39845c75e3e89c72ddfa",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a154494b88b6dd3e74ff39845c75e3e89c72ddfa/releases/RE-ATHOS-STURM-001/RootWitness-v0.1.0.zip",
+  "sha256": "61f4ddad90a65b6a9d3dd6bb0fe021137d6bff98762f70871675e681c97d3f78",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T10:10:07Z",
+  "archive_bytes": 5896,
+  "expected_parent": "8e274d31910ff6af574531816e15323b8c4fa679",
+  "reference": "https://perso.univ-rennes1.fr/michel.coste/polyens/SAG.pdf#page=6"
+}

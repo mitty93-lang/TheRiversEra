@@ -243,3 +243,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - MedianInterval: Complete weighted-median interval and exact minimum absolute loss. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb1b40d2658376a85cd3a2d79463f53e16490330/releases/RE-ATHOS-MEDIAN-001/MedianInterval-v0.1.0.zip
 
 - ArchiveWindow: Date-only EDTF archival metadata review with possible and guaranteed bounds. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/443ed914848b8463d185653a7f9335239cd6bb5b/releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip
+
+- RootWitness: Exact distinct polynomial root counts on a rational interval. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a154494b88b6dd3e74ff39845c75e3e89c72ddfa/releases/RE-ATHOS-STURM-001/RootWitness-v0.1.0.zip

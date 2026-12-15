@@ -1847,6 +1847,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/443ed914848b8463d185653a7f9335239cd6bb5b/releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip",
       "sha256": "a97bc2dfea5b73e4e5731822d82de31277f0c5977e0c966a1db2d3db3954a5e6",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-STURM-001",
+      "name": "RootWitness",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-STURM-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-STURM-001/RootWitness-v0.1.0.zip",
+      "project_page": "projects/rootwitness/README.md",
+      "version_page": "releases/RE-ATHOS-STURM-001/v0.1.0/README.md",
+      "evidence": "Exact distinct polynomial root counts on a rational interval.",
+      "tests": 3,
+      "artifact_commit": "a154494b88b6dd3e74ff39845c75e3e89c72ddfa",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a154494b88b6dd3e74ff39845c75e3e89c72ddfa/releases/RE-ATHOS-STURM-001/RootWitness-v0.1.0.zip",
+      "sha256": "61f4ddad90a65b6a9d3dd6bb0fe021137d6bff98762f70871675e681c97d3f78",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
