@@ -2507,6 +2507,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b5b965036deb25f8f32b40db325895520873a9d/releases/RE-ACCESS-HOLDOUT-001/SwitchHoldout-v0.1.0.zip",
       "sha256": "90a5ebb4f7a9e33104745231ea09c7d0d8ba8e36459500ac202ed1165cf1e173",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-SAMPLERISK-001",
+      "name": "SampleRisk",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-SAMPLERISK-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-SAMPLERISK-001/SampleRisk-v0.1.0.zip",
+      "project_page": "projects/samplerisk/README.md",
+      "version_page": "releases/RE-ATHOS-SAMPLERISK-001/v0.1.0/README.md",
+      "evidence": "Derives exact minimum fixed holdout allocations under a joint error budget, with independently enumerated optimality witnesses and a one-sample-short certificate.",
+      "tests": 3,
+      "artifact_commit": "7dfa145d8e831a5c756d921a004024b35840d8f7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7dfa145d8e831a5c756d921a004024b35840d8f7/releases/RE-ATHOS-SAMPLERISK-001/SampleRisk-v0.1.0.zip",
+      "sha256": "8a54f2951b1bd6a4ba40ab011800ddb9f7672165788ffaa87c6458fe7dd6e25e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
