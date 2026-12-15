@@ -30,6 +30,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [SwapWindow](projects/swapwindow/README.md) | Derives the exact simulated two-link renewal rate under finite pair-memory waiting and conditional fidelity limits. Independently verified 162 probability-tree configurations. | 2 tests | [v0.1.0](releases/RE-ATHOS-SWAPWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/786ba058dc06ed8895230118fbfb0966a946d633/releases/RE-ATHOS-SWAPWINDOW-001/SwapWindow-v0.1.0.zip) |
 | [ReserveReturn](projects/reservereturn/README.md) | Determines phase-specific restoration after orbital reserve loss with temporary emergency load and the exact EclipseBuffer nominal feasibility boundary. Independently verified 714 forward-trajectory comparisons. | 1 tests | [v0.1.0](releases/RE-SPACE-RESERVERETURN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7e67c8118c4d77b6b3ac5fd1e96bcd7c157ef9e3/releases/RE-SPACE-RESERVERETURN-001/ReserveReturn-v0.1.0.zip) |
 | [SwapRelay](projects/swaprelay/README.md) | Simulates two-link entanglement swapping and separates conditional fidelity from heralded yield against a direct reference. Independently verified 1024 exact projection comparisons. | 2 tests | [v0.1.0](releases/RE-QUANTUM-SWAPRELAY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f9b3096e666aa3f3380f6900c2dfbc64a137dedc/releases/RE-QUANTUM-SWAPRELAY-001/SwapRelay-v0.1.0.zip) |
 | [OutageDocket](projects/outagedocket/README.md) | Sweeps every start of a recovery outage through the original dual-tank HabitatWater simulation to find the smallest robust initial fill. Independently verified 81 forward-grid scenarios. | 1 tests | [v0.1.0](releases/RE-HABITAT-OUTAGEDOCKET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/591e1e013075dd96af5bda7cfd7830b70a5960d6/releases/RE-HABITAT-OUTAGEDOCKET-001/OutageDocket-v0.1.0.zip) |
@@ -104,7 +105,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (177 entries)</summary>
+<summary>Expand complete project directory (178 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -329,6 +330,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OutageDocket](projects/outagedocket/README.md) | Sweeps every start of a recovery outage through the original dual-tank HabitatWater simulation to find the smallest robust initial fill. Independently verified 81 forward-grid scenarios. | 1 tests | [v0.1.0](releases/RE-HABITAT-OUTAGEDOCKET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/591e1e013075dd96af5bda7cfd7830b70a5960d6/releases/RE-HABITAT-OUTAGEDOCKET-001/OutageDocket-v0.1.0.zip) |
 | [SwapRelay](projects/swaprelay/README.md) | Simulates two-link entanglement swapping and separates conditional fidelity from heralded yield against a direct reference. Independently verified 1024 exact projection comparisons. | 2 tests | [v0.1.0](releases/RE-QUANTUM-SWAPRELAY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f9b3096e666aa3f3380f6900c2dfbc64a137dedc/releases/RE-QUANTUM-SWAPRELAY-001/SwapRelay-v0.1.0.zip) |
 | [ReserveReturn](projects/reservereturn/README.md) | Determines phase-specific restoration after orbital reserve loss with temporary emergency load and the exact EclipseBuffer nominal feasibility boundary. Independently verified 714 forward-trajectory comparisons. | 1 tests | [v0.1.0](releases/RE-SPACE-RESERVERETURN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7e67c8118c4d77b6b3ac5fd1e96bcd7c157ef9e3/releases/RE-SPACE-RESERVERETURN-001/ReserveReturn-v0.1.0.zip) |
+| [SwapWindow](projects/swapwindow/README.md) | Derives the exact simulated two-link renewal rate under finite pair-memory waiting and conditional fidelity limits. Independently verified 162 probability-tree configurations. | 2 tests | [v0.1.0](releases/RE-ATHOS-SWAPWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/786ba058dc06ed8895230118fbfb0966a946d633/releases/RE-ATHOS-SWAPWINDOW-001/SwapWindow-v0.1.0.zip) |
 
 </details>
 

@@ -355,3 +355,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - **OrbitSpan v0.1.0**. Size finite storage and initial reserve for a contiguous generation outage of prescribed length. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/OrbitSpan-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SPAN-001-v0.1.0.json).
 
 - [ReserveReturn](projects/reservereturn/README.md): Determines phase-specific restoration after orbital reserve loss with temporary emergency load and the exact EclipseBuffer nominal feasibility boundary. Independently verified 714 forward-trajectory comparisons.
+
+- [SwapWindow](projects/swapwindow/README.md): Derives the exact simulated two-link renewal rate under finite pair-memory waiting and conditional fidelity limits. Independently verified 162 probability-tree configurations.

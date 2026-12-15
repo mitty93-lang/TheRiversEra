@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-ATHOS-SWAPWINDOW-001",
+  "name": "SwapWindow",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-SWAPWINDOW-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-SWAPWINDOW-001/SwapWindow-v0.1.0.zip",
+  "project_page": "projects/swapwindow/README.md",
+  "version_page": "releases/RE-ATHOS-SWAPWINDOW-001/v0.1.0/README.md",
+  "evidence": "Derives the exact simulated two-link renewal rate under finite pair-memory waiting and conditional fidelity limits. Independently verified 162 probability-tree configurations.",
+  "tests": 2,
+  "artifact_commit": "786ba058dc06ed8895230118fbfb0966a946d633",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/786ba058dc06ed8895230118fbfb0966a946d633/releases/RE-ATHOS-SWAPWINDOW-001/SwapWindow-v0.1.0.zip",
+  "sha256": "f6caf901dae527dfe61220141235c7f319473f3ca8ada5659f594da6950bf5ed",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T22:10:07Z",
+  "archive_bytes": 6311,
+  "expected_parent": "f3b80e5e4917f69522791fb5ee5f384091048829"
+}
