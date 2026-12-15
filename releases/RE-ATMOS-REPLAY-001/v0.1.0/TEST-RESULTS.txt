@@ -1,0 +1,8 @@
+test_independent_midpoint_hydrostatic (test_atmospherereplay.Atmosphere.test_independent_midpoint_hydrostatic) ... ok
+test_invalid (test_atmospherereplay.Atmosphere.test_invalid) ... ok
+test_noaa_published_height (test_atmospherereplay.Atmosphere.test_noaa_published_height) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK
