@@ -1,0 +1,95 @@
+{
+  "robust_grid_fill_L": "33",
+  "scenarios": [
+    {
+      "start": 1,
+      "min_initial_fill_L": "32",
+      "exact_result": {
+        "end_potable_L": "33.5",
+        "end_wastewater_L": "10",
+        "min_potable_L": "12.0",
+        "reserve_breached_initially": false,
+        "first_reserve_breach_day": null,
+        "first_unserved_day": null,
+        "unserved_L": "0",
+        "deliveries_L": "12",
+        "total_losses_L": "10.5",
+        "max_daily_abs_balance_error_L": "0",
+        "cumulative_abs_balance_error_L": "0.0"
+      },
+      "previous_grid_fails": true
+    },
+    {
+      "start": 2,
+      "min_initial_fill_L": "33",
+      "exact_result": {
+        "end_potable_L": "34.5",
+        "end_wastewater_L": "10",
+        "min_potable_L": "12.0",
+        "reserve_breached_initially": false,
+        "first_reserve_breach_day": null,
+        "first_unserved_day": null,
+        "unserved_L": "0",
+        "deliveries_L": "12",
+        "total_losses_L": "10.5",
+        "max_daily_abs_balance_error_L": "0",
+        "cumulative_abs_balance_error_L": "0.0"
+      },
+      "previous_grid_fails": true
+    },
+    {
+      "start": 3,
+      "min_initial_fill_L": "24",
+      "exact_result": {
+        "end_potable_L": "21.0",
+        "end_wastewater_L": "15",
+        "min_potable_L": "12.0",
+        "reserve_breached_initially": false,
+        "first_reserve_breach_day": null,
+        "first_unserved_day": null,
+        "unserved_L": "0",
+        "deliveries_L": "12",
+        "total_losses_L": "10.0",
+        "max_daily_abs_balance_error_L": "0",
+        "cumulative_abs_balance_error_L": "0.0"
+      },
+      "previous_grid_fails": true
+    },
+    {
+      "start": 4,
+      "min_initial_fill_L": "23",
+      "exact_result": {
+        "end_potable_L": "15.5",
+        "end_wastewater_L": "20",
+        "min_potable_L": "12.0",
+        "reserve_breached_initially": false,
+        "first_reserve_breach_day": null,
+        "first_unserved_day": null,
+        "unserved_L": "0",
+        "deliveries_L": "12",
+        "total_losses_L": "9.5",
+        "max_daily_abs_balance_error_L": "0",
+        "cumulative_abs_balance_error_L": "0.0"
+      },
+      "previous_grid_fails": true
+    },
+    {
+      "start": 5,
+      "min_initial_fill_L": "24",
+      "exact_result": {
+        "end_potable_L": "12.0",
+        "end_wastewater_L": "25",
+        "min_potable_L": "12.0",
+        "reserve_breached_initially": false,
+        "first_reserve_breach_day": null,
+        "first_unserved_day": null,
+        "unserved_L": "0",
+        "deliveries_L": "12",
+        "total_losses_L": "9.0",
+        "max_daily_abs_balance_error_L": "0",
+        "cumulative_abs_balance_error_L": "0.0"
+      },
+      "previous_grid_fails": true
+    }
+  ]
+}

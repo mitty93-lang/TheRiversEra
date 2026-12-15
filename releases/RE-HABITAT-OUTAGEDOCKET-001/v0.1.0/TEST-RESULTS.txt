@@ -1,0 +1,6 @@
+test_independent_forward_grid (test_outagedocket.Outage.test_independent_forward_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.037s
+
+OK
