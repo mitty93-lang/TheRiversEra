@@ -1,0 +1,22 @@
+{
+  "sha256": "2cdad023a72dd7d833df1bc4bdc295a17f2d084a13eb4eca93433f2aa96df8e5",
+  "records": 3,
+  "fields_per_record": 3,
+  "spans": [
+    {
+      "record": 1,
+      "start_line": 1,
+      "end_line": 1
+    },
+    {
+      "record": 2,
+      "start_line": 2,
+      "end_line": 3
+    },
+    {
+      "record": 3,
+      "start_line": 4,
+      "end_line": 4
+    }
+  ]
+}
