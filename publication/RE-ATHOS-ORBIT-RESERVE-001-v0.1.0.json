@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0",
+  "artifact_commit": "a133192915de6a7e8b0994f5e9acaac701b84452",
+  "sha256": "68b6186ed8715fb6af0281a92542b4e692e9fe163dacfbafd68449b52a72126a",
+  "project_id": "RE-ATHOS-ORBIT-RESERVE-001",
+  "name": "OrbitReserve",
+  "source": "releases/RE-ATHOS-ORBIT-RESERVE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-RESERVE-001/OrbitReserve-v0.1.0.zip",
+  "project_page": "projects/orbitreserve/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-RESERVE-001/v0.1.0/README.md",
+  "evidence": "Calculate the least starting energy for a supplied ideal reservoir schedule.",
+  "tests": 3,
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/OrbitReserve-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "engineering_commit": "c340a1a8dae4f2465919d9ff5ea7d0203804fd59",
+  "archive_bytes": 9930,
+  "oracle_schedules": 15625
+}
