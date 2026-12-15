@@ -2612,6 +2612,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4cbdbe61f3c6f59bddfdf303d54d45bdb2ffa95e/releases/RE-ATHOS-CHOIRANGE-001/ChoiRange-v0.1.0.zip",
       "sha256": "e51ad86d9065572b3b5413923f04347d83a278ce22d97606c6707604b657c9d4",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-HABITAT-OUTAGEDOCKET-001",
+      "name": "OutageDocket",
+      "version": "0.1.0",
+      "source": "releases/RE-HABITAT-OUTAGEDOCKET-001/v0.1.0",
+      "archive": "releases/RE-HABITAT-OUTAGEDOCKET-001/OutageDocket-v0.1.0.zip",
+      "project_page": "projects/outagedocket/README.md",
+      "version_page": "releases/RE-HABITAT-OUTAGEDOCKET-001/v0.1.0/README.md",
+      "evidence": "Sweeps every start of a recovery outage through the original dual-tank HabitatWater simulation to find the smallest robust initial fill. Independently verified 81 forward-grid scenarios.",
+      "tests": 1,
+      "artifact_commit": "591e1e013075dd96af5bda7cfd7830b70a5960d6",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/591e1e013075dd96af5bda7cfd7830b70a5960d6/releases/RE-HABITAT-OUTAGEDOCKET-001/OutageDocket-v0.1.0.zip",
+      "sha256": "abfe25f7c7187ab9b6e22d88329bdbdeacb8442429cfc9729d63bb5a8cd48938",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

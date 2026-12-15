@@ -347,3 +347,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [TankMargin](projects/tankmargin/README.md): Computes minimum potable tank capacity and starting fill for fixed recovered water, delivery and demand using inverse inventory balance. Independently checked on 2187 forward inventory scenarios.
 
 - [ChoiRange](projects/choirange/README.md): Certifies the full Choi negativity range under an unknown mixture of two simulated Pauli channels. Compared with independently assembled partial transposes on 64 exact cases.
+
+- [OutageDocket](projects/outagedocket/README.md): Sweeps every start of a recovery outage through the original dual-tank HabitatWater simulation to find the smallest robust initial fill. Independently verified 81 forward-grid scenarios.
