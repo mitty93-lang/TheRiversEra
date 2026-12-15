@@ -221,3 +221,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - CatchUniform: Exact lower-quarter and overall irrigation uniformity from saved catch-can readings. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip
 
 - MassConvolution: Exact sum distribution and threshold probability for finite independent integer quantities. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c889640706d31c6a949d9b345e5321c0b9ee28e/releases/RE-ATHOS-CONVOLUTION-001/MassConvolution-v0.1.0.zip
+
+- ModelCalendarAudit: Daily CF model-calendar decoding and explicit gaps or duplicated coordinates. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c/releases/RE-CLIMATE-CALENDAR-001/ModelCalendarAudit-v0.1.0.zip

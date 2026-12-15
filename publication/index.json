@@ -1682,6 +1682,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c889640706d31c6a949d9b345e5321c0b9ee28e/releases/RE-ATHOS-CONVOLUTION-001/MassConvolution-v0.1.0.zip",
       "sha256": "e772c5c3e1129c774b41f404c68bb6380817c079d32a819280246b4b0fb7b22c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-CLIMATE-CALENDAR-001",
+      "name": "ModelCalendarAudit",
+      "version": "0.1.0",
+      "source": "releases/RE-CLIMATE-CALENDAR-001/v0.1.0",
+      "archive": "releases/RE-CLIMATE-CALENDAR-001/ModelCalendarAudit-v0.1.0.zip",
+      "project_page": "projects/modelcalendaraudit/README.md",
+      "version_page": "releases/RE-CLIMATE-CALENDAR-001/v0.1.0/README.md",
+      "evidence": "Daily CF model-calendar decoding and explicit gaps or duplicated coordinates.",
+      "tests": 4,
+      "artifact_commit": "0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c/releases/RE-CLIMATE-CALENDAR-001/ModelCalendarAudit-v0.1.0.zip",
+      "sha256": "478beb2d83b917dd83bdd8c1b3ebe3e9d783ee8cdcdbd30a3246e641817c81a0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
