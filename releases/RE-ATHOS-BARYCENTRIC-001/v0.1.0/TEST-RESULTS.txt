@@ -1,0 +1,8 @@
+test_degenerate (test_triangletransfer.TransferTest.test_degenerate) ... ok
+test_outside_withholds_value (test_triangletransfer.TransferTest.test_outside_withholds_value) ... ok
+test_reconstruction_and_affine_reproduction (test_triangletransfer.TransferTest.test_reconstruction_and_affine_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.053s
+
+OK
