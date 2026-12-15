@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [ModelCalendarAudit v0.1.0](releases/RE-CLIMATE-CALENDAR-001/v0.1.0/README.md) Daily CF model-calendar decoding and explicit gaps or duplicated coordinates. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c/releases/RE-CLIMATE-CALENDAR-001/ModelCalendarAudit-v0.1.0.zip).
+**Latest release:** [WindowClip v0.1.0](releases/RE-ATHOS-CLIP-001/v0.1.0/README.md) Exact rectangular clipping of 2D line segments including tangent points. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/043a6018f7eb8f986e67bac3058e50c9be2c978b/releases/RE-ATHOS-CLIP-001/WindowClip-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -17,6 +17,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
 | [OrbitReserve](projects/orbitreserve/README.md) | Calculate the least starting energy for a supplied ideal reservoir schedule. | 15,625 oracle schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-RESERVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/OrbitReserve-v0.1.0.zip) |
+| [WindowClip](projects/windowclip/README.md) | Exact rectangular clipping of 2D line segments including tangent points. | 3 tests | [v0.1.0](releases/RE-ATHOS-CLIP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/043a6018f7eb8f986e67bac3058e50c9be2c978b/releases/RE-ATHOS-CLIP-001/WindowClip-v0.1.0.zip) |
 | [ModelCalendarAudit](projects/modelcalendaraudit/README.md) | Daily CF model-calendar decoding and explicit gaps or duplicated coordinates. | 4 tests | [v0.1.0](releases/RE-CLIMATE-CALENDAR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c/releases/RE-CLIMATE-CALENDAR-001/ModelCalendarAudit-v0.1.0.zip) |
 | [MassConvolution](projects/massconvolution/README.md) | Exact sum distribution and threshold probability for finite independent integer quantities. | 4 tests | [v0.1.0](releases/RE-ATHOS-CONVOLUTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c889640706d31c6a949d9b345e5321c0b9ee28e/releases/RE-ATHOS-CONVOLUTION-001/MassConvolution-v0.1.0.zip) |
 | [CatchUniform](projects/catchuniform/README.md) | Exact lower-quarter and overall irrigation uniformity from saved catch-can readings. | 4 tests | [v0.1.0](releases/RE-IRRIGATION-AUDIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip) |
@@ -32,7 +33,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (112 entries)</summary>
+<summary>Expand complete project directory (113 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -195,6 +196,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [CatchUniform](projects/catchuniform/README.md) | Exact lower-quarter and overall irrigation uniformity from saved catch-can readings. | 4 tests | [v0.1.0](releases/RE-IRRIGATION-AUDIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip) |
 | [MassConvolution](projects/massconvolution/README.md) | Exact sum distribution and threshold probability for finite independent integer quantities. | 4 tests | [v0.1.0](releases/RE-ATHOS-CONVOLUTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c889640706d31c6a949d9b345e5321c0b9ee28e/releases/RE-ATHOS-CONVOLUTION-001/MassConvolution-v0.1.0.zip) |
 | [ModelCalendarAudit](projects/modelcalendaraudit/README.md) | Daily CF model-calendar decoding and explicit gaps or duplicated coordinates. | 4 tests | [v0.1.0](releases/RE-CLIMATE-CALENDAR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c/releases/RE-CLIMATE-CALENDAR-001/ModelCalendarAudit-v0.1.0.zip) |
+| [WindowClip](projects/windowclip/README.md) | Exact rectangular clipping of 2D line segments including tangent points. | 3 tests | [v0.1.0](releases/RE-ATHOS-CLIP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/043a6018f7eb8f986e67bac3058e50c9be2c978b/releases/RE-ATHOS-CLIP-001/WindowClip-v0.1.0.zip) |
 
 </details>
 

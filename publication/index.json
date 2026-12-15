@@ -1697,6 +1697,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c/releases/RE-CLIMATE-CALENDAR-001/ModelCalendarAudit-v0.1.0.zip",
       "sha256": "478beb2d83b917dd83bdd8c1b3ebe3e9d783ee8cdcdbd30a3246e641817c81a0",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-CLIP-001",
+      "name": "WindowClip",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-CLIP-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-CLIP-001/WindowClip-v0.1.0.zip",
+      "project_page": "projects/windowclip/README.md",
+      "version_page": "releases/RE-ATHOS-CLIP-001/v0.1.0/README.md",
+      "evidence": "Exact rectangular clipping of 2D line segments including tangent points.",
+      "tests": 3,
+      "artifact_commit": "043a6018f7eb8f986e67bac3058e50c9be2c978b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/043a6018f7eb8f986e67bac3058e50c9be2c978b/releases/RE-ATHOS-CLIP-001/WindowClip-v0.1.0.zip",
+      "sha256": "bd5dc3e4ba576e844adfb092b51496b42feb9a360c573c4864992a3dc80ea84d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
