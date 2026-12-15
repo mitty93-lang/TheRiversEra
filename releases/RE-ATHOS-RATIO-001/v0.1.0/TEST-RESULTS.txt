@@ -1,0 +1,8 @@
+test_independent_standard_library_and_enumeration (test_ratiobracket.RatioTests.test_independent_standard_library_and_enumeration) ... ok
+test_python_documented_control (test_ratiobracket.RatioTests.test_python_documented_control) ... ok
+test_tie_and_rejection (test_ratiobracket.RatioTests.test_tie_and_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.158s
+
+OK
