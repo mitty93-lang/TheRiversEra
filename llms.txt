@@ -235,3 +235,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - RankAgreement: Tie-aware exact-rank association for paired observations. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34a11dd747bc13c347c1e5973c968a4f49a6011a/releases/RE-ATHOS-RANK-001/RankAgreement-v0.1.0.zip
 
 - SieveDocket: Grain-size percentile audit with exact observations, bounded interpolation and unresolved cases. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3d07b067781de8c7c679f718c2bbbc4a6e5d046/releases/RE-SEDIMENT-001/SieveDocket-v0.1.0.zip
+
+- HullWitness: Exact convex outlines and areas from a saved planar point set. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0cebc12b2ddc4b98c4cf572e6e96c5f5edc5d1e3/releases/RE-ATHOS-HULL-001/HullWitness-v0.1.0.zip

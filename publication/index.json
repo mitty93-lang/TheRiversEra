@@ -1787,6 +1787,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3d07b067781de8c7c679f718c2bbbc4a6e5d046/releases/RE-SEDIMENT-001/SieveDocket-v0.1.0.zip",
       "sha256": "cbc8295260da9ac943e0d0c907a87b5008c6e72603faaa96a3bba0a397bf5cc9",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-HULL-001",
+      "name": "HullWitness",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-HULL-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-HULL-001/HullWitness-v0.1.0.zip",
+      "project_page": "projects/hullwitness/README.md",
+      "version_page": "releases/RE-ATHOS-HULL-001/v0.1.0/README.md",
+      "evidence": "Exact convex outlines and areas from a saved planar point set.",
+      "tests": 3,
+      "artifact_commit": "0cebc12b2ddc4b98c4cf572e6e96c5f5edc5d1e3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0cebc12b2ddc4b98c4cf572e6e96c5f5edc5d1e3/releases/RE-ATHOS-HULL-001/HullWitness-v0.1.0.zip",
+      "sha256": "e695f8ed03061011e4ac5151b2e887f0c82177207c08c1e30c3918f4b05e3455",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

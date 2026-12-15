@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-HULL-001",
+  "name": "HullWitness",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-HULL-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-HULL-001/HullWitness-v0.1.0.zip",
+  "project_page": "projects/hullwitness/README.md",
+  "version_page": "releases/RE-ATHOS-HULL-001/v0.1.0/README.md",
+  "evidence": "Exact convex outlines and areas from a saved planar point set.",
+  "tests": 3,
+  "artifact_commit": "0cebc12b2ddc4b98c4cf572e6e96c5f5edc5d1e3",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0cebc12b2ddc4b98c4cf572e6e96c5f5edc5d1e3/releases/RE-ATHOS-HULL-001/HullWitness-v0.1.0.zip",
+  "sha256": "e695f8ed03061011e4ac5151b2e887f0c82177207c08c1e30c3918f4b05e3455",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T09:10:07Z",
+  "archive_bytes": 5729,
+  "expected_parent": "bd38667592d1450e683a8a812fceeeb2956b9d02",
+  "reference": "https://doc.cgal.org/5.2.1/Convex_hull_2/index.html"
+}
