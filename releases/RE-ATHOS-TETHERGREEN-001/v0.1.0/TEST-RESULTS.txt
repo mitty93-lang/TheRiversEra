@@ -1,0 +1,8 @@
+test_bad (test_tetherinfluence.Tests.test_bad) ... ok
+test_random_and_interfaces (test_tetherinfluence.Tests.test_random_and_interfaces) ... ok
+test_zero_and_negative (test_tetherinfluence.Tests.test_zero_and_negative) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.099s
+
+OK

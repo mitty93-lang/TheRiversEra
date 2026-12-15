@@ -1,0 +1,55 @@
+{
+  "anchor": {
+    "location_m": 0.0,
+    "force_n": 100.0,
+    "terminal_n_per_n": 0.90483741804,
+    "mass_kg_per_n": 2.2369859577,
+    "terminal_contribution_n": 90.483741804,
+    "mass_contribution_kg": 223.69859577
+  },
+  "loads": [
+    {
+      "location_m": 500.0,
+      "force_n": 20.0,
+      "terminal_n_per_n": 0.57694981038,
+      "mass_kg_per_n": 1.063993373,
+      "terminal_contribution_n": 11.538996208,
+      "mass_contribution_kg": 21.279867461
+    },
+    {
+      "location_m": 1000.0,
+      "force_n": 40.0,
+      "terminal_n_per_n": 0.36787944117,
+      "mass_kg_per_n": 0.31606027941,
+      "terminal_contribution_n": 14.715177647,
+      "mass_contribution_kg": 12.642411177
+    },
+    {
+      "location_m": 1000.0,
+      "force_n": 10.0,
+      "terminal_n_per_n": 0.36787944117,
+      "mass_kg_per_n": 0.31606027941,
+      "terminal_contribution_n": 3.6787944117,
+      "mass_contribution_kg": 3.1606027941
+    },
+    {
+      "location_m": 1800.0,
+      "force_n": 30.0,
+      "terminal_n_per_n": 0.81873075308,
+      "mass_kg_per_n": 0.090634623461,
+      "terminal_contribution_n": 24.561922592,
+      "mass_contribution_kg": 2.7190387038
+    },
+    {
+      "location_m": 2000.0,
+      "force_n": 5.0,
+      "terminal_n_per_n": 1.0,
+      "mass_kg_per_n": 0.0,
+      "terminal_contribution_n": 5.0,
+      "mass_contribution_kg": 0.0
+    }
+  ],
+  "terminal_n": 149.97863266,
+  "modeled_mass_kg": 263.50051591,
+  "nonnegative_acceleration": false
+}
