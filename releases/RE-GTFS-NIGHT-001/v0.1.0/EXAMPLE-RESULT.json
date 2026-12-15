@@ -1,0 +1,1 @@
+{"findings": 0, "trips": {"demo": {"findings": [], "stops": [{"arrival_seconds": 52200, "departure_seconds": 52260, "sequence": 1}, {"arrival_seconds": 92100, "departure_seconds": 92160, "sequence": 4}]}}}
