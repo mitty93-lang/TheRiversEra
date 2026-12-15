@@ -1,0 +1,7 @@
+test_exhaustive (test_release.ReservoirOracle.test_exhaustive) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.028s
+
+OK
+3 CLI cases passed
