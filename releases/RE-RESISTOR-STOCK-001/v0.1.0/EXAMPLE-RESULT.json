@@ -1,0 +1,66 @@
+{
+  "budget_pct": "11/5",
+  "candidates_checked": 16,
+  "recommendations": [
+    {
+      "max_ohms": "10201",
+      "meets_budget": true,
+      "min_ohms": "9999",
+      "nominal_ohms": "10100",
+      "part_ids": [
+        "R33",
+        "R68"
+      ],
+      "topology": "series",
+      "worst_error_pct": "201/100"
+    },
+    {
+      "max_ohms": "11615",
+      "meets_budget": false,
+      "min_ohms": "11385",
+      "nominal_ohms": "11500",
+      "part_ids": [
+        "R33",
+        "R82"
+      ],
+      "topology": "series",
+      "worst_error_pct": "323/20"
+    },
+    {
+      "max_ohms": "8282",
+      "meets_budget": false,
+      "min_ohms": "8118",
+      "nominal_ohms": "8200",
+      "part_ids": [
+        "R82"
+      ],
+      "topology": "single",
+      "worst_error_pct": "941/50"
+    },
+    {
+      "max_ohms": "6868",
+      "meets_budget": false,
+      "min_ohms": "6732",
+      "nominal_ohms": "6800",
+      "part_ids": [
+        "R68"
+      ],
+      "topology": "single",
+      "worst_error_pct": "817/25"
+    },
+    {
+      "max_ohms": "310575/58",
+      "meets_budget": false,
+      "min_ohms": "304425/58",
+      "nominal_ohms": "153750/29",
+      "part_ids": [
+        "R150",
+        "R82"
+      ],
+      "topology": "parallel",
+      "worst_error_pct": "11023/232"
+    }
+  ],
+  "target_ohms": "10000",
+  "within_budget": 1
+}

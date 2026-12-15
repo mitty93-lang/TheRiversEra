@@ -1,0 +1,2 @@
+Published Vishay stock values, example inventory quantities; independent 3300+6800 series range 9999 to 10201 ohms.
+Isolated CLI: positive exact match; no-budget match emits report/exit 1; malformed inventory exit 2/no stdout.

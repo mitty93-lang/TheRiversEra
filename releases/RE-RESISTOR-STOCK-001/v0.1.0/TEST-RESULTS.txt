@@ -1,0 +1,11 @@
+test_budget_exact_boundary (test_resistorbin.BenchTest.test_budget_exact_boundary) ... ok
+test_duplicate_id_invalid (test_resistorbin.BenchTest.test_duplicate_id_invalid) ... ok
+test_empty_stock_explicit (test_resistorbin.BenchTest.test_empty_stock_explicit) ... ok
+test_hand_golden (test_resistorbin.BenchTest.test_hand_golden) ... ok
+test_independently_reference_corners (test_resistorbin.BenchTest.test_independently_reference_corners) ... ok
+test_quantity (test_resistorbin.BenchTest.test_quantity) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK
