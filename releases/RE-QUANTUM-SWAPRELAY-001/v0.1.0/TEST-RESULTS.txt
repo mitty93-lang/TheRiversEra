@@ -1,0 +1,7 @@
+test_all_projected_branches (test_swaprelay.Compare.test_all_projected_branches) ... ok
+test_zero_herald_withholds_conditioned_fidelity (test_swaprelay.Compare.test_zero_herald_withholds_conditioned_fidelity) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.014s
+
+OK

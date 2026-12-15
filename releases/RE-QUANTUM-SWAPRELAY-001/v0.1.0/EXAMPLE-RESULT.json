@@ -1,0 +1,24 @@
+{
+  "swap": {
+    "bell_weights": [
+      "8469/10000",
+      "531/10000",
+      "941/10000",
+      "59/10000"
+    ],
+    "success_probability": "9/50",
+    "conditional_teleportation_fidelity": "13469/15000",
+    "ideal_bell_weight_per_trial": "76221/500000"
+  },
+  "direct": {
+    "bell_weights": [
+      "4/5",
+      "1/5",
+      "0",
+      "0"
+    ],
+    "success_probability": "2/5",
+    "conditional_teleportation_fidelity": "13/15",
+    "ideal_bell_weight_per_trial": "8/25"
+  }
+}
