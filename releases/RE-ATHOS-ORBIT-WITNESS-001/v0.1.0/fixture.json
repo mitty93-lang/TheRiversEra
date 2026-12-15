@@ -1,0 +1,29 @@
+[
+  "OrbitWitness.py",
+  [
+    6,
+    6,
+    [
+      2,
+      2
+    ]
+  ],
+  {
+    "ceiling": 5,
+    "minimum_stored_at_ceiling": 0,
+    "first_infeasible": {
+      "start": 0,
+      "end": 2,
+      "available": 10,
+      "demand": 6,
+      "required": 12
+    }
+  },
+  [
+    2,
+    3,
+    [
+      1
+    ]
+  ]
+]
