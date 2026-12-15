@@ -1,0 +1,8 @@
+test_cli_and_price_of_repetition (test_bellrepeat.Repeat.test_cli_and_price_of_repetition) ... ok
+test_exact_iid_binomial_and_permanent_burst (test_bellrepeat.Repeat.test_exact_iid_binomial_and_permanent_burst) ... ok
+test_independent_path_enumeration (test_bellrepeat.Repeat.test_independent_path_enumeration) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.401s
+
+OK
