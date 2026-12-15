@@ -1,0 +1,8 @@
+test_cubic (test_newtonwitness.NewtonTests.test_cubic) ... ok
+test_independent_lagrange (test_newtonwitness.NewtonTests.test_independent_lagrange) ... ok
+test_invalid_and_rational (test_newtonwitness.NewtonTests.test_invalid_and_rational) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.081s
+
+OK

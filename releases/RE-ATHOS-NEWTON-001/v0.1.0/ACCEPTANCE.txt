@@ -1,0 +1,1 @@
+Exact cube fixture and independent Lagrange verification: 384 direct query comparisons and 528 withheld-sample checks across 96 designs.
