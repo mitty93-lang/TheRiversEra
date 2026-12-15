@@ -277,3 +277,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - FareyWitness: Counts distinct reduced ratios inside an exact interval under a denominator limit and reports the nearest outside witnesses. Independently verifies 52 complete Farey sequences and 840 interval queries against enumeration. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8836e2e9c026abf400121e1d7205dab8205c5849/releases/RE-ATHOS-FAREY-001/FareyWitness-v0.1.0.zip
 
 - RowDocket: Audits CSV logical row boundaries and field counts, retaining a source digest without exporting table contents. RFC 4180 specimen and 64 independent CSV parser cross-checks. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bc9a2c952aa3bb944bfde8496ec1fe7678d6c2e/releases/RE-ARCHIVE-CSV-001/RowDocket-v0.1.0.zip
+
+- NewtonWitness: Exact rational Newton interpolation with independently checked leave-one-out predictions, explicit extrapolation tags, and 912 Lagrange-form reference comparisons across 96 sample designs. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/83a8a0ba3a6590bd0c328188704fe3e8daec68cb/releases/RE-ATHOS-NEWTON-001/NewtonWitness-v0.1.0.zip

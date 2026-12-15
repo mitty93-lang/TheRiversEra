@@ -2102,6 +2102,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bc9a2c952aa3bb944bfde8496ec1fe7678d6c2e/releases/RE-ARCHIVE-CSV-001/RowDocket-v0.1.0.zip",
       "sha256": "361cc7f9d6c14492f898d3c60dc20a9a778811b82d6d3841ba1190e4077634d9",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-NEWTON-001",
+      "name": "NewtonWitness",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-NEWTON-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-NEWTON-001/NewtonWitness-v0.1.0.zip",
+      "project_page": "projects/newtonwitness/README.md",
+      "version_page": "releases/RE-ATHOS-NEWTON-001/v0.1.0/README.md",
+      "evidence": "Exact rational Newton interpolation with independently checked leave-one-out predictions, explicit extrapolation tags, and 912 Lagrange-form reference comparisons across 96 sample designs.",
+      "tests": 3,
+      "artifact_commit": "83a8a0ba3a6590bd0c328188704fe3e8daec68cb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/83a8a0ba3a6590bd0c328188704fe3e8daec68cb/releases/RE-ATHOS-NEWTON-001/NewtonWitness-v0.1.0.zip",
+      "sha256": "b3a87822c8a63ca14b29aab0c31707a04ba3c3d25a7dc015788248947a94b981",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
