@@ -2117,6 +2117,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/83a8a0ba3a6590bd0c328188704fe3e8daec68cb/releases/RE-ATHOS-NEWTON-001/NewtonWitness-v0.1.0.zip",
       "sha256": "b3a87822c8a63ca14b29aab0c31707a04ba3c3d25a7dc015788248947a94b981",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ARCHIVE-BAG-001",
+      "name": "BagDocket",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-BAG-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-BAG-001/BagDocket-v0.1.0.zip",
+      "project_page": "projects/bagdocket/README.md",
+      "version_page": "releases/RE-ARCHIVE-BAG-001/v0.1.0/README.md",
+      "evidence": "Verifies the SHA-256 payload manifest and Payload-Oxum on local BagIt ZIP handoffs without extraction or showing file contents. Includes 40 independent payload inventory controls.",
+      "tests": 3,
+      "artifact_commit": "79be5e5071acb0fb11f7f8e9b88022df5e392df8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/79be5e5071acb0fb11f7f8e9b88022df5e392df8/releases/RE-ARCHIVE-BAG-001/BagDocket-v0.1.0.zip",
+      "sha256": "8a323403e6997f95804b68e272a0d1f843105b979769a273b4a790ae7cb67f14",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
