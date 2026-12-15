@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-CIRCLE-001",
+  "name": "CircleThrough",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-CIRCLE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-CIRCLE-001/CircleThrough-v0.1.0.zip",
+  "project_page": "projects/circlethrough/README.md",
+  "version_page": "releases/RE-ATHOS-CIRCLE-001/v0.1.0/README.md",
+  "evidence": "Exact circle through three points with rational inside, outside and boundary checks.",
+  "tests": 3,
+  "artifact_commit": "a6e599768194a9772af3f25881f135a27a2b9ba9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6e599768194a9772af3f25881f135a27a2b9ba9/releases/RE-ATHOS-CIRCLE-001/CircleThrough-v0.1.0.zip",
+  "sha256": "e1c6348084f626373844ae46b3534bf525e98595538f0d56692d169f82d46b90",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T08:10:07Z",
+  "archive_bytes": 6101,
+  "expected_parent": "266ad399c1de48f749b9507294171c8faeaded76",
+  "reference": "https://doc.cgal.org/5.5.1/Kernel_23/group__circumcenter__grp.html"
+}

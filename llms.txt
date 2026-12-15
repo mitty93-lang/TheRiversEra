@@ -227,3 +227,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - WindowClip: Exact rectangular clipping of 2D line segments including tangent points. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/043a6018f7eb8f986e67bac3058e50c9be2c978b/releases/RE-ATHOS-CLIP-001/WindowClip-v0.1.0.zip
 
 - SVGViewAudit: Inspect declared SVG viewport size, transform and layout-fit behavior without rendering. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5e791c06ce83b7c77a2134d0e2cdbbed06f62af/releases/RE-SVG-SCALE-001/SVGViewAudit-v0.1.0.zip
+
+- CircleThrough: Exact circle through three points with rational inside, outside and boundary checks. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6e599768194a9772af3f25881f135a27a2b9ba9/releases/RE-ATHOS-CIRCLE-001/CircleThrough-v0.1.0.zip

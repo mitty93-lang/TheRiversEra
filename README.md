@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [SVGViewAudit v0.1.0](releases/RE-SVG-SCALE-001/v0.1.0/README.md) Inspect declared SVG viewport size, transform and layout-fit behavior without rendering. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5e791c06ce83b7c77a2134d0e2cdbbed06f62af/releases/RE-SVG-SCALE-001/SVGViewAudit-v0.1.0.zip).
+**Latest release:** [CircleThrough v0.1.0](releases/RE-ATHOS-CIRCLE-001/v0.1.0/README.md) Exact circle through three points with rational inside, outside and boundary checks. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6e599768194a9772af3f25881f135a27a2b9ba9/releases/RE-ATHOS-CIRCLE-001/CircleThrough-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -17,6 +17,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
 | [OrbitReserve](projects/orbitreserve/README.md) | Calculate the least starting energy for a supplied ideal reservoir schedule. | 15,625 oracle schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-RESERVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/OrbitReserve-v0.1.0.zip) |
+| [CircleThrough](projects/circlethrough/README.md) | Exact circle through three points with rational inside, outside and boundary checks. | 3 tests | [v0.1.0](releases/RE-ATHOS-CIRCLE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6e599768194a9772af3f25881f135a27a2b9ba9/releases/RE-ATHOS-CIRCLE-001/CircleThrough-v0.1.0.zip) |
 | [SVGViewAudit](projects/svgviewaudit/README.md) | Inspect declared SVG viewport size, transform and layout-fit behavior without rendering. | 4 tests | [v0.1.0](releases/RE-SVG-SCALE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5e791c06ce83b7c77a2134d0e2cdbbed06f62af/releases/RE-SVG-SCALE-001/SVGViewAudit-v0.1.0.zip) |
 | [WindowClip](projects/windowclip/README.md) | Exact rectangular clipping of 2D line segments including tangent points. | 3 tests | [v0.1.0](releases/RE-ATHOS-CLIP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/043a6018f7eb8f986e67bac3058e50c9be2c978b/releases/RE-ATHOS-CLIP-001/WindowClip-v0.1.0.zip) |
 | [ModelCalendarAudit](projects/modelcalendaraudit/README.md) | Daily CF model-calendar decoding and explicit gaps or duplicated coordinates. | 4 tests | [v0.1.0](releases/RE-CLIMATE-CALENDAR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c/releases/RE-CLIMATE-CALENDAR-001/ModelCalendarAudit-v0.1.0.zip) |
@@ -34,7 +35,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (114 entries)</summary>
+<summary>Expand complete project directory (115 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -199,6 +200,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [ModelCalendarAudit](projects/modelcalendaraudit/README.md) | Daily CF model-calendar decoding and explicit gaps or duplicated coordinates. | 4 tests | [v0.1.0](releases/RE-CLIMATE-CALENDAR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c/releases/RE-CLIMATE-CALENDAR-001/ModelCalendarAudit-v0.1.0.zip) |
 | [WindowClip](projects/windowclip/README.md) | Exact rectangular clipping of 2D line segments including tangent points. | 3 tests | [v0.1.0](releases/RE-ATHOS-CLIP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/043a6018f7eb8f986e67bac3058e50c9be2c978b/releases/RE-ATHOS-CLIP-001/WindowClip-v0.1.0.zip) |
 | [SVGViewAudit](projects/svgviewaudit/README.md) | Inspect declared SVG viewport size, transform and layout-fit behavior without rendering. | 4 tests | [v0.1.0](releases/RE-SVG-SCALE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a5e791c06ce83b7c77a2134d0e2cdbbed06f62af/releases/RE-SVG-SCALE-001/SVGViewAudit-v0.1.0.zip) |
+| [CircleThrough](projects/circlethrough/README.md) | Exact circle through three points with rational inside, outside and boundary checks. | 3 tests | [v0.1.0](releases/RE-ATHOS-CIRCLE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6e599768194a9772af3f25881f135a27a2b9ba9/releases/RE-ATHOS-CIRCLE-001/CircleThrough-v0.1.0.zip) |
 
 </details>
 
