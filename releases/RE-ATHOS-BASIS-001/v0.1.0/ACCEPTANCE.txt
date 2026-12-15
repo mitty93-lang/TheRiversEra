@@ -1,0 +1,1 @@
+NIST Rodrigues independent checks for all 13 degrees, exact norms and endpoint negative case.
