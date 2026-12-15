@@ -1,0 +1,8 @@
+test_homogeneous_split_and_payload (test_tethersegments.TetherTests.test_homogeneous_split_and_payload) ... ok
+test_independent_rk4 (test_tethersegments.TetherTests.test_independent_rk4) ... ok
+test_invalid (test_tethersegments.TetherTests.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.040s
+
+OK
