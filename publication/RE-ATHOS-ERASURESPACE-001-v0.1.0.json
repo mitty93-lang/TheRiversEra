@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-ERASURESPACE-001",
+  "name": "ErasureSpacing",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-ERASURESPACE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ERASURESPACE-001/ErasureSpacing-v0.1.0.zip",
+  "project_page": "projects/erasurespacing/README.md",
+  "version_page": "releases/RE-ATHOS-ERASURESPACE-001/v0.1.0/README.md",
+  "evidence": "Proves balanced retry spacing minimizes total correction packet loss in simulated stationary Markov erasure; 720 independent cases.",
+  "tests": 2,
+  "artifact_commit": "31c6e51d146ce4182de187cd3aaa5b7128915544",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/31c6e51d146ce4182de187cd3aaa5b7128915544/releases/RE-ATHOS-ERASURESPACE-001/ErasureSpacing-v0.1.0.zip",
+  "sha256": "5b3b38272b6451ccd28bd3beef698f43b0c5df85b87b6717d024b6455b5a6f2f",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T20:40:07Z",
+  "archive_bytes": 6105,
+  "expected_parent": "8c2995d4bebe487464982d00e45978c51005f309",
+  "reference": "https://doi.org/10.1103/PhysRevLett.70.1895"
+}

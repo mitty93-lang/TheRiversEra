@@ -339,3 +339,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - BellRepeat: Measures how persistent classical communication errors change the benefit of repeating teleportation correction bits. Three copies reach 0.9063 average fidelity under persistence versus 0.9546 with independent errors; independently verified by path enumeration and binomial controls. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/358a32fc15a0baf4172a0962fa8b8c11d286fa0a/releases/RE-QUANTUM-REPEAT-001/BellRepeat-v0.1.0.zip
 
 - **OrbitGap v0.1.0**. Compute minimum initial energy for one contiguous generation outage of a specified duration. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-GAP-001-v0.1.0.json).
+
+- [ErasureSpacing](projects/erasurespacing/README.md): exact balanced spacing for simulated Markov correction erasure.

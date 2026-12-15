@@ -26,6 +26,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [ErasureSpacing](projects/erasurespacing/README.md) | Proves balanced retry spacing minimizes total correction packet loss in simulated stationary Markov erasure; 720 independent cases. | 2 tests | [v0.1.0](releases/RE-ATHOS-ERASURESPACE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/31c6e51d146ce4182de187cd3aaa5b7128915544/releases/RE-ATHOS-ERASURESPACE-001/ErasureSpacing-v0.1.0.zip) |
 | [BellRepeat](projects/bellrepeat/README.md) | Measures how persistent classical communication errors change the benefit of repeating teleportation correction bits. Three copies reach 0.9063 average fidelity under persistence versus 0.9546 with independent errors; independently verified by path enumeration and binomial controls. | 3 tests | [v0.1.0](releases/RE-QUANTUM-REPEAT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/358a32fc15a0baf4172a0962fa8b8c11d286fa0a/releases/RE-QUANTUM-REPEAT-001/BellRepeat-v0.1.0.zip) |
 | [SampleRisk](projects/samplerisk/README.md) | Derives exact minimum fixed holdout allocations under a joint error budget, with independently enumerated optimality witnesses and a one-sample-short certificate. | 3 tests | [v0.1.0](releases/RE-ATHOS-SAMPLERISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7dfa145d8e831a5c756d921a004024b35840d8f7/releases/RE-ATHOS-SAMPLERISK-001/SampleRisk-v0.1.0.zip) |
 | [SwitchHoldout](projects/switchholdout/README.md) | Adds separate synthetic holdout qualification to the SwitchReview editing workflow with exact simultaneous error bounds and no replay on failed qualification. | 3 tests | [v0.1.0](releases/RE-ACCESS-HOLDOUT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b5b965036deb25f8f32b40db325895520873a9d/releases/RE-ACCESS-HOLDOUT-001/SwitchHoldout-v0.1.0.zip) |
@@ -94,7 +95,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (169 entries)</summary>
+<summary>Expand complete project directory (170 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -311,6 +312,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [SwitchHoldout](projects/switchholdout/README.md) | Adds separate synthetic holdout qualification to the SwitchReview editing workflow with exact simultaneous error bounds and no replay on failed qualification. | 3 tests | [v0.1.0](releases/RE-ACCESS-HOLDOUT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b5b965036deb25f8f32b40db325895520873a9d/releases/RE-ACCESS-HOLDOUT-001/SwitchHoldout-v0.1.0.zip) |
 | [SampleRisk](projects/samplerisk/README.md) | Derives exact minimum fixed holdout allocations under a joint error budget, with independently enumerated optimality witnesses and a one-sample-short certificate. | 3 tests | [v0.1.0](releases/RE-ATHOS-SAMPLERISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7dfa145d8e831a5c756d921a004024b35840d8f7/releases/RE-ATHOS-SAMPLERISK-001/SampleRisk-v0.1.0.zip) |
 | [BellRepeat](projects/bellrepeat/README.md) | Measures how persistent classical communication errors change the benefit of repeating teleportation correction bits. Three copies reach 0.9063 average fidelity under persistence versus 0.9546 with independent errors; independently verified by path enumeration and binomial controls. | 3 tests | [v0.1.0](releases/RE-QUANTUM-REPEAT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/358a32fc15a0baf4172a0962fa8b8c11d286fa0a/releases/RE-QUANTUM-REPEAT-001/BellRepeat-v0.1.0.zip) |
+| [ErasureSpacing](projects/erasurespacing/README.md) | Proves balanced retry spacing minimizes total correction packet loss in simulated stationary Markov erasure; 720 independent cases. | 2 tests | [v0.1.0](releases/RE-ATHOS-ERASURESPACE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/31c6e51d146ce4182de187cd3aaa5b7128915544/releases/RE-ATHOS-ERASURESPACE-001/ErasureSpacing-v0.1.0.zip) |
 
 </details>
 

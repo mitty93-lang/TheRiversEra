@@ -120,7 +120,7 @@
       "license": "MIT",
       "artifact_commit": "7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206/releases/RE-BUILD-001/AirLoopPlanner-v0.1.0.zip",
-      "evidence": "Models indoor CO₂ dilution under baseline and staged airflow with identical occupancy."
+      "evidence": "Models indoor CO\u2082 dilution under baseline and staged airflow with identical occupancy."
     },
     {
       "project_id": "RE-SPACE-003",
@@ -806,7 +806,7 @@
       "archive": "releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip",
       "project_page": "projects/gaussribbon/README.md",
       "version_page": "releases/RE-QUAD-001/v0.1.0/README.md",
-      "evidence": "Audits polynomial integration error against exact analytic results with rational Gauss–Legendre moments.",
+      "evidence": "Audits polynomial integration error against exact analytic results with rational Gauss\u2013Legendre moments.",
       "tests": 5,
       "artifact_commit": "89a7818454fbf3493c4f1a19b9dabf520712eb43",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89a7818454fbf3493c4f1a19b9dabf520712eb43/releases/RE-QUAD-001/GaussRibbon-v0.1.0.zip",
@@ -1466,7 +1466,7 @@
       "archive": "releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip",
       "project_page": "projects/loopcentroid/README.md",
       "version_page": "releases/RE-ATHOS-CENTROID-001/v0.1.0/README.md",
-      "evidence": "Exact area and centroid for closed cubic Bézier paths, with independent parabola verification.",
+      "evidence": "Exact area and centroid for closed cubic B\u00e9zier paths, with independent parabola verification.",
       "tests": 6,
       "artifact_commit": "1099c31456160130a36043f1887549c6537769f3",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1099c31456160130a36043f1887549c6537769f3/releases/RE-ATHOS-CENTROID-001/LoopCentroid-v0.1.0.zip",
@@ -2551,6 +2551,21 @@
       "artifact_commit": "257b12b534bec0a74f1c3226d544237a6404d62c",
       "sha256": "6bd1029e00166531db44600c0383820ccf0ae7976631700aab41db9d14853fc0",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ERASURESPACE-001",
+      "name": "ErasureSpacing",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-ERASURESPACE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ERASURESPACE-001/ErasureSpacing-v0.1.0.zip",
+      "project_page": "projects/erasurespacing/README.md",
+      "version_page": "releases/RE-ATHOS-ERASURESPACE-001/v0.1.0/README.md",
+      "evidence": "Proves balanced retry spacing minimizes total correction packet loss in simulated stationary Markov erasure; 720 independent cases.",
+      "tests": 2,
+      "artifact_commit": "31c6e51d146ce4182de187cd3aaa5b7128915544",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/31c6e51d146ce4182de187cd3aaa5b7128915544/releases/RE-ATHOS-ERASURESPACE-001/ErasureSpacing-v0.1.0.zip",
+      "sha256": "5b3b38272b6451ccd28bd3beef698f43b0c5df85b87b6717d024b6455b5a6f2f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
