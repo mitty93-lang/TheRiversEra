@@ -1,0 +1,1 @@
+{"orbital":{"segments":[[3300,1100],[2100,0]],"capacity_j":1800000,"reserve_j":200000,"charge_w":750,"discharge_w":750,"eta_charge":"9/10","eta_discharge":"9/10","trial_w":600},"post_event_usable_j":500000,"emergency_w":900,"recovery_cycles":4}

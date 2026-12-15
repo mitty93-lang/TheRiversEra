@@ -1,0 +1,14 @@
+[
+  {
+    "start_phase": 0,
+    "minimum_immediately_sustainable_j": "0",
+    "first_ready_seconds": "0",
+    "first_failure_seconds": null
+  },
+  {
+    "start_phase": 1,
+    "minimum_immediately_sustainable_j": "1400000",
+    "first_ready_seconds": "2100",
+    "first_failure_seconds": null
+  }
+]

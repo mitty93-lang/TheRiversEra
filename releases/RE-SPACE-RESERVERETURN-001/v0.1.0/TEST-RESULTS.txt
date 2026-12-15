@@ -1,0 +1,6 @@
+test_independent_integer_trajectory (test_reservereturn.Reserve.test_independent_integer_trajectory) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.147s
+
+OK
