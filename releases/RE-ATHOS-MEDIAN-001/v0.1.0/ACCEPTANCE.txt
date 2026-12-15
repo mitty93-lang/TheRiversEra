@@ -1,0 +1,1 @@
+250 independent direct-loss checks; exact positive and zero-weight rejection.
