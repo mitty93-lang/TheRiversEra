@@ -1937,6 +1937,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0809aebb64fddfa6b7b9a8a367b930b86619207b/releases/RE-ATMOS-REPLAY-001/AtmosphereReplay-v0.1.0.zip",
       "sha256": "76458ca21eacd14ab6480edc67de8798de8760b22f919955cba7b8d0d8adda8e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-TRIBAND-001",
+      "name": "TriBandProof",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-TRIBAND-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-TRIBAND-001/TriBandProof-v0.1.0.zip",
+      "project_page": "projects/tribandproof/README.md",
+      "version_page": "releases/RE-ATHOS-TRIBAND-001/v0.1.0/README.md",
+      "evidence": "Exact tridiagonal solving with strict diagonal dominance and verified residuals.",
+      "tests": 3,
+      "artifact_commit": "2897f93d398f942f1304bff36a5927b114a94056",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2897f93d398f942f1304bff36a5927b114a94056/releases/RE-ATHOS-TRIBAND-001/TriBandProof-v0.1.0.zip",
+      "sha256": "b3929a87289dd6ee8578cecbc33db87f59a0c43af87a82486c67758db49bf46f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
