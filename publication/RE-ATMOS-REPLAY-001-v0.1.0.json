@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATMOS-REPLAY-001",
+  "name": "AtmosphereReplay",
+  "version": "0.1.0",
+  "source": "releases/RE-ATMOS-REPLAY-001/v0.1.0",
+  "archive": "releases/RE-ATMOS-REPLAY-001/AtmosphereReplay-v0.1.0.zip",
+  "project_page": "projects/atmospherereplay/README.md",
+  "version_page": "releases/RE-ATMOS-REPLAY-001/v0.1.0/README.md",
+  "evidence": "Offline lower-atmosphere standard pressure and temperature comparison.",
+  "tests": 3,
+  "artifact_commit": "0809aebb64fddfa6b7b9a8a367b930b86619207b",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0809aebb64fddfa6b7b9a8a367b930b86619207b/releases/RE-ATMOS-REPLAY-001/AtmosphereReplay-v0.1.0.zip",
+  "sha256": "76458ca21eacd14ab6480edc67de8798de8760b22f919955cba7b8d0d8adda8e",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T11:20:00Z",
+  "archive_bytes": 5672,
+  "expected_parent": "9c394f2495f4472ce122642b0fc622ce6b165e5f",
+  "reference": "https://www.ngdc.noaa.gov/stp/space-weather/online-publications/miscellaneous/us-standard-atmosphere-1976/us-standard-atmosphere_st76-1562_noaa.pdf#page=70"
+}

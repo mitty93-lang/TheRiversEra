@@ -253,3 +253,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - OvernightStops: Audit saved transit stop times without losing the GTFS service day at midnight. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip
 
 - VariancePartition: Exact within and between-group sums of squares for observed measurement groups. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a5d91c175ee5f12288eed8e8e58b3dcdd681024/releases/RE-ATHOS-VARPART-001/VariancePartition-v0.1.0.zip
+
+- AtmosphereReplay: Offline lower-atmosphere standard pressure and temperature comparison. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0809aebb64fddfa6b7b9a8a367b930b86619207b/releases/RE-ATMOS-REPLAY-001/AtmosphereReplay-v0.1.0.zip
