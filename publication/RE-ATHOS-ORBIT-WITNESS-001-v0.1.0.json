@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-WITNESS-001",
+  "name": "OrbitWitness",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-ORBIT-WITNESS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-WITNESS-001/TheRiversEra-RE-ATHOS-ORBIT-WITNESS-001-v0.1.0.zip",
+  "project_page": "projects/orbitwitness/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-WITNESS-001/v0.1.0/README.md",
+  "evidence": "Maximum constant demand and first infeasible interval verified across 9375 ideal storage schedules.",
+  "tests": 3,
+  "artifact_commit": "5be8e2c04a9388941ec038833a373e4cddd9a42c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5be8e2c04a9388941ec038833a373e4cddd9a42c/releases/RE-ATHOS-ORBIT-WITNESS-001/TheRiversEra-RE-ATHOS-ORBIT-WITNESS-001-v0.1.0.zip",
+  "sha256": "32b9e133893a738cf4591e20c6016ddd263aeb71fd6fbab63b69a0e5fc84e2f3",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
