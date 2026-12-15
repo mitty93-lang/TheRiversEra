@@ -1,0 +1,1 @@
+Analytic binomial and 6144 independent Cartesian tuples; exact authored CLI control and invalid probability mass rejected.
