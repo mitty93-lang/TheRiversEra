@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-ATHOS-SWITCHDOMINANCE-001",
+  "name": "SwitchDominance",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-SWITCHDOMINANCE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-SWITCHDOMINANCE-001/SwitchDominance-v0.1.0.zip",
+  "project_page": "projects/switchdominance/README.md",
+  "version_page": "releases/RE-ATHOS-SWITCHDOMINANCE-001/v0.1.0/README.md",
+  "evidence": "Derives exact worst-prior threshold loss via convex hull edges on synthetic assistive-input scores. Verified 81 independent exhaustive quantized mixtures and exact witnesses.",
+  "tests": 2,
+  "artifact_commit": "490322661a012817893849c0bd33de2923b40fa9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/490322661a012817893849c0bd33de2923b40fa9/releases/RE-ATHOS-SWITCHDOMINANCE-001/SwitchDominance-v0.1.0.zip",
+  "sha256": "b3d197bba01ad18a882ed7018069db4cf1ff7f85a19aab4d95ddb9cb1b77d922",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T21:10:07Z",
+  "archive_bytes": 6165,
+  "expected_parent": "64229e5bc98c2ad9d1c5fe32b1fc7fb54dbd4bd9"
+}

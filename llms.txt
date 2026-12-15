@@ -357,3 +357,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ReserveReturn](projects/reservereturn/README.md): Determines phase-specific restoration after orbital reserve loss with temporary emergency load and the exact EclipseBuffer nominal feasibility boundary. Independently verified 714 forward-trajectory comparisons.
 
 - [SwapWindow](projects/swapwindow/README.md): Derives the exact simulated two-link renewal rate under finite pair-memory waiting and conditional fidelity limits. Independently verified 162 probability-tree configurations.
+
+- [SwitchDominance](projects/switchdominance/README.md): Derives exact worst-prior threshold loss via convex hull edges on synthetic assistive-input scores. Verified 81 independent exhaustive quantized mixtures and exact witnesses.
