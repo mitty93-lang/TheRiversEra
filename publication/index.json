@@ -1817,6 +1817,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bb2e47ff89ddb8eea00046f83bd4114e7c1b9ebb/releases/RE-HEAT-RATE-001/HeatRateLedger-v0.1.0.zip",
       "sha256": "b85846f02a3d82ec8a91ec86781b4be85586a8c7c1776726fb2d27ddeb67fc02",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-MEDIAN-001",
+      "name": "MedianInterval",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-MEDIAN-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-MEDIAN-001/MedianInterval-v0.1.0.zip",
+      "project_page": "projects/medianinterval/README.md",
+      "version_page": "releases/RE-ATHOS-MEDIAN-001/v0.1.0/README.md",
+      "evidence": "Complete weighted-median interval and exact minimum absolute loss.",
+      "tests": 3,
+      "artifact_commit": "eb1b40d2658376a85cd3a2d79463f53e16490330",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb1b40d2658376a85cd3a2d79463f53e16490330/releases/RE-ATHOS-MEDIAN-001/MedianInterval-v0.1.0.zip",
+      "sha256": "f5ccaa442a0a05053e3d6b7ed2429971be7ae082cc97eb1fcb2f80379fead0db",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
