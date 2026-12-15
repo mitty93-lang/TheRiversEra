@@ -1577,6 +1577,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip",
       "sha256": "8966438fac67d769d50e47616ac0aab66ebdf698b3ae6f03205c2598a915f830",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ACOUSTIC-LEDGER-001",
+      "name": "AcousticLedger",
+      "version": "0.1.0",
+      "source": "releases/RE-ACOUSTIC-LEDGER-001/v0.1.0",
+      "archive": "releases/RE-ACOUSTIC-LEDGER-001/AcousticLedger-v0.1.0.zip",
+      "project_page": "projects/acousticledger/README.md",
+      "version_page": "releases/RE-ACOUSTIC-LEDGER-001/v0.1.0/README.md",
+      "evidence": "Duration-weighted sound energy from saved intervals, with explicit treatment of gaps.",
+      "tests": 3,
+      "artifact_commit": "d38927d6b4776df5589059c5dffb972be5cd723e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d38927d6b4776df5589059c5dffb972be5cd723e/releases/RE-ACOUSTIC-LEDGER-001/AcousticLedger-v0.1.0.zip",
+      "sha256": "9686d05395de65e3f57cfabc2ced57f5223536b99b249ff1f9e926c4130a8c60",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

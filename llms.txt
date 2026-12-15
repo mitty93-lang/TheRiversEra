@@ -207,3 +207,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - AbsorptionDesk: Exact terminal probabilities and completion-time moments for finite transition models. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip
 
 - IntervalYield: Exact weighted scheduling for one shared room or instrument. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip
+
+- AcousticLedger: Duration-weighted sound energy from saved intervals, with explicit treatment of gaps. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d38927d6b4776df5589059c5dffb972be5cd723e/releases/RE-ACOUSTIC-LEDGER-001/AcousticLedger-v0.1.0.zip
