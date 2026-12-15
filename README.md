@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [TetherInfluence v0.1.0](releases/RE-ATHOS-TETHERGREEN-001/v0.1.0/README.md) Derives closed-form point-load weights for terminal tension and modeled mass with segmented acceleration. Verified against 100 independent direct coupled RK4 solves including signed acceleration and colocated loads. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de60cffcbf840c5558fee79f48e4e7888b6e6821/releases/RE-ATHOS-TETHERGREEN-001/TetherInfluence-v0.1.0.zip).
+**Latest release:** [SwitchReview v0.1.0](releases/RE-ACCESS-REVISION-001/v0.1.0/README.md) Extends SwitchDraft with synthetic noise calibration and revision-bound editable previews, explicit confirmation and undo. Compared 625 event sequences with an independent state oracle. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccfaf2c603ce4c25fb0a57cae8185d583a220600/releases/RE-ACCESS-REVISION-001/SwitchReview-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -24,6 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [SwitchReview](projects/switchreview/README.md) | Extends SwitchDraft with synthetic noise calibration and revision-bound editable previews, explicit confirmation and undo. Compared 625 event sequences with an independent state oracle. | 3 tests | [v0.1.0](releases/RE-ACCESS-REVISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccfaf2c603ce4c25fb0a57cae8185d583a220600/releases/RE-ACCESS-REVISION-001/SwitchReview-v0.1.0.zip) |
 | [TetherInfluence](projects/tetherinfluence/README.md) | Derives closed-form point-load weights for terminal tension and modeled mass with segmented acceleration. Verified against 100 independent direct coupled RK4 solves including signed acceleration and colocated loads. | 3 tests | [v0.1.0](releases/RE-ATHOS-TETHERGREEN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de60cffcbf840c5558fee79f48e4e7888b6e6821/releases/RE-ATHOS-TETHERGREEN-001/TetherInfluence-v0.1.0.zip) |
 | [TetherSegments](projects/tethersegments/README.md) | Extends TetherForge to ideal segmented materials with point loads, safety-factor sweeps, minimum static taper and mass. Independently checks tension and mass against coupled RK4 integration. | 3 tests | [v0.1.0](releases/RE-SPACE-TETHER-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f851f931e31e4727a4f4a714aacf6f19189bbab/releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip) |
 | [BellBounds](projects/bellbounds/README.md) | Gives sharp teleportation fidelity bounds and exact witness distributions from two classical error marginals. Verified against 875 independently enumerated marginal and Bell-resource settings. | 3 tests | [v0.1.0](releases/RE-ATHOS-BELLBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip) |
@@ -81,7 +82,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (156 entries)</summary>
+<summary>Expand complete project directory (157 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -285,6 +286,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [BellBounds](projects/bellbounds/README.md) | Gives sharp teleportation fidelity bounds and exact witness distributions from two classical error marginals. Verified against 875 independently enumerated marginal and Bell-resource settings. | 3 tests | [v0.1.0](releases/RE-ATHOS-BELLBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip) |
 | [TetherSegments](projects/tethersegments/README.md) | Extends TetherForge to ideal segmented materials with point loads, safety-factor sweeps, minimum static taper and mass. Independently checks tension and mass against coupled RK4 integration. | 3 tests | [v0.1.0](releases/RE-SPACE-TETHER-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f851f931e31e4727a4f4a714aacf6f19189bbab/releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip) |
 | [TetherInfluence](projects/tetherinfluence/README.md) | Derives closed-form point-load weights for terminal tension and modeled mass with segmented acceleration. Verified against 100 independent direct coupled RK4 solves including signed acceleration and colocated loads. | 3 tests | [v0.1.0](releases/RE-ATHOS-TETHERGREEN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de60cffcbf840c5558fee79f48e4e7888b6e6821/releases/RE-ATHOS-TETHERGREEN-001/TetherInfluence-v0.1.0.zip) |
+| [SwitchReview](projects/switchreview/README.md) | Extends SwitchDraft with synthetic noise calibration and revision-bound editable previews, explicit confirmation and undo. Compared 625 event sequences with an independent state oracle. | 3 tests | [v0.1.0](releases/RE-ACCESS-REVISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccfaf2c603ce4c25fb0a57cae8185d583a220600/releases/RE-ACCESS-REVISION-001/SwitchReview-v0.1.0.zip) |
 
 </details>
 

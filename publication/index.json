@@ -2357,6 +2357,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de60cffcbf840c5558fee79f48e4e7888b6e6821/releases/RE-ATHOS-TETHERGREEN-001/TetherInfluence-v0.1.0.zip",
       "sha256": "1f86dcc895b294b1eca9803e9dd703a622ee73d5a1a2217ebf4f27600ab4f167",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ACCESS-REVISION-001",
+      "name": "SwitchReview",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-REVISION-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-REVISION-001/SwitchReview-v0.1.0.zip",
+      "project_page": "projects/switchreview/README.md",
+      "version_page": "releases/RE-ACCESS-REVISION-001/v0.1.0/README.md",
+      "evidence": "Extends SwitchDraft with synthetic noise calibration and revision-bound editable previews, explicit confirmation and undo. Compared 625 event sequences with an independent state oracle.",
+      "tests": 3,
+      "artifact_commit": "ccfaf2c603ce4c25fb0a57cae8185d583a220600",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccfaf2c603ce4c25fb0a57cae8185d583a220600/releases/RE-ACCESS-REVISION-001/SwitchReview-v0.1.0.zip",
+      "sha256": "b36e3788af8ecf841a576470c520e4ee62a1de00f7f108cd73fea5b822455dbd",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
