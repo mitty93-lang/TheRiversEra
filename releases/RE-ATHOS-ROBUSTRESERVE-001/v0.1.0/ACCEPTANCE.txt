@@ -1,0 +1,1 @@
+144 independent brute-force allocation and reachable-state configurations; wrapping witness, zero budget, negative net and malformed variability.

@@ -1,0 +1,8 @@
+test_invalid_and_zero (test_reserveenvelope.Tests.test_invalid_and_zero) ... ok
+test_uncertainty_oracle (test_reserveenvelope.Tests.test_uncertainty_oracle) ... ok
+test_wrapped_witness (test_reserveenvelope.Tests.test_wrapped_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.052s
+
+OK

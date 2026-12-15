@@ -1,0 +1,20 @@
+{
+  "robust_feasible": true,
+  "lowest_cycle_wh": "1",
+  "required_capacity_wh": "7",
+  "binding_window": {
+    "start": 2,
+    "length": 2,
+    "wraps": true
+  },
+  "adverse_allocation": [
+    "1/2",
+    "0",
+    "1"
+  ],
+  "adverse_net_wh": [
+    "-2",
+    "8",
+    "-5"
+  ]
+}
