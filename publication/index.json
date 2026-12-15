@@ -2462,6 +2462,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d79395cb07ee2acf2f978f2a63c2531fb150272/releases/RE-SPACE-CHARGEFRONT-001/ChargeFront-v0.1.0.zip",
       "sha256": "b12114afc278c73b0988b00b2bc7095b6fbfb0a12702eca5b0a2db6b5e8f59f5",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ROBUSTRESERVE-001",
+      "name": "ReserveEnvelope",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-ROBUSTRESERVE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ROBUSTRESERVE-001/ReserveEnvelope-v0.1.0.zip",
+      "project_page": "projects/reserveenvelope/README.md",
+      "version_page": "releases/RE-ATHOS-ROBUSTRESERVE-001/v0.1.0/README.md",
+      "evidence": "Proves exact ideal periodic reserve capacity under a budgeted set of adverse energy deviations. Checks 144 independently enumerated uncertainty and reachable-state cases.",
+      "tests": 3,
+      "artifact_commit": "191da8030a6512923d39038e9021746896232ba2",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/191da8030a6512923d39038e9021746896232ba2/releases/RE-ATHOS-ROBUSTRESERVE-001/ReserveEnvelope-v0.1.0.zip",
+      "sha256": "53cfb2a460a68b902c12fb93db2f9d39d71062b76869451fc3204f71c0fe40a6",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
