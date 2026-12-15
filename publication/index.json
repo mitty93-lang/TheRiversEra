@@ -1622,6 +1622,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd925505a26b0f8a3fed9ca236ae4138e5dc8517/releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip",
       "sha256": "76f68d52f8ef66b95af8da89971c811984ce44b95709f29bb08efd5350b5dd0c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RATIO-001",
+      "name": "RatioBracket",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RATIO-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-RATIO-001/RatioBracket-v0.1.0.zip",
+      "project_page": "projects/ratiobracket/README.md",
+      "version_page": "releases/RE-ATHOS-RATIO-001/v0.1.0/README.md",
+      "evidence": "Tight one-sided rational bounds and exact nearest ratio with a denominator cap.",
+      "tests": 3,
+      "artifact_commit": "5bd658a064ccb6f8580e00519d58d39daa518218",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bd658a064ccb6f8580e00519d58d39daa518218/releases/RE-ATHOS-RATIO-001/RatioBracket-v0.1.0.zip",
+      "sha256": "9df7d388fb81b8ae3050ff13a9746a75a8be3daade4c9d41f0d5f01f1447f312",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

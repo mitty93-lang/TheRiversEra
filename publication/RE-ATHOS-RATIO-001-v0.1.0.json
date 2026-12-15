@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-RATIO-001",
+  "name": "RatioBracket",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RATIO-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-RATIO-001/RatioBracket-v0.1.0.zip",
+  "project_page": "projects/ratiobracket/README.md",
+  "version_page": "releases/RE-ATHOS-RATIO-001/v0.1.0/README.md",
+  "evidence": "Tight one-sided rational bounds and exact nearest ratio with a denominator cap.",
+  "tests": 3,
+  "artifact_commit": "5bd658a064ccb6f8580e00519d58d39daa518218",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bd658a064ccb6f8580e00519d58d39daa518218/releases/RE-ATHOS-RATIO-001/RatioBracket-v0.1.0.zip",
+  "sha256": "9df7d388fb81b8ae3050ff13a9746a75a8be3daade4c9d41f0d5f01f1447f312",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T06:40:07Z",
+  "archive_bytes": 6122,
+  "expected_parent": "029addb0912cfec18133e91378d87e728e032c6b",
+  "reference": "https://docs.python.org/3/library/fractions.html#fractions.Fraction.limit_denominator"
+}

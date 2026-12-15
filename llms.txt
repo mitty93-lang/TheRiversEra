@@ -213,3 +213,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - TriangleTransfer: Exact barycentric interpolation with explicit boundary and out-of-triangle classification. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/63bd44463f8837418b45707f76ad4e88aced2629/releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip
 
 - ThermistorLedger: Offline resistance-to-temperature screening against a supplied NTC reference table. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd925505a26b0f8a3fed9ca236ae4138e5dc8517/releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip
+
+- RatioBracket: Tight one-sided rational bounds and exact nearest ratio with a denominator cap. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bd658a064ccb6f8580e00519d58d39daa518218/releases/RE-ATHOS-RATIO-001/RatioBracket-v0.1.0.zip
