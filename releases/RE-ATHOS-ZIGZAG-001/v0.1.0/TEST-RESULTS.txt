@@ -1,0 +1,8 @@
+test_bad (test_zigzagwitness.ZigzagTests.test_bad) ... ok
+test_exhaustive_order (test_zigzagwitness.ZigzagTests.test_exhaustive_order) ... ok
+test_secantrational_reference (test_zigzagwitness.ZigzagTests.test_secantrational_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.081s
+
+OK
