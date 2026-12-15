@@ -233,3 +233,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - RainMonth: NOAA daily precipitation archive review with flag-aware completeness and partial totals. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/694a2c30b381a2ce5598aefd11c33e5d440c4407/releases/RE-GHCN-PRECIP-001/RainMonth-v0.1.0.zip
 
 - RankAgreement: Tie-aware exact-rank association for paired observations. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34a11dd747bc13c347c1e5973c968a4f49a6011a/releases/RE-ATHOS-RANK-001/RankAgreement-v0.1.0.zip
+
+- SieveDocket: Grain-size percentile audit with exact observations, bounded interpolation and unresolved cases. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3d07b067781de8c7c679f718c2bbbc4a6e5d046/releases/RE-SEDIMENT-001/SieveDocket-v0.1.0.zip

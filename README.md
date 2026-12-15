@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [RankAgreement v0.1.0](releases/RE-ATHOS-RANK-001/v0.1.0/README.md) Tie-aware exact-rank association for paired observations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34a11dd747bc13c347c1e5973c968a4f49a6011a/releases/RE-ATHOS-RANK-001/RankAgreement-v0.1.0.zip).
+**Latest release:** [SieveDocket v0.1.0](releases/RE-SEDIMENT-001/v0.1.0/README.md) Grain-size percentile audit with exact observations, bounded interpolation and unresolved cases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3d07b067781de8c7c679f718c2bbbc4a6e5d046/releases/RE-SEDIMENT-001/SieveDocket-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [SieveDocket](projects/sievedocket/README.md) | Grain-size percentile audit with exact observations, bounded interpolation and unresolved cases. | 3 tests | [v0.1.0](releases/RE-SEDIMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3d07b067781de8c7c679f718c2bbbc4a6e5d046/releases/RE-SEDIMENT-001/SieveDocket-v0.1.0.zip) |
 | [RankAgreement](projects/rankagreement/README.md) | Tie-aware exact-rank association for paired observations. | 3 tests | [v0.1.0](releases/RE-ATHOS-RANK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34a11dd747bc13c347c1e5973c968a4f49a6011a/releases/RE-ATHOS-RANK-001/RankAgreement-v0.1.0.zip) |
 | [OrbitReserve](projects/orbitreserve/README.md) | Calculate the least starting energy for a supplied ideal reservoir schedule. | 15,625 oracle schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-RESERVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/OrbitReserve-v0.1.0.zip) |
 | [RainMonth](projects/rainmonth/README.md) | NOAA daily precipitation archive review with flag-aware completeness and partial totals. | 3 tests | [v0.1.0](releases/RE-GHCN-PRECIP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/694a2c30b381a2ce5598aefd11c33e5d440c4407/releases/RE-GHCN-PRECIP-001/RainMonth-v0.1.0.zip) |
@@ -37,7 +38,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (117 entries)</summary>
+<summary>Expand complete project directory (118 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -205,6 +206,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [CircleThrough](projects/circlethrough/README.md) | Exact circle through three points with rational inside, outside and boundary checks. | 3 tests | [v0.1.0](releases/RE-ATHOS-CIRCLE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6e599768194a9772af3f25881f135a27a2b9ba9/releases/RE-ATHOS-CIRCLE-001/CircleThrough-v0.1.0.zip) |
 | [RainMonth](projects/rainmonth/README.md) | NOAA daily precipitation archive review with flag-aware completeness and partial totals. | 3 tests | [v0.1.0](releases/RE-GHCN-PRECIP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/694a2c30b381a2ce5598aefd11c33e5d440c4407/releases/RE-GHCN-PRECIP-001/RainMonth-v0.1.0.zip) |
 | [RankAgreement](projects/rankagreement/README.md) | Tie-aware exact-rank association for paired observations. | 3 tests | [v0.1.0](releases/RE-ATHOS-RANK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34a11dd747bc13c347c1e5973c968a4f49a6011a/releases/RE-ATHOS-RANK-001/RankAgreement-v0.1.0.zip) |
+| [SieveDocket](projects/sievedocket/README.md) | Grain-size percentile audit with exact observations, bounded interpolation and unresolved cases. | 3 tests | [v0.1.0](releases/RE-SEDIMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3d07b067781de8c7c679f718c2bbbc4a6e5d046/releases/RE-SEDIMENT-001/SieveDocket-v0.1.0.zip) |
 
 </details>
 

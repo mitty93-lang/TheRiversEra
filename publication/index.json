@@ -1772,6 +1772,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34a11dd747bc13c347c1e5973c968a4f49a6011a/releases/RE-ATHOS-RANK-001/RankAgreement-v0.1.0.zip",
       "sha256": "85b8bf91a2aa903c042a341d948ea5f224d99b983b6b3bd4df940fb7f73f4606",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SEDIMENT-001",
+      "name": "SieveDocket",
+      "version": "0.1.0",
+      "source": "releases/RE-SEDIMENT-001/v0.1.0",
+      "archive": "releases/RE-SEDIMENT-001/SieveDocket-v0.1.0.zip",
+      "project_page": "projects/sievedocket/README.md",
+      "version_page": "releases/RE-SEDIMENT-001/v0.1.0/README.md",
+      "evidence": "Grain-size percentile audit with exact observations, bounded interpolation and unresolved cases.",
+      "tests": 3,
+      "artifact_commit": "b3d07b067781de8c7c679f718c2bbbc4a6e5d046",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3d07b067781de8c7c679f718c2bbbc4a6e5d046/releases/RE-SEDIMENT-001/SieveDocket-v0.1.0.zip",
+      "sha256": "cbc8295260da9ac943e0d0c907a87b5008c6e72603faaa96a3bba0a397bf5cc9",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
