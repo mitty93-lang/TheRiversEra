@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-SPAN-001",
+  "version": "0.1.0",
+  "name": "OrbitSpan",
+  "source": "releases/RE-ATHOS-ORBIT-SPAN-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-SPAN-001/OrbitSpan-v0.1.0.zip",
+  "project_page": "projects/orbitspan/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-SPAN-001/v0.1.0/README.md",
+  "evidence": "Size finite storage and initial reserve for a contiguous generation outage of prescribed length.",
+  "tests": 4,
+  "artifact_commit": "73b1f29712f71cbeb9cb6a4be59281bc81f04e89",
+  "sha256": "45a02edb7a573b0205f3a7f1048ad2635be6b670a8d4c033c43fbc527b6dde2a",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/OrbitSpan-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 9247
+}

@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitSpill v0.1.0](releases/RE-ATHOS-ORBIT-SPILL-001/v0.1.0/README.md) Size both starting reserve and finite storage capacity for loss of any single generation step. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e51789b1c2151e443f887d891d0ea638904fd81c/releases/RE-ATHOS-ORBIT-SPILL-001/OrbitSpill-v0.1.0.zip).
+**Latest release:** [OrbitSpan v0.1.0](releases/RE-ATHOS-ORBIT-SPAN-001/v0.1.0/README.md) Size finite storage and initial reserve for a contiguous generation outage of prescribed length. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/OrbitSpan-v0.1.0.zip).
+
+**Previous release:** [OrbitSpill v0.1.0](releases/RE-ATHOS-ORBIT-SPILL-001/v0.1.0/README.md) Size both starting reserve and finite storage capacity for loss of any single generation step. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e51789b1c2151e443f887d891d0ea638904fd81c/releases/RE-ATHOS-ORBIT-SPILL-001/OrbitSpill-v0.1.0.zip).
 
 **Previous release:** [OrbitGap v0.1.0](releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0/README.md) Compute minimum initial energy for one contiguous generation outage of a specified duration. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip).
 
@@ -101,10 +103,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (175 entries)</summary>
+<summary>Expand complete project directory (176 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitSpan](projects/orbitspan/README.md) | Size finite storage and initial reserve for a contiguous generation outage of prescribed length. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SPAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/OrbitSpan-v0.1.0.zip) |
 | [OrbitSpill](projects/orbitspill/README.md) | Size both starting reserve and finite storage capacity for loss of any single generation step. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SPILL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e51789b1c2151e443f887d891d0ea638904fd81c/releases/RE-ATHOS-ORBIT-SPILL-001/OrbitSpill-v0.1.0.zip) |
 | [OrbitGap](projects/orbitgap/README.md) | Compute minimum initial energy for one contiguous generation outage of a specified duration. | 6,561 outage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip) |
 | [OrbitDrop](projects/orbitdrop/README.md) | Compute the minimum starting reserve that tolerates loss of any one generation step. | 6,561 outage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-DROP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e6bfc609c8f94f00f7aed405a69874a3fda2536c/releases/RE-ATHOS-ORBIT-DROP-001/OrbitDrop-v0.1.0.zip) |
@@ -359,3 +362,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitGap v0.1.0**. Compute minimum initial energy for one contiguous generation outage of a specified duration. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-GAP-001-v0.1.0.json).
 
 - **OrbitSpill v0.1.0**. Size both starting reserve and finite storage capacity for loss of any single generation step. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/e51789b1c2151e443f887d891d0ea638904fd81c/releases/RE-ATHOS-ORBIT-SPILL-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e51789b1c2151e443f887d891d0ea638904fd81c/releases/RE-ATHOS-ORBIT-SPILL-001/OrbitSpill-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SPILL-001-v0.1.0.json).
+
+- **OrbitSpan v0.1.0**. Size finite storage and initial reserve for a contiguous generation outage of prescribed length. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/OrbitSpan-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SPAN-001-v0.1.0.json).
