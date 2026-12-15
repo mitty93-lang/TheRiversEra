@@ -1,0 +1,50 @@
+{
+  "selected_wait": 1,
+  "frontier": [
+    {
+      "wait": 0,
+      "success_per_tick": "1/15",
+      "conditional_fidelity": "1"
+    },
+    {
+      "wait": 1,
+      "success_per_tick": "17/165",
+      "conditional_fidelity": "253/272"
+    },
+    {
+      "wait": 2,
+      "success_per_tick": "691/5955",
+      "conditional_fidelity": "19705/22112"
+    },
+    {
+      "wait": 3,
+      "success_per_tick": "6047/49485",
+      "conditional_fidelity": "1339639/1548032"
+    },
+    {
+      "wait": 4,
+      "success_per_tick": "197971/1577355",
+      "conditional_fidelity": "85959397/101361152"
+    },
+    {
+      "wait": 5,
+      "success_per_tick": "1564307/12277785",
+      "conditional_fidelity": "5359078903/6407401472"
+    },
+    {
+      "wait": 6,
+      "success_per_tick": "48460651/376990755",
+      "conditional_fidelity": "328933937005/396989652992"
+    },
+    {
+      "wait": 7,
+      "success_per_tick": "370846367/2869388085",
+      "conditional_fidelity": "20010570737599/24303787507712"
+    },
+    {
+      "wait": 8,
+      "success_per_tick": "11268437731/86896876155",
+      "conditional_fidelity": "1210947483699877/1476976670277632"
+    }
+  ]
+}
