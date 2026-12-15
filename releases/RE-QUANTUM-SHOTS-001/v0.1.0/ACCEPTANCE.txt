@@ -1,0 +1,1 @@
+16 exact joint coverage enumerations; analytic 3-shot endpoints; empty, impossible, absent, and invalid counts; unchanged PauliInverse engine.

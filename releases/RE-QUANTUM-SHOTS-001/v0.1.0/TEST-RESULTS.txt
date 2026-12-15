@@ -1,0 +1,8 @@
+test_analytic (test_paulishot.ShotTests.test_analytic) ... ok
+test_data_contract (test_paulishot.ShotTests.test_data_contract) ... ok
+test_independent_joint_coverage (test_paulishot.ShotTests.test_independent_joint_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.012s
+
+OK
