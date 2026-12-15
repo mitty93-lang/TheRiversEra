@@ -1,0 +1,8 @@
+test_failures (test_bagdocket.ArchiveTests.test_failures) ... ok
+test_golden (test_bagdocket.ArchiveTests.test_golden) ... ok
+test_independent_inventory (test_bagdocket.ArchiveTests.test_independent_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.029s
+
+OK

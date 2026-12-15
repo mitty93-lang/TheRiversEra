@@ -1,0 +1,1 @@
+Original RFC-structured fixture: 8 bytes, 2 files. 40 triangular-series inventory controls; wrong declared counts, bad checksum and additional payload rejected.
