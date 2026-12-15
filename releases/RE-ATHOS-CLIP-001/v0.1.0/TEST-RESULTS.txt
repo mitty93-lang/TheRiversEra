@@ -1,0 +1,8 @@
+test_golden (test_windowclip.ClipTest.test_golden) ... ok
+test_independent_boundary_candidates (test_windowclip.ClipTest.test_independent_boundary_candidates) ... ok
+test_invalid (test_windowclip.ClipTest.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.127s
+
+OK

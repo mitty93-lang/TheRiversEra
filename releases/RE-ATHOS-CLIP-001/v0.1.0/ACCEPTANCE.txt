@@ -1,0 +1,1 @@
+2401 independent exact boundary intersection examples; hand-calculated clipped, touching and disjoint cases.
