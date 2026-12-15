@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-GEOJSON-RINGS-001",
+  "name": "RingDocket",
+  "version": "0.1.0",
+  "source": "releases/RE-GEOJSON-RINGS-001/v0.1.0",
+  "archive": "releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip",
+  "project_page": "projects/ringdocket/README.md",
+  "version_page": "releases/RE-GEOJSON-RINGS-001/v0.1.0/README.md",
+  "evidence": "Archived GeoJSON geography closure, winding and antimeridian-review audit.",
+  "tests": 4,
+  "artifact_commit": "89cbc68d8ca034da15feb93a538f9bb6f58d7660",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89cbc68d8ca034da15feb93a538f9bb6f58d7660/releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip",
+  "sha256": "524a59b53c461bd1a4f6160636ad396e8353bcda751ad736d486614f97d1292a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T10:20:00Z",
+  "archive_bytes": 5949,
+  "expected_parent": "9738c157e437057967ab101b5da061d99cc4e16f",
+  "reference": "https://www.rfc-editor.org/rfc/rfc7946.html#section-3.1.6"
+}

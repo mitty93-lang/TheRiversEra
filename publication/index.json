@@ -1862,6 +1862,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a154494b88b6dd3e74ff39845c75e3e89c72ddfa/releases/RE-ATHOS-STURM-001/RootWitness-v0.1.0.zip",
       "sha256": "61f4ddad90a65b6a9d3dd6bb0fe021137d6bff98762f70871675e681c97d3f78",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-GEOJSON-RINGS-001",
+      "name": "RingDocket",
+      "version": "0.1.0",
+      "source": "releases/RE-GEOJSON-RINGS-001/v0.1.0",
+      "archive": "releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip",
+      "project_page": "projects/ringdocket/README.md",
+      "version_page": "releases/RE-GEOJSON-RINGS-001/v0.1.0/README.md",
+      "evidence": "Archived GeoJSON geography closure, winding and antimeridian-review audit.",
+      "tests": 4,
+      "artifact_commit": "89cbc68d8ca034da15feb93a538f9bb6f58d7660",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89cbc68d8ca034da15feb93a538f9bb6f58d7660/releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip",
+      "sha256": "524a59b53c461bd1a4f6160636ad396e8353bcda751ad736d486614f97d1292a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
