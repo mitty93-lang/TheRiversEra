@@ -1,0 +1,8 @@
+test_does_not_commit_and_invalid (test_switchreview.Tests.test_does_not_commit_and_invalid) ... ok
+test_exhaustive_revision_guard (test_switchreview.Tests.test_exhaustive_revision_guard) ... ok
+test_fixture (test_switchreview.Tests.test_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.063s
+
+OK

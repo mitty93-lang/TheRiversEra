@@ -1,0 +1,1 @@
+{"document":"x = 1","options":[[4,5,"8"],[4,5,"9"]],"calibration":[[20,false],[49,false],[58,false],[62,false],[65,true],[73,true],[88,true]],"events":[["scan"],["pulse",101],["pulse",70],["edit_preview","19"],["external","x = 2"],["confirm",0],["confirm",1],["pulse",80],["edit_preview","12"],["confirm",1],["undo",2]]}

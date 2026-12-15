@@ -1,0 +1,93 @@
+{
+  "calibrated": {
+    "threshold": 65,
+    "final_revision": 3,
+    "document": "x = 2",
+    "metrics": {
+      "events": 11,
+      "scan_steps": 1,
+      "accepted_pulses": 2,
+      "ignored_pulses": 1,
+      "previews": 2,
+      "commits": 1,
+      "stale_rejections": 2,
+      "undos": 1,
+      "blocked": 0
+    },
+    "history": [
+      {
+        "event": "preview",
+        "revision": 0,
+        "original": "1",
+        "replacement": "9",
+        "option": 1
+      },
+      {
+        "event": "preview_edit",
+        "revision": 0,
+        "replacement": "19"
+      },
+      {
+        "event": "preview",
+        "revision": 1,
+        "original": "2",
+        "replacement": "9",
+        "option": 1
+      },
+      {
+        "event": "preview_edit",
+        "revision": 1,
+        "replacement": "12"
+      }
+    ]
+  },
+  "fixed_threshold_reference": {
+    "threshold": 50,
+    "final_revision": 3,
+    "document": "x = 2",
+    "metrics": {
+      "events": 11,
+      "scan_steps": 1,
+      "accepted_pulses": 3,
+      "ignored_pulses": 0,
+      "previews": 3,
+      "commits": 1,
+      "stale_rejections": 2,
+      "undos": 1,
+      "blocked": 0
+    },
+    "history": [
+      {
+        "event": "preview",
+        "revision": 0,
+        "original": "1",
+        "replacement": "9",
+        "option": 1
+      },
+      {
+        "event": "preview",
+        "revision": 0,
+        "original": "1",
+        "replacement": "9",
+        "option": 1
+      },
+      {
+        "event": "preview_edit",
+        "revision": 0,
+        "replacement": "19"
+      },
+      {
+        "event": "preview",
+        "revision": 1,
+        "original": "2",
+        "replacement": "9",
+        "option": 1
+      },
+      {
+        "event": "preview_edit",
+        "revision": 1,
+        "replacement": "12"
+      }
+    ]
+  }
+}
