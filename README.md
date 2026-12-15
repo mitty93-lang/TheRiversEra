@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [MedianInterval v0.1.0](releases/RE-ATHOS-MEDIAN-001/v0.1.0/README.md) Complete weighted-median interval and exact minimum absolute loss. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb1b40d2658376a85cd3a2d79463f53e16490330/releases/RE-ATHOS-MEDIAN-001/MedianInterval-v0.1.0.zip).
+**Latest release:** [ArchiveWindow v0.1.0](releases/RE-ARCHIVE-DATE-001/v0.1.0/README.md) Date-only EDTF archival metadata review with possible and guaranteed bounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/443ed914848b8463d185653a7f9335239cd6bb5b/releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [ArchiveWindow](projects/archivewindow/README.md) | Date-only EDTF archival metadata review with possible and guaranteed bounds. | 4 tests | [v0.1.0](releases/RE-ARCHIVE-DATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/443ed914848b8463d185653a7f9335239cd6bb5b/releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip) |
 | [MedianInterval](projects/medianinterval/README.md) | Complete weighted-median interval and exact minimum absolute loss. | 3 tests | [v0.1.0](releases/RE-ATHOS-MEDIAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb1b40d2658376a85cd3a2d79463f53e16490330/releases/RE-ATHOS-MEDIAN-001/MedianInterval-v0.1.0.zip) |
 | [HeatRateLedger](projects/heatrateledger/README.md) | Historical electricity heat-rate conversion and comparable annual efficiency changes. | 4 tests | [v0.1.0](releases/RE-HEAT-RATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bb2e47ff89ddb8eea00046f83bd4114e7c1b9ebb/releases/RE-HEAT-RATE-001/HeatRateLedger-v0.1.0.zip) |
 | [HullWitness](projects/hullwitness/README.md) | Exact convex outlines and areas from a saved planar point set. | 3 tests | [v0.1.0](releases/RE-ATHOS-HULL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0cebc12b2ddc4b98c4cf572e6e96c5f5edc5d1e3/releases/RE-ATHOS-HULL-001/HullWitness-v0.1.0.zip) |
@@ -41,7 +42,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (121 entries)</summary>
+<summary>Expand complete project directory (122 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -213,6 +214,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [HullWitness](projects/hullwitness/README.md) | Exact convex outlines and areas from a saved planar point set. | 3 tests | [v0.1.0](releases/RE-ATHOS-HULL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0cebc12b2ddc4b98c4cf572e6e96c5f5edc5d1e3/releases/RE-ATHOS-HULL-001/HullWitness-v0.1.0.zip) |
 | [HeatRateLedger](projects/heatrateledger/README.md) | Historical electricity heat-rate conversion and comparable annual efficiency changes. | 4 tests | [v0.1.0](releases/RE-HEAT-RATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bb2e47ff89ddb8eea00046f83bd4114e7c1b9ebb/releases/RE-HEAT-RATE-001/HeatRateLedger-v0.1.0.zip) |
 | [MedianInterval](projects/medianinterval/README.md) | Complete weighted-median interval and exact minimum absolute loss. | 3 tests | [v0.1.0](releases/RE-ATHOS-MEDIAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb1b40d2658376a85cd3a2d79463f53e16490330/releases/RE-ATHOS-MEDIAN-001/MedianInterval-v0.1.0.zip) |
+| [ArchiveWindow](projects/archivewindow/README.md) | Date-only EDTF archival metadata review with possible and guaranteed bounds. | 4 tests | [v0.1.0](releases/RE-ARCHIVE-DATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/443ed914848b8463d185653a7f9335239cd6bb5b/releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip) |
 
 </details>
 

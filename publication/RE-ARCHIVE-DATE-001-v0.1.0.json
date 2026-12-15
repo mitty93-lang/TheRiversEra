@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ARCHIVE-DATE-001",
+  "name": "ArchiveWindow",
+  "version": "0.1.0",
+  "source": "releases/RE-ARCHIVE-DATE-001/v0.1.0",
+  "archive": "releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip",
+  "project_page": "projects/archivewindow/README.md",
+  "version_page": "releases/RE-ARCHIVE-DATE-001/v0.1.0/README.md",
+  "evidence": "Date-only EDTF archival metadata review with possible and guaranteed bounds.",
+  "tests": 4,
+  "artifact_commit": "443ed914848b8463d185653a7f9335239cd6bb5b",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/443ed914848b8463d185653a7f9335239cd6bb5b/releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip",
+  "sha256": "a97bc2dfea5b73e4e5731822d82de31277f0c5977e0c966a1db2d3db3954a5e6",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T09:50:00Z",
+  "archive_bytes": 5908,
+  "expected_parent": "44577935f7fc70f44c1fc581aba7dedea80877a9",
+  "reference": "https://www.loc.gov/standards/datetime/edtf.html"
+}

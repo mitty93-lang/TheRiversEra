@@ -1832,6 +1832,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb1b40d2658376a85cd3a2d79463f53e16490330/releases/RE-ATHOS-MEDIAN-001/MedianInterval-v0.1.0.zip",
       "sha256": "f5ccaa442a0a05053e3d6b7ed2429971be7ae082cc97eb1fcb2f80379fead0db",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ARCHIVE-DATE-001",
+      "name": "ArchiveWindow",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-DATE-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip",
+      "project_page": "projects/archivewindow/README.md",
+      "version_page": "releases/RE-ARCHIVE-DATE-001/v0.1.0/README.md",
+      "evidence": "Date-only EDTF archival metadata review with possible and guaranteed bounds.",
+      "tests": 4,
+      "artifact_commit": "443ed914848b8463d185653a7f9335239cd6bb5b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/443ed914848b8463d185653a7f9335239cd6bb5b/releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip",
+      "sha256": "a97bc2dfea5b73e4e5731822d82de31277f0c5977e0c966a1db2d3db3954a5e6",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
