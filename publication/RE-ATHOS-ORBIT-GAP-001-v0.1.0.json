@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-GAP-001",
+  "version": "0.1.0",
+  "name": "OrbitGap",
+  "source": "releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip",
+  "project_page": "projects/orbitgap/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0/README.md",
+  "evidence": "Compute minimum initial energy for one contiguous generation outage of a specified duration.",
+  "tests": 4,
+  "artifact_commit": "257b12b534bec0a74f1c3226d544237a6404d62c",
+  "sha256": "6bd1029e00166531db44600c0383820ccf0ae7976631700aab41db9d14853fc0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 8148
+}

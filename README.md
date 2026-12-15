@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [BellRepeat v0.1.0](releases/RE-QUANTUM-REPEAT-001/v0.1.0/README.md) Measures how persistent classical communication errors change the benefit of repeating teleportation correction bits. Three copies reach 0.9063 average fidelity under persistence versus 0.9546 with independent errors; independently verified by path enumeration and binomial controls. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/358a32fc15a0baf4172a0962fa8b8c11d286fa0a/releases/RE-QUANTUM-REPEAT-001/BellRepeat-v0.1.0.zip).
+**Latest release:** [OrbitGap v0.1.0](releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0/README.md) Compute minimum initial energy for one contiguous generation outage of a specified duration. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip).
+
+**Previous release:** [BellRepeat v0.1.0](releases/RE-QUANTUM-REPEAT-001/v0.1.0/README.md) Measures how persistent classical communication errors change the benefit of repeating teleportation correction bits. Three copies reach 0.9063 average fidelity under persistence versus 0.9546 with independent errors; independently verified by path enumeration and binomial controls. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/358a32fc15a0baf4172a0962fa8b8c11d286fa0a/releases/RE-QUANTUM-REPEAT-001/BellRepeat-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -92,10 +94,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (168 entries)</summary>
+<summary>Expand complete project directory (169 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitGap](projects/orbitgap/README.md) | Compute minimum initial energy for one contiguous generation outage of a specified duration. | 6,561 outage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip) |
 | [OrbitDrop](projects/orbitdrop/README.md) | Compute the minimum starting reserve that tolerates loss of any one generation step. | 6,561 outage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-DROP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e6bfc609c8f94f00f7aed405a69874a3fda2536c/releases/RE-ATHOS-ORBIT-DROP-001/OrbitDrop-v0.1.0.zip) |
 | [TetherForge](projects/tetherforge/README.md) | An Earth space-elevator tether calculator for comparing material strength, density and taper | Analytic model checked against numerical integration | [v0.1.0](releases/RE-SPACE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d0c3d14101aefba9e2d3eb791e46181e429481b4/releases/RE-SPACE-001/TetherForge-v0.1.0.zip) |
 | [SunLedger](projects/sunledger/README.md) | Calculates orbital eclipse, sunlight and collector energy. At 400 km and zero beta angle, 61.0% of an orbit is sunlit. | 13 package tests | [v0.1.0](releases/RE-SPACE-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/142fd8891f3134acd68181b61bb9b8f7ab7e9325/releases/RE-SPACE-002/SunLedger-v0.1.0.zip) |
@@ -339,3 +342,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitCapacity v0.1.0**. Calculate the minimum capacity for fixed demand in an ideal reservoir. [Source](releases/RE-ATHOS-ORBIT-CAPACITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc6debc622b5142b4cac19faccfa61a931e1e7e6/releases/RE-ATHOS-ORBIT-CAPACITY-001/OrbitCapacity-v0.1.0.zip).
 
 - **OrbitDrop v0.1.0**. Compute the minimum starting reserve that tolerates loss of any one generation step. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/e6bfc609c8f94f00f7aed405a69874a3fda2536c/releases/RE-ATHOS-ORBIT-DROP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e6bfc609c8f94f00f7aed405a69874a3fda2536c/releases/RE-ATHOS-ORBIT-DROP-001/OrbitDrop-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-DROP-001-v0.1.0.json).
+
+- **OrbitGap v0.1.0**. Compute minimum initial energy for one contiguous generation outage of a specified duration. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-GAP-001-v0.1.0.json).
