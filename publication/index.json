@@ -1982,6 +1982,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e4894801cc9f257b7eb91f35c793708e17d8525/releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip",
       "sha256": "a8b3282a534ff4468922ef29c1b24aec38170db44f9dd2078507597cd07bdd7a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-MASS-AIR-001",
+      "name": "AirMassCorrection",
+      "version": "0.1.0",
+      "source": "releases/RE-MASS-AIR-001/v0.1.0",
+      "archive": "releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip",
+      "project_page": "projects/airmasscorrection/README.md",
+      "version_page": "releases/RE-MASS-AIR-001/v0.1.0/README.md",
+      "evidence": "Audit archived mass readings against exact equal-force air buoyancy.",
+      "tests": 3,
+      "artifact_commit": "bd0a61056e1c48ceca1e135a0d0c3a847ec548be",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd0a61056e1c48ceca1e135a0d0c3a847ec548be/releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip",
+      "sha256": "801359f6074e24692e2b2e316a768d12fbaf786c374ae384ea7d121566ff3b95",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

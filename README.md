@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [PartitionWitness v0.1.0](releases/RE-ATHOS-PARTITIONS-001/v0.1.0/README.md) Exact integer partition counts with allowed sizes and distinct-mode controls. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e4894801cc9f257b7eb91f35c793708e17d8525/releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip).
+**Latest release:** [AirMassCorrection v0.1.0](releases/RE-MASS-AIR-001/v0.1.0/README.md) Audit archived mass readings against exact equal-force air buoyancy. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd0a61056e1c48ceca1e135a0d0c3a847ec548be/releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [AirMassCorrection](projects/airmasscorrection/README.md) | Audit archived mass readings against exact equal-force air buoyancy. | 3 tests | [v0.1.0](releases/RE-MASS-AIR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd0a61056e1c48ceca1e135a0d0c3a847ec548be/releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip) |
 | [PartitionWitness](projects/partitionwitness/README.md) | Exact integer partition counts with allowed sizes and distinct-mode controls. | 3 tests | [v0.1.0](releases/RE-ATHOS-PARTITIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e4894801cc9f257b7eb91f35c793708e17d8525/releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip) |
 | [GrainMassBalance](projects/grainmassbalance/README.md) | Check saved grain weights against exact water-only mass balance. | 3 tests | [v0.1.0](releases/RE-GRAIN-MASS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1cc92054c4b9faba1c4b5d07ddf17bc9bd90d130/releases/RE-GRAIN-MASS-001/GrainMassBalance-v0.1.0.zip) |
 | [TriBandProof](projects/tribandproof/README.md) | Exact tridiagonal solving with strict diagonal dominance and verified residuals. | 3 tests | [v0.1.0](releases/RE-ATHOS-TRIBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2897f93d398f942f1304bff36a5927b114a94056/releases/RE-ATHOS-TRIBAND-001/TriBandProof-v0.1.0.zip) |
@@ -51,7 +52,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (131 entries)</summary>
+<summary>Expand complete project directory (132 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -233,6 +234,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [TriBandProof](projects/tribandproof/README.md) | Exact tridiagonal solving with strict diagonal dominance and verified residuals. | 3 tests | [v0.1.0](releases/RE-ATHOS-TRIBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2897f93d398f942f1304bff36a5927b114a94056/releases/RE-ATHOS-TRIBAND-001/TriBandProof-v0.1.0.zip) |
 | [GrainMassBalance](projects/grainmassbalance/README.md) | Check saved grain weights against exact water-only mass balance. | 3 tests | [v0.1.0](releases/RE-GRAIN-MASS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1cc92054c4b9faba1c4b5d07ddf17bc9bd90d130/releases/RE-GRAIN-MASS-001/GrainMassBalance-v0.1.0.zip) |
 | [PartitionWitness](projects/partitionwitness/README.md) | Exact integer partition counts with allowed sizes and distinct-mode controls. | 3 tests | [v0.1.0](releases/RE-ATHOS-PARTITIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e4894801cc9f257b7eb91f35c793708e17d8525/releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip) |
+| [AirMassCorrection](projects/airmasscorrection/README.md) | Audit archived mass readings against exact equal-force air buoyancy. | 3 tests | [v0.1.0](releases/RE-MASS-AIR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd0a61056e1c48ceca1e135a0d0c3a847ec548be/releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip) |
 
 </details>
 
