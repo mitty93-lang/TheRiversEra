@@ -1,0 +1,1 @@
+3,905 exhaustive integer schedule comparisons against independent reachable-state oracle; reconstructed dispatch, all witnesses, wraparound and precision rejection tested.

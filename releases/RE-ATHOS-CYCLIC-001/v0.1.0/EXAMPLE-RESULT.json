@@ -1,0 +1,21 @@
+{
+  "feasible": true,
+  "net_mwh": 0,
+  "min_capacity_mwh": 250,
+  "binding_interval": {
+    "start": 2,
+    "length": 2,
+    "wraps": true
+  },
+  "boundary_storage_mwh": [
+    125,
+    0,
+    250,
+    125
+  ],
+  "curtailed_mwh": [
+    0,
+    0,
+    0
+  ]
+}

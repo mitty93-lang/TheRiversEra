@@ -1,0 +1,8 @@
+test_impossible_and_invalid (test_cyclicreserve.CycleTests.test_impossible_and_invalid) ... ok
+test_oracle_and_witness (test_cyclicreserve.CycleTests.test_oracle_and_witness) ... ok
+test_wrapping_and_decimals (test_cyclicreserve.CycleTests.test_wrapping_and_decimals) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.084s
+
+OK
