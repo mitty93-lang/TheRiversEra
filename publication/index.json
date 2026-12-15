@@ -2042,6 +2042,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f8116877e49a66486395114588f81fa864ff234/releases/RE-ARCHIVE-ISBN-001/BookIDReview-v0.1.0.zip",
       "sha256": "be50a0748b423a061a0e0210613c140a9f096ac7ec346a56b5ea2bd07215cee2",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-CROSSRATIO-001",
+      "name": "CrossRatioWitness",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-CROSSRATIO-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-CROSSRATIO-001/CrossRatioWitness-v0.1.0.zip",
+      "project_page": "projects/crossratiowitness/README.md",
+      "version_page": "releases/RE-ATHOS-CROSSRATIO-001/v0.1.0/README.md",
+      "evidence": "Compare ordered projective line quartets using exact cross-ratios.",
+      "tests": 3,
+      "artifact_commit": "ba5dac26171cbf4d28161f44345ec71b193105b6",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba5dac26171cbf4d28161f44345ec71b193105b6/releases/RE-ATHOS-CROSSRATIO-001/CrossRatioWitness-v0.1.0.zip",
+      "sha256": "7520d3cf7a6b015442ecdb9bfa098c2b49462e3d3d18e384f2b44375d9131fd7",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

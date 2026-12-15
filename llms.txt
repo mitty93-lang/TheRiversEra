@@ -269,3 +269,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - **OrbitLoadCeiling v0.1.0** finds the maximum constant demand for an ideal reservoir schedule. [Method](releases/RE-ATHOS-ORBIT-LOAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/865f52b11af16f1a9995f2a919232dcda03373c1/releases/RE-ATHOS-ORBIT-LOAD-001/OrbitLoadCeiling-v0.1.0.zip).
 
 - BookIDReview: Offline ISBN transcription checks and cross-form duplicate grouping. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f8116877e49a66486395114588f81fa864ff234/releases/RE-ARCHIVE-ISBN-001/BookIDReview-v0.1.0.zip
+
+- CrossRatioWitness: Compare ordered projective line quartets using exact cross-ratios. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba5dac26171cbf4d28161f44345ec71b193105b6/releases/RE-ATHOS-CROSSRATIO-001/CrossRatioWitness-v0.1.0.zip

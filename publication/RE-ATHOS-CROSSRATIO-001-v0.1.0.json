@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-CROSSRATIO-001",
+  "name": "CrossRatioWitness",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-CROSSRATIO-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-CROSSRATIO-001/CrossRatioWitness-v0.1.0.zip",
+  "project_page": "projects/crossratiowitness/README.md",
+  "version_page": "releases/RE-ATHOS-CROSSRATIO-001/v0.1.0/README.md",
+  "evidence": "Compare ordered projective line quartets using exact cross-ratios.",
+  "tests": 3,
+  "artifact_commit": "ba5dac26171cbf4d28161f44345ec71b193105b6",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba5dac26171cbf4d28161f44345ec71b193105b6/releases/RE-ATHOS-CROSSRATIO-001/CrossRatioWitness-v0.1.0.zip",
+  "sha256": "7520d3cf7a6b015442ecdb9bfa098c2b49462e3d3d18e384f2b44375d9131fd7",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T13:10:07Z",
+  "archive_bytes": 5721,
+  "expected_parent": "f535d4891a72e2ab726b0885e7587c952b819f14",
+  "reference": "https://cseweb.ucsd.edu/~alchern/teaching/CG.pdf#page=130"
+}
