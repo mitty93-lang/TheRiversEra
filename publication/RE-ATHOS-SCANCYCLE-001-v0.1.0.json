@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-SCANCYCLE-001",
+  "name": "ScanCycle",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-SCANCYCLE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip",
+  "project_page": "projects/scancycle/README.md",
+  "version_page": "releases/RE-ATHOS-SCANCYCLE-001/v0.1.0/README.md",
+  "evidence": "Derives and verifies optimal synthetic switch-scan menu order with unequal dwell times and independent retries. Cross-checked against every order in 160 configurations.",
+  "tests": 3,
+  "artifact_commit": "c7be18ff3685fa3910745a3bc0458b3fb85a23d0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip",
+  "sha256": "8d496e98de89b6ebf21ddb41c567a7b1256fa3bd9253504eaaf834d7076a6e1e",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T18:10:07Z",
+  "archive_bytes": 7105,
+  "expected_parent": "a11d972f322660762331d320c765c293be2aff3b",
+  "reference": "https://www.w3.org/TR/WCAG22/#timing-adjustable"
+}

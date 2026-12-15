@@ -2372,6 +2372,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccfaf2c603ce4c25fb0a57cae8185d583a220600/releases/RE-ACCESS-REVISION-001/SwitchReview-v0.1.0.zip",
       "sha256": "b36e3788af8ecf841a576470c520e4ee62a1de00f7f108cd73fea5b822455dbd",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-SCANCYCLE-001",
+      "name": "ScanCycle",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-SCANCYCLE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip",
+      "project_page": "projects/scancycle/README.md",
+      "version_page": "releases/RE-ATHOS-SCANCYCLE-001/v0.1.0/README.md",
+      "evidence": "Derives and verifies optimal synthetic switch-scan menu order with unequal dwell times and independent retries. Cross-checked against every order in 160 configurations.",
+      "tests": 3,
+      "artifact_commit": "c7be18ff3685fa3910745a3bc0458b3fb85a23d0",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip",
+      "sha256": "8d496e98de89b6ebf21ddb41c567a7b1256fa3bd9253504eaaf834d7076a6e1e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

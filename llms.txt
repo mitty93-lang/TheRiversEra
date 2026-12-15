@@ -315,3 +315,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - TetherInfluence: Derives closed-form point-load weights for terminal tension and modeled mass with segmented acceleration. Verified against 100 independent direct coupled RK4 solves including signed acceleration and colocated loads. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de60cffcbf840c5558fee79f48e4e7888b6e6821/releases/RE-ATHOS-TETHERGREEN-001/TetherInfluence-v0.1.0.zip
 
 - SwitchReview: Extends SwitchDraft with synthetic noise calibration and revision-bound editable previews, explicit confirmation and undo. Compared 625 event sequences with an independent state oracle. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccfaf2c603ce4c25fb0a57cae8185d583a220600/releases/RE-ACCESS-REVISION-001/SwitchReview-v0.1.0.zip
+
+- ScanCycle: Derives and verifies optimal synthetic switch-scan menu order with unequal dwell times and independent retries. Cross-checked against every order in 160 configurations. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip
