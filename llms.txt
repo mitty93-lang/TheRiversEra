@@ -265,3 +265,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - AirMassCorrection: Audit archived mass readings against exact equal-force air buoyancy. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd0a61056e1c48ceca1e135a0d0c3a847ec548be/releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip
 
 - OrthogonalWitness: Construct exact monic orthogonal polynomial bases and integral norms. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f55f52ce26e40aa62ae74a8ae2a4a7a2364f298a/releases/RE-ATHOS-BASIS-001/OrthogonalWitness-v0.1.0.zip
+
+- **OrbitLoadCeiling v0.1.0** finds the maximum constant demand for an ideal reservoir schedule. [Method](releases/RE-ATHOS-ORBIT-LOAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/865f52b11af16f1a9995f2a919232dcda03373c1/releases/RE-ATHOS-ORBIT-LOAD-001/OrbitLoadCeiling-v0.1.0.zip).
