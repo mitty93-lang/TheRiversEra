@@ -1757,6 +1757,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/694a2c30b381a2ce5598aefd11c33e5d440c4407/releases/RE-GHCN-PRECIP-001/RainMonth-v0.1.0.zip",
       "sha256": "aacc659dfc262ce6356035ec7cf65c659a88839d927f554bce2761b864e83e7d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RANK-001",
+      "name": "RankAgreement",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RANK-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-RANK-001/RankAgreement-v0.1.0.zip",
+      "project_page": "projects/rankagreement/README.md",
+      "version_page": "releases/RE-ATHOS-RANK-001/v0.1.0/README.md",
+      "evidence": "Tie-aware exact-rank association for paired observations.",
+      "tests": 3,
+      "artifact_commit": "34a11dd747bc13c347c1e5973c968a4f49a6011a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34a11dd747bc13c347c1e5973c968a4f49a6011a/releases/RE-ATHOS-RANK-001/RankAgreement-v0.1.0.zip",
+      "sha256": "85b8bf91a2aa903c042a341d948ea5f224d99b983b6b3bd4df940fb7f73f4606",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

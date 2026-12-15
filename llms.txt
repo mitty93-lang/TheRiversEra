@@ -231,3 +231,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - CircleThrough: Exact circle through three points with rational inside, outside and boundary checks. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6e599768194a9772af3f25881f135a27a2b9ba9/releases/RE-ATHOS-CIRCLE-001/CircleThrough-v0.1.0.zip
 
 - RainMonth: NOAA daily precipitation archive review with flag-aware completeness and partial totals. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/694a2c30b381a2ce5598aefd11c33e5d440c4407/releases/RE-GHCN-PRECIP-001/RainMonth-v0.1.0.zip
+
+- RankAgreement: Tie-aware exact-rank association for paired observations. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34a11dd747bc13c347c1e5973c968a4f49a6011a/releases/RE-ATHOS-RANK-001/RankAgreement-v0.1.0.zip
