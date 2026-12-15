@@ -1,0 +1,22 @@
+{
+  "vertices": 3,
+  "cofactor_root": 0,
+  "tree_weight_sum": 31,
+  "edge_queries": [
+    {
+      "index": 0,
+      "weight_sum_containing_edge": 16,
+      "weighted_fraction": "16/31"
+    },
+    {
+      "index": 1,
+      "weight_sum_containing_edge": 21,
+      "weighted_fraction": "21/31"
+    },
+    {
+      "index": 2,
+      "weight_sum_containing_edge": 25,
+      "weighted_fraction": "25/31"
+    }
+  ]
+}

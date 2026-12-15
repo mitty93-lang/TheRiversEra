@@ -1,0 +1,1 @@
+144 graph specimens, 504 cofactor roots compared to independent subset enumeration including per-edge sums, eight complete-graph counts, and loop/duplicate profile.

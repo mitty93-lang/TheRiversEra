@@ -1,0 +1,8 @@
+test_cayley (test_treecofactor.TreeTests.test_cayley) ... ok
+test_duplicates_disconnected (test_treecofactor.TreeTests.test_duplicates_disconnected) ... ok
+test_enumeration (test_treecofactor.TreeTests.test_enumeration) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.033s
+
+OK
