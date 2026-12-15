@@ -1,0 +1,1 @@
+336 independent premeasurement gate/projected branch fidelity checks; independent six-axis average and worst checks, ideal and no-communication references and invalid inputs.

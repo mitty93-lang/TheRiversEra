@@ -1,0 +1,252 @@
+{
+  "ideal": {
+    "pauli_probabilities": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "bloch_factors": [
+      "1",
+      "1",
+      "1"
+    ],
+    "entanglement_fidelity": "1",
+    "average_fidelity": "1",
+    "worst_fidelity": "1",
+    "states": [
+      {
+        "output": [
+          "1",
+          "0",
+          "0"
+        ],
+        "fidelity": "1"
+      },
+      {
+        "output": [
+          "0",
+          "1",
+          "0"
+        ],
+        "fidelity": "1"
+      },
+      {
+        "output": [
+          "0",
+          "0",
+          "1"
+        ],
+        "fidelity": "1"
+      },
+      {
+        "output": [
+          "3/5",
+          "0",
+          "4/5"
+        ],
+        "fidelity": "1"
+      }
+    ]
+  },
+  "bell_only": {
+    "pauli_probabilities": [
+      "17/20",
+      "1/20",
+      "1/20",
+      "1/20"
+    ],
+    "bloch_factors": [
+      "4/5",
+      "4/5",
+      "4/5"
+    ],
+    "entanglement_fidelity": "17/20",
+    "average_fidelity": "9/10",
+    "worst_fidelity": "9/10",
+    "states": [
+      {
+        "output": [
+          "4/5",
+          "0",
+          "0"
+        ],
+        "fidelity": "9/10"
+      },
+      {
+        "output": [
+          "0",
+          "4/5",
+          "0"
+        ],
+        "fidelity": "9/10"
+      },
+      {
+        "output": [
+          "0",
+          "0",
+          "4/5"
+        ],
+        "fidelity": "9/10"
+      },
+      {
+        "output": [
+          "12/25",
+          "0",
+          "16/25"
+        ],
+        "fidelity": "9/10"
+      }
+    ]
+  },
+  "classical_only": {
+    "pauli_probabilities": [
+      "77/100",
+      "1/20",
+      "1/20",
+      "13/100"
+    ],
+    "bloch_factors": [
+      "16/25",
+      "4/5",
+      "16/25"
+    ],
+    "entanglement_fidelity": "77/100",
+    "average_fidelity": "127/150",
+    "worst_fidelity": "41/50",
+    "states": [
+      {
+        "output": [
+          "16/25",
+          "0",
+          "0"
+        ],
+        "fidelity": "41/50"
+      },
+      {
+        "output": [
+          "0",
+          "4/5",
+          "0"
+        ],
+        "fidelity": "9/10"
+      },
+      {
+        "output": [
+          "0",
+          "0",
+          "16/25"
+        ],
+        "fidelity": "41/50"
+      },
+      {
+        "output": [
+          "48/125",
+          "0",
+          "64/125"
+        ],
+        "fidelity": "41/50"
+      }
+    ]
+  },
+  "combined": {
+    "pauli_probabilities": [
+      "333/500",
+      "9/100",
+      "9/100",
+      "77/500"
+    ],
+    "bloch_factors": [
+      "64/125",
+      "16/25",
+      "64/125"
+    ],
+    "entanglement_fidelity": "333/500",
+    "average_fidelity": "583/750",
+    "worst_fidelity": "189/250",
+    "states": [
+      {
+        "output": [
+          "64/125",
+          "0",
+          "0"
+        ],
+        "fidelity": "189/250"
+      },
+      {
+        "output": [
+          "0",
+          "16/25",
+          "0"
+        ],
+        "fidelity": "41/50"
+      },
+      {
+        "output": [
+          "0",
+          "0",
+          "64/125"
+        ],
+        "fidelity": "189/250"
+      },
+      {
+        "output": [
+          "192/625",
+          "0",
+          "256/625"
+        ],
+        "fidelity": "189/250"
+      }
+    ]
+  },
+  "no_reliable_communication": {
+    "pauli_probabilities": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "bloch_factors": [
+      "0",
+      "0",
+      "0"
+    ],
+    "entanglement_fidelity": "1/4",
+    "average_fidelity": "1/2",
+    "worst_fidelity": "1/2",
+    "states": [
+      {
+        "output": [
+          "0",
+          "0",
+          "0"
+        ],
+        "fidelity": "1/2"
+      },
+      {
+        "output": [
+          "0",
+          "0",
+          "0"
+        ],
+        "fidelity": "1/2"
+      },
+      {
+        "output": [
+          "0",
+          "0",
+          "0"
+        ],
+        "fidelity": "1/2"
+      },
+      {
+        "output": [
+          "0",
+          "0",
+          "0"
+        ],
+        "fidelity": "1/2"
+      }
+    ]
+  }
+}

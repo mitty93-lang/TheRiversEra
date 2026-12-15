@@ -1,0 +1,8 @@
+test_circuit_oracle (test_bellsignal.SignalTests.test_circuit_oracle) ... ok
+test_fixture (test_bellsignal.SignalTests.test_fixture) ... ok
+test_invalid (test_bellsignal.SignalTests.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.294s
+
+OK
