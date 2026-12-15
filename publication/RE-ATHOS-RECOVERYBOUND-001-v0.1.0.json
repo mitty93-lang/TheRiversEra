@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-ATHOS-RECOVERYBOUND-001",
+  "name": "RecoveryBound",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RECOVERYBOUND-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-RECOVERYBOUND-001/RecoveryBound-v0.1.0.zip",
+  "project_page": "projects/recoverybound/README.md",
+  "version_page": "releases/RE-ATHOS-RECOVERYBOUND-001/v0.1.0/README.md",
+  "evidence": "Finds the exact grid emergency power boundary under a finite orbital energy profile and restoration reserve. Independently verified 3125 forward reachability sets and 64 load grids.",
+  "tests": 2,
+  "artifact_commit": "96940ced80d9c18123131cccf8e212ec852087f7",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/96940ced80d9c18123131cccf8e212ec852087f7/releases/RE-ATHOS-RECOVERYBOUND-001/RecoveryBound-v0.1.0.zip",
+  "sha256": "6e18928639f156ec8d5868378282abd4fa114d2b8a6f2456e62f0f41ef4dffe3",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T22:40:07Z",
+  "archive_bytes": 6112,
+  "expected_parent": "73c47fade5de0cbc5cbee050953ea525e690805e"
+}
