@@ -1802,6 +1802,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0cebc12b2ddc4b98c4cf572e6e96c5f5edc5d1e3/releases/RE-ATHOS-HULL-001/HullWitness-v0.1.0.zip",
       "sha256": "e695f8ed03061011e4ac5151b2e887f0c82177207c08c1e30c3918f4b05e3455",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-HEAT-RATE-001",
+      "name": "HeatRateLedger",
+      "version": "0.1.0",
+      "source": "releases/RE-HEAT-RATE-001/v0.1.0",
+      "archive": "releases/RE-HEAT-RATE-001/HeatRateLedger-v0.1.0.zip",
+      "project_page": "projects/heatrateledger/README.md",
+      "version_page": "releases/RE-HEAT-RATE-001/v0.1.0/README.md",
+      "evidence": "Historical electricity heat-rate conversion and comparable annual efficiency changes.",
+      "tests": 4,
+      "artifact_commit": "bb2e47ff89ddb8eea00046f83bd4114e7c1b9ebb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bb2e47ff89ddb8eea00046f83bd4114e7c1b9ebb/releases/RE-HEAT-RATE-001/HeatRateLedger-v0.1.0.zip",
+      "sha256": "b85846f02a3d82ec8a91ec86781b4be85586a8c7c1776726fb2d27ddeb67fc02",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

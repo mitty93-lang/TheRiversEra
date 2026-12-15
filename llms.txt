@@ -237,3 +237,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - SieveDocket: Grain-size percentile audit with exact observations, bounded interpolation and unresolved cases. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3d07b067781de8c7c679f718c2bbbc4a6e5d046/releases/RE-SEDIMENT-001/SieveDocket-v0.1.0.zip
 
 - HullWitness: Exact convex outlines and areas from a saved planar point set. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0cebc12b2ddc4b98c4cf572e6e96c5f5edc5d1e3/releases/RE-ATHOS-HULL-001/HullWitness-v0.1.0.zip
+
+- HeatRateLedger: Historical electricity heat-rate conversion and comparable annual efficiency changes. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bb2e47ff89ddb8eea00046f83bd4114e7c1b9ebb/releases/RE-HEAT-RATE-001/HeatRateLedger-v0.1.0.zip
