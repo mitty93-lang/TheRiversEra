@@ -1,0 +1,38 @@
+{
+  "records": [
+    {
+      "row": 1,
+      "utc": "1985-04-12T23:20:50.52Z",
+      "source_zone": "Z",
+      "local_offset_signal": "utc_designator"
+    },
+    {
+      "row": 2,
+      "utc": "1996-12-20T00:39:57Z",
+      "source_zone": "-08:00",
+      "local_offset_signal": "numeric_offset"
+    },
+    {
+      "row": 3,
+      "utc": "1996-12-20T00:39:57Z",
+      "source_zone": "Z",
+      "local_offset_signal": "utc_designator"
+    },
+    {
+      "row": 4,
+      "utc": "1996-12-20T00:39:57Z",
+      "source_zone": "-00:00",
+      "local_offset_signal": "negative_zero"
+    }
+  ],
+  "same_instant": [
+    {
+      "utc": "1996-12-20T00:39:57Z",
+      "rows": [
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}
