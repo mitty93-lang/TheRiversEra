@@ -1,0 +1,132 @@
+{
+  "segments": 4,
+  "frontier": [
+    {
+      "capacity_j": "1400000",
+      "usable_j": "1200000",
+      "feasible": false,
+      "reason": "usable capacity",
+      "required_j": "4000000/3"
+    },
+    {
+      "capacity_j": "1600000",
+      "usable_j": "1400000",
+      "feasible": true,
+      "charge_threshold_w": "798",
+      "witness": {
+        "feasible": true,
+        "required_j": "4000000/3",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "2582500/3",
+            "curtailed_j": "6575000/27",
+            "loss_j": "2582500/27"
+          },
+          {
+            "start_j": "2582500/3",
+            "end_j": "4000000/3",
+            "curtailed_j": "0",
+            "loss_j": "52500"
+          },
+          {
+            "start_j": "4000000/3",
+            "end_j": "1600000/3",
+            "curtailed_j": "0",
+            "loss_j": "80000"
+          },
+          {
+            "start_j": "1600000/3",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "160000/3"
+          }
+        ]
+      },
+      "one_step_below": {
+        "feasible": false,
+        "reason": "cycle energy deficit"
+      }
+    },
+    {
+      "capacity_j": "1800000",
+      "usable_j": "1600000",
+      "feasible": true,
+      "charge_threshold_w": "798",
+      "witness": {
+        "feasible": true,
+        "required_j": "4000000/3",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "2582500/3",
+            "curtailed_j": "6575000/27",
+            "loss_j": "2582500/27"
+          },
+          {
+            "start_j": "2582500/3",
+            "end_j": "4000000/3",
+            "curtailed_j": "0",
+            "loss_j": "52500"
+          },
+          {
+            "start_j": "4000000/3",
+            "end_j": "1600000/3",
+            "curtailed_j": "0",
+            "loss_j": "80000"
+          },
+          {
+            "start_j": "1600000/3",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "160000/3"
+          }
+        ]
+      },
+      "one_step_below": {
+        "feasible": false,
+        "reason": "cycle energy deficit"
+      }
+    },
+    {
+      "capacity_j": "2200000",
+      "usable_j": "2000000",
+      "feasible": true,
+      "charge_threshold_w": "798",
+      "witness": {
+        "feasible": true,
+        "required_j": "4000000/3",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "2582500/3",
+            "curtailed_j": "6575000/27",
+            "loss_j": "2582500/27"
+          },
+          {
+            "start_j": "2582500/3",
+            "end_j": "4000000/3",
+            "curtailed_j": "0",
+            "loss_j": "52500"
+          },
+          {
+            "start_j": "4000000/3",
+            "end_j": "1600000/3",
+            "curtailed_j": "0",
+            "loss_j": "80000"
+          },
+          {
+            "start_j": "1600000/3",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "160000/3"
+          }
+        ]
+      },
+      "one_step_below": {
+        "feasible": false,
+        "reason": "cycle energy deficit"
+      }
+    }
+  ]
+}

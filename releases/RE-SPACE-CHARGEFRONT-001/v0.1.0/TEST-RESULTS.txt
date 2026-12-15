@@ -1,0 +1,9 @@
+test_exhaustive (test_chargefront.Tests.test_exhaustive) ... ok
+test_invalid (test_chargefront.Tests.test_invalid) ... ok
+test_planning_fixture (test_chargefront.Tests.test_planning_fixture) ... ok
+test_true_tradeoff (test_chargefront.Tests.test_true_tradeoff) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.129s
+
+OK
