@@ -1,0 +1,1 @@
+NIST tied-rank convention; 720 independent no-tie exact comparisons.
