@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-TETHERGREEN-001",
+  "name": "TetherInfluence",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-TETHERGREEN-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-TETHERGREEN-001/TetherInfluence-v0.1.0.zip",
+  "project_page": "projects/tetherinfluence/README.md",
+  "version_page": "releases/RE-ATHOS-TETHERGREEN-001/v0.1.0/README.md",
+  "evidence": "Derives closed-form point-load weights for terminal tension and modeled mass with segmented acceleration. Verified against 100 independent direct coupled RK4 solves including signed acceleration and colocated loads.",
+  "tests": 3,
+  "artifact_commit": "de60cffcbf840c5558fee79f48e4e7888b6e6821",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de60cffcbf840c5558fee79f48e4e7888b6e6821/releases/RE-ATHOS-TETHERGREEN-001/TetherInfluence-v0.1.0.zip",
+  "sha256": "1f86dcc895b294b1eca9803e9dd703a622ee73d5a1a2217ebf4f27600ab4f167",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T17:40:07Z",
+  "archive_bytes": 7515,
+  "expected_parent": "98af8da91064f773a30ffcac2c6b6b2374773565",
+  "reference": "https://ssd.jpl.nasa.gov/astro_par.html"
+}
