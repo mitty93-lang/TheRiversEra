@@ -341,3 +341,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - **OrbitGap v0.1.0**. Compute minimum initial energy for one contiguous generation outage of a specified duration. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257b12b534bec0a74f1c3226d544237a6404d62c/releases/RE-ATHOS-ORBIT-GAP-001/OrbitGap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-GAP-001-v0.1.0.json).
 
 - [ErasureSpacing](projects/erasurespacing/README.md): exact balanced spacing for simulated Markov correction erasure.
+
+- **OrbitSpill v0.1.0**. Size both starting reserve and finite storage capacity for loss of any single generation step. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/e51789b1c2151e443f887d891d0ea638904fd81c/releases/RE-ATHOS-ORBIT-SPILL-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e51789b1c2151e443f887d891d0ea638904fd81c/releases/RE-ATHOS-ORBIT-SPILL-001/OrbitSpill-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SPILL-001-v0.1.0.json).
