@@ -1,0 +1,7 @@
+{
+  "worst_loss": "1/2",
+  "threshold_a": 0,
+  "threshold_b": 1,
+  "probability_b": "5/9",
+  "deterministic_worst_loss": "41/50"
+}
