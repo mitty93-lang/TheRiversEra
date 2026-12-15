@@ -2417,6 +2417,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b50fab62aad42aaf6952ecbc3bc3c5183c4670a6/releases/RE-ATHOS-PAULIINVERSE-001/PauliInverse-v0.1.0.zip",
       "sha256": "d167d8df4324b7631a6e26a766219613b4d7f9e8b5bb96040e9911f13dec7fc0",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-QUANTUM-SHOTS-001",
+      "name": "PauliShot",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-SHOTS-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-SHOTS-001/PauliShot-v0.1.0.zip",
+      "project_page": "projects/paulishot/README.md",
+      "version_page": "releases/RE-QUANTUM-SHOTS-001/v0.1.0/README.md",
+      "evidence": "Turns synthetic finite-shot Pauli axis counts into exact conservative simultaneous confidence bounds and feasible channel witnesses. Validated with 16 independent joint coverage enumerations.",
+      "tests": 3,
+      "artifact_commit": "4fc5d27eb3951f8ed6adebf8346e22c1b2a49637",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fc5d27eb3951f8ed6adebf8346e22c1b2a49637/releases/RE-QUANTUM-SHOTS-001/PauliShot-v0.1.0.zip",
+      "sha256": "ccb7c13c9d36a8cf9fff1c8c82dafc2b9c68af04bde3585356b4904da8cfdac9",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

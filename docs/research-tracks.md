@@ -11,6 +11,8 @@ The Rivers Era develops and tests ambitious technologies through coherent resear
 | Quantum information | How accurately can shared entanglement and classical communication transfer a quantum state within a simulation? | [StateRelay](../projects/staterelay/README.md) reports ideal and noisy simulated state fidelity. The result concerns a quantum state, not matter transport. [BellSignal](../projects/bellsignal/README.md) isolates correlated classical correction flips, complete erasure and Bell resource noise and checks their effects against a second circuit implementation. |
 | Closed-loop habitats | How do conservation, recovery limits, and outages affect a habitat’s water reserve? | [HabitatWater](../projects/habitatwater/README.md) tests a water mass-balance simulation with explicit reserve and recovery outages. |
 
+[PauliShot](../projects/paulishot/README.md) extends the quantum information programme to simultaneous confidence bounds from finite simulated axis shot counts.
+
 ## Orbital energy and storage feasibility
 
 **Next evidence priority.** SunLedger establishes the time-varying energy supply and load assumptions. [OrbitReserve](../projects/orbitreserve/README.md), [OrbitLoadCeiling](../projects/orbitloadceiling/README.md) and [OrbitWitness](../projects/orbitwitness/README.md) provide ideal-storage mathematical reference cases. Those results answer reserve and demand questions under their stated ideal assumptions; they do not qualify an engineering storage design.

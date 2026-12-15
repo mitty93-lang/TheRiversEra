@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [PauliInverse v0.1.0](releases/RE-ATHOS-PAULIINVERSE-001/v0.1.0/README.md) Certifies sharp rational Pauli probability bounds from complete or missing axis fidelity intervals. Independently checked on 64 observation boxes with exact witnesses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b50fab62aad42aaf6952ecbc3bc3c5183c4670a6/releases/RE-ATHOS-PAULIINVERSE-001/PauliInverse-v0.1.0.zip).
+**Latest release:** [PauliShot v0.1.0](releases/RE-QUANTUM-SHOTS-001/v0.1.0/README.md) Turns synthetic finite-shot Pauli axis counts into exact conservative simultaneous confidence bounds and feasible channel witnesses. Validated with 16 independent joint coverage enumerations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fc5d27eb3951f8ed6adebf8346e22c1b2a49637/releases/RE-QUANTUM-SHOTS-001/PauliShot-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -24,6 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [PauliShot](projects/paulishot/README.md) | Turns synthetic finite-shot Pauli axis counts into exact conservative simultaneous confidence bounds and feasible channel witnesses. Validated with 16 independent joint coverage enumerations. | 3 tests | [v0.1.0](releases/RE-QUANTUM-SHOTS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fc5d27eb3951f8ed6adebf8346e22c1b2a49637/releases/RE-QUANTUM-SHOTS-001/PauliShot-v0.1.0.zip) |
 | [PauliInverse](projects/pauliinverse/README.md) | Certifies sharp rational Pauli probability bounds from complete or missing axis fidelity intervals. Independently checked on 64 observation boxes with exact witnesses. | 3 tests | [v0.1.0](releases/RE-ATHOS-PAULIINVERSE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b50fab62aad42aaf6952ecbc3bc3c5183c4670a6/releases/RE-ATHOS-PAULIINVERSE-001/PauliInverse-v0.1.0.zip) |
 | [BetaStorage](projects/betastorage/README.md) | Couples circular orbit eclipse geometry to the verified EclipseBuffer storage engine to quantify steady load limits under altitude and beta variation. Includes 40 independent ray comparisons. | 3 tests | [v0.1.0](releases/RE-SPACE-BETASTORAGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be4fb13c07e7d8533e57dd3ca5efc434e01abb5d/releases/RE-SPACE-BETASTORAGE-001/BetaStorage-v0.1.0.zip) |
 | [ScanCycle](projects/scancycle/README.md) | Derives and verifies optimal synthetic switch-scan menu order with unequal dwell times and independent retries. Cross-checked against every order in 160 configurations. | 3 tests | [v0.1.0](releases/RE-ATHOS-SCANCYCLE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip) |
@@ -85,7 +86,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (160 entries)</summary>
+<summary>Expand complete project directory (161 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -293,6 +294,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [ScanCycle](projects/scancycle/README.md) | Derives and verifies optimal synthetic switch-scan menu order with unequal dwell times and independent retries. Cross-checked against every order in 160 configurations. | 3 tests | [v0.1.0](releases/RE-ATHOS-SCANCYCLE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip) |
 | [BetaStorage](projects/betastorage/README.md) | Couples circular orbit eclipse geometry to the verified EclipseBuffer storage engine to quantify steady load limits under altitude and beta variation. Includes 40 independent ray comparisons. | 3 tests | [v0.1.0](releases/RE-SPACE-BETASTORAGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be4fb13c07e7d8533e57dd3ca5efc434e01abb5d/releases/RE-SPACE-BETASTORAGE-001/BetaStorage-v0.1.0.zip) |
 | [PauliInverse](projects/pauliinverse/README.md) | Certifies sharp rational Pauli probability bounds from complete or missing axis fidelity intervals. Independently checked on 64 observation boxes with exact witnesses. | 3 tests | [v0.1.0](releases/RE-ATHOS-PAULIINVERSE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b50fab62aad42aaf6952ecbc3bc3c5183c4670a6/releases/RE-ATHOS-PAULIINVERSE-001/PauliInverse-v0.1.0.zip) |
+| [PauliShot](projects/paulishot/README.md) | Turns synthetic finite-shot Pauli axis counts into exact conservative simultaneous confidence bounds and feasible channel witnesses. Validated with 16 independent joint coverage enumerations. | 3 tests | [v0.1.0](releases/RE-QUANTUM-SHOTS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fc5d27eb3951f8ed6adebf8346e22c1b2a49637/releases/RE-QUANTUM-SHOTS-001/PauliShot-v0.1.0.zip) |
 
 </details>
 
