@@ -2162,6 +2162,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f25e00386642261284e3ac7fb381bcb072a6414/releases/RE-ARCHIVE-WAV-001/PCMLedger-v0.1.0.zip",
       "sha256": "d38526013a9a6d32b772a6542ed8669039152ea0d7ccdaf2f8004c1978d7889e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-BELL-001",
+      "name": "BlockWitness",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-BELL-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-BELL-001/BlockWitness-v0.1.0.zip",
+      "project_page": "projects/blockwitness/README.md",
+      "version_page": "releases/RE-ATHOS-BELL-001/v0.1.0/README.md",
+      "evidence": "Counts groupings of distinct objects under allowable group sizes, reporting the exact number per block count. Verified using NIST Bell values and 511 independently enumerated constraint cases.",
+      "tests": 3,
+      "artifact_commit": "811875ee6667dbed345f82c8a34131aabbe4cf3e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/811875ee6667dbed345f82c8a34131aabbe4cf3e/releases/RE-ATHOS-BELL-001/BlockWitness-v0.1.0.zip",
+      "sha256": "99549b122af25bf429a83b9be300a5137e069106cd7a72a34888ec450899656e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
