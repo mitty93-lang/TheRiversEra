@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-CONVOLUTION-001",
+  "name": "MassConvolution",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-CONVOLUTION-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-CONVOLUTION-001/MassConvolution-v0.1.0.zip",
+  "project_page": "projects/massconvolution/README.md",
+  "version_page": "releases/RE-ATHOS-CONVOLUTION-001/v0.1.0/README.md",
+  "evidence": "Exact sum distribution and threshold probability for finite independent integer quantities.",
+  "tests": 4,
+  "artifact_commit": "6c889640706d31c6a949d9b345e5321c0b9ee28e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c889640706d31c6a949d9b345e5321c0b9ee28e/releases/RE-ATHOS-CONVOLUTION-001/MassConvolution-v0.1.0.zip",
+  "sha256": "e772c5c3e1129c774b41f404c68bb6380817c079d32a819280246b4b0fb7b22c",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T07:10:07Z",
+  "archive_bytes": 6320,
+  "expected_parent": "8790310cde3ab727b55b327e797231945c65a922",
+  "reference": "https://www.stat.yale.edu/~jtc5/238/materials/Probability-Book_Grinstead-Snell_2nd-ed.pdf#page=295"
+}

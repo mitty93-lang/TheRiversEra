@@ -1667,6 +1667,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip",
       "sha256": "d3f3eeebb5710bc62b751a209788ac0a3194cc044acd15562e4f0c988b104856",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-CONVOLUTION-001",
+      "name": "MassConvolution",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-CONVOLUTION-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-CONVOLUTION-001/MassConvolution-v0.1.0.zip",
+      "project_page": "projects/massconvolution/README.md",
+      "version_page": "releases/RE-ATHOS-CONVOLUTION-001/v0.1.0/README.md",
+      "evidence": "Exact sum distribution and threshold probability for finite independent integer quantities.",
+      "tests": 4,
+      "artifact_commit": "6c889640706d31c6a949d9b345e5321c0b9ee28e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c889640706d31c6a949d9b345e5321c0b9ee28e/releases/RE-ATHOS-CONVOLUTION-001/MassConvolution-v0.1.0.zip",
+      "sha256": "e772c5c3e1129c774b41f404c68bb6380817c079d32a819280246b4b0fb7b22c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

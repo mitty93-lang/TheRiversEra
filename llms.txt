@@ -219,3 +219,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - **OrbitReserve v0.1.0**. Calculate the least starting energy for a supplied ideal reservoir schedule. [Source and quick start](https://github.com/mitty93-lang/TheRiversEra/tree/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/OrbitReserve-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-RESERVE-001-v0.1.0.json).
 
 - CatchUniform: Exact lower-quarter and overall irrigation uniformity from saved catch-can readings. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip
+
+- MassConvolution: Exact sum distribution and threshold probability for finite independent integer quantities. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c889640706d31c6a949d9b345e5321c0b9ee28e/releases/RE-ATHOS-CONVOLUTION-001/MassConvolution-v0.1.0.zip
