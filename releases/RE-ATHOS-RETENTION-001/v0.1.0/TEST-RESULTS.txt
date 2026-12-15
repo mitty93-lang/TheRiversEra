@@ -1,0 +1,8 @@
+test_boundaries (test_retentionloop.Tests.test_boundaries) ... ok
+test_invalid (test_retentionloop.Tests.test_invalid) ... ok
+test_oracle (test_retentionloop.Tests.test_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.162s
+
+OK

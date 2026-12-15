@@ -1,0 +1,18 @@
+{
+  "feasible": true,
+  "minimum_capacity_wh": "500/9",
+  "capacity_deficit_wh": "0",
+  "storage_wh": [
+    "500/9",
+    "0",
+    "500/9"
+  ],
+  "curtailment_wh": [
+    "0",
+    "220/9"
+  ],
+  "leakage_wh": [
+    "50/9",
+    "0"
+  ]
+}

@@ -1,0 +1,1 @@
+1,032 independent exact saturation-branch feasibility comparisons; retained dispatch and ideal, zero, impossible and invalid cases.
