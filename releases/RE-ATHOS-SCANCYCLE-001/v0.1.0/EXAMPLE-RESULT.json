@@ -1,0 +1,42 @@
+{
+  "feasible": true,
+  "policy": "continue",
+  "optimal": {
+    "expected_ms": "7",
+    "order": [
+      "B",
+      "A"
+    ],
+    "options": [
+      {
+        "label": "B",
+        "first_attempt_ms": "1",
+        "expected_ms": "1"
+      },
+      {
+        "label": "A",
+        "first_attempt_ms": "11",
+        "expected_ms": "11"
+      }
+    ]
+  },
+  "frequency_only": {
+    "expected_ms": "52/5",
+    "order": [
+      "A",
+      "B"
+    ],
+    "options": [
+      {
+        "label": "A",
+        "first_attempt_ms": "10",
+        "expected_ms": "10"
+      },
+      {
+        "label": "B",
+        "first_attempt_ms": "11",
+        "expected_ms": "11"
+      }
+    ]
+  }
+}

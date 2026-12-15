@@ -1,0 +1,1 @@
+160 independent exhaustive permutation comparisons (6,080 order evaluations), exact Markov latency and unreachable/invalid cases.

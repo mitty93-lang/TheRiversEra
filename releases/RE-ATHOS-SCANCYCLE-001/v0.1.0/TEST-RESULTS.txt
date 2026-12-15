@@ -1,0 +1,8 @@
+test_baves (test_scancycle.Tests.test_baves) ... ok
+test_permutation_oracle (test_scancycle.Tests.test_permutation_oracle) ... ok
+test_unreachable (test_scancycle.Tests.test_unreachable) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.288s
+
+OK
