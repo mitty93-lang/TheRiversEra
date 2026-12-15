@@ -303,3 +303,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - EclipseBuffer: Extends SunLedger collection traces with finite charge/discharge rates, efficiencies and protected reserve. NASA timeline fixture sustains 672.030 W with 1,568,070 J usable storage; 1,536 state comparisons. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7a1d4031710146f40bd33a77147465bf3dd7bcf/releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip
 
 - RetentionLoop: Proves exact minimum periodic storage capacity with time-varying carryover loss and curtailment. Verified against 1,032 independent exact saturation-branch feasibility cases. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a80ec522a4bcd3a3664a7b882c3ee19cfe466b5a/releases/RE-ATHOS-RETENTION-001/RetentionLoop-v0.1.0.zip
+
+- **OrbitCapacity v0.1.0**. Calculate the minimum capacity for fixed demand in an ideal reservoir. [Source](releases/RE-ATHOS-ORBIT-CAPACITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc6debc622b5142b4cac19faccfa61a931e1e7e6/releases/RE-ATHOS-ORBIT-CAPACITY-001/OrbitCapacity-v0.1.0.zip).

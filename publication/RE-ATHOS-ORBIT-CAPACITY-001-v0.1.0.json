@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-CAPACITY-001",
+  "name": "OrbitCapacity",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-ORBIT-CAPACITY-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-CAPACITY-001/OrbitCapacity-v0.1.0.zip",
+  "project_page": "projects/orbitcapacity/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-CAPACITY-001/v0.1.0/README.md",
+  "evidence": "Minimum capacity verified across 46875 ideal storage schedules.",
+  "tests": 2,
+  "artifact_commit": "cc6debc622b5142b4cac19faccfa61a931e1e7e6",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc6debc622b5142b4cac19faccfa61a931e1e7e6/releases/RE-ATHOS-ORBIT-CAPACITY-001/OrbitCapacity-v0.1.0.zip",
+  "sha256": "b4238bb52cec8690563a237c0f21cc0ea9d53f1b0e2db96a16f456a56af196b2",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}

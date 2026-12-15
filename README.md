@@ -304,3 +304,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitLoadCeiling v0.1.0** finds the maximum constant demand for an ideal reservoir schedule. [Method](releases/RE-ATHOS-ORBIT-LOAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/865f52b11af16f1a9995f2a919232dcda03373c1/releases/RE-ATHOS-ORBIT-LOAD-001/OrbitLoadCeiling-v0.1.0.zip).
 
 - **OrbitWitness v0.1.0**. Calculate a constant demand ceiling and show the interval that rules out the next integer demand. [Source](releases/RE-ATHOS-ORBIT-WITNESS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5be8e2c04a9388941ec038833a373e4cddd9a42c/releases/RE-ATHOS-ORBIT-WITNESS-001/TheRiversEra-RE-ATHOS-ORBIT-WITNESS-001-v0.1.0.zip).
+
+- **OrbitCapacity v0.1.0**. Calculate the minimum capacity for fixed demand in an ideal reservoir. [Source](releases/RE-ATHOS-ORBIT-CAPACITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc6debc622b5142b4cac19faccfa61a931e1e7e6/releases/RE-ATHOS-ORBIT-CAPACITY-001/OrbitCapacity-v0.1.0.zip).
