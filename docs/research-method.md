@@ -2,6 +2,12 @@
 
 The Rivers Era starts with a question that a calculation or experiment can answer. It publishes the result with enough working material for another engineer to check it.
 
+## What counts as a programme milestone
+
+Start from a named [research track](research-tracks.md), identify its nearest published baseline, and state the gap that the new work closes. Publish a transferable output: a validated engineering model, an implemented prototype, a reproducible experiment, or a feasibility result that materially changes the design envelope. Record the independent comparison, adverse case, and conditions under which the result holds. A general-purpose utility belongs in the supporting inventory unless it closes a documented research gap and the release demonstrates that connection.
+
+Standalone ATHOS proofs and calculation tools retain their independent research record. A programme track may cite one as a reference method; doing so does not turn the original publication into a programme milestone.
+
 ## Evidence levels
 
 - **Calculation:** The model follows stated equations and units. Reproducible numerical results support claims about the model.

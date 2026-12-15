@@ -10,6 +10,14 @@
 
 The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious technologies. Each project starts with a question that can be tested and publishes the calculations, code, or data behind the answer. Results that rule out an approach are as useful as results that support one.
 
+## Programme roadmap
+
+- [Orbital energy and storage feasibility](docs/research-tracks.md#orbital-energy-and-storage-feasibility) — build from SunLedger’s sunlight and eclipse model toward a defensible energy and reserve budget.
+- [Space structures, human interfaces, and quantum information](docs/research-tracks.md) — each track poses a specific engineering question, identifies existing evidence, and names the next evidence threshold.
+- [Supporting tools and ATHOS methods](docs/research-tracks.md#supporting-research-inventory) — reusable tooling and independent mathematics retain their versions, evidence, and downloads; they are separate from programme milestones.
+
+A programme milestone must answer a stated research question and advance an existing track with a verified model, comparison against an independent baseline, or experimentally supported feasibility finding. The chronological directory below records all published work.
+
 ## Project directory
 
 Browse the latest indexed projects below, or expand the complete directory for every published project, evidence entry and download.
@@ -66,7 +74,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (133 entries)</summary>
+<summary>Expand complete project directory (148 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |

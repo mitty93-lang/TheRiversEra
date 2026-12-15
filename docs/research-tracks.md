@@ -1,13 +1,30 @@
 # Research tracks
 
-The repository tracks concrete engineering questions. Only released artifacts appear in the [project directory](../README.md#project-directory).
+The Rivers Era develops and tests ambitious technologies through coherent research programmes. The table connects each programme to what the repository actually demonstrates. The [release index](../publication/index.json) preserves every publication and its download.
 
-| Track | Engineering question | First useful evidence |
+| Programme | Engineering question | Evidence in this repository |
 | --- | --- | --- |
-| Space structures | How do gravity, rotation and material strength constrain an Earth space-elevator tether? | [TetherForge](../projects/tetherforge/README.md) publishes the radial load model, source and numerical cross-check. |
-| Accessibility and thought-to-code | Can a person use a deliberate input signal to propose a code edit they can inspect and approve? | An open or explicitly authorized signal source, a measurable selection baseline, an edit preview and recovery from wrong selections. |
-| Noninvasive neural interfaces | Which signal features remain reliable across sessions and users? | Offline evaluation on documented public recordings, with subject-separated tests and artifact rejection. |
-| Orbital energy systems | How do orbit, shadowing and thermal limits bound a distributed solar collector? | An energy-balance model with traceable inputs, verified units and sensitivity analysis. |
-| Quantum information | Can a simulator reproduce state transfer with shared entanglement and classical communication? | Fidelity measurements, noise and control baselines, and an explicit distinction between transferring a quantum state and moving matter. |
+| Space structures | Which gravity, rotation and material limits rule out an Earth space-elevator tether design? | [TetherForge](../projects/tetherforge/README.md) checks a radial-load and taper model against an independent numerical calculation. |
+| Orbital energy and storage | How much useful energy can a distributed solar collector deliver across sunlight, shadow, and storage losses? | [SunLedger](../projects/sunledger/README.md) models phased collection and eclipse. See the [feasibility baseline below](#orbital-energy-and-storage-feasibility). |
+| Human interfaces and thought-to-code | Can an intentional input be converted into an editable code proposal without turning uncertain signals into executed commands? | [SwitchDraft](../projects/switchdraft/README.md) establishes an explicit keyboard-input and approval baseline. That release is not evidence of neural decoding. |
+| Noninvasive neural interfaces and assistive cybernetics | What signal features remain reliable across people and sessions? | The evidence threshold is documented public recordings, subject-separated evaluation, artifact rejection, and explicit comparison to a non-neural baseline. No device or neural decoding result is credited here. |
+| Quantum information | How accurately can shared entanglement and classical communication transfer a quantum state within a simulation? | [StateRelay](../projects/staterelay/README.md) reports ideal and noisy simulated state fidelity. The result concerns a quantum state, not matter transport. |
+| Closed-loop habitats | How do conservation, recovery limits, and outages affect a habitat’s water reserve? | [HabitatWater](../projects/habitatwater/README.md) tests a water mass-balance simulation with explicit reserve and recovery outages. |
 
-The choice of an engineering question does not imply that a device exists or that a simulated design is feasible in the physical world.
+## Orbital energy and storage feasibility
+
+**Next evidence priority.** SunLedger establishes the time-varying energy supply and load assumptions. [OrbitReserve](../projects/orbitreserve/README.md), [OrbitLoadCeiling](../projects/orbitloadceiling/README.md) and [OrbitWitness](../projects/orbitwitness/README.md) provide ideal-storage mathematical reference cases. Those results answer reserve and demand questions under their stated ideal assumptions; they do not qualify an engineering storage design.
+
+The next milestone is an integrated energy balance: record a traceable eclipse and collection case, add bounded charge/discharge efficiency, finite rate and reserve limits, and check energy conservation and infeasibility against an independent reference. Report which assumptions move the feasible range and contrast the result with the exact ideal cases. This question comes before expanding the concept to collector-scale, thermal, or delivery claims.
+
+## Supporting research inventory
+
+Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
+
+- Archival and metadata review: [ArchiveWindow](../projects/archivewindow/README.md), [BookIDReview](../projects/bookidreview/README.md), [OffsetFolio](../projects/offsetfolio/README.md).
+- Data and handoff checks: [RowDocket](../projects/rowdocket/README.md), [BagDocket](../projects/bagdocket/README.md).
+- Media and publication checks: [PCMLedger](../projects/pcmledger/README.md), [FolioLinks](../projects/foliolinks/README.md), [GrayLedger](../projects/grayledger/README.md).
+
+ATHOS standalone mathematics remains a distinct research stream. Its publications can be cited as reference methods when they substantiate a named engineering question; release counts do not stand in for research milestones.
+
+See [research and evidence](research-method.md) for the acceptance standard.

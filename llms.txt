@@ -4,6 +4,8 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [Programme landing page](README.md)
 - [Research evidence standard](docs/research-method.md)
 - [Research tracks](docs/research-tracks.md)
+- [Orbital energy and storage feasibility](docs/research-tracks.md#orbital-energy-and-storage-feasibility)
+- [Supporting research inventory](docs/research-tracks.md#supporting-research-inventory)
 - [Publication index](publication/index.json)
 - [TetherForge landing page](projects/tetherforge/README.md)
 - [TetherForge v0.1.0](releases/RE-SPACE-001/v0.1.0/README.md)
