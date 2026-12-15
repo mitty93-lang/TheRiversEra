@@ -1,0 +1,8 @@
+test_ideal_and_constraints (test_eclipsebuffer.Tests.test_ideal_and_constraints) ... ok
+test_independent_reachability (test_eclipsebuffer.Tests.test_independent_reachability) ... ok
+test_nasa_fixture (test_eclipsebuffer.Tests.test_nasa_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.065s
+
+OK

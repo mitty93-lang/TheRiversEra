@@ -1,0 +1,31 @@
+{
+  "maximum_grid_load_mw": 672030,
+  "trial": {
+    "feasible": false,
+    "reason": "cycle energy deficit"
+  },
+  "boundary_at_limit": {
+    "feasible": true,
+    "required_j": "1568070",
+    "intervals": [
+      {
+        "start_j": 0,
+        "end_j": "1568070",
+        "curtailed_j": "1",
+        "loss_j": "174230"
+      },
+      {
+        "start_j": "1568070",
+        "end_j": 0,
+        "curtailed_j": "0",
+        "loss_j": "156807"
+      }
+    ]
+  },
+  "next_grid_point": {
+    "feasible": false,
+    "reason": "cycle energy deficit"
+  },
+  "reserve_j": "300000",
+  "usable_j": "1800000"
+}

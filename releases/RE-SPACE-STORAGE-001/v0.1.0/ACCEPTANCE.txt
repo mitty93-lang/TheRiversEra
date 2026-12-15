@@ -1,0 +1,1 @@
+NASA timeline; 1536 independent state search cases; closed-form load; ideal wrapping; saturation and rate negatives; exact dispatch conservation.
