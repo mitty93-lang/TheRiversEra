@@ -2177,6 +2177,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/811875ee6667dbed345f82c8a34131aabbe4cf3e/releases/RE-ATHOS-BELL-001/BlockWitness-v0.1.0.zip",
       "sha256": "99549b122af25bf429a83b9be300a5137e069106cd7a72a34888ec450899656e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ARCHIVE-EPUB-001",
+      "name": "FolioLinks",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-EPUB-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-EPUB-001/FolioLinks-v0.1.0.zip",
+      "project_page": "projects/foliolinks/README.md",
+      "version_page": "releases/RE-ARCHIVE-EPUB-001/v0.1.0/README.md",
+      "evidence": "Checks local EPUB container and package links and returns the resolved chapter reading order without extracting book contents. Cross-checked against all six orders of a W3C-structured three-chapter specimen.",
+      "tests": 3,
+      "artifact_commit": "80a885d4d83685a133afb01d0944e315f5dae320",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/80a885d4d83685a133afb01d0944e315f5dae320/releases/RE-ARCHIVE-EPUB-001/FolioLinks-v0.1.0.zip",
+      "sha256": "4e80f35ec1e183e253df0f4fe0aa8ab72709aeb942b4a0b0167c9a98f867f020",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
