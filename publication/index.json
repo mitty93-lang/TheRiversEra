@@ -1997,6 +1997,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd0a61056e1c48ceca1e135a0d0c3a847ec548be/releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip",
       "sha256": "801359f6074e24692e2b2e316a768d12fbaf786c374ae384ea7d121566ff3b95",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-BASIS-001",
+      "name": "OrthogonalWitness",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-BASIS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-BASIS-001/OrthogonalWitness-v0.1.0.zip",
+      "project_page": "projects/orthogonalwitness/README.md",
+      "version_page": "releases/RE-ATHOS-BASIS-001/v0.1.0/README.md",
+      "evidence": "Construct exact monic orthogonal polynomial bases and integral norms.",
+      "tests": 3,
+      "artifact_commit": "f55f52ce26e40aa62ae74a8ae2a4a7a2364f298a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f55f52ce26e40aa62ae74a8ae2a4a7a2364f298a/releases/RE-ATHOS-BASIS-001/OrthogonalWitness-v0.1.0.zip",
+      "sha256": "c22f3021ef8aff9642e9da0474e0f7dcbfa98317e6d047b20a1fd5065bd9a6e3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

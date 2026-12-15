@@ -263,3 +263,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - PartitionWitness: Exact integer partition counts with allowed sizes and distinct-mode controls. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e4894801cc9f257b7eb91f35c793708e17d8525/releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip
 
 - AirMassCorrection: Audit archived mass readings against exact equal-force air buoyancy. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd0a61056e1c48ceca1e135a0d0c3a847ec548be/releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip
+
+- OrthogonalWitness: Construct exact monic orthogonal polynomial bases and integral norms. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f55f52ce26e40aa62ae74a8ae2a4a7a2364f298a/releases/RE-ATHOS-BASIS-001/OrthogonalWitness-v0.1.0.zip
