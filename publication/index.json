@@ -1952,6 +1952,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2897f93d398f942f1304bff36a5927b114a94056/releases/RE-ATHOS-TRIBAND-001/TriBandProof-v0.1.0.zip",
       "sha256": "b3929a87289dd6ee8578cecbc33db87f59a0c43af87a82486c67758db49bf46f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-GRAIN-MASS-001",
+      "name": "GrainMassBalance",
+      "version": "0.1.0",
+      "source": "releases/RE-GRAIN-MASS-001/v0.1.0",
+      "archive": "releases/RE-GRAIN-MASS-001/GrainMassBalance-v0.1.0.zip",
+      "project_page": "projects/grainmassbalance/README.md",
+      "version_page": "releases/RE-GRAIN-MASS-001/v0.1.0/README.md",
+      "evidence": "Check saved grain weights against exact water-only mass balance.",
+      "tests": 3,
+      "artifact_commit": "1cc92054c4b9faba1c4b5d07ddf17bc9bd90d130",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1cc92054c4b9faba1c4b5d07ddf17bc9bd90d130/releases/RE-GRAIN-MASS-001/GrainMassBalance-v0.1.0.zip",
+      "sha256": "5db0869297b861fd91d6269ee420ff9a49e3b746a91d65c0c87323bad62e60b8",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

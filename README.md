@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [TriBandProof v0.1.0](releases/RE-ATHOS-TRIBAND-001/v0.1.0/README.md) Exact tridiagonal solving with strict diagonal dominance and verified residuals. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2897f93d398f942f1304bff36a5927b114a94056/releases/RE-ATHOS-TRIBAND-001/TriBandProof-v0.1.0.zip).
+**Latest release:** [GrainMassBalance v0.1.0](releases/RE-GRAIN-MASS-001/v0.1.0/README.md) Check saved grain weights against exact water-only mass balance. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1cc92054c4b9faba1c4b5d07ddf17bc9bd90d130/releases/RE-GRAIN-MASS-001/GrainMassBalance-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [GrainMassBalance](projects/grainmassbalance/README.md) | Check saved grain weights against exact water-only mass balance. | 3 tests | [v0.1.0](releases/RE-GRAIN-MASS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1cc92054c4b9faba1c4b5d07ddf17bc9bd90d130/releases/RE-GRAIN-MASS-001/GrainMassBalance-v0.1.0.zip) |
 | [TriBandProof](projects/tribandproof/README.md) | Exact tridiagonal solving with strict diagonal dominance and verified residuals. | 3 tests | [v0.1.0](releases/RE-ATHOS-TRIBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2897f93d398f942f1304bff36a5927b114a94056/releases/RE-ATHOS-TRIBAND-001/TriBandProof-v0.1.0.zip) |
 | [AtmosphereReplay](projects/atmospherereplay/README.md) | Offline lower-atmosphere standard pressure and temperature comparison. | 3 tests | [v0.1.0](releases/RE-ATMOS-REPLAY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0809aebb64fddfa6b7b9a8a367b930b86619207b/releases/RE-ATMOS-REPLAY-001/AtmosphereReplay-v0.1.0.zip) |
 | [VariancePartition](projects/variancepartition/README.md) | Exact within and between-group sums of squares for observed measurement groups. | 3 tests | [v0.1.0](releases/RE-ATHOS-VARPART-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a5d91c175ee5f12288eed8e8e58b3dcdd681024/releases/RE-ATHOS-VARPART-001/VariancePartition-v0.1.0.zip) |
@@ -49,7 +50,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (129 entries)</summary>
+<summary>Expand complete project directory (130 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -229,6 +230,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [VariancePartition](projects/variancepartition/README.md) | Exact within and between-group sums of squares for observed measurement groups. | 3 tests | [v0.1.0](releases/RE-ATHOS-VARPART-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a5d91c175ee5f12288eed8e8e58b3dcdd681024/releases/RE-ATHOS-VARPART-001/VariancePartition-v0.1.0.zip) |
 | [AtmosphereReplay](projects/atmospherereplay/README.md) | Offline lower-atmosphere standard pressure and temperature comparison. | 3 tests | [v0.1.0](releases/RE-ATMOS-REPLAY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0809aebb64fddfa6b7b9a8a367b930b86619207b/releases/RE-ATMOS-REPLAY-001/AtmosphereReplay-v0.1.0.zip) |
 | [TriBandProof](projects/tribandproof/README.md) | Exact tridiagonal solving with strict diagonal dominance and verified residuals. | 3 tests | [v0.1.0](releases/RE-ATHOS-TRIBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2897f93d398f942f1304bff36a5927b114a94056/releases/RE-ATHOS-TRIBAND-001/TriBandProof-v0.1.0.zip) |
+| [GrainMassBalance](projects/grainmassbalance/README.md) | Check saved grain weights against exact water-only mass balance. | 3 tests | [v0.1.0](releases/RE-GRAIN-MASS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1cc92054c4b9faba1c4b5d07ddf17bc9bd90d130/releases/RE-GRAIN-MASS-001/GrainMassBalance-v0.1.0.zip) |
 
 </details>
 
