@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrthogonalWitness v0.1.0](releases/RE-ATHOS-BASIS-001/v0.1.0/README.md) Construct exact monic orthogonal polynomial bases and integral norms. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f55f52ce26e40aa62ae74a8ae2a4a7a2364f298a/releases/RE-ATHOS-BASIS-001/OrthogonalWitness-v0.1.0.zip).
+**Latest release:** [BookIDReview v0.1.0](releases/RE-ARCHIVE-ISBN-001/v0.1.0/README.md) Offline ISBN transcription checks and cross-form duplicate grouping. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f8116877e49a66486395114588f81fa864ff234/releases/RE-ARCHIVE-ISBN-001/BookIDReview-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [BookIDReview](projects/bookidreview/README.md) | Offline ISBN transcription checks and cross-form duplicate grouping. | 4 tests | [v0.1.0](releases/RE-ARCHIVE-ISBN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f8116877e49a66486395114588f81fa864ff234/releases/RE-ARCHIVE-ISBN-001/BookIDReview-v0.1.0.zip) |
 | [OrthogonalWitness](projects/orthogonalwitness/README.md) | Construct exact monic orthogonal polynomial bases and integral norms. | 3 tests | [v0.1.0](releases/RE-ATHOS-BASIS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f55f52ce26e40aa62ae74a8ae2a4a7a2364f298a/releases/RE-ATHOS-BASIS-001/OrthogonalWitness-v0.1.0.zip) |
 | [AirMassCorrection](projects/airmasscorrection/README.md) | Audit archived mass readings against exact equal-force air buoyancy. | 3 tests | [v0.1.0](releases/RE-MASS-AIR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd0a61056e1c48ceca1e135a0d0c3a847ec548be/releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip) |
 | [PartitionWitness](projects/partitionwitness/README.md) | Exact integer partition counts with allowed sizes and distinct-mode controls. | 3 tests | [v0.1.0](releases/RE-ATHOS-PARTITIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e4894801cc9f257b7eb91f35c793708e17d8525/releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip) |
@@ -237,6 +238,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [PartitionWitness](projects/partitionwitness/README.md) | Exact integer partition counts with allowed sizes and distinct-mode controls. | 3 tests | [v0.1.0](releases/RE-ATHOS-PARTITIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e4894801cc9f257b7eb91f35c793708e17d8525/releases/RE-ATHOS-PARTITIONS-001/PartitionWitness-v0.1.0.zip) |
 | [AirMassCorrection](projects/airmasscorrection/README.md) | Audit archived mass readings against exact equal-force air buoyancy. | 3 tests | [v0.1.0](releases/RE-MASS-AIR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd0a61056e1c48ceca1e135a0d0c3a847ec548be/releases/RE-MASS-AIR-001/AirMassCorrection-v0.1.0.zip) |
 | [OrthogonalWitness](projects/orthogonalwitness/README.md) | Construct exact monic orthogonal polynomial bases and integral norms. | 3 tests | [v0.1.0](releases/RE-ATHOS-BASIS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f55f52ce26e40aa62ae74a8ae2a4a7a2364f298a/releases/RE-ATHOS-BASIS-001/OrthogonalWitness-v0.1.0.zip) |
+| [BookIDReview](projects/bookidreview/README.md) | Offline ISBN transcription checks and cross-form duplicate grouping. | 4 tests | [v0.1.0](releases/RE-ARCHIVE-ISBN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f8116877e49a66486395114588f81fa864ff234/releases/RE-ARCHIVE-ISBN-001/BookIDReview-v0.1.0.zip) |
 
 </details>
 
