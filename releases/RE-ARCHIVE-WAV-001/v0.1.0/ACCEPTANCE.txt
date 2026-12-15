@@ -1,0 +1,1 @@
+Three tests: source-derived 48-frame silent fixture, 108 independent WAVE-reader cases and all strict file prefixes rejected; exact standalone success/failure workflows.

@@ -1,0 +1,9 @@
+{
+  "channels": 2,
+  "sample_rate_hz": 48000,
+  "bits_per_sample": 16,
+  "frames": 48,
+  "duration_seconds_exact": "1/1000",
+  "audio_data_bytes": 192,
+  "top_level_chunks": 3
+}

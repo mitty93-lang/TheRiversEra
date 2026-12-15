@@ -1,0 +1,8 @@
+test_independent_wave_reader (test_pcmledger.PCMTests.test_independent_wave_reader) ... ok
+test_package_fixtures (test_pcmledger.PCMTests.test_package_fixtures) ... ok
+test_truncation (test_pcmledger.PCMTests.test_truncation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK
