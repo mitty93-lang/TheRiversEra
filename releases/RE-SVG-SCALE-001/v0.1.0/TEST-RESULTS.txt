@@ -1,0 +1,9 @@
+test_golden (test_svgviewaudit.ViewTest.test_golden) ... ok
+test_independent_anchor_alignment (test_svgviewaudit.ViewTest.test_independent_anchor_alignment) ... ok
+test_none (test_svgviewaudit.ViewTest.test_none) ... ok
+test_reject_css_layout (test_svgviewaudit.ViewTest.test_reject_css_layout) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK
