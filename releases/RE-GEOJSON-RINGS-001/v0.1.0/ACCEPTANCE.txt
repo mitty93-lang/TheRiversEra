@@ -1,0 +1,1 @@
+Published RFC winding example, 404 independent rectangle orientations, exact CLI positive and unsupported-input rejection.
