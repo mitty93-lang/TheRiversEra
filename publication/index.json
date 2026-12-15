@@ -2327,6 +2327,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip",
       "sha256": "9e05e5a3b98a224fbca49059d0d5f7dba0bf4cf2cc4962450f4b9ddd53cc5a36",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-TETHER-002",
+      "name": "TetherSegments",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-TETHER-002/v0.1.0",
+      "archive": "releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip",
+      "project_page": "projects/tethersegments/README.md",
+      "version_page": "releases/RE-SPACE-TETHER-002/v0.1.0/README.md",
+      "evidence": "Extends TetherForge to ideal segmented materials with point loads, safety-factor sweeps, minimum static taper and mass. Independently checks tension and mass against coupled RK4 integration.",
+      "tests": 3,
+      "artifact_commit": "4f851f931e31e4727a4f4a714aacf6f19189bbab",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f851f931e31e4727a4f4a714aacf6f19189bbab/releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip",
+      "sha256": "b2a5fecd07c577ff44350874ffa233ef95befe4f854ea09641111d45a664a74d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

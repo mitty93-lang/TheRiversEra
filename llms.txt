@@ -309,3 +309,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - BellSignal: Separates Bell resource noise, correlated classical correction flips and classical erasure in simulated state transfer. Verified against 336 independent gate and projection cases. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip
 
 - BellBounds: Gives sharp teleportation fidelity bounds and exact witness distributions from two classical error marginals. Verified against 875 independently enumerated marginal and Bell-resource settings. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip
+
+- TetherSegments: Extends TetherForge to ideal segmented materials with point loads, safety-factor sweeps, minimum static taper and mass. Independently checks tension and mass against coupled RK4 integration. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f851f931e31e4727a4f4a714aacf6f19189bbab/releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip

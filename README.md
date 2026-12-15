@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [BellBounds v0.1.0](releases/RE-ATHOS-BELLBOUNDS-001/v0.1.0/README.md) Gives sharp teleportation fidelity bounds and exact witness distributions from two classical error marginals. Verified against 875 independently enumerated marginal and Bell-resource settings. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip).
+**Latest release:** [TetherSegments v0.1.0](releases/RE-SPACE-TETHER-002/v0.1.0/README.md) Extends TetherForge to ideal segmented materials with point loads, safety-factor sweeps, minimum static taper and mass. Independently checks tension and mass against coupled RK4 integration. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f851f931e31e4727a4f4a714aacf6f19189bbab/releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -24,6 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [TetherSegments](projects/tethersegments/README.md) | Extends TetherForge to ideal segmented materials with point loads, safety-factor sweeps, minimum static taper and mass. Independently checks tension and mass against coupled RK4 integration. | 3 tests | [v0.1.0](releases/RE-SPACE-TETHER-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f851f931e31e4727a4f4a714aacf6f19189bbab/releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip) |
 | [BellBounds](projects/bellbounds/README.md) | Gives sharp teleportation fidelity bounds and exact witness distributions from two classical error marginals. Verified against 875 independently enumerated marginal and Bell-resource settings. | 3 tests | [v0.1.0](releases/RE-ATHOS-BELLBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip) |
 | [BellSignal](projects/bellsignal/README.md) | Separates Bell resource noise, correlated classical correction flips and classical erasure in simulated state transfer. Verified against 336 independent gate and projection cases. | 3 tests | [v0.1.0](releases/RE-QUANTUM-CORRECTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip) |
 | [RetentionLoop](projects/retentionloop/README.md) | Proves exact minimum periodic storage capacity with time-varying carryover loss and curtailment. Verified against 1,032 independent exact saturation-branch feasibility cases. | 3 tests | [v0.1.0](releases/RE-ATHOS-RETENTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a80ec522a4bcd3a3664a7b882c3ee19cfe466b5a/releases/RE-ATHOS-RETENTION-001/RetentionLoop-v0.1.0.zip) |
@@ -79,7 +80,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (154 entries)</summary>
+<summary>Expand complete project directory (155 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -281,6 +282,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [RetentionLoop](projects/retentionloop/README.md) | Proves exact minimum periodic storage capacity with time-varying carryover loss and curtailment. Verified against 1,032 independent exact saturation-branch feasibility cases. | 3 tests | [v0.1.0](releases/RE-ATHOS-RETENTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a80ec522a4bcd3a3664a7b882c3ee19cfe466b5a/releases/RE-ATHOS-RETENTION-001/RetentionLoop-v0.1.0.zip) |
 | [BellSignal](projects/bellsignal/README.md) | Separates Bell resource noise, correlated classical correction flips and classical erasure in simulated state transfer. Verified against 336 independent gate and projection cases. | 3 tests | [v0.1.0](releases/RE-QUANTUM-CORRECTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e99c8cf9ac79db23dddcbcc2035621e6064484eb/releases/RE-QUANTUM-CORRECTION-001/BellSignal-v0.1.0.zip) |
 | [BellBounds](projects/bellbounds/README.md) | Gives sharp teleportation fidelity bounds and exact witness distributions from two classical error marginals. Verified against 875 independently enumerated marginal and Bell-resource settings. | 3 tests | [v0.1.0](releases/RE-ATHOS-BELLBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/55eb5018ef0ebeae524afced957ec5dd21029ca5/releases/RE-ATHOS-BELLBOUNDS-001/BellBounds-v0.1.0.zip) |
+| [TetherSegments](projects/tethersegments/README.md) | Extends TetherForge to ideal segmented materials with point loads, safety-factor sweeps, minimum static taper and mass. Independently checks tension and mass against coupled RK4 integration. | 3 tests | [v0.1.0](releases/RE-SPACE-TETHER-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f851f931e31e4727a4f4a714aacf6f19189bbab/releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip) |
 
 </details>
 

@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-SPACE-TETHER-002",
+  "name": "TetherSegments",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-TETHER-002/v0.1.0",
+  "archive": "releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip",
+  "project_page": "projects/tethersegments/README.md",
+  "version_page": "releases/RE-SPACE-TETHER-002/v0.1.0/README.md",
+  "evidence": "Extends TetherForge to ideal segmented materials with point loads, safety-factor sweeps, minimum static taper and mass. Independently checks tension and mass against coupled RK4 integration.",
+  "tests": 3,
+  "artifact_commit": "4f851f931e31e4727a4f4a714aacf6f19189bbab",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f851f931e31e4727a4f4a714aacf6f19189bbab/releases/RE-SPACE-TETHER-002/TetherSegments-v0.1.0.zip",
+  "sha256": "b2a5fecd07c577ff44350874ffa233ef95befe4f854ea09641111d45a664a74d",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T17:20:00Z",
+  "archive_bytes": 8354,
+  "expected_parent": "8e8262cb02bececa21a065afd4b1453fbfd3f1d5",
+  "reference": "https://ssd.jpl.nasa.gov/astro_par.html"
+}
