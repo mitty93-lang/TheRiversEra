@@ -2072,6 +2072,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/356d56f1a493ed3103a0b0e020528c64b5c0b62c/releases/RE-ARCHIVE-OFFSET-001/OffsetFolio-v0.1.0.zip",
       "sha256": "26872295fc22bea99cc36b89f13aa5af9ccbaf395804f016bff682ca80f33928",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-FAREY-001",
+      "name": "FareyWitness",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-FAREY-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-FAREY-001/FareyWitness-v0.1.0.zip",
+      "project_page": "projects/fareywitness/README.md",
+      "version_page": "releases/RE-ATHOS-FAREY-001/v0.1.0/README.md",
+      "evidence": "Counts distinct reduced ratios inside an exact interval under a denominator limit and reports the nearest outside witnesses. Independently verifies 52 complete Farey sequences and 840 interval queries against enumeration.",
+      "tests": 3,
+      "artifact_commit": "8836e2e9c026abf400121e1d7205dab8205c5849",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8836e2e9c026abf400121e1d7205dab8205c5849/releases/RE-ATHOS-FAREY-001/FareyWitness-v0.1.0.zip",
+      "sha256": "eba996586041efa57250fbc6849b4811f5096a88c4f991589965fcff45df62d7",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

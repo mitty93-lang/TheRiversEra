@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-FAREY-001",
+  "name": "FareyWitness",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-FAREY-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-FAREY-001/FareyWitness-v0.1.0.zip",
+  "project_page": "projects/fareywitness/README.md",
+  "version_page": "releases/RE-ATHOS-FAREY-001/v0.1.0/README.md",
+  "evidence": "Counts distinct reduced ratios inside an exact interval under a denominator limit and reports the nearest outside witnesses. Independently verifies 52 complete Farey sequences and 840 interval queries against enumeration.",
+  "tests": 3,
+  "artifact_commit": "8836e2e9c026abf400121e1d7205dab8205c5849",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8836e2e9c026abf400121e1d7205dab8205c5849/releases/RE-ATHOS-FAREY-001/FareyWitness-v0.1.0.zip",
+  "sha256": "eba996586041efa57250fbc6849b4811f5096a88c4f991589965fcff45df62d7",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T13:40:07Z",
+  "archive_bytes": 6345,
+  "expected_parent": "913d93759d4bb7283bb439b94d9efebbe0cfbf61",
+  "reference": "https://www.nature.com/articles/s41598-021-99545-w"
+}
