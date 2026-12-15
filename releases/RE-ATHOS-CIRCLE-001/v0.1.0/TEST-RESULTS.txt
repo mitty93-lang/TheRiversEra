@@ -1,0 +1,8 @@
+test_independent_parametric_circles (test_circlethrough.ExactTest.test_independent_parametric_circles) ... ok
+test_reject_degenerate (test_circlethrough.ExactTest.test_reject_degenerate) ... ok
+test_right_triangle_hypotenuse_center (test_circlethrough.ExactTest.test_right_triangle_hypotenuse_center) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.100s
+
+OK

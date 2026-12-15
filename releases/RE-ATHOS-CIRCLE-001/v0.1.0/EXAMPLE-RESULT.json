@@ -1,0 +1,1 @@
+{"center": ["3/2", "2"], "probes": [{"squared_distance_minus_radius_squared": "0", "status": "boundary"}, {"squared_distance_minus_radius_squared": "-25/4", "status": "inside"}, {"squared_distance_minus_radius_squared": "18", "status": "outside"}], "radius_squared": "25/4"}
