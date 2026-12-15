@@ -17,6 +17,8 @@ The Rivers Era develops and tests ambitious technologies through coherent resear
 
 The integrated energy-balance milestone is now implemented in [EclipseBuffer](../projects/eclipsebuffer/README.md). Its NASA-timed illustrative case sustains 672.030 W with 1,568,070 J of usable storage. The verification standard for these cases is: record a traceable eclipse and collection case, add bounded charge/discharge efficiency, finite rate and reserve limits, and check energy conservation and infeasibility against an independent reference. Report which assumptions move the feasible range and contrast the result with the exact ideal cases. This question comes before expanding the concept to collector-scale, thermal, or delivery claims.
 
+[BetaStorage](../projects/betastorage/README.md) now couples the prior geometry and electrical storage models and checks the altitude and sunlight transition against an independent ray-crossing calculation.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

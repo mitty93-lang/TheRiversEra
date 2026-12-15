@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [ScanCycle v0.1.0](releases/RE-ATHOS-SCANCYCLE-001/v0.1.0/README.md) Derives and verifies optimal synthetic switch-scan menu order with unequal dwell times and independent retries. Cross-checked against every order in 160 configurations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip).
+**Latest release:** [BetaStorage v0.1.0](releases/RE-SPACE-BETASTORAGE-001/v0.1.0/README.md) Couples circular orbit eclipse geometry to the verified EclipseBuffer storage engine to quantify steady load limits under altitude and beta variation. Includes 40 independent ray comparisons. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be4fb13c07e7d8533e57dd3ca5efc434e01abb5d/releases/RE-SPACE-BETASTORAGE-001/BetaStorage-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -24,6 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [BetaStorage](projects/betastorage/README.md) | Couples circular orbit eclipse geometry to the verified EclipseBuffer storage engine to quantify steady load limits under altitude and beta variation. Includes 40 independent ray comparisons. | 3 tests | [v0.1.0](releases/RE-SPACE-BETASTORAGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be4fb13c07e7d8533e57dd3ca5efc434e01abb5d/releases/RE-SPACE-BETASTORAGE-001/BetaStorage-v0.1.0.zip) |
 | [ScanCycle](projects/scancycle/README.md) | Derives and verifies optimal synthetic switch-scan menu order with unequal dwell times and independent retries. Cross-checked against every order in 160 configurations. | 3 tests | [v0.1.0](releases/RE-ATHOS-SCANCYCLE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip) |
 | [SwitchReview](projects/switchreview/README.md) | Extends SwitchDraft with synthetic noise calibration and revision-bound editable previews, explicit confirmation and undo. Compared 625 event sequences with an independent state oracle. | 3 tests | [v0.1.0](releases/RE-ACCESS-REVISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccfaf2c603ce4c25fb0a57cae8185d583a220600/releases/RE-ACCESS-REVISION-001/SwitchReview-v0.1.0.zip) |
 | [TetherInfluence](projects/tetherinfluence/README.md) | Derives closed-form point-load weights for terminal tension and modeled mass with segmented acceleration. Verified against 100 independent direct coupled RK4 solves including signed acceleration and colocated loads. | 3 tests | [v0.1.0](releases/RE-ATHOS-TETHERGREEN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de60cffcbf840c5558fee79f48e4e7888b6e6821/releases/RE-ATHOS-TETHERGREEN-001/TetherInfluence-v0.1.0.zip) |
@@ -83,7 +84,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (158 entries)</summary>
+<summary>Expand complete project directory (159 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -289,6 +290,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [TetherInfluence](projects/tetherinfluence/README.md) | Derives closed-form point-load weights for terminal tension and modeled mass with segmented acceleration. Verified against 100 independent direct coupled RK4 solves including signed acceleration and colocated loads. | 3 tests | [v0.1.0](releases/RE-ATHOS-TETHERGREEN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de60cffcbf840c5558fee79f48e4e7888b6e6821/releases/RE-ATHOS-TETHERGREEN-001/TetherInfluence-v0.1.0.zip) |
 | [SwitchReview](projects/switchreview/README.md) | Extends SwitchDraft with synthetic noise calibration and revision-bound editable previews, explicit confirmation and undo. Compared 625 event sequences with an independent state oracle. | 3 tests | [v0.1.0](releases/RE-ACCESS-REVISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccfaf2c603ce4c25fb0a57cae8185d583a220600/releases/RE-ACCESS-REVISION-001/SwitchReview-v0.1.0.zip) |
 | [ScanCycle](projects/scancycle/README.md) | Derives and verifies optimal synthetic switch-scan menu order with unequal dwell times and independent retries. Cross-checked against every order in 160 configurations. | 3 tests | [v0.1.0](releases/RE-ATHOS-SCANCYCLE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip) |
+| [BetaStorage](projects/betastorage/README.md) | Couples circular orbit eclipse geometry to the verified EclipseBuffer storage engine to quantify steady load limits under altitude and beta variation. Includes 40 independent ray comparisons. | 3 tests | [v0.1.0](releases/RE-SPACE-BETASTORAGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be4fb13c07e7d8533e57dd3ca5efc434e01abb5d/releases/RE-SPACE-BETASTORAGE-001/BetaStorage-v0.1.0.zip) |
 
 </details>
 

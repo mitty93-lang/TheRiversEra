@@ -2387,6 +2387,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7be18ff3685fa3910745a3bc0458b3fb85a23d0/releases/RE-ATHOS-SCANCYCLE-001/ScanCycle-v0.1.0.zip",
       "sha256": "8d496e98de89b6ebf21ddb41c567a7b1256fa3bd9253504eaaf834d7076a6e1e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-BETASTORAGE-001",
+      "name": "BetaStorage",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-BETASTORAGE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-BETASTORAGE-001/BetaStorage-v0.1.0.zip",
+      "project_page": "projects/betastorage/README.md",
+      "version_page": "releases/RE-SPACE-BETASTORAGE-001/v0.1.0/README.md",
+      "evidence": "Couples circular orbit eclipse geometry to the verified EclipseBuffer storage engine to quantify steady load limits under altitude and beta variation. Includes 40 independent ray comparisons.",
+      "tests": 3,
+      "artifact_commit": "be4fb13c07e7d8533e57dd3ca5efc434e01abb5d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be4fb13c07e7d8533e57dd3ca5efc434e01abb5d/releases/RE-SPACE-BETASTORAGE-001/BetaStorage-v0.1.0.zip",
+      "sha256": "dbd1a0c2ece745c1f2606f0eb31fd26ba4dd7192569444d1f619982f02183305",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
