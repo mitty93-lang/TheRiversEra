@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-CYCLIC-001",
+  "name": "CyclicReserve",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-CYCLIC-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip",
+  "project_page": "projects/cyclicreserve/README.md",
+  "version_page": "releases/RE-ATHOS-CYCLIC-001/v0.1.0/README.md",
+  "evidence": "Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules.",
+  "tests": 3,
+  "artifact_commit": "848141931268e058898f879e2a17e701041bdbc5",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip",
+  "sha256": "b6d971d644279ce7ed8b1e15c43df3eee7f8e1a301be8aed49f1c5db63aa39ee",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T16:10:07Z",
+  "archive_bytes": 7148,
+  "expected_parent": "771897ec057572b2f40382f949e7ef50377fe617",
+  "reference": "https://www.publications.usace.army.mil/Portals/76/Users/182/86/2486/EM_1110-2-1420.pdf#page=139"
+}

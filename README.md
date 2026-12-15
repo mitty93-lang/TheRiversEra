@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [GrayLedger v0.1.0](releases/RE-ARCHIVE-PGM-001/v0.1.0/README.md) Audits binary Netpbm grayscale raster sample depth, exact range and mean, histogram and byte digest without editing or rendering. Validated against 144 independent histogram comparisons. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afdf655dc3a7e73f692ba7d051f5bb87bd2062dd/releases/RE-ARCHIVE-PGM-001/GrayLedger-v0.1.0.zip).
+**Latest release:** [CyclicReserve v0.1.0](releases/RE-ATHOS-CYCLIC-001/v0.1.0/README.md) Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -24,6 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [CyclicReserve](projects/cyclicreserve/README.md) | Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules. | 3 tests | [v0.1.0](releases/RE-ATHOS-CYCLIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip) |
 | [GrayLedger](projects/grayledger/README.md) | Audits binary Netpbm grayscale raster sample depth, exact range and mean, histogram and byte digest without editing or rendering. Validated against 144 independent histogram comparisons. | 3 tests | [v0.1.0](releases/RE-ARCHIVE-PGM-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afdf655dc3a7e73f692ba7d051f5bb87bd2062dd/releases/RE-ARCHIVE-PGM-001/GrayLedger-v0.1.0.zip) |
 | [TreeCofactor](projects/treecofactor/README.md) | Computes exact spanning-tree total weight and per-edge shares for abstract graph examples using a Kirchhoff cofactor. Independently compared 504 cofactor roots against exhaustive subsets. | 3 tests | [v0.1.0](releases/RE-ATHOS-TREE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b33fef28067cece8ae0cc13b3b13d0d1fc793a4/releases/RE-ATHOS-TREE-001/TreeCofactor-v0.1.0.zip) |
 | [FolioLinks](projects/foliolinks/README.md) | Checks local EPUB container and package links and returns the resolved chapter reading order without extracting book contents. Cross-checked against all six orders of a W3C-structured three-chapter specimen. | 3 tests | [v0.1.0](releases/RE-ARCHIVE-EPUB-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/80a885d4d83685a133afb01d0944e315f5dae320/releases/RE-ARCHIVE-EPUB-001/FolioLinks-v0.1.0.zip) |
@@ -74,7 +75,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (148 entries)</summary>
+<summary>Expand complete project directory (149 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -271,6 +272,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [FolioLinks](projects/foliolinks/README.md) | Checks local EPUB container and package links and returns the resolved chapter reading order without extracting book contents. Cross-checked against all six orders of a W3C-structured three-chapter specimen. | 3 tests | [v0.1.0](releases/RE-ARCHIVE-EPUB-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/80a885d4d83685a133afb01d0944e315f5dae320/releases/RE-ARCHIVE-EPUB-001/FolioLinks-v0.1.0.zip) |
 | [TreeCofactor](projects/treecofactor/README.md) | Computes exact spanning-tree total weight and per-edge shares for abstract graph examples using a Kirchhoff cofactor. Independently compared 504 cofactor roots against exhaustive subsets. | 3 tests | [v0.1.0](releases/RE-ATHOS-TREE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b33fef28067cece8ae0cc13b3b13d0d1fc793a4/releases/RE-ATHOS-TREE-001/TreeCofactor-v0.1.0.zip) |
 | [GrayLedger](projects/grayledger/README.md) | Audits binary Netpbm grayscale raster sample depth, exact range and mean, histogram and byte digest without editing or rendering. Validated against 144 independent histogram comparisons. | 3 tests | [v0.1.0](releases/RE-ARCHIVE-PGM-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afdf655dc3a7e73f692ba7d051f5bb87bd2062dd/releases/RE-ARCHIVE-PGM-001/GrayLedger-v0.1.0.zip) |
+| [CyclicReserve](projects/cyclicreserve/README.md) | Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules. | 3 tests | [v0.1.0](releases/RE-ATHOS-CYCLIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip) |
 
 </details>
 
