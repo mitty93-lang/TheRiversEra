@@ -1,0 +1,8 @@
+test_exact_zero_g_boundary (test_tetherbudget.Tests.test_exact_zero_g_boundary) ... ok
+test_independent_decimal (test_tetherbudget.Tests.test_independent_decimal) ... ok
+test_invalid_and_enclosure (test_tetherbudget.Tests.test_invalid_and_enclosure) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.102s
+
+OK

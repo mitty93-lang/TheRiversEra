@@ -1,0 +1,28 @@
+{
+  "largest_proven_factor_milli": 1485,
+  "largest_possible_factor_milli": 1485,
+  "proven_candidate": {
+    "factor_milli": 1485,
+    "status": "fits",
+    "terminal_micronewton": [
+      2331836333,
+      2331836334
+    ],
+    "mass_microkg": [
+      1698669883,
+      1698669884
+    ]
+  },
+  "first_proven_excess": {
+    "factor_milli": 1486,
+    "status": "exceeds",
+    "terminal_micronewton": [
+      2332831212,
+      2332831213
+    ],
+    "mass_microkg": [
+      1700282877,
+      1700282878
+    ]
+  }
+}

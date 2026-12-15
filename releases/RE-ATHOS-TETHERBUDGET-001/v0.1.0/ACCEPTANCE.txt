@@ -1,0 +1,1 @@
+120 independent high-precision bounds checks; exact 2.500 limit/2.501 failure; invalid material case.
