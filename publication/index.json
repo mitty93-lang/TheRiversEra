@@ -2087,6 +2087,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8836e2e9c026abf400121e1d7205dab8205c5849/releases/RE-ATHOS-FAREY-001/FareyWitness-v0.1.0.zip",
       "sha256": "eba996586041efa57250fbc6849b4811f5096a88c4f991589965fcff45df62d7",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ARCHIVE-CSV-001",
+      "name": "RowDocket",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-CSV-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-CSV-001/RowDocket-v0.1.0.zip",
+      "project_page": "projects/rowdocket/README.md",
+      "version_page": "releases/RE-ARCHIVE-CSV-001/v0.1.0/README.md",
+      "evidence": "Audits CSV logical row boundaries and field counts, retaining a source digest without exporting table contents. RFC 4180 specimen and 64 independent CSV parser cross-checks.",
+      "tests": 3,
+      "artifact_commit": "1bc9a2c952aa3bb944bfde8496ec1fe7678d6c2e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bc9a2c952aa3bb944bfde8496ec1fe7678d6c2e/releases/RE-ARCHIVE-CSV-001/RowDocket-v0.1.0.zip",
+      "sha256": "361cc7f9d6c14492f898d3c60dc20a9a778811b82d6d3841ba1190e4077634d9",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
