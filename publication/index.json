@@ -2132,6 +2132,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/79be5e5071acb0fb11f7f8e9b88022df5e392df8/releases/RE-ARCHIVE-BAG-001/BagDocket-v0.1.0.zip",
       "sha256": "8a323403e6997f95804b68e272a0d1f843105b979769a273b4a790ae7cb67f14",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ZIGZAG-001",
+      "name": "ZigzagWitness",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-ZIGZAG-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ZIGZAG-001/ZigzagWitness-v0.1.0.zip",
+      "project_page": "projects/zigzagwitness/README.md",
+      "version_page": "releases/RE-ATHOS-ZIGZAG-001/v0.1.0/README.md",
+      "evidence": "Counts and retrieves exact lexicographic alternating permutations without enumeration. Validated against 16 independent secant coefficients and exhaustive ranking through size 8 in both directions.",
+      "tests": 3,
+      "artifact_commit": "8000f68f1052e6934f7fa9248a8ee42ce17413af",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8000f68f1052e6934f7fa9248a8ee42ce17413af/releases/RE-ATHOS-ZIGZAG-001/ZigzagWitness-v0.1.0.zip",
+      "sha256": "1813496cd9675ff1ee538b2fcdde000e4a02d05040c07110d26a3786c9ab5260",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
