@@ -205,3 +205,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - ResistorBin: Stock-aware resistor matching by exact worst-case tolerance for passive bench work. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7aa2df3802b081f69013f8580ac15b77f2b7ba2c/releases/RE-RESISTOR-STOCK-001/ResistorBin-v0.1.0.zip
 
 - AbsorptionDesk: Exact terminal probabilities and completion-time moments for finite transition models. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip
+
+- IntervalYield: Exact weighted scheduling for one shared room or instrument. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip

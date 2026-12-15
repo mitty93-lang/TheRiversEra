@@ -1562,6 +1562,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip",
       "sha256": "99e4fd4f72d0a1d7274ad94902ffae8f3dfdb3deccda7322117eae2265b160f4",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-INTERVAL-001",
+      "name": "IntervalYield",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-INTERVAL-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip",
+      "project_page": "projects/intervalyield/README.md",
+      "version_page": "releases/RE-ATHOS-INTERVAL-001/v0.1.0/README.md",
+      "evidence": "Exact weighted scheduling for one shared room or instrument.",
+      "tests": 3,
+      "artifact_commit": "2394ce32fdecc2974f8e89fd77feed4cc4a480ea",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip",
+      "sha256": "8966438fac67d769d50e47616ac0aab66ebdf698b3ae6f03205c2598a915f830",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

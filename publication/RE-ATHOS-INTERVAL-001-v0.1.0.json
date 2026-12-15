@@ -1,0 +1,20 @@
+{
+  "project_id": "RE-ATHOS-INTERVAL-001",
+  "name": "IntervalYield",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-INTERVAL-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip",
+  "project_page": "projects/intervalyield/README.md",
+  "version_page": "releases/RE-ATHOS-INTERVAL-001/v0.1.0/README.md",
+  "evidence": "Exact weighted scheduling for one shared room or instrument.",
+  "tests": 3,
+  "artifact_commit": "2394ce32fdecc2974f8e89fd77feed4cc4a480ea",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip",
+  "sha256": "8966438fac67d769d50e47616ac0aab66ebdf698b3ae6f03205c2598a915f830",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T05:40:07Z",
+  "intake_scope": "ATHOS independent public mathematics",
+  "archive_bytes": 5646,
+  "expected_parent": "329b747176379199ca04ef377e7b42d01d6d5d67",
+  "reference": "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/06DynamicProgrammingI-2x2.pdf"
+}

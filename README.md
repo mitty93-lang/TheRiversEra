@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [AbsorptionDesk v0.1.0](releases/RE-ATHOS-ABSORB-001/v0.1.0/README.md) Exact terminal probabilities and completion-time moments for finite transition models. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip).
+**Latest release:** [IntervalYield v0.1.0](releases/RE-ATHOS-INTERVAL-001/v0.1.0/README.md) Exact weighted scheduling for one shared room or instrument. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [IntervalYield](projects/intervalyield/README.md) | Exact weighted scheduling for one shared room or instrument. | 3 tests | [v0.1.0](releases/RE-ATHOS-INTERVAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip) |
 | [AbsorptionDesk](projects/absorptiondesk/README.md) | Exact terminal probabilities and completion-time moments for finite transition models. | 6 tests | [v0.1.0](releases/RE-ATHOS-ABSORB-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip) |
 | [ResistorBin](projects/resistorbin/README.md) | Stock-aware resistor matching by exact worst-case tolerance for passive bench work. | 6 tests | [v0.1.0](releases/RE-RESISTOR-STOCK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7aa2df3802b081f69013f8580ac15b77f2b7ba2c/releases/RE-RESISTOR-STOCK-001/ResistorBin-v0.1.0.zip) |
 | [BernsteinBounds](projects/bernsteinbounds/README.md) | Exact polynomial extrema enclosures with explicit depth-limit status. | 6 tests | [v0.1.0](releases/RE-ATHOS-RANGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786/releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip) |
@@ -23,7 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (103 entries)</summary>
+<summary>Expand complete project directory (104 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -178,6 +179,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [BernsteinBounds](projects/bernsteinbounds/README.md) | Exact polynomial extrema enclosures with explicit depth-limit status. | 6 tests | [v0.1.0](releases/RE-ATHOS-RANGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786/releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip) |
 | [ResistorBin](projects/resistorbin/README.md) | Stock-aware resistor matching by exact worst-case tolerance for passive bench work. | 6 tests | [v0.1.0](releases/RE-RESISTOR-STOCK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7aa2df3802b081f69013f8580ac15b77f2b7ba2c/releases/RE-RESISTOR-STOCK-001/ResistorBin-v0.1.0.zip) |
 | [AbsorptionDesk](projects/absorptiondesk/README.md) | Exact terminal probabilities and completion-time moments for finite transition models. | 6 tests | [v0.1.0](releases/RE-ATHOS-ABSORB-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c632c5ec66e2feb8bc54daa9378ebff28ab9d1e/releases/RE-ATHOS-ABSORB-001/AbsorptionDesk-v0.1.0.zip) |
+| [IntervalYield](projects/intervalyield/README.md) | Exact weighted scheduling for one shared room or instrument. | 3 tests | [v0.1.0](releases/RE-ATHOS-INTERVAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip) |
 
 </details>
 
