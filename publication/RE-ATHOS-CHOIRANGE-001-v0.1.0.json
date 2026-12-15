@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-ATHOS-CHOIRANGE-001",
+  "name": "ChoiRange",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-CHOIRANGE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-CHOIRANGE-001/ChoiRange-v0.1.0.zip",
+  "project_page": "projects/choirange/README.md",
+  "version_page": "releases/RE-ATHOS-CHOIRANGE-001/v0.1.0/README.md",
+  "evidence": "Certifies the full Choi negativity range under an unknown mixture of two simulated Pauli channels. Compared with independently assembled partial transposes on 64 exact cases.",
+  "tests": 1,
+  "artifact_commit": "4cbdbe61f3c6f59bddfdf303d54d45bdb2ffa95e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4cbdbe61f3c6f59bddfdf303d54d45bdb2ffa95e/releases/RE-ATHOS-CHOIRANGE-001/ChoiRange-v0.1.0.zip",
+  "sha256": "e51ad86d9065572b3b5413923f04347d83a278ce22d97606c6707604b657c9d4",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T21:40:07Z",
+  "archive_bytes": 5345,
+  "expected_parent": "c4c78204642a4e54f73c9a4b1cbd1d13c97038a8"
+}

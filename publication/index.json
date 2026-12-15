@@ -2597,6 +2597,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/64860b8424533b6d5ebf66ddcf8b6192ccfcebd4/releases/RE-HABITAT-TANKMARGIN-001/TankMargin-v0.1.0.zip",
       "sha256": "c1807c3f5500c8013fa78d7bc0ef7edd41089c4beb9041b3a4baf469f8df5472",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-CHOIRANGE-001",
+      "name": "ChoiRange",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-CHOIRANGE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-CHOIRANGE-001/ChoiRange-v0.1.0.zip",
+      "project_page": "projects/choirange/README.md",
+      "version_page": "releases/RE-ATHOS-CHOIRANGE-001/v0.1.0/README.md",
+      "evidence": "Certifies the full Choi negativity range under an unknown mixture of two simulated Pauli channels. Compared with independently assembled partial transposes on 64 exact cases.",
+      "tests": 1,
+      "artifact_commit": "4cbdbe61f3c6f59bddfdf303d54d45bdb2ffa95e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4cbdbe61f3c6f59bddfdf303d54d45bdb2ffa95e/releases/RE-ATHOS-CHOIRANGE-001/ChoiRange-v0.1.0.zip",
+      "sha256": "e51ad86d9065572b3b5413923f04347d83a278ce22d97606c6707604b657c9d4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
