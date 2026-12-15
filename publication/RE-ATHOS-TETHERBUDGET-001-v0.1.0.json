@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-TETHERBUDGET-001",
+  "name": "TetherBudget",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-TETHERBUDGET-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-TETHERBUDGET-001/TetherBudget-v0.1.0.zip",
+  "project_page": "projects/tetherbudget/README.md",
+  "version_page": "releases/RE-ATHOS-TETHERBUDGET-001/v0.1.0/README.md",
+  "evidence": "Certifies the largest safety factor on a bounded grid for an ideal static tether mass and terminal tension budget. Checked with 120 independent high-precision calculations.",
+  "tests": 3,
+  "artifact_commit": "50d5a9f3181efc674d968878b6fa1dd95fb96684",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/50d5a9f3181efc674d968878b6fa1dd95fb96684/releases/RE-ATHOS-TETHERBUDGET-001/TetherBudget-v0.1.0.zip",
+  "sha256": "5a026a51d5df94ad96e36aed0752582d9101d6b505b14143f958e18df6dd8b03",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T19:10:07Z",
+  "archive_bytes": 7539,
+  "expected_parent": "317c5c235320f8486efc670c1e53a45d3f77012c",
+  "reference": "https://ssd.jpl.nasa.gov/astro_par.html"
+}
