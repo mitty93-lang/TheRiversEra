@@ -1,0 +1,11 @@
+test_centered_control (test_bernsteinbounds.BoundsTest.test_centered_control) ... ok
+test_constant (test_bernsteinbounds.BoundsTest.test_constant) ... ok
+test_exhaustive_quadratic_extrema (test_bernsteinbounds.BoundsTest.test_exhaustive_quadratic_extrema) ... ok
+test_higher_degree_sample_check (test_bernsteinbounds.BoundsTest.test_higher_degree_sample_check) ... ok
+test_reject_zero_tolerance_floats_and_large_degree (test_bernsteinbounds.BoundsTest.test_reject_zero_tolerance_floats_and_large_degree) ... ok
+test_valid_but_unresolved (test_bernsteinbounds.BoundsTest.test_valid_but_unresolved) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.035s
+
+OK

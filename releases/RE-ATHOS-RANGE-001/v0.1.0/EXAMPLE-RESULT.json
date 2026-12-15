@@ -1,0 +1,18 @@
+{
+  "interval": [
+    "0",
+    "1"
+  ],
+  "leaf_count": 2,
+  "max_depth_reached": 1,
+  "max_enclosure": [
+    "5/16",
+    "5/16"
+  ],
+  "min_enclosure": [
+    "1/16",
+    "1/16"
+  ],
+  "tolerance": "1/1000",
+  "tolerance_met": true
+}

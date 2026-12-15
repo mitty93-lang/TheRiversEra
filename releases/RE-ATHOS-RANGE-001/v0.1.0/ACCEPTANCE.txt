@@ -1,0 +1,2 @@
+Analytic controls: centered minimum 1/16, maximum 5/16; 686 independent quadratic extreme enclosures; 258 degree-six samples.
+Extracted CLI: exact positive; unresolved exit 1 with valid reported bounds; invalid tolerance exit 2/no stdout.
