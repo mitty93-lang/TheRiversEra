@@ -1,0 +1,1 @@
+NIST Bell numbers 0–10; 511 independent allowed-size subset controls across sizes 0–8; 20 independent perfect pairing count checks.

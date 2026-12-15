@@ -1,0 +1,8 @@
+test_exhaustive (test_blockwitness.BlockTests.test_exhaustive) ... ok
+test_nist (test_blockwitness.BlockTests.test_nist) ... ok
+test_pairs_and_invalid (test_blockwitness.BlockTests.test_pairs_and_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK
