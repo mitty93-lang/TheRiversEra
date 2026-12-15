@@ -247,3 +247,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - RootWitness: Exact distinct polynomial root counts on a rational interval. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a154494b88b6dd3e74ff39845c75e3e89c72ddfa/releases/RE-ATHOS-STURM-001/RootWitness-v0.1.0.zip
 
 - RingDocket: Archived GeoJSON geography closure, winding and antimeridian-review audit. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89cbc68d8ca034da15feb93a538f9bb6f58d7660/releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip
+
+- RemainderAudit: Exact generalized congruence solutions and explicit inconsistency evidence. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/691d0103e741b8467ed144c8880958fa933ba0fc/releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip

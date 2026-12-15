@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-ATHOS-CONGRUENCE-001",
+  "name": "RemainderAudit",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-CONGRUENCE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip",
+  "project_page": "projects/remainderaudit/README.md",
+  "version_page": "releases/RE-ATHOS-CONGRUENCE-001/v0.1.0/README.md",
+  "evidence": "Exact generalized congruence solutions and explicit inconsistency evidence.",
+  "tests": 3,
+  "artifact_commit": "691d0103e741b8467ed144c8880958fa933ba0fc",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/691d0103e741b8467ed144c8880958fa933ba0fc/releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip",
+  "sha256": "0b03c33455ca3164bf0d596409d8d57299f504784a1ce901069d1f7d5ec0e194",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T10:40:07Z",
+  "archive_bytes": 5651,
+  "expected_parent": "35ccd3a5572a17a81e6e5dd47ccf5c7dd89e2437",
+  "reference": "https://archive.nptel.ac.in/content/storage2/courses/111103020/module2_lec4.pdf#page=1"
+}
