@@ -1,0 +1,8 @@
+test_degenerate_missing (test_pauliinverse.Cases.test_degenerate_missing) ... ok
+test_grid (test_pauliinverse.Cases.test_grid) ... ok
+test_invalid (test_pauliinverse.Cases.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.560s
+
+OK

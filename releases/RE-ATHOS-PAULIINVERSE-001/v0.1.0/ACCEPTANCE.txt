@@ -1,0 +1,1 @@
+64 observation boxes compared against 165 simplex grid vectors; degenerate, missing, infeasible and invalid observations; exact certificates.
