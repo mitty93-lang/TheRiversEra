@@ -217,3 +217,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - RatioBracket: Tight one-sided rational bounds and exact nearest ratio with a denominator cap. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bd658a064ccb6f8580e00519d58d39daa518218/releases/RE-ATHOS-RATIO-001/RatioBracket-v0.1.0.zip
 
 - **OrbitReserve v0.1.0**. Calculate the least starting energy for a supplied ideal reservoir schedule. [Source and quick start](https://github.com/mitty93-lang/TheRiversEra/tree/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/OrbitReserve-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-RESERVE-001-v0.1.0.json).
+
+- CatchUniform: Exact lower-quarter and overall irrigation uniformity from saved catch-can readings. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip

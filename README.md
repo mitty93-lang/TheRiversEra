@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [RatioBracket v0.1.0](releases/RE-ATHOS-RATIO-001/v0.1.0/README.md) Tight one-sided rational bounds and exact nearest ratio with a denominator cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bd658a064ccb6f8580e00519d58d39daa518218/releases/RE-ATHOS-RATIO-001/RatioBracket-v0.1.0.zip).
+**Latest release:** [CatchUniform v0.1.0](releases/RE-IRRIGATION-AUDIT-001/v0.1.0/README.md) Exact lower-quarter and overall irrigation uniformity from saved catch-can readings. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -17,6 +17,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
 | [OrbitReserve](projects/orbitreserve/README.md) | Calculate the least starting energy for a supplied ideal reservoir schedule. | 15,625 oracle schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-RESERVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/OrbitReserve-v0.1.0.zip) |
+| [CatchUniform](projects/catchuniform/README.md) | Exact lower-quarter and overall irrigation uniformity from saved catch-can readings. | 4 tests | [v0.1.0](releases/RE-IRRIGATION-AUDIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip) |
 | [RatioBracket](projects/ratiobracket/README.md) | Tight one-sided rational bounds and exact nearest ratio with a denominator cap. | 3 tests | [v0.1.0](releases/RE-ATHOS-RATIO-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bd658a064ccb6f8580e00519d58d39daa518218/releases/RE-ATHOS-RATIO-001/RatioBracket-v0.1.0.zip) |
 | [ThermistorLedger](projects/thermistorledger/README.md) | Offline resistance-to-temperature screening against a supplied NTC reference table. | 4 tests | [v0.1.0](releases/RE-NTC-LOOKUP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd925505a26b0f8a3fed9ca236ae4138e5dc8517/releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip) |
 | [TriangleTransfer](projects/triangletransfer/README.md) | Exact barycentric interpolation with explicit boundary and out-of-triangle classification. | 3 tests | [v0.1.0](releases/RE-ATHOS-BARYCENTRIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/63bd44463f8837418b45707f76ad4e88aced2629/releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip) |
@@ -29,7 +30,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (109 entries)</summary>
+<summary>Expand complete project directory (110 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -189,6 +190,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [TriangleTransfer](projects/triangletransfer/README.md) | Exact barycentric interpolation with explicit boundary and out-of-triangle classification. | 3 tests | [v0.1.0](releases/RE-ATHOS-BARYCENTRIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/63bd44463f8837418b45707f76ad4e88aced2629/releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip) |
 | [ThermistorLedger](projects/thermistorledger/README.md) | Offline resistance-to-temperature screening against a supplied NTC reference table. | 4 tests | [v0.1.0](releases/RE-NTC-LOOKUP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd925505a26b0f8a3fed9ca236ae4138e5dc8517/releases/RE-NTC-LOOKUP-001/ThermistorLedger-v0.1.0.zip) |
 | [RatioBracket](projects/ratiobracket/README.md) | Tight one-sided rational bounds and exact nearest ratio with a denominator cap. | 3 tests | [v0.1.0](releases/RE-ATHOS-RATIO-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bd658a064ccb6f8580e00519d58d39daa518218/releases/RE-ATHOS-RATIO-001/RatioBracket-v0.1.0.zip) |
+| [CatchUniform](projects/catchuniform/README.md) | Exact lower-quarter and overall irrigation uniformity from saved catch-can readings. | 4 tests | [v0.1.0](releases/RE-IRRIGATION-AUDIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip) |
 
 </details>
 

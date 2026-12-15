@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-IRRIGATION-AUDIT-001",
+  "name": "CatchUniform",
+  "version": "0.1.0",
+  "source": "releases/RE-IRRIGATION-AUDIT-001/v0.1.0",
+  "archive": "releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip",
+  "project_page": "projects/catchuniform/README.md",
+  "version_page": "releases/RE-IRRIGATION-AUDIT-001/v0.1.0/README.md",
+  "evidence": "Exact lower-quarter and overall irrigation uniformity from saved catch-can readings.",
+  "tests": 4,
+  "artifact_commit": "c3e1310bb5bbb3225f158e48225c9b96793a2400",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1310bb5bbb3225f158e48225c9b96793a2400/releases/RE-IRRIGATION-AUDIT-001/CatchUniform-v0.1.0.zip",
+  "sha256": "d3f3eeebb5710bc62b751a209788ac0a3194cc044acd15562e4f0c988b104856",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T06:50:00Z",
+  "archive_bytes": 6138,
+  "expected_parent": "fc470f8f621f8557166f6273e04a221af8f71841",
+  "reference": "https://ucanr.edu/sites/UCNFA/files/362026.pdf#page=5"
+}
