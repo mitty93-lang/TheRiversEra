@@ -1,0 +1,1 @@
+{"results": [{"diameter_mm": null, "percentile": "10", "sieve_bounds_mm": null, "status": "outside"}, {"diameter_mm": "0.125", "percentile": "50", "sieve_bounds_mm": null, "status": "observed"}, {"diameter_mm": "0.279672235520349", "percentile": "90", "sieve_bounds_mm": ["0.25", "0.35"], "status": "interpolated"}]}
