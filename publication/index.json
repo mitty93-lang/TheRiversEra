@@ -2057,6 +2057,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba5dac26171cbf4d28161f44345ec71b193105b6/releases/RE-ATHOS-CROSSRATIO-001/CrossRatioWitness-v0.1.0.zip",
       "sha256": "7520d3cf7a6b015442ecdb9bfa098c2b49462e3d3d18e384f2b44375d9131fd7",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ARCHIVE-OFFSET-001",
+      "name": "OffsetFolio",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-OFFSET-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-OFFSET-001/OffsetFolio-v0.1.0.zip",
+      "project_page": "projects/offsetfolio/README.md",
+      "version_page": "releases/RE-ARCHIVE-OFFSET-001/v0.1.0/README.md",
+      "evidence": "Normalizes archival timestamps to UTC without rounding subsecond precision, preserving source-offset designators and grouping records that denote the same instant. Reproduces the RFC 3339 worked examples and 288 independently calculated epoch conversions.",
+      "tests": 4,
+      "artifact_commit": "356d56f1a493ed3103a0b0e020528c64b5c0b62c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/356d56f1a493ed3103a0b0e020528c64b5c0b62c/releases/RE-ARCHIVE-OFFSET-001/OffsetFolio-v0.1.0.zip",
+      "sha256": "26872295fc22bea99cc36b89f13aa5af9ccbaf395804f016bff682ca80f33928",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

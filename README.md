@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [CrossRatioWitness v0.1.0](releases/RE-ATHOS-CROSSRATIO-001/v0.1.0/README.md) Compare ordered projective line quartets using exact cross-ratios. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba5dac26171cbf4d28161f44345ec71b193105b6/releases/RE-ATHOS-CROSSRATIO-001/CrossRatioWitness-v0.1.0.zip).
+**Latest release:** [OffsetFolio v0.1.0](releases/RE-ARCHIVE-OFFSET-001/v0.1.0/README.md) Normalizes archival timestamps to UTC without rounding subsecond precision, preserving source-offset designators and grouping records that denote the same instant. Reproduces the RFC 3339 worked examples and 288 independently calculated epoch conversions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/356d56f1a493ed3103a0b0e020528c64b5c0b62c/releases/RE-ARCHIVE-OFFSET-001/OffsetFolio-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OffsetFolio](projects/offsetfolio/README.md) | Normalizes archival timestamps to UTC without rounding subsecond precision, preserving source-offset designators and grouping records that denote the same instant. Reproduces the RFC 3339 worked examples and 288 independently calculated epoch conversions. | 4 tests | [v0.1.0](releases/RE-ARCHIVE-OFFSET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/356d56f1a493ed3103a0b0e020528c64b5c0b62c/releases/RE-ARCHIVE-OFFSET-001/OffsetFolio-v0.1.0.zip) |
 | [CrossRatioWitness](projects/crossratiowitness/README.md) | Compare ordered projective line quartets using exact cross-ratios. | 3 tests | [v0.1.0](releases/RE-ATHOS-CROSSRATIO-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba5dac26171cbf4d28161f44345ec71b193105b6/releases/RE-ATHOS-CROSSRATIO-001/CrossRatioWitness-v0.1.0.zip) |
 | [BookIDReview](projects/bookidreview/README.md) | Offline ISBN transcription checks and cross-form duplicate grouping. | 4 tests | [v0.1.0](releases/RE-ARCHIVE-ISBN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f8116877e49a66486395114588f81fa864ff234/releases/RE-ARCHIVE-ISBN-001/BookIDReview-v0.1.0.zip) |
 | [OrthogonalWitness](projects/orthogonalwitness/README.md) | Construct exact monic orthogonal polynomial bases and integral norms. | 3 tests | [v0.1.0](releases/RE-ATHOS-BASIS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f55f52ce26e40aa62ae74a8ae2a4a7a2364f298a/releases/RE-ATHOS-BASIS-001/OrthogonalWitness-v0.1.0.zip) |
@@ -241,6 +242,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrthogonalWitness](projects/orthogonalwitness/README.md) | Construct exact monic orthogonal polynomial bases and integral norms. | 3 tests | [v0.1.0](releases/RE-ATHOS-BASIS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f55f52ce26e40aa62ae74a8ae2a4a7a2364f298a/releases/RE-ATHOS-BASIS-001/OrthogonalWitness-v0.1.0.zip) |
 | [BookIDReview](projects/bookidreview/README.md) | Offline ISBN transcription checks and cross-form duplicate grouping. | 4 tests | [v0.1.0](releases/RE-ARCHIVE-ISBN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5f8116877e49a66486395114588f81fa864ff234/releases/RE-ARCHIVE-ISBN-001/BookIDReview-v0.1.0.zip) |
 | [CrossRatioWitness](projects/crossratiowitness/README.md) | Compare ordered projective line quartets using exact cross-ratios. | 3 tests | [v0.1.0](releases/RE-ATHOS-CROSSRATIO-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba5dac26171cbf4d28161f44345ec71b193105b6/releases/RE-ATHOS-CROSSRATIO-001/CrossRatioWitness-v0.1.0.zip) |
+| [OffsetFolio](projects/offsetfolio/README.md) | Normalizes archival timestamps to UTC without rounding subsecond precision, preserving source-offset designators and grouping records that denote the same instant. Reproduces the RFC 3339 worked examples and 288 independently calculated epoch conversions. | 4 tests | [v0.1.0](releases/RE-ARCHIVE-OFFSET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/356d56f1a493ed3103a0b0e020528c64b5c0b62c/releases/RE-ARCHIVE-OFFSET-001/OffsetFolio-v0.1.0.zip) |
 
 </details>
 
