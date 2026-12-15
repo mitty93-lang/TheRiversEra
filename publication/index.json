@@ -1742,6 +1742,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6e599768194a9772af3f25881f135a27a2b9ba9/releases/RE-ATHOS-CIRCLE-001/CircleThrough-v0.1.0.zip",
       "sha256": "e1c6348084f626373844ae46b3534bf525e98595538f0d56692d169f82d46b90",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-GHCN-PRECIP-001",
+      "name": "RainMonth",
+      "version": "0.1.0",
+      "source": "releases/RE-GHCN-PRECIP-001/v0.1.0",
+      "archive": "releases/RE-GHCN-PRECIP-001/RainMonth-v0.1.0.zip",
+      "project_page": "projects/rainmonth/README.md",
+      "version_page": "releases/RE-GHCN-PRECIP-001/v0.1.0/README.md",
+      "evidence": "NOAA daily precipitation archive review with flag-aware completeness and partial totals.",
+      "tests": 3,
+      "artifact_commit": "694a2c30b381a2ce5598aefd11c33e5d440c4407",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/694a2c30b381a2ce5598aefd11c33e5d440c4407/releases/RE-GHCN-PRECIP-001/RainMonth-v0.1.0.zip",
+      "sha256": "aacc659dfc262ce6356035ec7cf65c659a88839d927f554bce2761b864e83e7d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
