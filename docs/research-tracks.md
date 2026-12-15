@@ -21,6 +21,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [BetaStorage](../projects/betastorage/README.md) now couples the prior geometry and electrical storage models and checks the altitude and sunlight transition against an independent ray-crossing calculation.
 
+[ChargeFront](../projects/chargefront/README.md) adds exact charge-rating and capacity thresholds for a varying periodic generation and demand profile.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

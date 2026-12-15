@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [TetherBudget v0.1.0](releases/RE-ATHOS-TETHERBUDGET-001/v0.1.0/README.md) Certifies the largest safety factor on a bounded grid for an ideal static tether mass and terminal tension budget. Checked with 120 independent high-precision calculations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/50d5a9f3181efc674d968878b6fa1dd95fb96684/releases/RE-ATHOS-TETHERBUDGET-001/TetherBudget-v0.1.0.zip).
+**Latest release:** [ChargeFront v0.1.0](releases/RE-SPACE-CHARGEFRONT-001/v0.1.0/README.md) Certifies minimum charge power and usable capacity feasibility for variable periodic generation and demand traces. Includes 1250 independent state comparisons. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d79395cb07ee2acf2f978f2a63c2531fb150272/releases/RE-SPACE-CHARGEFRONT-001/ChargeFront-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -24,6 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [ChargeFront](projects/chargefront/README.md) | Certifies minimum charge power and usable capacity feasibility for variable periodic generation and demand traces. Includes 1250 independent state comparisons. | 4 tests | [v0.1.0](releases/RE-SPACE-CHARGEFRONT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d79395cb07ee2acf2f978f2a63c2531fb150272/releases/RE-SPACE-CHARGEFRONT-001/ChargeFront-v0.1.0.zip) |
 | [TetherBudget](projects/tetherbudget/README.md) | Certifies the largest safety factor on a bounded grid for an ideal static tether mass and terminal tension budget. Checked with 120 independent high-precision calculations. | 3 tests | [v0.1.0](releases/RE-ATHOS-TETHERBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/50d5a9f3181efc674d968878b6fa1dd95fb96684/releases/RE-ATHOS-TETHERBUDGET-001/TetherBudget-v0.1.0.zip) |
 | [PauliShot](projects/paulishot/README.md) | Turns synthetic finite-shot Pauli axis counts into exact conservative simultaneous confidence bounds and feasible channel witnesses. Validated with 16 independent joint coverage enumerations. | 3 tests | [v0.1.0](releases/RE-QUANTUM-SHOTS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fc5d27eb3951f8ed6adebf8346e22c1b2a49637/releases/RE-QUANTUM-SHOTS-001/PauliShot-v0.1.0.zip) |
 | [PauliInverse](projects/pauliinverse/README.md) | Certifies sharp rational Pauli probability bounds from complete or missing axis fidelity intervals. Independently checked on 64 observation boxes with exact witnesses. | 3 tests | [v0.1.0](releases/RE-ATHOS-PAULIINVERSE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b50fab62aad42aaf6952ecbc3bc3c5183c4670a6/releases/RE-ATHOS-PAULIINVERSE-001/PauliInverse-v0.1.0.zip) |
@@ -87,7 +88,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (162 entries)</summary>
+<summary>Expand complete project directory (163 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -297,6 +298,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [PauliInverse](projects/pauliinverse/README.md) | Certifies sharp rational Pauli probability bounds from complete or missing axis fidelity intervals. Independently checked on 64 observation boxes with exact witnesses. | 3 tests | [v0.1.0](releases/RE-ATHOS-PAULIINVERSE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b50fab62aad42aaf6952ecbc3bc3c5183c4670a6/releases/RE-ATHOS-PAULIINVERSE-001/PauliInverse-v0.1.0.zip) |
 | [PauliShot](projects/paulishot/README.md) | Turns synthetic finite-shot Pauli axis counts into exact conservative simultaneous confidence bounds and feasible channel witnesses. Validated with 16 independent joint coverage enumerations. | 3 tests | [v0.1.0](releases/RE-QUANTUM-SHOTS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4fc5d27eb3951f8ed6adebf8346e22c1b2a49637/releases/RE-QUANTUM-SHOTS-001/PauliShot-v0.1.0.zip) |
 | [TetherBudget](projects/tetherbudget/README.md) | Certifies the largest safety factor on a bounded grid for an ideal static tether mass and terminal tension budget. Checked with 120 independent high-precision calculations. | 3 tests | [v0.1.0](releases/RE-ATHOS-TETHERBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/50d5a9f3181efc674d968878b6fa1dd95fb96684/releases/RE-ATHOS-TETHERBUDGET-001/TetherBudget-v0.1.0.zip) |
+| [ChargeFront](projects/chargefront/README.md) | Certifies minimum charge power and usable capacity feasibility for variable periodic generation and demand traces. Includes 1250 independent state comparisons. | 4 tests | [v0.1.0](releases/RE-SPACE-CHARGEFRONT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d79395cb07ee2acf2f978f2a63c2531fb150272/releases/RE-SPACE-CHARGEFRONT-001/ChargeFront-v0.1.0.zip) |
 
 </details>
 
