@@ -89,10 +89,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (164 entries)</summary>
+<summary>Expand complete project directory (165 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitDrop](projects/orbitdrop/README.md) | Compute the minimum starting reserve that tolerates loss of any one generation step. | 6,561 outage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-DROP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e6bfc609c8f94f00f7aed405a69874a3fda2536c/releases/RE-ATHOS-ORBIT-DROP-001/OrbitDrop-v0.1.0.zip) |
 | [TetherForge](projects/tetherforge/README.md) | An Earth space-elevator tether calculator for comparing material strength, density and taper | Analytic model checked against numerical integration | [v0.1.0](releases/RE-SPACE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d0c3d14101aefba9e2d3eb791e46181e429481b4/releases/RE-SPACE-001/TetherForge-v0.1.0.zip) |
 | [SunLedger](projects/sunledger/README.md) | Calculates orbital eclipse, sunlight and collector energy. At 400 km and zero beta angle, 61.0% of an orbit is sunlit. | 13 package tests | [v0.1.0](releases/RE-SPACE-002/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/142fd8891f3134acd68181b61bb9b8f7ab7e9325/releases/RE-SPACE-002/SunLedger-v0.1.0.zip) |
 | [SwitchDraft](projects/switchdraft/README.md) | Creates an editable code draft from keyboard-only scanning; requires explicit approval before emitting text and never executes drafts. | 9 package tests | [v0.1.0](releases/RE-ACCESS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3cdead1a9daa23f0c52042eaef5399127fbe5976/releases/RE-ACCESS-001/SwitchDraft-v0.1.0.zip) |
@@ -330,3 +331,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitWitness v0.1.0**. Calculate a constant demand ceiling and show the interval that rules out the next integer demand. [Source](releases/RE-ATHOS-ORBIT-WITNESS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5be8e2c04a9388941ec038833a373e4cddd9a42c/releases/RE-ATHOS-ORBIT-WITNESS-001/TheRiversEra-RE-ATHOS-ORBIT-WITNESS-001-v0.1.0.zip).
 
 - **OrbitCapacity v0.1.0**. Calculate the minimum capacity for fixed demand in an ideal reservoir. [Source](releases/RE-ATHOS-ORBIT-CAPACITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc6debc622b5142b4cac19faccfa61a931e1e7e6/releases/RE-ATHOS-ORBIT-CAPACITY-001/OrbitCapacity-v0.1.0.zip).
+
+- **OrbitDrop v0.1.0**. Compute the minimum starting reserve that tolerates loss of any one generation step. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/e6bfc609c8f94f00f7aed405a69874a3fda2536c/releases/RE-ATHOS-ORBIT-DROP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e6bfc609c8f94f00f7aed405a69874a3fda2536c/releases/RE-ATHOS-ORBIT-DROP-001/OrbitDrop-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-DROP-001-v0.1.0.json).
