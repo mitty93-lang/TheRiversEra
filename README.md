@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [CyclicReserve v0.1.0](releases/RE-ATHOS-CYCLIC-001/v0.1.0/README.md) Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip).
+**Latest release:** [EclipseBuffer v0.1.0](releases/RE-SPACE-STORAGE-001/v0.1.0/README.md) Extends SunLedger collection traces with finite charge/discharge rates, efficiencies and protected reserve. NASA timeline fixture sustains 672.030 W with 1,568,070 J usable storage; 1,536 state comparisons. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7a1d4031710146f40bd33a77147465bf3dd7bcf/releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -24,6 +24,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [EclipseBuffer](projects/eclipsebuffer/README.md) | Extends SunLedger collection traces with finite charge/discharge rates, efficiencies and protected reserve. NASA timeline fixture sustains 672.030 W with 1,568,070 J usable storage; 1,536 state comparisons. | 3 tests | [v0.1.0](releases/RE-SPACE-STORAGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7a1d4031710146f40bd33a77147465bf3dd7bcf/releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip) |
 | [CyclicReserve](projects/cyclicreserve/README.md) | Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules. | 3 tests | [v0.1.0](releases/RE-ATHOS-CYCLIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip) |
 | [GrayLedger](projects/grayledger/README.md) | Audits binary Netpbm grayscale raster sample depth, exact range and mean, histogram and byte digest without editing or rendering. Validated against 144 independent histogram comparisons. | 3 tests | [v0.1.0](releases/RE-ARCHIVE-PGM-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afdf655dc3a7e73f692ba7d051f5bb87bd2062dd/releases/RE-ARCHIVE-PGM-001/GrayLedger-v0.1.0.zip) |
 | [TreeCofactor](projects/treecofactor/README.md) | Computes exact spanning-tree total weight and per-edge shares for abstract graph examples using a Kirchhoff cofactor. Independently compared 504 cofactor roots against exhaustive subsets. | 3 tests | [v0.1.0](releases/RE-ATHOS-TREE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b33fef28067cece8ae0cc13b3b13d0d1fc793a4/releases/RE-ATHOS-TREE-001/TreeCofactor-v0.1.0.zip) |
@@ -75,7 +76,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (149 entries)</summary>
+<summary>Expand complete project directory (150 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -273,6 +274,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [TreeCofactor](projects/treecofactor/README.md) | Computes exact spanning-tree total weight and per-edge shares for abstract graph examples using a Kirchhoff cofactor. Independently compared 504 cofactor roots against exhaustive subsets. | 3 tests | [v0.1.0](releases/RE-ATHOS-TREE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b33fef28067cece8ae0cc13b3b13d0d1fc793a4/releases/RE-ATHOS-TREE-001/TreeCofactor-v0.1.0.zip) |
 | [GrayLedger](projects/grayledger/README.md) | Audits binary Netpbm grayscale raster sample depth, exact range and mean, histogram and byte digest without editing or rendering. Validated against 144 independent histogram comparisons. | 3 tests | [v0.1.0](releases/RE-ARCHIVE-PGM-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afdf655dc3a7e73f692ba7d051f5bb87bd2062dd/releases/RE-ARCHIVE-PGM-001/GrayLedger-v0.1.0.zip) |
 | [CyclicReserve](projects/cyclicreserve/README.md) | Proves and reconstructs the exact minimum ideal periodic energy capacity using the largest circular deficit. Tested against independent reachable-state enumeration on 3905 schedules. | 3 tests | [v0.1.0](releases/RE-ATHOS-CYCLIC-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip) |
+| [EclipseBuffer](projects/eclipsebuffer/README.md) | Extends SunLedger collection traces with finite charge/discharge rates, efficiencies and protected reserve. NASA timeline fixture sustains 672.030 W with 1,568,070 J usable storage; 1,536 state comparisons. | 3 tests | [v0.1.0](releases/RE-SPACE-STORAGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7a1d4031710146f40bd33a77147465bf3dd7bcf/releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip) |
 
 </details>
 

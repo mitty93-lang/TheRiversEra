@@ -2252,6 +2252,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848141931268e058898f879e2a17e701041bdbc5/releases/RE-ATHOS-CYCLIC-001/CyclicReserve-v0.1.0.zip",
       "sha256": "b6d971d644279ce7ed8b1e15c43df3eee7f8e1a301be8aed49f1c5db63aa39ee",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-STORAGE-001",
+      "name": "EclipseBuffer",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-STORAGE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip",
+      "project_page": "projects/eclipsebuffer/README.md",
+      "version_page": "releases/RE-SPACE-STORAGE-001/v0.1.0/README.md",
+      "evidence": "Extends SunLedger collection traces with finite charge/discharge rates, efficiencies and protected reserve. NASA timeline fixture sustains 672.030 W with 1,568,070 J usable storage; 1,536 state comparisons.",
+      "tests": 3,
+      "artifact_commit": "d7a1d4031710146f40bd33a77147465bf3dd7bcf",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7a1d4031710146f40bd33a77147465bf3dd7bcf/releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip",
+      "sha256": "fc913f377ed0e41eed7a2ac17f7585de0a3e39027e3624ad76bebfdc705c4f8c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
