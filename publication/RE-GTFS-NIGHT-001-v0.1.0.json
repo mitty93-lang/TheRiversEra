@@ -1,0 +1,19 @@
+{
+  "project_id": "RE-GTFS-NIGHT-001",
+  "name": "OvernightStops",
+  "version": "0.1.0",
+  "source": "releases/RE-GTFS-NIGHT-001/v0.1.0",
+  "archive": "releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip",
+  "project_page": "projects/overnightstops/README.md",
+  "version_page": "releases/RE-GTFS-NIGHT-001/v0.1.0/README.md",
+  "evidence": "Audit saved transit stop times without losing the GTFS service day at midnight.",
+  "tests": 4,
+  "artifact_commit": "205537d51b84a2339d69d37b6f0699a020a1fae3",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip",
+  "sha256": "34539d1c198f7b8d274dd79c62aefcbe8f9928b0456466b1357b754817e853cb",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T10:50:00Z",
+  "archive_bytes": 6069,
+  "expected_parent": "78b7b26fd0e0a6301c4d003129d8ca5d70287958",
+  "reference": "https://gtfs.org/documentation/schedule/reference/#stop_timestxt"
+}

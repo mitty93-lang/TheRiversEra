@@ -249,3 +249,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - RingDocket: Archived GeoJSON geography closure, winding and antimeridian-review audit. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89cbc68d8ca034da15feb93a538f9bb6f58d7660/releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip
 
 - RemainderAudit: Exact generalized congruence solutions and explicit inconsistency evidence. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/691d0103e741b8467ed144c8880958fa933ba0fc/releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip
+
+- OvernightStops: Audit saved transit stop times without losing the GTFS service day at midnight. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip

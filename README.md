@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [RemainderAudit v0.1.0](releases/RE-ATHOS-CONGRUENCE-001/v0.1.0/README.md) Exact generalized congruence solutions and explicit inconsistency evidence. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/691d0103e741b8467ed144c8880958fa933ba0fc/releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip).
+**Latest release:** [OvernightStops v0.1.0](releases/RE-GTFS-NIGHT-001/v0.1.0/README.md) Audit saved transit stop times without losing the GTFS service day at midnight. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -16,6 +16,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OvernightStops](projects/overnightstops/README.md) | Audit saved transit stop times without losing the GTFS service day at midnight. | 4 tests | [v0.1.0](releases/RE-GTFS-NIGHT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip) |
 | [RemainderAudit](projects/remainderaudit/README.md) | Exact generalized congruence solutions and explicit inconsistency evidence. | 3 tests | [v0.1.0](releases/RE-ATHOS-CONGRUENCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/691d0103e741b8467ed144c8880958fa933ba0fc/releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip) |
 | [RingDocket](projects/ringdocket/README.md) | Archived GeoJSON geography closure, winding and antimeridian-review audit. | 4 tests | [v0.1.0](releases/RE-GEOJSON-RINGS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89cbc68d8ca034da15feb93a538f9bb6f58d7660/releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip) |
 | [RootWitness](projects/rootwitness/README.md) | Exact distinct polynomial root counts on a rational interval. | 3 tests | [v0.1.0](releases/RE-ATHOS-STURM-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a154494b88b6dd3e74ff39845c75e3e89c72ddfa/releases/RE-ATHOS-STURM-001/RootWitness-v0.1.0.zip) |
@@ -45,7 +46,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (125 entries)</summary>
+<summary>Expand complete project directory (126 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -221,6 +222,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [RootWitness](projects/rootwitness/README.md) | Exact distinct polynomial root counts on a rational interval. | 3 tests | [v0.1.0](releases/RE-ATHOS-STURM-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a154494b88b6dd3e74ff39845c75e3e89c72ddfa/releases/RE-ATHOS-STURM-001/RootWitness-v0.1.0.zip) |
 | [RingDocket](projects/ringdocket/README.md) | Archived GeoJSON geography closure, winding and antimeridian-review audit. | 4 tests | [v0.1.0](releases/RE-GEOJSON-RINGS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/89cbc68d8ca034da15feb93a538f9bb6f58d7660/releases/RE-GEOJSON-RINGS-001/RingDocket-v0.1.0.zip) |
 | [RemainderAudit](projects/remainderaudit/README.md) | Exact generalized congruence solutions and explicit inconsistency evidence. | 3 tests | [v0.1.0](releases/RE-ATHOS-CONGRUENCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/691d0103e741b8467ed144c8880958fa933ba0fc/releases/RE-ATHOS-CONGRUENCE-001/RemainderAudit-v0.1.0.zip) |
+| [OvernightStops](projects/overnightstops/README.md) | Audit saved transit stop times without losing the GTFS service day at midnight. | 4 tests | [v0.1.0](releases/RE-GTFS-NIGHT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/205537d51b84a2339d69d37b6f0699a020a1fae3/releases/RE-GTFS-NIGHT-001/OvernightStops-v0.1.0.zip) |
 
 </details>
 
