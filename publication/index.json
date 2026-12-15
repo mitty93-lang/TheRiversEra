@@ -1592,6 +1592,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d38927d6b4776df5589059c5dffb972be5cd723e/releases/RE-ACOUSTIC-LEDGER-001/AcousticLedger-v0.1.0.zip",
       "sha256": "9686d05395de65e3f57cfabc2ced57f5223536b99b249ff1f9e926c4130a8c60",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-BARYCENTRIC-001",
+      "name": "TriangleTransfer",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-BARYCENTRIC-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip",
+      "project_page": "projects/triangletransfer/README.md",
+      "version_page": "releases/RE-ATHOS-BARYCENTRIC-001/v0.1.0/README.md",
+      "evidence": "Exact barycentric interpolation with explicit boundary and out-of-triangle classification.",
+      "tests": 3,
+      "artifact_commit": "63bd44463f8837418b45707f76ad4e88aced2629",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/63bd44463f8837418b45707f76ad4e88aced2629/releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip",
+      "sha256": "c233a1ae5f6054d561f26f0e487a7bc7e78196f1484ca6933a9d8725ae271469",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

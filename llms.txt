@@ -209,3 +209,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - IntervalYield: Exact weighted scheduling for one shared room or instrument. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2394ce32fdecc2974f8e89fd77feed4cc4a480ea/releases/RE-ATHOS-INTERVAL-001/IntervalYield-v0.1.0.zip
 
 - AcousticLedger: Duration-weighted sound energy from saved intervals, with explicit treatment of gaps. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d38927d6b4776df5589059c5dffb972be5cd723e/releases/RE-ACOUSTIC-LEDGER-001/AcousticLedger-v0.1.0.zip
+
+- TriangleTransfer: Exact barycentric interpolation with explicit boundary and out-of-triangle classification. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/63bd44463f8837418b45707f76ad4e88aced2629/releases/RE-ATHOS-BARYCENTRIC-001/TriangleTransfer-v0.1.0.zip
