@@ -1,0 +1,48 @@
+{
+  "from_state": {
+    "left": {
+      "mean_steps": "0",
+      "outcome_probabilities": {
+        "left": "1",
+        "right": "0"
+      },
+      "variance_steps": "0"
+    },
+    "one": {
+      "mean_steps": "3",
+      "outcome_probabilities": {
+        "left": "3/4",
+        "right": "1/4"
+      },
+      "variance_steps": "8"
+    },
+    "right": {
+      "mean_steps": "0",
+      "outcome_probabilities": {
+        "left": "0",
+        "right": "1"
+      },
+      "variance_steps": "0"
+    },
+    "three": {
+      "mean_steps": "3",
+      "outcome_probabilities": {
+        "left": "1/4",
+        "right": "3/4"
+      },
+      "variance_steps": "8"
+    },
+    "two": {
+      "mean_steps": "4",
+      "outcome_probabilities": {
+        "left": "1/2",
+        "right": "1/2"
+      },
+      "variance_steps": "8"
+    }
+  },
+  "outcomes": [
+    "left",
+    "right"
+  ]
+}

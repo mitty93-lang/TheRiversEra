@@ -1,0 +1,2 @@
+Textbook walk means 3,4,3 and right absorption 1/4,1/2,3/4. Closed-form variance 8 throughout.
+Exact archived CLI output checked; disconnected closed component exits 2 with no stdout.

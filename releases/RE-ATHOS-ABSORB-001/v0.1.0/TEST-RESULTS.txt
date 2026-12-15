@@ -1,0 +1,11 @@
+test_all_absorbing (test_absorptiondesk.ExactChainTest.test_all_absorbing) ... ok
+test_closed_form_family (test_absorptiondesk.ExactChainTest.test_closed_form_family) ... ok
+test_geometric_waiting (test_absorptiondesk.ExactChainTest.test_geometric_waiting) ... ok
+test_reject_closed_class (test_absorptiondesk.ExactChainTest.test_reject_closed_class) ... ok
+test_reject_inexact_row (test_absorptiondesk.ExactChainTest.test_reject_inexact_row) ... ok
+test_textbook (test_absorptiondesk.ExactChainTest.test_textbook) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.029s
+
+OK
