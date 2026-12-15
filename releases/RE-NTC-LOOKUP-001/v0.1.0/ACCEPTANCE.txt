@@ -1,0 +1,1 @@
+Seven supplier table holdouts below 0.05 C and 86 analytic controls; invalid NTC table rejected.
