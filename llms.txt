@@ -359,3 +359,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [SwapWindow](projects/swapwindow/README.md): Derives the exact simulated two-link renewal rate under finite pair-memory waiting and conditional fidelity limits. Independently verified 162 probability-tree configurations.
 
 - [SwitchDominance](projects/switchdominance/README.md): Derives exact worst-prior threshold loss via convex hull edges on synthetic assistive-input scores. Verified 81 independent exhaustive quantized mixtures and exact witnesses.
+
+- **OrbitTolerance v0.1.0**. Find the longest generation outage guaranteed survivable at every start and a shortest failing interval. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/OrbitTolerance-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-TOLERANCE-001-v0.1.0.json).

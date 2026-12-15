@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-TOLERANCE-001",
+  "version": "0.1.0",
+  "name": "OrbitTolerance",
+  "source": "releases/RE-ATHOS-ORBIT-TOLERANCE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-TOLERANCE-001/OrbitTolerance-v0.1.0.zip",
+  "project_page": "projects/orbittolerance/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-TOLERANCE-001/v0.1.0/README.md",
+  "evidence": "Find the longest generation outage guaranteed survivable at every start and a shortest failing interval.",
+  "tests": 4,
+  "artifact_commit": "6cd3f7acf1beea62e839a30d777e549808cf0014",
+  "sha256": "2ff54456dcd07b5e6ffcff3b47977c44382d4e214bbfa8d60fb6cf64c79b71c2",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/OrbitTolerance-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 9282
+}
