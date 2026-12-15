@@ -1,0 +1,1 @@
+80 independently exhaustive allocation designs with recursive tail oracle; zero-error exact threshold, infeasible designs and malformed input.

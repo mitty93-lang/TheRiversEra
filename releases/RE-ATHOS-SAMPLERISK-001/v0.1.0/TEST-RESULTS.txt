@@ -1,0 +1,8 @@
+test_closed_form (test_samplerisk.Tests.test_closed_form) ... ok
+test_exhaustive (test_samplerisk.Tests.test_exhaustive) ... ok
+test_invalid (test_samplerisk.Tests.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.778s
+
+OK
