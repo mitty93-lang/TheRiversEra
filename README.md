@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [PixelAnchor v0.1.0](releases/RE-RASTER-WORLD-001/v0.1.0/README.md) Exact world-file footprints and inverse checks that expose center-to-corner raster offsets. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d/releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip).
+**Latest release:** [BernsteinBounds v0.1.0](releases/RE-ATHOS-RANGE-001/v0.1.0/README.md) Exact polynomial extrema enclosures with explicit depth-limit status. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786/releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip).
 
 [Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
 
@@ -162,6 +162,7 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 | [HeaderMesh](projects/headermesh/README.md) | Offline review of explicit HTML table header links, verified against the W3C multi-level table. | 7 tests | [v0.1.0](releases/RE-TABLE-HEADERS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/16a88db25e997d7b9546030c38834242f3d3aabf/releases/RE-TABLE-HEADERS-001/HeaderMesh-v0.1.0.zip) |
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 | [PixelAnchor](projects/pixelanchor/README.md) | Exact world-file footprints and inverse checks that expose center-to-corner raster offsets. | 6 tests | [v0.1.0](releases/RE-RASTER-WORLD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d/releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip) |
+| [BernsteinBounds](projects/bernsteinbounds/README.md) | Exact polynomial extrema enclosures with explicit depth-limit status. | 6 tests | [v0.1.0](releases/RE-ATHOS-RANGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786/releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip) |
 
 ## First result: how much taper?
 

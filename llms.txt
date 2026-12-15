@@ -199,3 +199,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - GridResidue: Exact equivalence groups for repeated positions on skewed integer grids. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip
 
 - PixelAnchor: Exact world-file footprints and inverse checks that expose center-to-corner raster offsets. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ad20d390199e19f42ed3d1cc25cf4e485dc9a7d/releases/RE-RASTER-WORLD-001/PixelAnchor-v0.1.0.zip
+
+- BernsteinBounds: Exact polynomial extrema enclosures with explicit depth-limit status. https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786/releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip

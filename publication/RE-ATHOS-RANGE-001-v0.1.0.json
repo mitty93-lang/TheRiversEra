@@ -1,0 +1,20 @@
+{
+  "project_id": "RE-ATHOS-RANGE-001",
+  "name": "BernsteinBounds",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RANGE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip",
+  "project_page": "projects/bernsteinbounds/README.md",
+  "version_page": "releases/RE-ATHOS-RANGE-001/v0.1.0/README.md",
+  "evidence": "Exact polynomial extrema enclosures with explicit depth-limit status.",
+  "tests": 6,
+  "artifact_commit": "fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe3fcc2f001a6b17a8c021cbeb7ff2f066a97786/releases/RE-ATHOS-RANGE-001/BernsteinBounds-v0.1.0.zip",
+  "sha256": "36ab9a5f90448be09ced26008a42770c05df692e548a1051bc650240737fe162",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-15T00:10:07Z",
+  "intake_scope": "ATHOS independent public mathematics",
+  "archive_bytes": 7628,
+  "expected_parent": "448ca6e8718927d0de66473f560ff0311e22a860",
+  "reference": "https://doi.org/10.1090/S0025-5718-96-00759-4"
+}
