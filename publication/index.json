@@ -2522,6 +2522,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7dfa145d8e831a5c756d921a004024b35840d8f7/releases/RE-ATHOS-SAMPLERISK-001/SampleRisk-v0.1.0.zip",
       "sha256": "8a54f2951b1bd6a4ba40ab011800ddb9f7672165788ffaa87c6458fe7dd6e25e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-QUANTUM-REPEAT-001",
+      "name": "BellRepeat",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-REPEAT-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-REPEAT-001/BellRepeat-v0.1.0.zip",
+      "project_page": "projects/bellrepeat/README.md",
+      "version_page": "releases/RE-QUANTUM-REPEAT-001/v0.1.0/README.md",
+      "evidence": "Measures how persistent classical communication errors change the benefit of repeating teleportation correction bits. Three copies reach 0.9063 average fidelity under persistence versus 0.9546 with independent errors; independently verified by path enumeration and binomial controls.",
+      "tests": 3,
+      "artifact_commit": "358a32fc15a0baf4172a0962fa8b8c11d286fa0a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/358a32fc15a0baf4172a0962fa8b8c11d286fa0a/releases/RE-QUANTUM-REPEAT-001/BellRepeat-v0.1.0.zip",
+      "sha256": "920546f3308cf19628bab7d8edd67de3869f4739fda6894d801a9934a46094a4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
