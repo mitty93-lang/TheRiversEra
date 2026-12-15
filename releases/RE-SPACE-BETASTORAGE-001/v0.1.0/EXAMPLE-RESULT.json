@@ -1,0 +1,238 @@
+{
+  "cases": [
+    {
+      "altitude_km": 400,
+      "beta_deg": 0,
+      "critical_beta_deg": 70.2179313,
+      "period_ms": 5553624,
+      "shadow_ms": 2166467,
+      "sunlight_ms": 3387157,
+      "continuous_sun": false,
+      "maximum_grid_load_mw": 670524,
+      "trial": {
+        "feasible": false,
+        "reason": "cycle energy deficit"
+      },
+      "boundary_at_limit": {
+        "feasible": true,
+        "required_j": "121055676559/75000",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "121055676559/75000",
+            "curtailed_j": "6137291/6750000",
+            "loss_j": "121055676559/675000"
+          },
+          {
+            "start_j": "121055676559/75000",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "121055676559/750000"
+          }
+        ]
+      },
+      "next_grid_point": {
+        "feasible": false,
+        "reason": "cycle energy deficit"
+      },
+      "reserve_j": "300000",
+      "usable_j": "1800000"
+    },
+    {
+      "altitude_km": 400,
+      "beta_deg": 60,
+      "critical_beta_deg": 70.2179313,
+      "period_ms": 5553624,
+      "shadow_ms": 1462429,
+      "sunlight_ms": 4091195,
+      "continuous_sun": false,
+      "maximum_grid_load_mw": 800000,
+      "trial": {
+        "feasible": true,
+        "required_j": "10237003/9",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "10237003/9",
+            "curtailed_j": "126646735/162",
+            "loss_j": "10237003/81"
+          },
+          {
+            "start_j": "10237003/9",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "10237003/90"
+          }
+        ]
+      },
+      "boundary_at_limit": {
+        "feasible": true,
+        "required_j": "11699432/9",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "11699432/9",
+            "curtailed_j": "15560398/81",
+            "loss_j": "11699432/81"
+          },
+          {
+            "start_j": "11699432/9",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "5849716/45"
+          }
+        ]
+      },
+      "next_grid_point": {
+        "feasible": false,
+        "reason": "discharge power"
+      },
+      "reserve_j": "300000",
+      "usable_j": "1800000"
+    },
+    {
+      "altitude_km": 400,
+      "beta_deg": 75,
+      "critical_beta_deg": 70.2179313,
+      "period_ms": 5553624,
+      "shadow_ms": 0,
+      "sunlight_ms": 5553624,
+      "continuous_sun": true,
+      "maximum_grid_load_mw": 1200000,
+      "trial": {
+        "feasible": true,
+        "required_j": 0,
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": 0,
+            "curtailed_j": "2776812",
+            "loss_j": "0"
+          }
+        ]
+      },
+      "boundary_at_limit": {
+        "feasible": true,
+        "required_j": "0",
+        "intervals": [
+          {
+            "start_j": "0",
+            "end_j": "0",
+            "curtailed_j": "0",
+            "loss_j": "0"
+          }
+        ]
+      },
+      "next_grid_point": {
+        "feasible": false,
+        "reason": "cycle energy deficit"
+      },
+      "reserve_j": "300000",
+      "usable_j": "1800000"
+    },
+    {
+      "altitude_km": 800,
+      "beta_deg": 0,
+      "critical_beta_deg": 62.6916609,
+      "period_ms": 6052414,
+      "shadow_ms": 2107978,
+      "sunlight_ms": 3944436,
+      "continuous_sun": false,
+      "maximum_grid_load_mw": 722989,
+      "trial": {
+        "feasible": true,
+        "required_j": "14755846/9",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "14755846/9",
+            "curtailed_j": "12191198/81",
+            "loss_j": "14755846/81"
+          },
+          {
+            "start_j": "14755846/9",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "7377923/45"
+          }
+        ]
+      },
+      "boundary_at_limit": {
+        "feasible": true,
+        "required_j": "762022453121/450000",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "762022453121/450000",
+            "curtailed_j": "49400069/20250000",
+            "loss_j": "762022453121/4050000"
+          },
+          {
+            "start_j": "762022453121/450000",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "762022453121/4500000"
+          }
+        ]
+      },
+      "next_grid_point": {
+        "feasible": false,
+        "reason": "cycle energy deficit"
+      },
+      "reserve_j": "300000",
+      "usable_j": "1800000"
+    },
+    {
+      "altitude_km": 800,
+      "beta_deg": 60,
+      "critical_beta_deg": 62.6916609,
+      "period_ms": 6052414,
+      "shadow_ms": 787769,
+      "sunlight_ms": 5264645,
+      "continuous_sun": false,
+      "maximum_grid_load_mw": 800000,
+      "trial": {
+        "feasible": true,
+        "required_j": "5514383/9",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "5514383/9",
+            "curtailed_j": "316148585/162",
+            "loss_j": "5514383/81"
+          },
+          {
+            "start_j": "5514383/9",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "5514383/90"
+          }
+        ]
+      },
+      "boundary_at_limit": {
+        "feasible": true,
+        "required_j": "6302152/9",
+        "intervals": [
+          {
+            "start_j": 0,
+            "end_j": "6302152/9",
+            "curtailed_j": "107552978/81",
+            "loss_j": "6302152/81"
+          },
+          {
+            "start_j": "6302152/9",
+            "end_j": 0,
+            "curtailed_j": "0",
+            "loss_j": "3151076/45"
+          }
+        ]
+      },
+      "next_grid_point": {
+        "feasible": false,
+        "reason": "discharge power"
+      },
+      "reserve_j": "300000",
+      "usable_j": "1800000"
+    }
+  ]
+}

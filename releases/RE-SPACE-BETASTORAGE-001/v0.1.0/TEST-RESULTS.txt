@@ -1,0 +1,8 @@
+test_engineering (test_betastorage.Cases.test_engineering) ... ok
+test_invalid (test_betastorage.Cases.test_invalid) ... ok
+test_ray (test_betastorage.Cases.test_ray) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.013s
+
+OK

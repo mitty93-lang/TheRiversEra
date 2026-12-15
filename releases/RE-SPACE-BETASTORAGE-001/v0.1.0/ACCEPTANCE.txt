@@ -1,0 +1,1 @@
+40 independent ray-intersection timing comparisons, beta symmetry and transition, analytic ideal limit, saturation boundary, invalid altitude.
