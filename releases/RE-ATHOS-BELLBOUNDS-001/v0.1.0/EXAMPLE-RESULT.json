@@ -1,0 +1,66 @@
+{
+  "joint_flip_range": [
+    "0",
+    "1/4"
+  ],
+  "average_min": {
+    "joint_flip": "0",
+    "distribution": [
+      "1/2",
+      "1/4",
+      "1/4",
+      "0"
+    ],
+    "average": "2/3",
+    "worst": "1/2",
+    "worst_state": "+Y"
+  },
+  "average_max": {
+    "joint_flip": "1/4",
+    "distribution": [
+      "3/4",
+      "0",
+      "0",
+      "1/4"
+    ],
+    "average": "5/6",
+    "worst": "3/4",
+    "worst_state": "+X"
+  },
+  "worst_min": {
+    "joint_flip": "0",
+    "distribution": [
+      "1/2",
+      "1/4",
+      "1/4",
+      "0"
+    ],
+    "average": "2/3",
+    "worst": "1/2",
+    "worst_state": "+Y"
+  },
+  "worst_max": {
+    "joint_flip": "1/4",
+    "distribution": [
+      "3/4",
+      "0",
+      "0",
+      "1/4"
+    ],
+    "average": "5/6",
+    "worst": "3/4",
+    "worst_state": "+X"
+  },
+  "independent": {
+    "joint_flip": "1/16",
+    "distribution": [
+      "9/16",
+      "3/16",
+      "3/16",
+      "1/16"
+    ],
+    "average": "17/24",
+    "worst": "5/8",
+    "worst_state": "+Y"
+  }
+}

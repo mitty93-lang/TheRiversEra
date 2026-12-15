@@ -1,0 +1,8 @@
+test_independence_not_guarantee (test_bellbounds.Tests.test_independence_not_guarantee) ... ok
+test_invalid (test_bellbounds.Tests.test_invalid) ... ok
+test_tables (test_bellbounds.Tests.test_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.156s
+
+OK
