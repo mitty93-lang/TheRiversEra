@@ -1,0 +1,1 @@
+Independent rational binomial endpoint checks; held-out drift cases, fixed reference, stale approvals and undo, failed and malformed qualification.

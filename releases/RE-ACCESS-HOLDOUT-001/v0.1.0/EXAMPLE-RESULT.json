@@ -1,0 +1,93 @@
+{
+  "qualified": true,
+  "calibrated_threshold": 65,
+  "fixed_threshold": 50,
+  "confidence": "19/20",
+  "tail_budget": "1/160",
+  "evaluations": [
+    {
+      "name": "synthetic steady",
+      "calibrated": {
+        "noise_accepted": 0,
+        "noise_samples": 60,
+        "intended_accepted": 60,
+        "intended_samples": 60,
+        "false_accept_upper": "41/500",
+        "intended_accept_lower": "459/500",
+        "qualified": true
+      },
+      "fixed": {
+        "noise_accepted": 15,
+        "noise_samples": 60,
+        "intended_accepted": 60,
+        "intended_samples": 60,
+        "false_accept_upper": "207/500",
+        "intended_accept_lower": "459/500",
+        "qualified": false
+      }
+    },
+    {
+      "name": "synthetic drift",
+      "calibrated": {
+        "noise_accepted": 0,
+        "noise_samples": 60,
+        "intended_accepted": 60,
+        "intended_samples": 60,
+        "false_accept_upper": "41/500",
+        "intended_accept_lower": "459/500",
+        "qualified": true
+      },
+      "fixed": {
+        "noise_accepted": 45,
+        "noise_samples": 60,
+        "intended_accepted": 60,
+        "intended_samples": 60,
+        "false_accept_upper": "7/8",
+        "intended_accept_lower": "459/500",
+        "qualified": false
+      }
+    }
+  ],
+  "replay": {
+    "threshold": 65,
+    "final_revision": 3,
+    "document": "x = 2",
+    "metrics": {
+      "events": 11,
+      "scan_steps": 1,
+      "accepted_pulses": 2,
+      "ignored_pulses": 1,
+      "previews": 2,
+      "commits": 1,
+      "stale_rejections": 2,
+      "undos": 1,
+      "blocked": 0
+    },
+    "history": [
+      {
+        "event": "preview",
+        "revision": 0,
+        "original": "1",
+        "replacement": "9",
+        "option": 1
+      },
+      {
+        "event": "preview_edit",
+        "revision": 0,
+        "replacement": "19"
+      },
+      {
+        "event": "preview",
+        "revision": 1,
+        "original": "2",
+        "replacement": "9",
+        "option": 1
+      },
+      {
+        "event": "preview_edit",
+        "revision": 1,
+        "replacement": "12"
+      }
+    ]
+  }
+}

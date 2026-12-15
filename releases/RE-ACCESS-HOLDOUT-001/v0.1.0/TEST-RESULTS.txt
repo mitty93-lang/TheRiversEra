@@ -1,0 +1,8 @@
+test_base_contrast_and_replay (test_switchholdout.Tests.test_base_contrast_and_replay) ... ok
+test_failed_holdout_refuses_replay_and_invalid (test_switchholdout.Tests.test_failed_holdout_refuses_replay_and_invalid) ... ok
+test_independent_tail_boundary (test_switchholdout.Tests.test_independent_tail_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.019s
+
+OK
