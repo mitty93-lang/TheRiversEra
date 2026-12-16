@@ -1,0 +1,8 @@
+test_exhaustive_integer_transport (test_bellcouplingbounds.Qualification.test_exhaustive_integer_transport) ... ok
+test_extracted_cli (test_bellcouplingbounds.Qualification.test_extracted_cli) ... ok
+test_golden (test_bellcouplingbounds.Qualification.test_golden) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.415s
+
+OK
