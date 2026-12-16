@@ -1,0 +1,6 @@
+test_full_binary_control_and_two_balances (test_waterenergy.Reference.test_full_binary_control_and_two_balances) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.058s
+
+OK
