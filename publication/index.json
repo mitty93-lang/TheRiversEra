@@ -3950,6 +3950,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d1d4a9a65afa37b8816f120bc7351da685ecbbf0/releases/RE-QUANTUM-BELLBINARYGUARD-001/BellBinaryGuard-v0.1.0.zip",
       "sha256": "57045fd7c912a9601264bb21591ae097a29488dd4f62a9f924b2860336bcd602",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001",
+      "name": "UniformTailContributors",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/UniformTailContributors-v0.1.0.zip",
+      "project_page": "projects/uniformtailcontributors/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/v0.1.0/README.md",
+      "evidence": "Computes exact component means conditional on uniform-sum overload.",
+      "tests": 2,
+      "artifact_commit": "44612da3d9bf853672d1b698f0fcbcf40ce24e45",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/44612da3d9bf853672d1b698f0fcbcf40ce24e45/releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/UniformTailContributors-v0.1.0.zip",
+      "sha256": "8435c4c05f6e96c7f35eadde96c86402dd6d471d3b3bc5c66b109a6b814511be",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

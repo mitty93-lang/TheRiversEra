@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001",
+  "name": "UniformTailContributors",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/UniformTailContributors-v0.1.0.zip",
+  "project_page": "projects/uniformtailcontributors/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/v0.1.0/README.md",
+  "evidence": "Computes exact component means conditional on uniform-sum overload.",
+  "tests": 2,
+  "artifact_commit": "44612da3d9bf853672d1b698f0fcbcf40ce24e45",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/44612da3d9bf853672d1b698f0fcbcf40ce24e45/releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/UniformTailContributors-v0.1.0.zip",
+  "sha256": "8435c4c05f6e96c7f35eadde96c86402dd6d471d3b3bc5c66b109a6b814511be",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T21:40:07Z",
+  "archive_bytes": 6075,
+  "expected_parent": "e035d58bacc75b2a5af8e6a94d64c42161ddf601",
+  "scope": "Civilian synthetic uniform contributor means within high-total cohorts",
+  "independent_case_count": 1275,
+  "illustrative_conditional_mean_each": "3/4",
+  "primary_evidence": "Independent exact piecewise quadrature of probability and first moments"
+}
