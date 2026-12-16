@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-CHARGECAP-001",
+  "version": "0.1.0",
+  "name": "OrbitChargeCap",
+  "source": "releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip",
+  "project_page": "projects/orbitchargecap/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0/README.md",
+  "evidence": "Compute minimum storage under step-specific charging limits and disruption recovery times.",
+  "tests": 4,
+  "artifact_commit": "b84b60c40a65c6943ae089412729798bbe1db4ec",
+  "sha256": "32cbb03bbf41549f75121e444f62a3736df2dd58beb040a7226897fed76f7aa8",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 11412
+}

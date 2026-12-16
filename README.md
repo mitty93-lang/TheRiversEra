@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [BellJointFrame v0.1.0](releases/RE-QUANTUM-BELLJOINTFRAME-001/v0.1.0/README.md) Compare joint and separated flag-optimal Pauli frames on two independent modeled links. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1/releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip).
+**Latest release:** [OrbitChargeCap v0.1.0](releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0/README.md) Compute minimum storage under step-specific charging limits and disruption recovery times. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip).
+
+**Previous release:** [BellJointFrame v0.1.0](releases/RE-QUANTUM-BELLJOINTFRAME-001/v0.1.0/README.md) Compare joint and separated flag-optimal Pauli frames on two independent modeled links. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1/releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip).
 
 **Previous release:** [OrbitMultiBand v0.1.0](releases/RE-SPACE-ORBITMULTIBAND-001/v0.1.0/README.md) Certify exact moment extremes under multiple independently prescribed band masses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/124c20f513081fcc6575d5f5e139dcebacbdbb25/releases/RE-SPACE-ORBITMULTIBAND-001/OrbitMultiBand-v0.1.0.zip).
 
@@ -256,10 +258,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (253 entries)</summary>
+<summary>Expand complete project directory (254 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitChargeCap](projects/orbitchargecap/README.md) | Compute minimum storage under step-specific charging limits and disruption recovery times. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip) |
 | [OrbitRest](projects/orbitrest/README.md) | Find storage requirements when each generation disruption has its own recovery time. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-REST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/82977fa0051181c321ab1e2deefedbf7fa75ce95/releases/RE-ATHOS-ORBIT-REST-001/OrbitRest-v0.1.0.zip) |
 | [OrbitRecovery](projects/orbitrecovery/README.md) | Size storage for weighted generation disruptions separated by a required number of normal steps. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-RECOVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aead6d7a73b9ce42dc7562a46b9f49efeb5ade45/releases/RE-ATHOS-ORBIT-RECOVERY-001/OrbitRecovery-v0.1.0.zip) |
 | [OrbitBurst](projects/orbitburst/README.md) | Compute minimum storage and starting charge under a configurable maximum run of generation disruptions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-BURST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df5001051707a2399357e2d87bb77955ccda1b09/releases/RE-ATHOS-ORBIT-BURST-001/OrbitBurst-v0.1.0.zip) |
@@ -627,3 +630,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitRecovery v0.1.0**. Size storage for weighted generation disruptions separated by a required number of normal steps. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/aead6d7a73b9ce42dc7562a46b9f49efeb5ade45/releases/RE-ATHOS-ORBIT-RECOVERY-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aead6d7a73b9ce42dc7562a46b9f49efeb5ade45/releases/RE-ATHOS-ORBIT-RECOVERY-001/OrbitRecovery-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-RECOVERY-001-v0.1.0.json).
 
 - **OrbitRest v0.1.0**. Find storage requirements when each generation disruption has its own recovery time. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/82977fa0051181c321ab1e2deefedbf7fa75ce95/releases/RE-ATHOS-ORBIT-REST-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/82977fa0051181c321ab1e2deefedbf7fa75ce95/releases/RE-ATHOS-ORBIT-REST-001/OrbitRest-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-REST-001-v0.1.0.json).
+
+- **OrbitChargeCap v0.1.0**. Compute minimum storage under step-specific charging limits and disruption recovery times. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-CHARGECAP-001-v0.1.0.json).

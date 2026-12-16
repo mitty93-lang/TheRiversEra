@@ -3830,6 +3830,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1/releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip",
       "sha256": "19d0e9fecf6aa916a1290c8933ddb152ec2b51847f7acb089547df252be8a6c3",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-CHARGECAP-001",
+      "version": "0.1.0",
+      "name": "OrbitChargeCap",
+      "source": "releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip",
+      "project_page": "projects/orbitchargecap/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0/README.md",
+      "evidence": "Compute minimum storage under step-specific charging limits and disruption recovery times.",
+      "tests": 4,
+      "artifact_commit": "b84b60c40a65c6943ae089412729798bbe1db4ec",
+      "sha256": "32cbb03bbf41549f75121e444f62a3736df2dd58beb040a7226897fed76f7aa8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
