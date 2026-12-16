@@ -1,0 +1,26 @@
+{
+  "maximum_load_mw": 670547,
+  "maximum": {
+    "feasible": true,
+    "required_usable_j": "938765800/597",
+    "usable_states_j": [
+      "0",
+      "938765800/597",
+      "0"
+    ],
+    "retention_loss_j": [
+      "0",
+      "4693829/597"
+    ],
+    "unused_storage_side_surplus_j": [
+      "201977/59700",
+      "0"
+    ]
+  },
+  "next_load_mw": 670548,
+  "next": {
+    "feasible": false,
+    "reason": "retention_or_energy_balance",
+    "boundary": 0
+  }
+}

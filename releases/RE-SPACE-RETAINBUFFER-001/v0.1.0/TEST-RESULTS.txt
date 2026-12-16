@@ -1,0 +1,11 @@
+test_cli_invalid (test_retainbuffer.RetainBuffer.test_cli_invalid) ... ok
+test_exact_cli_example (test_retainbuffer.RetainBuffer.test_exact_cli_example) ... ok
+test_exhaustive_independent_saturation_branches (test_retainbuffer.RetainBuffer.test_exhaustive_independent_saturation_branches) ... ok
+test_nasa_timing_fixture_against_analytic_energy_balance (test_retainbuffer.RetainBuffer.test_nasa_timing_fixture_against_analytic_energy_balance) ... ok
+test_reserve_and_discharge_rating_can_bind (test_retainbuffer.RetainBuffer.test_reserve_and_discharge_rating_can_bind) ... ok
+test_retention_one_matches_eclipsebuffer_reference (test_retainbuffer.RetainBuffer.test_retention_one_matches_eclipsebuffer_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests
+
+OK

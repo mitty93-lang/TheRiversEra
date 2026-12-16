@@ -1,0 +1,1 @@
+Verify exact periodic closure and balance, exact independent saturation analysis, a separately calculated NASA-timed illustrative threshold, the all-ones observed regression, protected reserve and rate constraints, and malformed input handling.
