@@ -1,0 +1,33 @@
+{
+  "project_id": "RE-SPACE-AMBIGUQUOTA-001",
+  "name": "AmbiguQuota",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-AMBIGUQUOTA-001/v0.1.0",
+  "archive": "releases/RE-SPACE-AMBIGUQUOTA-001/AmbiguQuota-v0.1.0.zip",
+  "project_page": "projects/ambiguquota/README.md",
+  "version_page": "releases/RE-SPACE-AMBIGUQUOTA-001/v0.1.0/README.md",
+  "evidence": "Certifies deadline-constrained orbital work under overlapping observation labels and tests the value of individual signal clarifications; 2,187 independent state games.",
+  "tests": 7,
+  "artifact_commit": "afafbdcb72d06644d7a901dcca12fc8eebd59a03",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afafbdcb72d06644d7a901dcca12fc8eebd59a03/releases/RE-SPACE-AMBIGUQUOTA-001/AmbiguQuota-v0.1.0.zip",
+  "sha256": "1e7af430b17211c84b8e98cdc54b70b31e5db1886101df2a057f05612d00116e",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T12:20:00Z",
+  "archive_bytes": 21197,
+  "expected_parent": "1fc3fa97cc001828b7ed711c428199962ad949b7",
+  "scope": "Ordinary orbital energy and storage programme: overlapping signal supports under hard cumulative deadlines",
+  "independent_portfolios": 2187,
+  "independent_mode_comparisons": 6561,
+  "zero_storage_none_ambiguous_full": [
+    2,
+    6,
+    14
+  ],
+  "independent_single_incidence_refinements": 162,
+  "nasa_timing_none_ambiguous_full": [
+    18,
+    18,
+    18
+  ],
+  "primary_reference": "https://ntrs.nasa.gov/citations/20050192330"
+}

@@ -3410,6 +3410,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29a541b8d64fdf17080763f56d12af2e386bf8c3/releases/RE-SPACE-PARAMORBIT-001/ParamOrbit-v0.1.0.zip",
       "sha256": "7e421cdd3fa6e6b4a43022fca2a740988712c16915ebb149cf3506089ab38165",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-AMBIGUQUOTA-001",
+      "name": "AmbiguQuota",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-AMBIGUQUOTA-001/v0.1.0",
+      "archive": "releases/RE-SPACE-AMBIGUQUOTA-001/AmbiguQuota-v0.1.0.zip",
+      "project_page": "projects/ambiguquota/README.md",
+      "version_page": "releases/RE-SPACE-AMBIGUQUOTA-001/v0.1.0/README.md",
+      "evidence": "Certifies deadline-constrained orbital work under overlapping observation labels and tests the value of individual signal clarifications; 2,187 independent state games.",
+      "tests": 7,
+      "artifact_commit": "afafbdcb72d06644d7a901dcca12fc8eebd59a03",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afafbdcb72d06644d7a901dcca12fc8eebd59a03/releases/RE-SPACE-AMBIGUQUOTA-001/AmbiguQuota-v0.1.0.zip",
+      "sha256": "1e7af430b17211c84b8e98cdc54b70b31e5db1886101df2a057f05612d00116e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
