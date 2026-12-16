@@ -1,0 +1,44 @@
+{
+  "adaptive": {
+    "branches": {
+      "a": {
+        "branches": {
+          "0": {
+            "guarantee": 9,
+            "menu": "a0"
+          },
+          "1": {
+            "guarantee": 9,
+            "menu": "a1"
+          }
+        },
+        "guarantee": 9,
+        "test": "left"
+      },
+      "b": {
+        "branches": {
+          "0": {
+            "guarantee": 9,
+            "menu": "b0"
+          },
+          "1": {
+            "guarantee": 9,
+            "menu": "b1"
+          }
+        },
+        "guarantee": 9,
+        "test": "right"
+      }
+    },
+    "guarantee": 9,
+    "test": "group"
+  },
+  "fixed": {
+    "guarantee": 0,
+    "menu": "mandatory"
+  },
+  "no_signal": {
+    "guarantee": 0,
+    "menu": "mandatory"
+  }
+}

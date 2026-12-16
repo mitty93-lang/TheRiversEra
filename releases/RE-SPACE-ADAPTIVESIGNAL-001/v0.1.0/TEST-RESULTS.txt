@@ -1,0 +1,10 @@
+test_deadline_not_repaired_at_end (test_adaptivesignal.Qualification.test_deadline_not_repaired_at_end) ... ok
+test_golden (test_adaptivesignal.Qualification.test_golden) ... ok
+test_independent_games (test_adaptivesignal.Qualification.test_independent_games) ... ok
+test_missing_safe_fallback (test_adaptivesignal.Qualification.test_missing_safe_fallback) ... ok
+test_nonpositive_cost (test_adaptivesignal.Qualification.test_nonpositive_cost) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.536s
+
+OK
