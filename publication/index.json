@@ -3440,6 +3440,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/48e20389b37dd256b5e610a7d0e46d2113cc3397/releases/RE-SPACE-CUBICORBIT-001/CubicOrbit-v0.1.0.zip",
       "sha256": "b2081f3a016a889f796624bae5409e7df8f1dc9afe414c3cdb789dcd3cd49932",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-SIGNALBUDGET-001",
+      "name": "SignalBudget",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-SIGNALBUDGET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-SIGNALBUDGET-001/SignalBudget-v0.1.0.zip",
+      "project_page": "projects/signalbudget/README.md",
+      "version_page": "releases/RE-SPACE-SIGNALBUDGET-001/v0.1.0/README.md",
+      "evidence": "Optimizes exact deadline-constrained orbital work over budgeted portfolios of justified observation clarifications; independently checked by direct policy games.",
+      "tests": 7,
+      "artifact_commit": "72ef32590484a03c92115c12739542ff0f30449f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72ef32590484a03c92115c12739542ff0f30449f/releases/RE-SPACE-SIGNALBUDGET-001/SignalBudget-v0.1.0.zip",
+      "sha256": "090ab3e1cd624561e6cb9a30103573cd886bfbac187da89706fe2876d2cb0628",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

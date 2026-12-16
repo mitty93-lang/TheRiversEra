@@ -65,6 +65,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [CubicOrbit](../projects/cubicorbit/README.md) extends ParamOrbit from two to three affine transitions using rigorous rational risk enclosures with attained witness values.
 
+[SignalBudget](../projects/signalbudget/README.md) extends AmbiguQuota from single ambiguities to costed clarification portfolios, distinguishing joint gains from individual gains.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

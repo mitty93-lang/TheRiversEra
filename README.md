@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [CubicOrbit v0.1.0](releases/RE-SPACE-CUBICORBIT-001/v0.1.0/README.md) Certify three-step shortfall bounds with rational polynomial subdivisions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/48e20389b37dd256b5e610a7d0e46d2113cc3397/releases/RE-SPACE-CUBICORBIT-001/CubicOrbit-v0.1.0.zip).
+**Latest release:** [SignalBudget v0.1.0](releases/RE-SPACE-SIGNALBUDGET-001/v0.1.0/README.md) Choose jointly useful signal clarifications within a declared budget. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72ef32590484a03c92115c12739542ff0f30449f/releases/RE-SPACE-SIGNALBUDGET-001/SignalBudget-v0.1.0.zip).
+
+**Previous release:** [CubicOrbit v0.1.0](releases/RE-SPACE-CUBICORBIT-001/v0.1.0/README.md) Certify three-step shortfall bounds with rational polynomial subdivisions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/48e20389b37dd256b5e610a7d0e46d2113cc3397/releases/RE-SPACE-CUBICORBIT-001/CubicOrbit-v0.1.0.zip).
 
 **Previous release:** [AmbiguQuota v0.1.0](releases/RE-SPACE-AMBIGUQUOTA-001/v0.1.0/README.md) Certify optional work despite overlapping orbital signals. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afafbdcb72d06644d7a901dcca12fc8eebd59a03/releases/RE-SPACE-AMBIGUQUOTA-001/AmbiguQuota-v0.1.0.zip).
 
@@ -68,6 +70,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [SignalBudget](projects/signalbudget/README.md) | Optimizes exact deadline-constrained orbital work over budgeted portfolios of justified observation clarifications; independently checked by direct policy games. | 7 tests | [v0.1.0](releases/RE-SPACE-SIGNALBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72ef32590484a03c92115c12739542ff0f30449f/releases/RE-SPACE-SIGNALBUDGET-001/SignalBudget-v0.1.0.zip) |
 | [CubicOrbit](projects/cubicorbit/README.md) | Certifies rational bounds on first-shortfall extrema for up to three orbital transitions by subdividing Bernstein controls; 1,200 independent path cases. | 4 tests | [v0.1.0](releases/RE-SPACE-CUBICORBIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/48e20389b37dd256b5e610a7d0e46d2113cc3397/releases/RE-SPACE-CUBICORBIT-001/CubicOrbit-v0.1.0.zip) |
 | [AmbiguQuota](projects/ambiguquota/README.md) | Certifies deadline-constrained orbital work under overlapping observation labels and tests the value of individual signal clarifications; 2,187 independent state games. | 7 tests | [v0.1.0](releases/RE-SPACE-AMBIGUQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afafbdcb72d06644d7a901dcca12fc8eebd59a03/releases/RE-SPACE-AMBIGUQUOTA-001/AmbiguQuota-v0.1.0.zip) |
 | [ParamOrbit](projects/paramorbit/README.md) | Certifies exact continuum first-shortfall extrema for a shared scalar over at most two orbital steps; 2,025 independent path cases. | 4 tests | [v0.1.0](releases/RE-SPACE-PARAMORBIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29a541b8d64fdf17080763f56d12af2e386bf8c3/releases/RE-SPACE-PARAMORBIT-001/ParamOrbit-v0.1.0.zip) |
@@ -181,7 +184,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (227 entries)</summary>
+<summary>Expand complete project directory (228 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -461,6 +464,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [ParamOrbit](projects/paramorbit/README.md) | Certifies exact continuum first-shortfall extrema for a shared scalar over at most two orbital steps; 2,025 independent path cases. | 4 tests | [v0.1.0](releases/RE-SPACE-PARAMORBIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29a541b8d64fdf17080763f56d12af2e386bf8c3/releases/RE-SPACE-PARAMORBIT-001/ParamOrbit-v0.1.0.zip) |
 | [AmbiguQuota](projects/ambiguquota/README.md) | Certifies deadline-constrained orbital work under overlapping observation labels and tests the value of individual signal clarifications; 2,187 independent state games. | 7 tests | [v0.1.0](releases/RE-SPACE-AMBIGUQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afafbdcb72d06644d7a901dcca12fc8eebd59a03/releases/RE-SPACE-AMBIGUQUOTA-001/AmbiguQuota-v0.1.0.zip) |
 | [CubicOrbit](projects/cubicorbit/README.md) | Certifies rational bounds on first-shortfall extrema for up to three orbital transitions by subdividing Bernstein controls; 1,200 independent path cases. | 4 tests | [v0.1.0](releases/RE-SPACE-CUBICORBIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/48e20389b37dd256b5e610a7d0e46d2113cc3397/releases/RE-SPACE-CUBICORBIT-001/CubicOrbit-v0.1.0.zip) |
+| [SignalBudget](projects/signalbudget/README.md) | Optimizes exact deadline-constrained orbital work over budgeted portfolios of justified observation clarifications; independently checked by direct policy games. | 7 tests | [v0.1.0](releases/RE-SPACE-SIGNALBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72ef32590484a03c92115c12739542ff0f30449f/releases/RE-SPACE-SIGNALBUDGET-001/SignalBudget-v0.1.0.zip) |
 
 </details>
 
