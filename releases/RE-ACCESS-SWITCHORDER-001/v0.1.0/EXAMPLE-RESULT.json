@@ -1,0 +1,22 @@
+{
+  "order": [
+    0,
+    2,
+    1
+  ],
+  "profile_means": [
+    "3/2",
+    "21/10"
+  ],
+  "worst_mean": "21/10",
+  "nominal_first_order": [
+    0,
+    1,
+    2
+  ],
+  "nominal_profile_means": [
+    "7/5",
+    "13/5"
+  ],
+  "frontier_size": 4
+}

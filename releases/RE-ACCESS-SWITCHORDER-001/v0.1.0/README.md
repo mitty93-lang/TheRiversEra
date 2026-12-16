@@ -1,0 +1,8 @@
+# SwitchOrder v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC · MIT.
+
+A keyboard-only scanning menu highlights items in a fixed order. This study asks which deterministic order gives the smallest worst expected first-selection time across two declared synthetic usage profiles. One item is intended in each trial, the scan restarts at its first slot, and selection occurs at the end of the item's fixed dwell. No interaction hardware, personalized medical inference, or user trial.
+
+For a subset of items, completion time at its last position is the sum of its dwells, independent of order. Appending item i adds that completion time multiplied by its probability to each profile's expected wait. A pair of cumulative means dominated in both coordinates cannot become better when extended with the same suffix, so keep only nondominated pairs per subset. At the full subset the minimum maximum coordinate is exact, with a witness order. The nominal single-profile baseline sorts dwell divided by usage probability; swapping adjacent items verifies that rule under the same completion assumptions. Randomized order, arbitrary phase, repeated passes, response latency and adaptive scanning are outside this model.
+
+For unit dwells and reverse profiles (7,2,1) and (1,2,7), the first-profile order has worst mean 13/5 periods. The robust order reduces it to 21/10, with profile means 3/2 and 21/10. An independent exhaustive enumerator compares 110 generated two-profile instances (19,184 complete orders) and verifies returned witnesses. Isolated CLI covers the golden case. Related keyboard-only programme: SwitchDraft, SwitchReview and SwitchDominance; this is a scan-order design result rather than calibration or editing.
