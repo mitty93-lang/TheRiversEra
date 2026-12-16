@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-QUANTUM-BELLSIMPLEX-001",
+  "name": "BellSimplex",
+  "version": "0.1.0",
+  "source": "releases/RE-QUANTUM-BELLSIMPLEX-001/v0.1.0",
+  "archive": "releases/RE-QUANTUM-BELLSIMPLEX-001/BellSimplex-v0.1.0.zip",
+  "project_page": "projects/bellsimplex/README.md",
+  "version_page": "releases/RE-QUANTUM-BELLSIMPLEX-001/v0.1.0/README.md",
+  "evidence": "Finds exact worst-state fidelity over unrestricted Pauli policy mixtures and gives an attained three-policy witness.",
+  "tests": 5,
+  "artifact_commit": "77bda8ae9b19e6e2deeb56548f6a21bbb97697d0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77bda8ae9b19e6e2deeb56548f6a21bbb97697d0/releases/RE-QUANTUM-BELLSIMPLEX-001/BellSimplex-v0.1.0.zip",
+  "sha256": "149cdddecdb7c1e95ab1de9182be4b6a4f27e952d813fe57c5b00630c72aeaee",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T17:20:00Z",
+  "archive_bytes": 9844,
+  "expected_parent": "5b8e30cdf82b2142fa4001a3a3bd8de41e248828",
+  "scope": "Ordinary quantum information programme: unrestricted randomized minimax Pauli-policy recovery",
+  "independent_case_count": 24,
+  "synthetic_worst_fidelities": [
+    "8/15",
+    "61/96",
+    "1424/2145"
+  ],
+  "primary_reference": "https://doi.org/10.1103/PhysRevLett.70.1895"
+}

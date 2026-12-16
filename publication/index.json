@@ -3740,6 +3740,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/af6740f84d547c2eada5f92a52667e56a45b6e20/releases/RE-SPACE-ORBITTAILMOMENT-001/OrbitTailMoment-v0.1.0.zip",
       "sha256": "e39f3f900a75aac8948753326c8d99815f4a1639039f065aa9b3f009eaa895a5",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-QUANTUM-BELLSIMPLEX-001",
+      "name": "BellSimplex",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-BELLSIMPLEX-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-BELLSIMPLEX-001/BellSimplex-v0.1.0.zip",
+      "project_page": "projects/bellsimplex/README.md",
+      "version_page": "releases/RE-QUANTUM-BELLSIMPLEX-001/v0.1.0/README.md",
+      "evidence": "Finds exact worst-state fidelity over unrestricted Pauli policy mixtures and gives an attained three-policy witness.",
+      "tests": 5,
+      "artifact_commit": "77bda8ae9b19e6e2deeb56548f6a21bbb97697d0",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77bda8ae9b19e6e2deeb56548f6a21bbb97697d0/releases/RE-QUANTUM-BELLSIMPLEX-001/BellSimplex-v0.1.0.zip",
+      "sha256": "149cdddecdb7c1e95ab1de9182be4b6a4f27e952d813fe57c5b00630c72aeaee",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
