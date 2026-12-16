@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-REPORTPUNCTURE-001",
+  "name": "ReportPuncture",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-REPORTPUNCTURE-001/v0.1.0",
+  "archive": "releases/RE-SPACE-REPORTPUNCTURE-001/ReportPuncture-v0.1.0.zip",
+  "project_page": "projects/reportpuncture/README.md",
+  "version_page": "releases/RE-SPACE-REPORTPUNCTURE-001/v0.1.0/README.md",
+  "evidence": "Finds the exact cost-reward frontier for selecting robust report coordinates under hard reserve checkpoints.",
+  "tests": 5,
+  "artifact_commit": "00053a2ed47f654709d0ef12fa217f2080d05736",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/00053a2ed47f654709d0ef12fa217f2080d05736/releases/RE-SPACE-REPORTPUNCTURE-001/ReportPuncture-v0.1.0.zip",
+  "sha256": "b9b585dbe828096d0ee3d1da0959015f126643af03a4d0427faa36a50f231589",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T15:50:00Z",
+  "archive_bytes": 8460,
+  "expected_parent": "b6d0469669f12879855947070b1a41d65cda1bf7",
+  "scope": "Ordinary orbital energy and storage programme: optimal coordinate selection under error-ball uncertainty and prefix reserves",
+  "independent_case_count": 1120,
+  "synthetic_positive_reward_minimum_cost": 5,
+  "primary_reference": "https://doi.org/10.1002/j.1538-7305.1950.tb00463.x"
+}
