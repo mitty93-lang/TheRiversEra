@@ -1,0 +1,57 @@
+{
+  "counts": {
+    "discharge_limit": 0,
+    "feasible": 2,
+    "quota_ineligible": 7,
+    "storage_or_cycle_balance": 0
+  },
+  "duration_s": "3",
+  "mandatory_only_cycle": {
+    "feasible": true,
+    "required_usable_j": "1",
+    "retention_loss_j": [
+      "0",
+      "0"
+    ],
+    "unused_storage_side_surplus_j": [
+      "9",
+      "0"
+    ],
+    "usable_states_j": [
+      "0",
+      "1",
+      "0"
+    ]
+  },
+  "menu_count": 9,
+  "status": "feasible_optimum",
+  "winner": {
+    "credits": {
+      "calibration": 1,
+      "survey": 1
+    },
+    "cycle": {
+      "feasible": true,
+      "required_usable_j": "2",
+      "retention_loss_j": [
+        "0",
+        "0"
+      ],
+      "unused_storage_side_surplus_j": [
+        "2",
+        "0"
+      ],
+      "usable_states_j": [
+        "0",
+        "2",
+        "0"
+      ]
+    },
+    "reward": 12,
+    "schedule": {
+      "shade": "calibrate",
+      "sun": "survey"
+    },
+    "work_j": "7"
+  }
+}

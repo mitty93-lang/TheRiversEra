@@ -1,0 +1,71 @@
+{
+  "counts": {
+    "discharge_limit": 0,
+    "feasible": 34,
+    "quota_ineligible": 45,
+    "storage_or_cycle_balance": 2
+  },
+  "duration_s": "5400",
+  "mandatory_only_cycle": {
+    "feasible": true,
+    "required_usable_j": "2446850000000/2988009",
+    "retention_loss_j": [
+      "0",
+      "26562710000/2985020991",
+      "2446850000/2988009",
+      "1400000/997"
+    ],
+    "unused_storage_side_surplus_j": [
+      "2874877693252000/2985020991",
+      "0",
+      "0",
+      "0"
+    ],
+    "usable_states_j": [
+      "0",
+      "26562710000000/2985020991",
+      "2446850000000/2988009",
+      "1400000000/2991",
+      "0"
+    ]
+  },
+  "menu_count": 81,
+  "status": "feasible_optimum",
+  "winner": {
+    "credits": {
+      "calibration": 1,
+      "survey": 5
+    },
+    "cycle": {
+      "feasible": true,
+      "required_usable_j": "1148350000000/996003",
+      "retention_loss_j": [
+        "0",
+        "738245764750/995006997",
+        "1148350000/996003",
+        "1800000/997"
+      ],
+      "unused_storage_side_surplus_j": [
+        "67709902820000/995006997",
+        "0",
+        "0",
+        "0"
+      ],
+      "usable_states_j": [
+        "0",
+        "738245764750000/995006997",
+        "1148350000000/996003",
+        "600000000/997",
+        "0"
+      ]
+    },
+    "reward": 22,
+    "schedule": {
+      "eclipse_early": "scan",
+      "eclipse_late": "calibrate",
+      "sun_early": "scan",
+      "sun_late": "scan"
+    },
+    "work_j": "1717500"
+  }
+}

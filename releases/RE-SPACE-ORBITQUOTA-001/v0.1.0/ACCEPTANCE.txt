@@ -1,0 +1,4 @@
+Programme: orbital power delivery and useful work.
+Predecessors: DutySlot for fixed elective rating under graph transitions, RetainBuffer for exact periodic storage.
+New outcome: optimize discrete work choices under hard service quotas, finite capacity, power rates and retention for a known repeated schedule.
+Independent criterion: exact direct finite-state capacity/schedule oracle for 324 bounded integer cases; exact checked NASA-context example and CLI failure paths.
