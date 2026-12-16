@@ -3116,6 +3116,21 @@
       "athos_scheduled_for": "2026-12-16T08:10:07Z",
       "archive_bytes": 8610,
       "expected_parent": "012b1256053eec42e5c8e57de18293fe65efc59a"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITGRAPHRESERVE-001",
+      "name": "OrbitGraphReserve",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITGRAPHRESERVE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITGRAPHRESERVE-001/OrbitGraphReserve-v0.1.0.zip",
+      "project_page": "projects/orbitgraphreserve/README.md",
+      "version_page": "releases/RE-SPACE-ORBITGRAPHRESERVE-001/v0.1.0/README.md",
+      "evidence": "Finds a grid-safe reserve for orbit profiles restricted by a directed transition graph; verified against 864 independent state games.",
+      "tests": 6,
+      "artifact_commit": "0136bb688112aeee431b9b164b34b5dc25cafbbc",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0136bb688112aeee431b9b164b34b5dc25cafbbc/releases/RE-SPACE-ORBITGRAPHRESERVE-001/OrbitGraphReserve-v0.1.0.zip",
+      "sha256": "5fa02e7deaa446e5d7bd72737b0384a6ea3c1e9d7e33ef2bb8b50001977cd4b3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

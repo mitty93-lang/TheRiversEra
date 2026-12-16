@@ -35,6 +35,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitMenuGuard](../projects/orbitmenuguard/README.md) extends RetainBuffer to cycles that switch among supplied profiles. A verified common reserve can be stricter than the separate repeated-cycle limits.
 
+[OrbitGraphReserve](../projects/orbitgraphreserve/README.md) extends OrbitMenuGuard to a declared transition graph. A finite-grid viability check makes the resulting reserve conservative for the continuous model.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
