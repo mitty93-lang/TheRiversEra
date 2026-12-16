@@ -1,0 +1,7 @@
+test_cli_and_scope (test_robust_frame.Test.test_cli_and_scope) ... ok
+test_direct_integer_tables_against_independent_coin_grid (test_robust_frame.Test.test_direct_integer_tables_against_independent_coin_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.113s
+
+OK

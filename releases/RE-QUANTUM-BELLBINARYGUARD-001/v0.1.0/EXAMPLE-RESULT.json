@@ -1,0 +1,10 @@
+{
+  "choose_identity_probability": "1/2",
+  "deterministic_worst_identity": "0",
+  "identity_coupling_interval": [
+    "0",
+    "1"
+  ],
+  "randomized_worst_average_fidelity": "2/3",
+  "randomized_worst_identity": "1/2"
+}
