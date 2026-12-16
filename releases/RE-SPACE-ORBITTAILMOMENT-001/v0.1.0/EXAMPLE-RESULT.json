@@ -1,0 +1,62 @@
+{
+  "all": {
+    "attaining_law": [
+      [
+        "3/4",
+        "1"
+      ]
+    ],
+    "majorant_coefficients": [
+      "1",
+      "0",
+      "0"
+    ],
+    "regime": "entirely_above",
+    "sharp_maximum": "1",
+    "threshold": "1/2"
+  },
+  "bounded": {
+    "attaining_law": [
+      [
+        "0",
+        "1/4"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ],
+      [
+        "1",
+        "1/4"
+      ]
+    ],
+    "majorant_coefficients": [
+      "0",
+      "3",
+      "-2"
+    ],
+    "regime": "bounded_three_point",
+    "sharp_maximum": "3/4",
+    "threshold": "1/2"
+  },
+  "square": {
+    "attaining_law": [
+      [
+        "0",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "majorant_coefficients": [
+      "0",
+      "0",
+      "4"
+    ],
+    "regime": "square_majorant",
+    "sharp_maximum": "1/2",
+    "threshold": "1/2"
+  }
+}

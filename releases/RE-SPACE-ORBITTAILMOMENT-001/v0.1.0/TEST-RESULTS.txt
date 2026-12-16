@@ -1,0 +1,10 @@
+test_actual_cli_exact (test_orbittailmoment.Qualification.test_actual_cli_exact) ... ok
+test_all_three_regimes (test_orbittailmoment.Qualification.test_all_three_regimes) ... ok
+test_exact_atom_counts_as_crossing (test_orbittailmoment.Qualification.test_exact_atom_counts_as_crossing) ... ok
+test_exact_primal_dual_and_independent_lp (test_orbittailmoment.Qualification.test_exact_primal_dual_and_independent_lp) ... ok
+test_invalid_threshold_or_moment (test_orbittailmoment.Qualification.test_invalid_threshold_or_moment) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.326s
+
+OK

@@ -1,0 +1,1 @@
+{"square":{"mean":"1/4","second_moment":"1/8","threshold":"1/2"},"bounded":{"mean":"1/2","second_moment":"3/8","threshold":"1/2"},"all":{"mean":"3/4","second_moment":"9/16","threshold":"1/2"}}
