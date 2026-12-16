@@ -3590,6 +3590,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3437e82b94ff485693fed15854a5143cea015b8/releases/RE-SPACE-ORBITMOMENTLAW-001/OrbitMomentLaw-v0.1.0.zip",
       "sha256": "336885cdc4d6f2d8d5d46ce328bfdf06f4fcb9655f5329cbb1db304d3b2f4f62",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ERRORQUOTA-001",
+      "name": "ErrorQuota",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ERRORQUOTA-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ERRORQUOTA-001/ErrorQuota-v0.1.0.zip",
+      "project_page": "projects/errorquota/README.md",
+      "version_page": "releases/RE-SPACE-ERRORQUOTA-001/v0.1.0/README.md",
+      "evidence": "Certifies hard reserve guarantees under bounded binary report errors and exact redundancy cost.",
+      "tests": 5,
+      "artifact_commit": "6c19ae816910169b9fa27b7d2cdf0c71a558f1f3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c19ae816910169b9fa27b7d2cdf0c71a558f1f3/releases/RE-SPACE-ERRORQUOTA-001/ErrorQuota-v0.1.0.zip",
+      "sha256": "88346011dba6a1f005652c11ee6d8281069bdeee1c00d2bdbe410f382066abd9",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
