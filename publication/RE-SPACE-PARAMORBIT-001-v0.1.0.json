@@ -1,0 +1,30 @@
+{
+  "project_id": "RE-SPACE-PARAMORBIT-001",
+  "name": "ParamOrbit",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-PARAMORBIT-001/v0.1.0",
+  "archive": "releases/RE-SPACE-PARAMORBIT-001/ParamOrbit-v0.1.0.zip",
+  "project_page": "projects/paramorbit/README.md",
+  "version_page": "releases/RE-SPACE-PARAMORBIT-001/v0.1.0/README.md",
+  "evidence": "Certifies exact continuum first-shortfall extrema for a shared scalar over at most two orbital steps; 2,025 independent path cases.",
+  "tests": 4,
+  "artifact_commit": "29a541b8d64fdf17080763f56d12af2e386bf8c3",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29a541b8d64fdf17080763f56d12af2e386bf8c3/releases/RE-SPACE-PARAMORBIT-001/ParamOrbit-v0.1.0.zip",
+  "sha256": "7e421cdd3fa6e6b4a43022fca2a740988712c16915ebb149cf3506089ab38165",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T12:10:07Z",
+  "archive_bytes": 8936,
+  "expected_parent": "44a4d7b89d1093376e43a8fc7d47d73e038bbdf0",
+  "scope": "ATHOS orbital storage mathematics: exact quadratic risk for one fixed shared scalar, versus independent step choices",
+  "independent_weighted_path_cases": 2025,
+  "illustrative_fixed_interval": [
+    "0",
+    "1/4"
+  ],
+  "illustrative_stepwise_interval": [
+    "0",
+    "1"
+  ],
+  "interior_stationary_p": "1/2",
+  "primary_reference": "https://doi.org/10.1016/j.jcss.2021.02.006"
+}

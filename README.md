@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [DelayQuota v0.1.0](releases/RE-SPACE-DELAYQUOTA-001/v0.1.0/README.md) Certify optional work when the orbital signal arrives after early decisions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de41db0ce959a662d0a5bd007c725a81edd3c51f/releases/RE-SPACE-DELAYQUOTA-001/DelayQuota-v0.1.0.zip).
+**Latest release:** [ParamOrbit v0.1.0](releases/RE-SPACE-PARAMORBIT-001/v0.1.0/README.md) Find exact shortfall risk for a shared uncertain scalar across two orbital steps. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29a541b8d64fdf17080763f56d12af2e386bf8c3/releases/RE-SPACE-PARAMORBIT-001/ParamOrbit-v0.1.0.zip).
+
+**Previous release:** [DelayQuota v0.1.0](releases/RE-SPACE-DELAYQUOTA-001/v0.1.0/README.md) Certify optional work when the orbital signal arrives after early decisions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de41db0ce959a662d0a5bd007c725a81edd3c51f/releases/RE-SPACE-DELAYQUOTA-001/DelayQuota-v0.1.0.zip).
 
 **Previous release:** [OrbitCooldown v0.1.0](releases/RE-ATHOS-ORBIT-COOLDOWN-001/v0.1.0/README.md) Size energy storage when any two generation disruptions must have at least one normal step between them. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/08867208e008455640e5566f212bac349a664126/releases/RE-ATHOS-ORBIT-COOLDOWN-001/OrbitCooldown-v0.1.0.zip).
 
@@ -62,6 +64,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [ParamOrbit](projects/paramorbit/README.md) | Certifies exact continuum first-shortfall extrema for a shared scalar over at most two orbital steps; 2,025 independent path cases. | 4 tests | [v0.1.0](releases/RE-SPACE-PARAMORBIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29a541b8d64fdf17080763f56d12af2e386bf8c3/releases/RE-SPACE-PARAMORBIT-001/ParamOrbit-v0.1.0.zip) |
 | [DelayQuota](projects/delayquota/README.md) | Certifies optional orbital work when a coarse signal arrives after irrevocable early actions; checked against 2,187 independent conditional-policy games. | 7 tests | [v0.1.0](releases/RE-SPACE-DELAYQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de41db0ce959a662d0a5bd007c725a81edd3c51f/releases/RE-SPACE-DELAYQUOTA-001/DelayQuota-v0.1.0.zip) |
 | [OrbitLawSet](projects/orbitlawset/README.md) | Contrasts exact first-shortfall risk for finite stationary-law sets with rectangular transition uncertainty; 30,132 independent weighted paths. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITLAWSET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a14dcb65b2468c1def846aa73fddab0d7fe1641d/releases/RE-SPACE-ORBITLAWSET-001/OrbitLawSet-v0.1.0.zip) |
 | [ClassQuota](projects/classquota/README.md) | Quantifies the value of partial orbital profile observation for deadline-constrained optional work; verified with 2,187 independent finite-state portfolios. | 6 tests | [v0.1.0](releases/RE-SPACE-CLASSQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e9ed01de01b1f6e9cffec28c2348df73cb491f81/releases/RE-SPACE-CLASSQUOTA-001/ClassQuota-v0.1.0.zip) |
@@ -172,7 +175,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (224 entries)</summary>
+<summary>Expand complete project directory (225 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -449,6 +452,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [ClassQuota](projects/classquota/README.md) | Quantifies the value of partial orbital profile observation for deadline-constrained optional work; verified with 2,187 independent finite-state portfolios. | 6 tests | [v0.1.0](releases/RE-SPACE-CLASSQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e9ed01de01b1f6e9cffec28c2348df73cb491f81/releases/RE-SPACE-CLASSQUOTA-001/ClassQuota-v0.1.0.zip) |
 | [OrbitLawSet](projects/orbitlawset/README.md) | Contrasts exact first-shortfall risk for finite stationary-law sets with rectangular transition uncertainty; 30,132 independent weighted paths. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITLAWSET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a14dcb65b2468c1def846aa73fddab0d7fe1641d/releases/RE-SPACE-ORBITLAWSET-001/OrbitLawSet-v0.1.0.zip) |
 | [DelayQuota](projects/delayquota/README.md) | Certifies optional orbital work when a coarse signal arrives after irrevocable early actions; checked against 2,187 independent conditional-policy games. | 7 tests | [v0.1.0](releases/RE-SPACE-DELAYQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de41db0ce959a662d0a5bd007c725a81edd3c51f/releases/RE-SPACE-DELAYQUOTA-001/DelayQuota-v0.1.0.zip) |
+| [ParamOrbit](projects/paramorbit/README.md) | Certifies exact continuum first-shortfall extrema for a shared scalar over at most two orbital steps; 2,025 independent path cases. | 4 tests | [v0.1.0](releases/RE-SPACE-PARAMORBIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29a541b8d64fdf17080763f56d12af2e386bf8c3/releases/RE-SPACE-PARAMORBIT-001/ParamOrbit-v0.1.0.zip) |
 
 </details>
 

@@ -59,6 +59,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [DelayQuota](../projects/delayquota/README.md) extends ClassQuota to delayed observation after a common irrevocable action sequence, preserving hard service deadlines.
 
+[ParamOrbit](../projects/paramorbit/README.md) extends OrbitLawSet beyond finite snapshots to exact continuous shared-parameter risk for two affine transitions and compares separate step choices.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
