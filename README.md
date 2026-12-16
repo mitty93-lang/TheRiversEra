@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [AdaptQuota v0.1.0](releases/RE-SPACE-ADAPTQUOTA-001/v0.1.0/README.md) Compare adaptive and fixed optional-work schedules across orbital profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bc1f4fedde0e3af211f9a9aa6abbb09caef9390/releases/RE-SPACE-ADAPTQUOTA-001/AdaptQuota-v0.1.0.zip).
+**Latest release:** [OrbitRiskBounds v0.1.0](releases/RE-SPACE-ORBITRISKBOUNDS-001/v0.1.0/README.md) Bound shortfall risk with uncertain orbital switching probabilities. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94c1db170169d6a05303cd34dac2d0164fc0c118/releases/RE-SPACE-ORBITRISKBOUNDS-001/OrbitRiskBounds-v0.1.0.zip).
+
+**Previous release:** [AdaptQuota v0.1.0](releases/RE-SPACE-ADAPTQUOTA-001/v0.1.0/README.md) Compare adaptive and fixed optional-work schedules across orbital profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bc1f4fedde0e3af211f9a9aa6abbb09caef9390/releases/RE-SPACE-ADAPTQUOTA-001/AdaptQuota-v0.1.0.zip).
 
 **Previous release:** [OrbitModes v0.1.0](releases/RE-ATHOS-ORBIT-MODES-001/v0.1.0/README.md) Size storage when each step admits several mutually exclusive levels of generation loss. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/831a6b174e0348409bfb86e718f9eb168b80004c/releases/RE-ATHOS-ORBIT-MODES-001/OrbitModes-v0.1.0.zip).
 
@@ -52,6 +54,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitRiskBounds](projects/orbitriskbounds/README.md) | Exact finite-horizon first-shortfall risk bounds for interval orbital transition probabilities; independently verified with 6,996 complete policies. | 4 tests | [v0.1.0](releases/RE-SPACE-ORBITRISKBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94c1db170169d6a05303cd34dac2d0164fc0c118/releases/RE-SPACE-ORBITRISKBOUNDS-001/OrbitRiskBounds-v0.1.0.zip) |
 | [AdaptQuota](projects/adaptquota/README.md) | Certifies per-profile optional-work dispatch when the next complete orbit is known, checked against 243 independent state games. | 6 tests | [v0.1.0](releases/RE-SPACE-ADAPTQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bc1f4fedde0e3af211f9a9aa6abbb09caef9390/releases/RE-SPACE-ADAPTQUOTA-001/AdaptQuota-v0.1.0.zip) |
 | [OrbitSwitchRisk](projects/orbitswitchrisk/README.md) | Exact first-shortfall probability for declared stochastic orbital profile switches; independently verified over 9,144 weighted histories. | 4 tests | [v0.1.0](releases/RE-SPACE-ORBITSWITCHRISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1206c82d6fc03f0e0fba4f9e0fe28dc2735a0f68/releases/RE-SPACE-ORBITSWITCHRISK-001/OrbitSwitchRisk-v0.1.0.zip) |
 | [CommonQuota](projects/commonquota/README.md) | Certifies one optional-work quota plan across changing orbit profiles; checked against 72 independent state oracle cases. | 6 tests | [v0.1.0](releases/RE-SPACE-COMMONQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bbbd35026066135925f3fb7d23bf7be8dcc091b/releases/RE-SPACE-COMMONQUOTA-001/CommonQuota-v0.1.0.zip) |
@@ -158,7 +161,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (219 entries)</summary>
+<summary>Expand complete project directory (220 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -430,6 +433,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [CommonQuota](projects/commonquota/README.md) | Certifies one optional-work quota plan across changing orbit profiles; checked against 72 independent state oracle cases. | 6 tests | [v0.1.0](releases/RE-SPACE-COMMONQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bbbd35026066135925f3fb7d23bf7be8dcc091b/releases/RE-SPACE-COMMONQUOTA-001/CommonQuota-v0.1.0.zip) |
 | [OrbitSwitchRisk](projects/orbitswitchrisk/README.md) | Exact first-shortfall probability for declared stochastic orbital profile switches; independently verified over 9,144 weighted histories. | 4 tests | [v0.1.0](releases/RE-SPACE-ORBITSWITCHRISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1206c82d6fc03f0e0fba4f9e0fe28dc2735a0f68/releases/RE-SPACE-ORBITSWITCHRISK-001/OrbitSwitchRisk-v0.1.0.zip) |
 | [AdaptQuota](projects/adaptquota/README.md) | Certifies per-profile optional-work dispatch when the next complete orbit is known, checked against 243 independent state games. | 6 tests | [v0.1.0](releases/RE-SPACE-ADAPTQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bc1f4fedde0e3af211f9a9aa6abbb09caef9390/releases/RE-SPACE-ADAPTQUOTA-001/AdaptQuota-v0.1.0.zip) |
+| [OrbitRiskBounds](projects/orbitriskbounds/README.md) | Exact finite-horizon first-shortfall risk bounds for interval orbital transition probabilities; independently verified with 6,996 complete policies. | 4 tests | [v0.1.0](releases/RE-SPACE-ORBITRISKBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94c1db170169d6a05303cd34dac2d0164fc0c118/releases/RE-SPACE-ORBITRISKBOUNDS-001/OrbitRiskBounds-v0.1.0.zip) |
 
 </details>
 

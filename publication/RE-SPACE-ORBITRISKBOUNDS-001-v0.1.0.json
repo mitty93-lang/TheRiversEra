@@ -1,0 +1,29 @@
+{
+  "project_id": "RE-SPACE-ORBITRISKBOUNDS-001",
+  "name": "OrbitRiskBounds",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITRISKBOUNDS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITRISKBOUNDS-001/OrbitRiskBounds-v0.1.0.zip",
+  "project_page": "projects/orbitriskbounds/README.md",
+  "version_page": "releases/RE-SPACE-ORBITRISKBOUNDS-001/v0.1.0/README.md",
+  "evidence": "Exact finite-horizon first-shortfall risk bounds for interval orbital transition probabilities; independently verified with 6,996 complete policies.",
+  "tests": 4,
+  "artifact_commit": "94c1db170169d6a05303cd34dac2d0164fc0c118",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94c1db170169d6a05303cd34dac2d0164fc0c118/releases/RE-SPACE-ORBITRISKBOUNDS-001/OrbitRiskBounds-v0.1.0.zip",
+  "sha256": "d2ca79006b30823832f5414cd0ff2c1920adbe9e19d191413fc0f61401ea8fd5",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T11:10:07Z",
+  "archive_bytes": 8723,
+  "expected_parent": "9a2a9e58cd7e8b05f1fc5e30319d66048d6228ea",
+  "scope": "Exact interval-probability first-shortfall bounds under state/time-rectangular uncertainty for modeled lossless orbital storage",
+  "independent_complete_policies": 6996,
+  "model_combinations": 144,
+  "example_horizon_steps": 2,
+  "example_minimum_robust_capacity_j": 2,
+  "example_one_j_risk_interval": [
+    "1/16",
+    "9/16"
+  ],
+  "example_risk_limit": "1/2",
+  "primary_reference": "https://cs.brown.edu/research/pubs/techreports/reports/CS-97-05.html"
+}
