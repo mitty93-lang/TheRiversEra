@@ -1,0 +1,12 @@
+test_cli_with_checked_controls (test_orbitbracket.BracketTest.test_cli_with_checked_controls) ... ok
+test_exact_at_generation_cap_with_nonuniform_last_bin (test_orbitbracket.BracketTest.test_exact_at_generation_cap_with_nonuniform_last_bin) ... ok
+test_exact_cyclic_balance (test_orbitbracket.BracketTest.test_exact_cyclic_balance) ... ok
+test_independent_viability_games (test_orbitbracket.BracketTest.test_independent_viability_games) ... ok
+test_nested_grids_only_tighten (test_orbitbracket.BracketTest.test_nested_grids_only_tighten) ... ok
+test_reference_exact_switch_margin (test_orbitbracket.BracketTest.test_reference_exact_switch_margin) ... ok
+test_zero_capacity_exact (test_orbitbracket.BracketTest.test_zero_capacity_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.105s
+
+OK

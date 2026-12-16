@@ -1,0 +1,36 @@
+{
+  "status": "certified_interval",
+  "lower_mw": 3700,
+  "upper_mw": 3749,
+  "gap_mw": 49,
+  "energy_step_j": "1/10",
+  "usable_capacity_j": "10",
+  "grid_states": 101,
+  "lower_witness": {
+    "feasible": true,
+    "rounds": 3,
+    "least_energy_j": {
+      "A": "37/10",
+      "B": "21/5"
+    },
+    "edge_witnesses": {
+      "draw-first": {
+        "start_j": "37/10",
+        "end_floor_j": "43/10"
+      },
+      "lossy": {
+        "start_j": "21/5",
+        "end_floor_j": "37/10"
+      }
+    }
+  },
+  "first_impossible_mw": 3750,
+  "upper_exclusion": {
+    "feasible": false,
+    "rounds": 14,
+    "least_energy_j": {
+      "A": null,
+      "B": null
+    }
+  }
+}

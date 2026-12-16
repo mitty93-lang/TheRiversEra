@@ -1,0 +1,5 @@
+Track: orbital electrical energy storage; successor to OrbitGraphReserve.
+Input: legal transition graph, energy resolution, hardware limits and per-profile interval inputs.
+Outcome: bracket the whole-milliwatt optimum with independent pessimistic and optimistic certificates.
+Entry point: Python CLI with real primary timing context and explicitly illustrative engineering inputs.
+Checks: one exact analytic switch margin; one exact energy-balance example; nested refinement; 1,500 independently enumerated games; CLI error; exact ZIP rebuild.

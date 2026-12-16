@@ -1,0 +1,36 @@
+{
+  "status": "certified_interval",
+  "lower_mw": 642037,
+  "upper_mw": 642878,
+  "gap_mw": 841,
+  "energy_step_j": "2500",
+  "usable_capacity_j": "1800000",
+  "grid_states": 721,
+  "lower_witness": {
+    "feasible": true,
+    "rounds": 2,
+    "least_energy_j": {
+      "A": "0",
+      "B": "147500"
+    },
+    "edge_witnesses": {
+      "nominal": {
+        "start_j": "0",
+        "end_floor_j": "147500"
+      },
+      "dim": {
+        "start_j": "147500",
+        "end_floor_j": "0"
+      }
+    }
+  },
+  "first_impossible_mw": 642879,
+  "upper_exclusion": {
+    "feasible": false,
+    "rounds": 118,
+    "least_energy_j": {
+      "A": null,
+      "B": null
+    }
+  }
+}
