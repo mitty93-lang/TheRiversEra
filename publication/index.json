@@ -2762,6 +2762,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3d31b7cecd5010d430f5886a3845855483b34db3/releases/RE-ACCESS-SWITCHJOURNAL-001/SwitchJournal-v0.1.0.zip",
       "sha256": "7af86e79f67d6c101d59d8a64125bae7c39fed2d726b82314309e0cc9515b273",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-LINKATTRIBUTION-001",
+      "name": "LinkAttribution",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-LINKATTRIBUTION-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-LINKATTRIBUTION-001/LinkAttribution-v0.1.0.zip",
+      "project_page": "projects/linkattribution/README.md",
+      "version_page": "releases/RE-ATHOS-LINKATTRIBUTION-001/v0.1.0/README.md",
+      "evidence": "Derives sharp feasible Bell weights after a known simulated link convolution, including singular cases. Independently verified 1225 forward grid pairs and exact witnesses.",
+      "tests": 1,
+      "artifact_commit": "5bc7ebad30ee401400ec716304e00c76aa5df48c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bc7ebad30ee401400ec716304e00c76aa5df48c/releases/RE-ATHOS-LINKATTRIBUTION-001/LinkAttribution-v0.1.0.zip",
+      "sha256": "f7a00b6f20723793239799574c748e52eefd433f32838335ba56c954f7cfe5ed",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

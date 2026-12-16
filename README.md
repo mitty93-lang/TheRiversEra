@@ -32,6 +32,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [LinkAttribution](projects/linkattribution/README.md) | Derives sharp feasible Bell weights after a known simulated link convolution, including singular cases. Independently verified 1225 forward grid pairs and exact witnesses. | 1 tests | [v0.1.0](releases/RE-ATHOS-LINKATTRIBUTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bc7ebad30ee401400ec716304e00c76aa5df48c/releases/RE-ATHOS-LINKATTRIBUTION-001/LinkAttribution-v0.1.0.zip) |
 | [SwitchJournal](projects/switchjournal/README.md) | Persists assistive draft approval and undo in a local revision-bound journal. Tested 20 concurrent approval races and separate Unicode CLI restart workflows. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHJOURNAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3d31b7cecd5010d430f5886a3845855483b34db3/releases/RE-ACCESS-SWITCHJOURNAL-001/SwitchJournal-v0.1.0.zip) |
 | [ResupplyWindow](projects/resupplywindow/README.md) | Finds the minimum single contingency delivery for each allowed day across all recycler outage placements. Independently verified 90 calendar-day volume comparisons. | 1 tests | [v0.1.0](releases/RE-HABITAT-RESUPPLYWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/789d8e7e587e1c6b860cef4797b4ea0ae65d2fe9/releases/RE-HABITAT-RESUPPLYWINDOW-001/ResupplyWindow-v0.1.0.zip) |
 | [RecoveryBound](projects/recoverybound/README.md) | Finds the exact grid emergency power boundary under a finite orbital energy profile and restoration reserve. Independently verified 3125 forward reachability sets and 64 load grids. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECOVERYBOUND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/96940ced80d9c18123131cccf8e212ec852087f7/releases/RE-ATHOS-RECOVERYBOUND-001/RecoveryBound-v0.1.0.zip) |
@@ -111,7 +112,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (183 entries)</summary>
+<summary>Expand complete project directory (184 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -342,6 +343,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [RecoveryBound](projects/recoverybound/README.md) | Finds the exact grid emergency power boundary under a finite orbital energy profile and restoration reserve. Independently verified 3125 forward reachability sets and 64 load grids. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECOVERYBOUND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/96940ced80d9c18123131cccf8e212ec852087f7/releases/RE-ATHOS-RECOVERYBOUND-001/RecoveryBound-v0.1.0.zip) |
 | [ResupplyWindow](projects/resupplywindow/README.md) | Finds the minimum single contingency delivery for each allowed day across all recycler outage placements. Independently verified 90 calendar-day volume comparisons. | 1 tests | [v0.1.0](releases/RE-HABITAT-RESUPPLYWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/789d8e7e587e1c6b860cef4797b4ea0ae65d2fe9/releases/RE-HABITAT-RESUPPLYWINDOW-001/ResupplyWindow-v0.1.0.zip) |
 | [SwitchJournal](projects/switchjournal/README.md) | Persists assistive draft approval and undo in a local revision-bound journal. Tested 20 concurrent approval races and separate Unicode CLI restart workflows. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHJOURNAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3d31b7cecd5010d430f5886a3845855483b34db3/releases/RE-ACCESS-SWITCHJOURNAL-001/SwitchJournal-v0.1.0.zip) |
+| [LinkAttribution](projects/linkattribution/README.md) | Derives sharp feasible Bell weights after a known simulated link convolution, including singular cases. Independently verified 1225 forward grid pairs and exact witnesses. | 1 tests | [v0.1.0](releases/RE-ATHOS-LINKATTRIBUTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bc7ebad30ee401400ec716304e00c76aa5df48c/releases/RE-ATHOS-LINKATTRIBUTION-001/LinkAttribution-v0.1.0.zip) |
 
 </details>
 

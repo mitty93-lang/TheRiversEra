@@ -367,3 +367,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ResupplyWindow](projects/resupplywindow/README.md): Finds the minimum single contingency delivery for each allowed day across all recycler outage placements. Independently verified 90 calendar-day volume comparisons.
 
 - [SwitchJournal](projects/switchjournal/README.md): Persists assistive draft approval and undo in a local revision-bound journal. Tested 20 concurrent approval races and separate Unicode CLI restart workflows.
+
+- [LinkAttribution](projects/linkattribution/README.md): Derives sharp feasible Bell weights after a known simulated link convolution, including singular cases. Independently verified 1225 forward grid pairs and exact witnesses.
