@@ -2732,6 +2732,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/96940ced80d9c18123131cccf8e212ec852087f7/releases/RE-ATHOS-RECOVERYBOUND-001/RecoveryBound-v0.1.0.zip",
       "sha256": "6e18928639f156ec8d5868378282abd4fa114d2b8a6f2456e62f0f41ef4dffe3",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-HABITAT-RESUPPLYWINDOW-001",
+      "name": "ResupplyWindow",
+      "version": "0.1.0",
+      "source": "releases/RE-HABITAT-RESUPPLYWINDOW-001/v0.1.0",
+      "archive": "releases/RE-HABITAT-RESUPPLYWINDOW-001/ResupplyWindow-v0.1.0.zip",
+      "project_page": "projects/resupplywindow/README.md",
+      "version_page": "releases/RE-HABITAT-RESUPPLYWINDOW-001/v0.1.0/README.md",
+      "evidence": "Finds the minimum single contingency delivery for each allowed day across all recycler outage placements. Independently verified 90 calendar-day volume comparisons.",
+      "tests": 1,
+      "artifact_commit": "789d8e7e587e1c6b860cef4797b4ea0ae65d2fe9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/789d8e7e587e1c6b860cef4797b4ea0ae65d2fe9/releases/RE-HABITAT-RESUPPLYWINDOW-001/ResupplyWindow-v0.1.0.zip",
+      "sha256": "4446c16ac6f0c94de24c80d2895bd40e2e1d67b4c86463dfad6a675a053aed31",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -363,3 +363,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - **OrbitTolerance v0.1.0**. Find the longest generation outage guaranteed survivable at every start and a shortest failing interval. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/OrbitTolerance-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-TOLERANCE-001-v0.1.0.json).
 
 - [RecoveryBound](projects/recoverybound/README.md): Finds the exact grid emergency power boundary under a finite orbital energy profile and restoration reserve. Independently verified 3125 forward reachability sets and 64 load grids.
+
+- [ResupplyWindow](projects/resupplywindow/README.md): Finds the minimum single contingency delivery for each allowed day across all recycler outage placements. Independently verified 90 calendar-day volume comparisons.
