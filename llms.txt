@@ -512,4 +512,4 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 
 - [OrbitTariff](projects/orbittariff/README.md): Finds the least procurement cost for a cyclic ideal battery at each capacity. [Version](releases/RE-SPACE-ORBITTARIFF-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8a8da3f5797e4c71fa8af78225a9fdf811d67b0f/releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip)
 
-- [TariffKink](projects/tariffkink/README.md): Certifies exact price regimes and ties for ideal cyclic storage. [Version](releases/RE-SPACE-TARIFFKINK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f2b6abcdb708ff65700cd6873b205ca220153848/releases/RE-SPACE-TARIFFKINK-001/TariffKink-v0.1.0.zip)
+- [TariffKink](projects/tariffkink/README.md): Certifies exact price regimes and ties for ideal cyclic storage. [Version](releases/RE-SPACE-TARIFFKINK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1effdb132e0af8818057ef2489d1f148b3f80912/releases/RE-SPACE-TARIFFKINK-001/TariffKink-v0.1.0.zip)
