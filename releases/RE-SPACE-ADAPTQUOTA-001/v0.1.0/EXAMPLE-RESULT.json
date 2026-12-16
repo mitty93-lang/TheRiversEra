@@ -1,0 +1,54 @@
+{
+  "lower_policy": {
+    "common_start_j": "0",
+    "dispatch": {
+      "early_sun": {
+        "menu": {
+          "choices": [
+            {
+              "menu": "survey",
+              "slot": "first"
+            },
+            {
+              "menu": "idle",
+              "slot": "second"
+            }
+          ],
+          "credits": {
+            "survey": 1
+          },
+          "reward": 5,
+          "work_j": "2"
+        },
+        "model_end_j": "0"
+      },
+      "late_sun": {
+        "menu": {
+          "choices": [
+            {
+              "menu": "idle",
+              "slot": "first"
+            },
+            {
+              "menu": "survey",
+              "slot": "second"
+            }
+          ],
+          "credits": {
+            "survey": 1
+          },
+          "reward": 5,
+          "work_j": "2"
+        },
+        "model_end_j": "0"
+      }
+    },
+    "reward": 5
+  },
+  "menu_count": 4,
+  "profile_count": 2,
+  "reward_lower": 5,
+  "reward_upper": 5,
+  "state_count": 1,
+  "status": "reward_exact"
+}

@@ -1,0 +1,72 @@
+{
+  "lower_policy": {
+    "common_start_j": "0",
+    "dispatch": {
+      "dim": {
+        "menu": {
+          "choices": [
+            {
+              "menu": "scan",
+              "slot": "sun_early"
+            },
+            {
+              "menu": "scan",
+              "slot": "sun_late"
+            },
+            {
+              "menu": "calibrate",
+              "slot": "eclipse_early"
+            },
+            {
+              "menu": "idle",
+              "slot": "eclipse_late"
+            }
+          ],
+          "credits": {
+            "calibration": 1,
+            "survey": 4
+          },
+          "reward": 19,
+          "work_j": "1498500"
+        },
+        "model_end_j": "45000"
+      },
+      "nominal": {
+        "menu": {
+          "choices": [
+            {
+              "menu": "scan",
+              "slot": "sun_early"
+            },
+            {
+              "menu": "scan",
+              "slot": "sun_late"
+            },
+            {
+              "menu": "calibrate",
+              "slot": "eclipse_early"
+            },
+            {
+              "menu": "idle",
+              "slot": "eclipse_late"
+            }
+          ],
+          "credits": {
+            "calibration": 1,
+            "survey": 4
+          },
+          "reward": 19,
+          "work_j": "1498500"
+        },
+        "model_end_j": "305000"
+      }
+    },
+    "reward": 19
+  },
+  "menu_count": 81,
+  "profile_count": 2,
+  "reward_lower": 19,
+  "reward_upper": 19,
+  "state_count": 361,
+  "status": "reward_exact"
+}

@@ -1,0 +1,2 @@
+Programme: orbital power-work planning. CommonQuota predecessor fixes a menu before seeing the generation profile. AdaptQuota introduces observable-profile feedback at orbit boundaries only.
+Independent check: full direct-state alternating selection game, 243 integer cases; matching exact assurance bounds; reference case showing adaptation can make declared quotas feasible; NASA timing illustration where adaptability provides no gain.
