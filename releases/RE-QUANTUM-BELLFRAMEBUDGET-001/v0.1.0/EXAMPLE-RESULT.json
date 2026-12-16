@@ -1,0 +1,89 @@
+[
+  {
+    "identity": "9/32",
+    "mean_fidelity": "25/48",
+    "messages_at_most": 1,
+    "receiver": {
+      "I": {
+        "0": "I",
+        "1": "I"
+      }
+    },
+    "sender": {
+      "0": {
+        "message": "I",
+        "sender_correction": "Y"
+      },
+      "1": {
+        "message": "I",
+        "sender_correction": "Y"
+      },
+      "2": {
+        "message": "I",
+        "sender_correction": "Z"
+      }
+    }
+  },
+  {
+    "identity": "159/560",
+    "mean_fidelity": "439/840",
+    "messages_at_most": 2,
+    "receiver": {
+      "I": {
+        "0": "I",
+        "1": "I"
+      },
+      "Z": {
+        "0": "I",
+        "1": "Z"
+      }
+    },
+    "sender": {
+      "0": {
+        "message": "I",
+        "sender_correction": "Y"
+      },
+      "1": {
+        "message": "I",
+        "sender_correction": "Y"
+      },
+      "2": {
+        "message": "Z",
+        "sender_correction": "I"
+      }
+    }
+  },
+  {
+    "identity": "319/1120",
+    "mean_fidelity": "293/560",
+    "messages_at_most": 3,
+    "receiver": {
+      "I": {
+        "0": "I",
+        "1": "I"
+      },
+      "X": {
+        "0": "I",
+        "1": "X"
+      },
+      "Z": {
+        "0": "I",
+        "1": "Z"
+      }
+    },
+    "sender": {
+      "0": {
+        "message": "I",
+        "sender_correction": "Y"
+      },
+      "1": {
+        "message": "X",
+        "sender_correction": "Y"
+      },
+      "2": {
+        "message": "Z",
+        "sender_correction": "I"
+      }
+    }
+  }
+]

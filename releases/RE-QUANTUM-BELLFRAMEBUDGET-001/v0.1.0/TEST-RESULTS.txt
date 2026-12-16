@@ -1,0 +1,8 @@
+test_extracted_cli (test_bellframebudget.Qualification.test_extracted_cli) ... ok
+test_golden (test_bellframebudget.Qualification.test_golden) ... ok
+test_matrix_and_complete_table_oracle (test_bellframebudget.Qualification.test_matrix_and_complete_table_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.478s
+
+OK
