@@ -3575,6 +3575,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e88783c2d06d0c7515d6b0fb59b787bcaa422d9/releases/RE-SPACE-TRACESIGNALCOST-001/TraceSignalCost-v0.1.0.zip",
       "sha256": "d99353fb02c840157a957d50758c39241d87e8caeaa54d15ec74630ac513266a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITMOMENTLAW-001",
+      "name": "OrbitMomentLaw",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITMOMENTLAW-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITMOMENTLAW-001/OrbitMomentLaw-v0.1.0.zip",
+      "project_page": "projects/orbitmomentlaw/README.md",
+      "version_page": "releases/RE-SPACE-ORBITMOMENTLAW-001/v0.1.0/README.md",
+      "evidence": "Finds sharp expected shortfall risk from a finite fixed-law support and a declared parameter mean.",
+      "tests": 5,
+      "artifact_commit": "b3437e82b94ff485693fed15854a5143cea015b8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3437e82b94ff485693fed15854a5143cea015b8/releases/RE-SPACE-ORBITMOMENTLAW-001/OrbitMomentLaw-v0.1.0.zip",
+      "sha256": "336885cdc4d6f2d8d5d46ce328bfdf06f4fcb9655f5329cbb1db304d3b2f4f62",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -83,6 +83,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [TraceSignalCost](../projects/tracesignalcost/README.md) extends OverlapSignalCost with declared cross-test correlation on full possible traces.
 
+[OrbitMomentLaw](../projects/orbitmomentlaw/README.md) extends CubicOrbit to exact expected risk given finite support and a fixed parameter mean.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-SPACE-ORBITMOMENTLAW-001",
+  "name": "OrbitMomentLaw",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITMOMENTLAW-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITMOMENTLAW-001/OrbitMomentLaw-v0.1.0.zip",
+  "project_page": "projects/orbitmomentlaw/README.md",
+  "version_page": "releases/RE-SPACE-ORBITMOMENTLAW-001/v0.1.0/README.md",
+  "evidence": "Finds sharp expected shortfall risk from a finite fixed-law support and a declared parameter mean.",
+  "tests": 5,
+  "artifact_commit": "b3437e82b94ff485693fed15854a5143cea015b8",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3437e82b94ff485693fed15854a5143cea015b8/releases/RE-SPACE-ORBITMOMENTLAW-001/OrbitMomentLaw-v0.1.0.zip",
+  "sha256": "336885cdc4d6f2d8d5d46ce328bfdf06f4fcb9655f5329cbb1db304d3b2f4f62",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T15:10:07Z",
+  "archive_bytes": 9544,
+  "expected_parent": "1e5c753ab52e255e573199b585a82010f39fb165",
+  "scope": "ATHOS orbital storage mathematics: finite shared-law moment bounds with attained support mixtures",
+  "independent_weighted_path_models": 576,
+  "illustrative_expectation_bounds": [
+    "0",
+    "3/32"
+  ],
+  "illustrative_plugin_mean": "1/8",
+  "primary_reference": "https://doi.org/10.1287/moor.13.4.581"
+}
