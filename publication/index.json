@@ -3380,6 +3380,21 @@
       "sha256": "0b6d84681022052cd6a5b0daae771fea1fac1a6f5632ca100a2a64ea592d76f6",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/08867208e008455640e5566f212bac349a664126/releases/RE-ATHOS-ORBIT-COOLDOWN-001/OrbitCooldown-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-DELAYQUOTA-001",
+      "name": "DelayQuota",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-DELAYQUOTA-001/v0.1.0",
+      "archive": "releases/RE-SPACE-DELAYQUOTA-001/DelayQuota-v0.1.0.zip",
+      "project_page": "projects/delayquota/README.md",
+      "version_page": "releases/RE-SPACE-DELAYQUOTA-001/v0.1.0/README.md",
+      "evidence": "Certifies optional orbital work when a coarse signal arrives after irrevocable early actions; checked against 2,187 independent conditional-policy games.",
+      "tests": 7,
+      "artifact_commit": "de41db0ce959a662d0a5bd007c725a81edd3c51f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de41db0ce959a662d0a5bd007c725a81edd3c51f/releases/RE-SPACE-DELAYQUOTA-001/DelayQuota-v0.1.0.zip",
+      "sha256": "10fd6cfcc5edc5026c60243d18539ed6d6a6962d560eaa0cefeba49f0eba48e7",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

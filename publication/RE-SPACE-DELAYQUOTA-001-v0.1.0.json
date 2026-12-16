@@ -1,0 +1,32 @@
+{
+  "project_id": "RE-SPACE-DELAYQUOTA-001",
+  "name": "DelayQuota",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-DELAYQUOTA-001/v0.1.0",
+  "archive": "releases/RE-SPACE-DELAYQUOTA-001/DelayQuota-v0.1.0.zip",
+  "project_page": "projects/delayquota/README.md",
+  "version_page": "releases/RE-SPACE-DELAYQUOTA-001/v0.1.0/README.md",
+  "evidence": "Certifies optional orbital work when a coarse signal arrives after irrevocable early actions; checked against 2,187 independent conditional-policy games.",
+  "tests": 7,
+  "artifact_commit": "de41db0ce959a662d0a5bd007c725a81edd3c51f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de41db0ce959a662d0a5bd007c725a81edd3c51f/releases/RE-SPACE-DELAYQUOTA-001/DelayQuota-v0.1.0.zip",
+  "sha256": "10fd6cfcc5edc5026c60243d18539ed6d6a6962d560eaa0cefeba49f0eba48e7",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T11:50:00Z",
+  "archive_bytes": 20492,
+  "expected_parent": "2950384514a567d22c6dadf5ef3b7e35016db834",
+  "scope": "Ordinary orbital energy and storage programme: irrevocable prefix under delayed coarse observation and hard deadlines",
+  "independent_portfolios": 2187,
+  "independent_mode_comparisons": 6561,
+  "zero_storage_never_delayed_early": [
+    1,
+    3,
+    7
+  ],
+  "nasa_timing_never_delayed_early": [
+    18,
+    18,
+    18
+  ],
+  "primary_reference": "https://ntrs.nasa.gov/citations/20050192330"
+}
