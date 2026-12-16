@@ -1,0 +1,30 @@
+{
+  "project_id": "RE-SPACE-ORBITLAWSET-001",
+  "name": "OrbitLawSet",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITLAWSET-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITLAWSET-001/OrbitLawSet-v0.1.0.zip",
+  "project_page": "projects/orbitlawset/README.md",
+  "version_page": "releases/RE-SPACE-ORBITLAWSET-001/v0.1.0/README.md",
+  "evidence": "Contrasts exact first-shortfall risk for finite stationary-law sets with rectangular transition uncertainty; 30,132 independent weighted paths.",
+  "tests": 5,
+  "artifact_commit": "a14dcb65b2468c1def846aa73fddab0d7fe1641d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a14dcb65b2468c1def846aa73fddab0d7fe1641d/releases/RE-SPACE-ORBITLAWSET-001/OrbitLawSet-v0.1.0.zip",
+  "sha256": "f0f263fde35544ce687d83754deed4b324513a231b96d68d51664f01178c8251",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T11:40:07Z",
+  "archive_bytes": 10891,
+  "expected_parent": "ff2ca07704f540d65e7de186c508950778a9d3e1",
+  "scope": "ATHOS orbital storage mathematics: exact finite fixed-law risk vs rectangular relaxation",
+  "independent_weighted_paths": 30132,
+  "model_cases": 1215,
+  "zero_storage_fixed_interval": [
+    "0",
+    "0"
+  ],
+  "zero_storage_rectangular_interval": [
+    "0",
+    "1"
+  ],
+  "primary_reference": "https://doi.org/10.1287/moor.1120.0566"
+}

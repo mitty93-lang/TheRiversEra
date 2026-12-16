@@ -3350,6 +3350,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e9ed01de01b1f6e9cffec28c2348df73cb491f81/releases/RE-SPACE-CLASSQUOTA-001/ClassQuota-v0.1.0.zip",
       "sha256": "c7e4e1db5678498d3a16f6672e1c801bede35223d1bc3fbae1f2fcff090836e0",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITLAWSET-001",
+      "name": "OrbitLawSet",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITLAWSET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITLAWSET-001/OrbitLawSet-v0.1.0.zip",
+      "project_page": "projects/orbitlawset/README.md",
+      "version_page": "releases/RE-SPACE-ORBITLAWSET-001/v0.1.0/README.md",
+      "evidence": "Contrasts exact first-shortfall risk for finite stationary-law sets with rectangular transition uncertainty; 30,132 independent weighted paths.",
+      "tests": 5,
+      "artifact_commit": "a14dcb65b2468c1def846aa73fddab0d7fe1641d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a14dcb65b2468c1def846aa73fddab0d7fe1641d/releases/RE-SPACE-ORBITLAWSET-001/OrbitLawSet-v0.1.0.zip",
+      "sha256": "f0f263fde35544ce687d83754deed4b324513a231b96d68d51664f01178c8251",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

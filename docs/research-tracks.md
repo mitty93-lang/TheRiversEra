@@ -55,6 +55,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [ClassQuota](../projects/classquota/README.md) advances AdaptQuota using a coarse observation class and in-orbit service deadlines, quantifying the gap between no and full profile information.
 
+[OrbitLawSet](../projects/orbitlawset/README.md) compares a finite set of fixed switching laws with the row-wise rectangular relaxation, clarifying when OrbitRiskBounds can overstate required reserve.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
