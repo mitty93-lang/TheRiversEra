@@ -1,0 +1,3 @@
+Programme: orbital electrical energy storage and availability.
+Predecessors: OrbitGraphReserve and OrbitBracket. Independent ATHOS OrbitWalkLimit treats constant load in the lossless graph; this task models planned intermittent optional demand against a mandatory load.
+Acceptance: reproduce independently solved periodic energy examples with inefficiency, bracket NASA-timing illustrative scenario, preserve unqualified baseline state, certify instantaneous discharge, verify exact CLI and archive replay.

@@ -1,0 +1,49 @@
+{
+  "first_impossible_mw": 698652,
+  "gap_mw": 1974,
+  "grid_states": 721,
+  "guaranteed_work_by_edge": {
+    "dim": {
+      "duty_weighted_seconds": "1650",
+      "guaranteed_useful_j": "22990341/20"
+    },
+    "nominal": {
+      "duty_weighted_seconds": "3300",
+      "guaranteed_useful_j": "22990341/10"
+    }
+  },
+  "lower_optional_mw": 696677,
+  "lower_witness": {
+    "edge_witnesses": {
+      "dim": {
+        "end_floor_j": "367500",
+        "start_j": "0"
+      },
+      "nominal": {
+        "end_floor_j": "0",
+        "start_j": "367500"
+      }
+    },
+    "feasible": true,
+    "least_energy_j": {
+      "A": "367500",
+      "B": "0"
+    },
+    "rounds": 2
+  },
+  "reachable_edges": [
+    "nominal",
+    "dim"
+  ],
+  "status": "certified_interval",
+  "upper_exclusion": {
+    "feasible": false,
+    "least_energy_j": {
+      "A": null,
+      "B": null
+    },
+    "rounds": 366
+  },
+  "upper_optional_mw": 698651,
+  "usable_capacity_j": "1800000"
+}
