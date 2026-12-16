@@ -91,6 +91,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [ReportPuncture](../projects/reportpuncture/README.md) extends ErrorQuota from fixed report codes to the exact metered coordinate-selection frontier.
 
+[OrbitMomentBand](../projects/orbitmomentband/README.md) extends OrbitSecondMoment to an interval mean and explicit active or interior extremal laws.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

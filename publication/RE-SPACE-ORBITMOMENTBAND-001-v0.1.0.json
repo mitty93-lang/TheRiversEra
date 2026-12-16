@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-SPACE-ORBITMOMENTBAND-001",
+  "name": "OrbitMomentBand",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITMOMENTBAND-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITMOMENTBAND-001/OrbitMomentBand-v0.1.0.zip",
+  "project_page": "projects/orbitmomentband/README.md",
+  "version_page": "releases/RE-SPACE-ORBITMOMENTBAND-001/v0.1.0/README.md",
+  "evidence": "Certifies attained finite-support expected shortfall with an interval mean and a fixed second moment.",
+  "tests": 5,
+  "artifact_commit": "2db3e6ddab6b0f2818df6905ecfc3bf5fc29f8c5",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db3e6ddab6b0f2818df6905ecfc3bf5fc29f8c5/releases/RE-SPACE-ORBITMOMENTBAND-001/OrbitMomentBand-v0.1.0.zip",
+  "sha256": "8fec9bf8daf2a1a28782f506cf39443f7464983d13aa8ec7fc756a94c520e2b2",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T16:10:07Z",
+  "archive_bytes": 9764,
+  "expected_parent": "7003ffedd475905351b561759788dd2eeafb2eef",
+  "scope": "ATHOS orbital storage mathematics: interval first moment with fixed second moment and exact active-set enumeration",
+  "independent_weighted_path_models": 600,
+  "illustrative_expectation_bounds": [
+    "0",
+    "1/8"
+  ],
+  "illustrative_maximizer_mean": "1/2",
+  "primary_reference": "https://doi.org/10.1287/moor.13.4.581"
+}

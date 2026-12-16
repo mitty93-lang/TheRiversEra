@@ -3650,6 +3650,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/00053a2ed47f654709d0ef12fa217f2080d05736/releases/RE-SPACE-REPORTPUNCTURE-001/ReportPuncture-v0.1.0.zip",
       "sha256": "b9b585dbe828096d0ee3d1da0959015f126643af03a4d0427faa36a50f231589",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITMOMENTBAND-001",
+      "name": "OrbitMomentBand",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITMOMENTBAND-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITMOMENTBAND-001/OrbitMomentBand-v0.1.0.zip",
+      "project_page": "projects/orbitmomentband/README.md",
+      "version_page": "releases/RE-SPACE-ORBITMOMENTBAND-001/v0.1.0/README.md",
+      "evidence": "Certifies attained finite-support expected shortfall with an interval mean and a fixed second moment.",
+      "tests": 5,
+      "artifact_commit": "2db3e6ddab6b0f2818df6905ecfc3bf5fc29f8c5",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db3e6ddab6b0f2818df6905ecfc3bf5fc29f8c5/releases/RE-SPACE-ORBITMOMENTBAND-001/OrbitMomentBand-v0.1.0.zip",
+      "sha256": "8fec9bf8daf2a1a28782f506cf39443f7464983d13aa8ec7fc756a94c520e2b2",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
