@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-ATHOS-ORBITWALKLIMIT-001",
+  "name": "OrbitWalkLimit",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-ORBITWALKLIMIT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBITWALKLIMIT-001/OrbitWalkLimit-v0.1.0.zip",
+  "project_page": "projects/orbitwalklimit/README.md",
+  "version_page": "releases/RE-ATHOS-ORBITWALKLIMIT-001/v0.1.0/README.md",
+  "evidence": "Derives exact lossless sustained-load bounds from admissible paths and cycles; checked with 9,936 independent rational finite-state games.",
+  "tests": 4,
+  "artifact_commit": "bc3873165c7130add0b54a36df34bbe5a6439e1b",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc3873165c7130add0b54a36df34bbe5a6439e1b/releases/RE-ATHOS-ORBITWALKLIMIT-001/OrbitWalkLimit-v0.1.0.zip",
+  "sha256": "a7d33d72d48751f4d84727185e3ea5d72b51ec167e00d907fcd163ac7eb96555",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-16T09:10:07Z",
+  "archive_bytes": 8155,
+  "expected_parent": "24391bb02c619891008beb50253af0a999beb123"
+}
