@@ -3212,6 +3212,24 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/28595f6959299f61993e499edb3b195630d712dd/releases/RE-SPACE-DUTYSLOT-001/DutySlot-v0.1.0.zip",
       "sha256": "c5c5985caec62c2aad7f30892ac1b90ee30028be8fc9ce42e6769a6ae7fbeab2",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBITCAPACITYEXACT-001",
+      "name": "OrbitCapacityExact",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-ORBITCAPACITYEXACT-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBITCAPACITYEXACT-001/OrbitCapacityExact-v0.1.0.zip",
+      "project_page": "projects/orbitcapacityexact/README.md",
+      "version_page": "releases/RE-ATHOS-ORBITCAPACITYEXACT-001/v0.1.0/README.md",
+      "evidence": "Finds exact minimum usable lossless storage or a draining cycle at fixed load; 6,156 independent exact forward-state checks.",
+      "tests": 4,
+      "artifact_commit": "d1d1361c5d46ebd612e512b5b5f161197f2f00b0",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d1d1361c5d46ebd612e512b5b5f161197f2f00b0/releases/RE-ATHOS-ORBITCAPACITYEXACT-001/OrbitCapacityExact-v0.1.0.zip",
+      "sha256": "1f7dc0d2bd3099b19a3a95a68d366f1cf8d1145c65628c61a21fb53077c96cde",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "athos_scheduled_for": "2026-12-16T09:40:07Z",
+      "archive_bytes": 8103,
+      "expected_parent": "ffa40e130ba3293f8ec5bf812d4672ad8d90fde6"
     }
   ]
 }
