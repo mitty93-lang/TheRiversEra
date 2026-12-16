@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-SPACE-ORBITMULTIBAND-001",
+  "name": "OrbitMultiBand",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITMULTIBAND-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITMULTIBAND-001/OrbitMultiBand-v0.1.0.zip",
+  "project_page": "projects/orbitmultiband/README.md",
+  "version_page": "releases/RE-SPACE-ORBITMULTIBAND-001/v0.1.0/README.md",
+  "evidence": "Certifies sharp second moments for up to eight prescribed-mass bands via rational clamping and secant allocation.",
+  "tests": 5,
+  "artifact_commit": "124c20f513081fcc6575d5f5e139dcebacbdbb25",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/124c20f513081fcc6575d5f5e139dcebacbdbb25/releases/RE-SPACE-ORBITMULTIBAND-001/OrbitMultiBand-v0.1.0.zip",
+  "sha256": "9170eb1d31b053f51c61555bbfe0c24d5531e3c9bcc22503cad826c22988ecf2",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T18:10:07Z",
+  "archive_bytes": 10060,
+  "expected_parent": "5d376595503cdb0ed0f5cf06223653d081378f09",
+  "scope": "ATHOS orbital storage mathematics: multi-band prescribed masses and sharp continuum moment feasibility",
+  "independent_lp_cases": 390,
+  "illustrative_second_moment_envelope": [
+    "59/200",
+    "19/50"
+  ],
+  "primary_reference": "https://doi.org/10.1080/00029890.2000.12005203"
+}

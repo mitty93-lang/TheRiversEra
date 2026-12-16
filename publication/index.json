@@ -3800,6 +3800,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3aa283ac1b6602da826fdb119df764ee4a3e75c1/releases/RE-QUANTUM-BELLERASEBUDGET-001/BellEraseBudget-v0.1.0.zip",
       "sha256": "7c24e369fcaeef30153bbc5676112ac1105bbb52065f62b3a4e1449ae6c38f7f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITMULTIBAND-001",
+      "name": "OrbitMultiBand",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITMULTIBAND-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITMULTIBAND-001/OrbitMultiBand-v0.1.0.zip",
+      "project_page": "projects/orbitmultiband/README.md",
+      "version_page": "releases/RE-SPACE-ORBITMULTIBAND-001/v0.1.0/README.md",
+      "evidence": "Certifies sharp second moments for up to eight prescribed-mass bands via rational clamping and secant allocation.",
+      "tests": 5,
+      "artifact_commit": "124c20f513081fcc6575d5f5e139dcebacbdbb25",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/124c20f513081fcc6575d5f5e139dcebacbdbb25/releases/RE-SPACE-ORBITMULTIBAND-001/OrbitMultiBand-v0.1.0.zip",
+      "sha256": "9170eb1d31b053f51c61555bbfe0c24d5531e3c9bcc22503cad826c22988ecf2",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
