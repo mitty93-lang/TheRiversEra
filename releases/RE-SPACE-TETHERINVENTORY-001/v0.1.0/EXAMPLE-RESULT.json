@@ -1,0 +1,13 @@
+{
+  "feasible": true,
+  "eligible_assignments": 5,
+  "materials": [
+    "zylon-hm",
+    "zylon-hm",
+    "t1100g"
+  ],
+  "mass_kg": 142.6428,
+  "t1100g_length_km": 130.0,
+  "terminal_force_n": 2731.95268,
+  "peak_area_m2": 4.683347453e-07
+}

@@ -1,0 +1,6 @@
+test_independent_runge_kutta_enumeration (test_tetherinventory.Reference.test_independent_runge_kutta_enumeration) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.134s
+
+OK
