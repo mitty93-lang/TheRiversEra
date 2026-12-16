@@ -3710,6 +3710,21 @@
       "sha256": "d64554c7aeb1adc71a642a4490cea14e96810f8adcf52abc0fb835a6c040e73b",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aead6d7a73b9ce42dc7562a46b9f49efeb5ade45/releases/RE-ATHOS-ORBIT-RECOVERY-001/OrbitRecovery-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-QUANTUM-BELLMIX-001",
+      "name": "BellMix",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-BELLMIX-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-BELLMIX-001/BellMix-v0.1.0.zip",
+      "project_page": "projects/bellmix/README.md",
+      "version_page": "releases/RE-QUANTUM-BELLMIX-001/v0.1.0/README.md",
+      "evidence": "Finds exact worst-state fidelity over two-policy Pauli recovery mixtures using rational axis intersections.",
+      "tests": 5,
+      "artifact_commit": "ec5b51da8c6ca1a1ab5d673a685460a70ba6fc1f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ec5b51da8c6ca1a1ab5d673a685460a70ba6fc1f/releases/RE-QUANTUM-BELLMIX-001/BellMix-v0.1.0.zip",
+      "sha256": "8d3857ef14ece82744cc9cf61182ec7881f6864a6b137e4452922e22c2ca345a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

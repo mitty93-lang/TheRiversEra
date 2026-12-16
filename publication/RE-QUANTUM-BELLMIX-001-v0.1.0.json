@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-QUANTUM-BELLMIX-001",
+  "name": "BellMix",
+  "version": "0.1.0",
+  "source": "releases/RE-QUANTUM-BELLMIX-001/v0.1.0",
+  "archive": "releases/RE-QUANTUM-BELLMIX-001/BellMix-v0.1.0.zip",
+  "project_page": "projects/bellmix/README.md",
+  "version_page": "releases/RE-QUANTUM-BELLMIX-001/v0.1.0/README.md",
+  "evidence": "Finds exact worst-state fidelity over two-policy Pauli recovery mixtures using rational axis intersections.",
+  "tests": 5,
+  "artifact_commit": "ec5b51da8c6ca1a1ab5d673a685460a70ba6fc1f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ec5b51da8c6ca1a1ab5d673a685460a70ba6fc1f/releases/RE-QUANTUM-BELLMIX-001/BellMix-v0.1.0.zip",
+  "sha256": "8d3857ef14ece82744cc9cf61182ec7881f6864a6b137e4452922e22c2ca345a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T16:50:00Z",
+  "archive_bytes": 8345,
+  "expected_parent": "e7ff9041ab670ed4267efecc27ad5949de039d37",
+  "scope": "Ordinary quantum information programme: two-policy randomized minimax Pauli recovery",
+  "independent_case_count": 64,
+  "synthetic_worst_fidelities": [
+    "1/2",
+    "13/24"
+  ],
+  "primary_reference": "https://doi.org/10.1103/PhysRevLett.70.1895"
+}
