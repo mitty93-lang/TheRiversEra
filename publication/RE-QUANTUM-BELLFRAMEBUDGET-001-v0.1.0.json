@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-QUANTUM-BELLFRAMEBUDGET-001",
+  "name": "BellFrameBudget",
+  "version": "0.1.0",
+  "source": "releases/RE-QUANTUM-BELLFRAMEBUDGET-001/v0.1.0",
+  "archive": "releases/RE-QUANTUM-BELLFRAMEBUDGET-001/BellFrameBudget-v0.1.0.zip",
+  "project_page": "projects/bellframebudget/README.md",
+  "version_page": "releases/RE-QUANTUM-BELLFRAMEBUDGET-001/v0.1.0/README.md",
+  "evidence": "Certifies exact Pauli fidelity with a bounded one-way classical message.",
+  "tests": 3,
+  "artifact_commit": "78d313988c748814faa02ba7bf37caf9e0d67270",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78d313988c748814faa02ba7bf37caf9e0d67270/releases/RE-QUANTUM-BELLFRAMEBUDGET-001/BellFrameBudget-v0.1.0.zip",
+  "sha256": "c405b9fd36ff23faf1b39e499a73a8973d3497a38d905b19a04afcc0f1a1167b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T18:50:00Z",
+  "archive_bytes": 7618,
+  "expected_parent": "e1533495f13443ca71947e08884ce964e2b06c67",
+  "scope": "Ordinary quantum information programme: one-way classical message budget for independent synthetic links",
+  "independent_case_count": 18,
+  "synthetic_mean_fidelities": [
+    "175/336",
+    "439/840",
+    "293/560"
+  ],
+  "primary_reference": "https://doi.org/10.1103/PhysRevLett.70.1895"
+}
