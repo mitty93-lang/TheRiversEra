@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-ATHOS-YIELDMOMENT-001",
+  "name": "YieldMoment",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-YIELDMOMENT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-YIELDMOMENT-001/YieldMoment-v0.1.0.zip",
+  "project_page": "projects/yieldmoment/README.md",
+  "version_page": "releases/RE-ATHOS-YIELDMOMENT-001/v0.1.0/README.md",
+  "evidence": "Proves sharp first-round simulated herald count bounds with one- and two-trial moments, and constructs extremal witnesses.",
+  "tests": 2,
+  "artifact_commit": "62a53460117788610cf96243a86287b21a8c9bd9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/62a53460117788610cf96243a86287b21a8c9bd9/releases/RE-ATHOS-YIELDMOMENT-001/YieldMoment-v0.1.0.zip",
+  "sha256": "fc10a4c7a0c5d4d38ac216e80f92f2441b529e454e7a3416c169a84c424876c2",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-16T03:40:07Z",
+  "archive_bytes": 5917,
+  "expected_parent": "7768d2bc1c2d1060e17c61d66455ec54bc8099fe"
+}
