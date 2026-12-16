@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-COOLDOWN-001",
+  "version": "0.1.0",
+  "name": "OrbitCooldown",
+  "source": "releases/RE-ATHOS-ORBIT-COOLDOWN-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-COOLDOWN-001/OrbitCooldown-v0.1.0.zip",
+  "project_page": "projects/orbitcooldown/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-COOLDOWN-001/v0.1.0/README.md",
+  "evidence": "Size energy storage when any two generation disruptions must have at least one normal step between them.",
+  "tests": 4,
+  "artifact_commit": "08867208e008455640e5566f212bac349a664126",
+  "sha256": "0b6d84681022052cd6a5b0daae771fea1fac1a6f5632ca100a2a64ea592d76f6",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/08867208e008455640e5566f212bac349a664126/releases/RE-ATHOS-ORBIT-COOLDOWN-001/OrbitCooldown-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 11063
+}
