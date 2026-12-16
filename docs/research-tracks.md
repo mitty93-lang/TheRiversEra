@@ -95,6 +95,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [BellFlag](../projects/bellflag/README.md) extends BellSignal with optimal exact recovery conditioned on a declared classical flag.
 
+[OrbitContinuumMoment](../projects/orbitcontinuummoment/README.md) extends OrbitSecondMoment from prescribed finite support to all laws on the unit interval for cubic risk.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

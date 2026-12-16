@@ -1,0 +1,29 @@
+{
+  "project_id": "RE-SPACE-ORBITCONTINUUMMOMENT-001",
+  "name": "OrbitContinuumMoment",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITCONTINUUMMOMENT-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITCONTINUUMMOMENT-001/OrbitContinuumMoment-v0.1.0.zip",
+  "project_page": "projects/orbitcontinuummoment/README.md",
+  "version_page": "releases/RE-SPACE-ORBITCONTINUUMMOMENT-001/v0.1.0/README.md",
+  "evidence": "Certifies sharp expected cubic shortfall over all unit-interval laws with fixed first and second moments.",
+  "tests": 5,
+  "artifact_commit": "2c1948429d122f4c392d3ac1f02aede5902e6d35",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2c1948429d122f4c392d3ac1f02aede5902e6d35/releases/RE-SPACE-ORBITCONTINUUMMOMENT-001/OrbitContinuumMoment-v0.1.0.zip",
+  "sha256": "2bd33ccc419323e5170e7073bc7c8417a9f40a8ee2096c6e47697c17bd08e48e",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T16:40:07Z",
+  "archive_bytes": 11795,
+  "expected_parent": "50d824c6453992066e61b0e5ba5bb5029c407cc3",
+  "scope": "ATHOS orbital storage mathematics: continuous unit-interval law support and exact cubic moment optimum",
+  "independent_weighted_path_models": 280,
+  "illustrative_expectation_bounds": [
+    "1/18",
+    "1/9"
+  ],
+  "illustrative_third_moment": [
+    "2/9",
+    "5/18"
+  ],
+  "primary_reference": "https://books.google.com/books/about/Tchebycheff_Systems.html?id=pAmVzwEACAAJ"
+}
