@@ -3230,6 +3230,21 @@
       "athos_scheduled_for": "2026-12-16T09:40:07Z",
       "archive_bytes": 8103,
       "expected_parent": "ffa40e130ba3293f8ec5bf812d4672ad8d90fde6"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITQUOTA-001",
+      "name": "OrbitQuota",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITQUOTA-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITQUOTA-001/OrbitQuota-v0.1.0.zip",
+      "project_page": "projects/orbitquota/README.md",
+      "version_page": "releases/RE-SPACE-ORBITQUOTA-001/v0.1.0/README.md",
+      "evidence": "Chooses quota-feasible optional work in a repeating orbit; checked against 324 independent finite-state scheduling cases.",
+      "tests": 7,
+      "artifact_commit": "3750dadc978e81cc7ad9e003ce61ba77ee474517",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3750dadc978e81cc7ad9e003ce61ba77ee474517/releases/RE-SPACE-ORBITQUOTA-001/OrbitQuota-v0.1.0.zip",
+      "sha256": "70c361838f084dca6f581ad6aa8f3fd172d42ae6320b196c9b550c8d49557d88",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
