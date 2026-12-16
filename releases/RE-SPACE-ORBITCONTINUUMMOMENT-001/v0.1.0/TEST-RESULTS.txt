@@ -1,0 +1,10 @@
+test_actual_exact_cli (test_orbitcontinuummoment.Qualification.test_actual_exact_cli) ... ok
+test_analytic_golden (test_orbitcontinuummoment.Qualification.test_analytic_golden) ... ok
+test_independent_finite_lp_and_weighted_paths (test_orbitcontinuummoment.Qualification.test_independent_finite_lp_and_weighted_paths) ... ok
+test_infeasible_moments (test_orbitcontinuummoment.Qualification.test_infeasible_moments) ... ok
+test_zero_variance_and_bernoulli_boundary (test_orbitcontinuummoment.Qualification.test_zero_variance_and_bernoulli_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.514s
+
+OK
