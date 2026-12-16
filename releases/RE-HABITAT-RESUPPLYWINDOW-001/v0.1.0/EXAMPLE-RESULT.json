@@ -1,0 +1,43 @@
+{
+  "best_delivery_day": 1,
+  "options": [
+    {
+      "day": 1,
+      "required_L": "6",
+      "outages_failing_one_step_below": [
+        4
+      ]
+    },
+    {
+      "day": 2,
+      "required_L": "6",
+      "outages_failing_one_step_below": [
+        4
+      ]
+    },
+    {
+      "day": 3,
+      "required_L": null,
+      "outages_failing_at_grid_limit": [
+        1
+      ]
+    },
+    {
+      "day": 4,
+      "required_L": null,
+      "outages_failing_at_grid_limit": [
+        1,
+        2
+      ]
+    },
+    {
+      "day": 5,
+      "required_L": null,
+      "outages_failing_at_grid_limit": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

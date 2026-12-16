@@ -1,0 +1,6 @@
+test_exhaustive_delivery_grid (test_resupplywindow.Independent.test_exhaustive_delivery_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.053s
+
+OK
