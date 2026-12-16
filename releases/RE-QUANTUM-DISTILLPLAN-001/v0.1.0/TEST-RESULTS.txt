@@ -1,0 +1,6 @@
+test_full_plan_and_batch_oracle (test_distillplan.Independent.test_full_plan_and_batch_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.068s
+
+OK

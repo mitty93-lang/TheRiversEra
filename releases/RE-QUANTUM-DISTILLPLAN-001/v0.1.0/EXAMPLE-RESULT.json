@@ -1,0 +1,11 @@
+{
+  "feasible": true,
+  "raw_pairs": 22,
+  "rounds": 2,
+  "bases": [
+    0,
+    1
+  ],
+  "conditional_identity": "21029/22285",
+  "batch_success_probability": "920026926359225874687811/997577019023895263671875"
+}
