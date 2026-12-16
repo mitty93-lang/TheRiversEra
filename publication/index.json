@@ -3605,6 +3605,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c19ae816910169b9fa27b7d2cdf0c71a558f1f3/releases/RE-SPACE-ERRORQUOTA-001/ErrorQuota-v0.1.0.zip",
       "sha256": "88346011dba6a1f005652c11ee6d8281069bdeee1c00d2bdbe410f382066abd9",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITSECONDMOMENT-001",
+      "name": "OrbitSecondMoment",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip",
+      "project_page": "projects/orbitsecondmoment/README.md",
+      "version_page": "releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0/README.md",
+      "evidence": "Finds sharp expected shortfall with fixed finite law support and both first and second moments.",
+      "tests": 5,
+      "artifact_commit": "3742661ef0f553eedb83881d6a9d7c97be232309",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip",
+      "sha256": "36f24b291c56872455a7addc631509d63f7c1333ea49e53f8e765b64ae39284a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

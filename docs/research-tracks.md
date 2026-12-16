@@ -87,6 +87,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [ErrorQuota](../projects/errorquota/README.md) studies hard quotas under fixed error-ball ambiguity and metered report redundancy.
 
+[OrbitSecondMoment](../projects/orbitsecondmoment/README.md) extends OrbitMomentLaw by conditioning the exact expectation bounds on the second raw moment.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

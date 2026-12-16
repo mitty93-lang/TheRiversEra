@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [ErrorQuota v0.1.0](releases/RE-SPACE-ERRORQUOTA-001/v0.1.0/README.md) Certify how report redundancy and checkpoint burden affect hard-quota guarantees. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c19ae816910169b9fa27b7d2cdf0c71a558f1f3/releases/RE-SPACE-ERRORQUOTA-001/ErrorQuota-v0.1.0.zip).
+**Latest release:** [OrbitSecondMoment v0.1.0](releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0/README.md) Find sharp expected shortfall with a known mean and second raw moment. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip).
+
+**Previous release:** [ErrorQuota v0.1.0](releases/RE-SPACE-ERRORQUOTA-001/v0.1.0/README.md) Certify how report redundancy and checkpoint burden affect hard-quota guarantees. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c19ae816910169b9fa27b7d2cdf0c71a558f1f3/releases/RE-SPACE-ERRORQUOTA-001/ErrorQuota-v0.1.0.zip).
 
 **Previous release:** [OrbitMomentLaw v0.1.0](releases/RE-SPACE-ORBITMOMENTLAW-001/v0.1.0/README.md) Find sharp expected shortfall from finite shared-parameter support and a known mean. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3437e82b94ff485693fed15854a5143cea015b8/releases/RE-SPACE-ORBITMOMENTLAW-001/OrbitMomentLaw-v0.1.0.zip).
 
@@ -90,6 +92,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitSecondMoment](projects/orbitsecondmoment/README.md) | Finds sharp expected shortfall with fixed finite law support and both first and second moments. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip) |
 | [ErrorQuota](projects/errorquota/README.md) | Certifies hard reserve guarantees under bounded binary report errors and exact redundancy cost. | 5 tests | [v0.1.0](releases/RE-SPACE-ERRORQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c19ae816910169b9fa27b7d2cdf0c71a558f1f3/releases/RE-SPACE-ERRORQUOTA-001/ErrorQuota-v0.1.0.zip) |
 | [OrbitMomentLaw](projects/orbitmomentlaw/README.md) | Finds sharp expected shortfall risk from a finite fixed-law support and a declared parameter mean. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMOMENTLAW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3437e82b94ff485693fed15854a5143cea015b8/releases/RE-SPACE-ORBITMOMENTLAW-001/OrbitMomentLaw-v0.1.0.zip) |
 | [TraceSignalCost](projects/tracesignalcost/README.md) | Certifies costed adaptive menus with correlated full label traces and distinguishes their exact guarantee from a Cartesian relaxation. | 5 tests | [v0.1.0](releases/RE-SPACE-TRACESIGNALCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e88783c2d06d0c7515d6b0fb59b787bcaa422d9/releases/RE-SPACE-TRACESIGNALCOST-001/TraceSignalCost-v0.1.0.zip) |
@@ -214,7 +217,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (238 entries)</summary>
+<summary>Expand complete project directory (239 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -505,6 +508,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [TraceSignalCost](projects/tracesignalcost/README.md) | Certifies costed adaptive menus with correlated full label traces and distinguishes their exact guarantee from a Cartesian relaxation. | 5 tests | [v0.1.0](releases/RE-SPACE-TRACESIGNALCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e88783c2d06d0c7515d6b0fb59b787bcaa422d9/releases/RE-SPACE-TRACESIGNALCOST-001/TraceSignalCost-v0.1.0.zip) |
 | [OrbitMomentLaw](projects/orbitmomentlaw/README.md) | Finds sharp expected shortfall risk from a finite fixed-law support and a declared parameter mean. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMOMENTLAW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b3437e82b94ff485693fed15854a5143cea015b8/releases/RE-SPACE-ORBITMOMENTLAW-001/OrbitMomentLaw-v0.1.0.zip) |
 | [ErrorQuota](projects/errorquota/README.md) | Certifies hard reserve guarantees under bounded binary report errors and exact redundancy cost. | 5 tests | [v0.1.0](releases/RE-SPACE-ERRORQUOTA-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c19ae816910169b9fa27b7d2cdf0c71a558f1f3/releases/RE-SPACE-ERRORQUOTA-001/ErrorQuota-v0.1.0.zip) |
+| [OrbitSecondMoment](projects/orbitsecondmoment/README.md) | Finds sharp expected shortfall with fixed finite law support and both first and second moments. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip) |
 
 </details>
 

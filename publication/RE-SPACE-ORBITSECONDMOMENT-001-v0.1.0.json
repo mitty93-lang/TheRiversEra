@@ -1,0 +1,29 @@
+{
+  "project_id": "RE-SPACE-ORBITSECONDMOMENT-001",
+  "name": "OrbitSecondMoment",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip",
+  "project_page": "projects/orbitsecondmoment/README.md",
+  "version_page": "releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0/README.md",
+  "evidence": "Finds sharp expected shortfall with fixed finite law support and both first and second moments.",
+  "tests": 5,
+  "artifact_commit": "3742661ef0f553eedb83881d6a9d7c97be232309",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip",
+  "sha256": "36f24b291c56872455a7addc631509d63f7c1333ea49e53f8e765b64ae39284a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T15:40:07Z",
+  "archive_bytes": 10731,
+  "expected_parent": "c5ab6c3da3a7ae6e4259d0710f9278c8a248a892",
+  "scope": "ATHOS orbital storage mathematics: finite shared-law second-moment bounds with three-point attaining mixtures",
+  "independent_weighted_path_models": 840,
+  "illustrative_expectation_bounds": [
+    "3/128",
+    "9/128"
+  ],
+  "illustrative_mean_only_bounds": [
+    "0",
+    "3/32"
+  ],
+  "primary_reference": "https://doi.org/10.1287/moor.13.4.581"
+}
