@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ACCESS-SWITCHORDER-001",
+  "name": "SwitchOrder",
+  "version": "0.1.0",
+  "source": "releases/RE-ACCESS-SWITCHORDER-001/v0.1.0",
+  "archive": "releases/RE-ACCESS-SWITCHORDER-001/SwitchOrder-v0.1.0.zip",
+  "project_page": "projects/switchorder/README.md",
+  "version_page": "releases/RE-ACCESS-SWITCHORDER-001/v0.1.0/README.md",
+  "evidence": "Finds an exact robust keyboard-only scanning order under two declared profiles.",
+  "tests": 2,
+  "artifact_commit": "9bba5fde6287d981a26b46b2c41d66db693c02e1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bba5fde6287d981a26b46b2c41d66db693c02e1/releases/RE-ACCESS-SWITCHORDER-001/SwitchOrder-v0.1.0.zip",
+  "sha256": "652e108ff3c8db42b0f0a71dceb680cc42ee7b83643082145e0e9763daf8dd16",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T21:50:00Z",
+  "archive_bytes": 5630,
+  "expected_parent": "2503a8e215551e0a2f3d9e3e8eda4f0033cbf4c2",
+  "scope": "Synthetic keyboard-only scanning first-selection timing",
+  "independent_case_count": 110,
+  "illustrative_worst_dwell_units": "21/10",
+  "primary_evidence": "Independent exhaustive permutation oracle"
+}
