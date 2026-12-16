@@ -1,0 +1,13 @@
+# OrbitMassBox v0.1.0
+
+Exact second-moment feasibility for a shared parameter with stipulated finite support in [0,1] and an independent lower and upper bound on the mass at each atom. The probability vector must satisfy all the bounds simultaneously, sum to one, and have the prescribed mean. In contrast to OrbitMultiBand, the support is discrete and the band masses need not be fixed. The result concerns declared mathematical ambiguity sets, not estimates, measured orbital performance, hardware or operation.
+
+First verify that the sum of lower bounds is no more than one and the upper sums at least one. The sharp mean range is then determined by starting at the lower probabilities and filling the leftover mass at increasing or decreasing atom coordinates, up to each capacity. An exchange of mass from a higher point to an available lower point reduces the mean and proves the first rule; reversing the argument proves the second. All intermediate means follow from convexity.
+
+At fixed feasible mean, the remaining desired second moment is a linear objective over a bounded box cut by the mass and mean equalities. At a vertex no more than two mass coordinates can be strictly between their bounds: if three are free, the homogeneous mass and mean constraints admit a nonzero perturbation in those coordinates, and both sufficiently small signed perturbations remain feasible. Therefore fix all but two coordinates to some bound, solve the two residual equations rationally, and keep feasible candidates. The one-atom case is handled separately. Min and max are attained at feasible vertices, and convex interpolation between two witness laws yields any intermediate moment.
+
+The synthetic support {0,1/4,3/4,1} at mean 1/2 has sharp second moments [5/16,1/2] without individual restrictions. Constraining the two outer atom masses each to [1/8,1/4] tightens the range to [23/64,13/32] and the solver realizes 3/8. The independent oracle eliminates two variables and clips the remaining rectangle by the other mass constraints, then finds its exact linear extrema; 576 rational problems verify both feasibility classifications and matched witnesses, including degeneracies. Five tests include actual isolated CLI output and invalid duplicate cases.
+
+Mathematical context: G. Winkler, [Extreme Points of Moment Sets](https://pubsonline.informs.org/doi/abs/10.1287/moor.13.4.581), 1988. The discrete fixed-atom box argument above is self-contained. Run `python -B -I orbitmassbox.py EXAMPLE.json` and `python -B -m unittest -v` after extraction. At most ten atoms; standard library only.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Original MIT release.

@@ -1,0 +1,10 @@
+test_actual_cli (test_orbitmassbox.Qualification.test_actual_cli) ... ok
+test_independent_polygon_clipping (test_orbitmassbox.Qualification.test_independent_polygon_clipping) ... ok
+test_infeasibility_and_boundary (test_orbitmassbox.Qualification.test_infeasibility_and_boundary) ... ok
+test_invalid_duplicate (test_orbitmassbox.Qualification.test_invalid_duplicate) ... ok
+test_synthetic_intervals (test_orbitmassbox.Qualification.test_synthetic_intervals) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.308s
+
+OK
