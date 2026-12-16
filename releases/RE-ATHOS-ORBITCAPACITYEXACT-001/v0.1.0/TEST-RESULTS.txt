@@ -1,0 +1,1 @@
+Four tests passed, including 6,156 separate exact forward-state candidate-capacity controls across 324 synthetic configurations. Independent balances verify every returned path or draining cycle witness. The 64-node scalability case and packaged isolated CLI pass.

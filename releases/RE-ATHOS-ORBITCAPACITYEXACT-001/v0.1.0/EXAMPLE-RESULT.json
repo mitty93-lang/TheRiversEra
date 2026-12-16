@@ -1,0 +1,10 @@
+{
+  "reachable_nodes": 3,
+  "relaxation_passes": 3,
+  "minimum_usable_capacity": "2",
+  "critical_walk": [
+    0,
+    1
+  ],
+  "draining_cycle": null
+}
