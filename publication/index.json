@@ -3545,6 +3545,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ea9a03ecb04a15ddc1a1688c0326eb938922993/releases/RE-SPACE-OVERLAPSIGNALCOST-001/OverlapSignalCost-v0.1.0.zip",
       "sha256": "0762a08ca3264bc1af2138936662bb8686b3960d4d3a68e847c4b94fd8dac8a9",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITRISKSLICE-001",
+      "name": "OrbitRiskSlice",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITRISKSLICE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITRISKSLICE-001/OrbitRiskSlice-v0.1.0.zip",
+      "project_page": "projects/orbitriskslice/README.md",
+      "version_page": "releases/RE-SPACE-ORBITRISKSLICE-001/v0.1.0/README.md",
+      "evidence": "Finds exact attained shortfall risk extrema on a convex rational polygon of shared model parameters.",
+      "tests": 5,
+      "artifact_commit": "4b7fdd977cae4465433977711c80fcd110555f57",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b7fdd977cae4465433977711c80fcd110555f57/releases/RE-SPACE-ORBITRISKSLICE-001/OrbitRiskSlice-v0.1.0.zip",
+      "sha256": "e9bc9747025e5fa54324d214013e027a6f7cd4916fdc4dc4eb23b4b283ea9a77",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

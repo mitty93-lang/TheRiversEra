@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OverlapSignalCost v0.1.0](releases/RE-SPACE-OVERLAPSIGNALCOST-001/v0.1.0/README.md) Compare nominal and robust adaptive scheduling under overlapping evidence labels. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ea9a03ecb04a15ddc1a1688c0326eb938922993/releases/RE-SPACE-OVERLAPSIGNALCOST-001/OverlapSignalCost-v0.1.0.zip).
+**Latest release:** [OrbitRiskSlice v0.1.0](releases/RE-SPACE-ORBITRISKSLICE-001/v0.1.0/README.md) Find exact risk extrema when transition parameters share a polygon constraint. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b7fdd977cae4465433977711c80fcd110555f57/releases/RE-SPACE-ORBITRISKSLICE-001/OrbitRiskSlice-v0.1.0.zip).
+
+**Previous release:** [OverlapSignalCost v0.1.0](releases/RE-SPACE-OVERLAPSIGNALCOST-001/v0.1.0/README.md) Compare nominal and robust adaptive scheduling under overlapping evidence labels. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ea9a03ecb04a15ddc1a1688c0326eb938922993/releases/RE-SPACE-OVERLAPSIGNALCOST-001/OverlapSignalCost-v0.1.0.zip).
 
 **Previous release:** [OrbitRiskBox v0.1.0](releases/RE-SPACE-ORBITRISKBOX-001/v0.1.0/README.md) Certify a two-dimensional shortfall-risk region with bounded rational boxes. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9fce5cb4253c2c766c9b01f046bf127553dec75b/releases/RE-SPACE-ORBITRISKBOX-001/OrbitRiskBox-v0.1.0.zip).
 
@@ -82,6 +84,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitRiskSlice](projects/orbitriskslice/README.md) | Finds exact attained shortfall risk extrema on a convex rational polygon of shared model parameters. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITRISKSLICE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b7fdd977cae4465433977711c80fcd110555f57/releases/RE-SPACE-ORBITRISKSLICE-001/OrbitRiskSlice-v0.1.0.zip) |
 | [OverlapSignalCost](projects/overlapsignalcost/README.md) | Certifies costed adaptive menus when multiple labels are possible for each fixed profile, with an exact whole-policy oracle. | 5 tests | [v0.1.0](releases/RE-SPACE-OVERLAPSIGNALCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ea9a03ecb04a15ddc1a1688c0326eb938922993/releases/RE-SPACE-OVERLAPSIGNALCOST-001/OverlapSignalCost-v0.1.0.zip) |
 | [OrbitRiskBox](projects/orbitriskbox/README.md) | Certifies safe, excluded and unresolved area under two shared orbital model parameters using exact tensor Bernstein bounds. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITRISKBOX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9fce5cb4253c2c766c9b01f046bf127553dec75b/releases/RE-SPACE-ORBITRISKBOX-001/OrbitRiskBox-v0.1.0.zip) |
 | [CausalSignalCost](projects/causalsignalcost/README.md) | Prices branch-dependent observation costs against hard prefix reserves and distinguishes free information from net feasible benefit. | 5 tests | [v0.1.0](releases/RE-SPACE-CAUSALSIGNALCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe9cd10ea9411b5e24437dcb8931a340f5c686fc/releases/RE-SPACE-CAUSALSIGNALCOST-001/CausalSignalCost-v0.1.0.zip) |
@@ -202,7 +205,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (234 entries)</summary>
+<summary>Expand complete project directory (235 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -489,6 +492,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [CausalSignalCost](projects/causalsignalcost/README.md) | Prices branch-dependent observation costs against hard prefix reserves and distinguishes free information from net feasible benefit. | 5 tests | [v0.1.0](releases/RE-SPACE-CAUSALSIGNALCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe9cd10ea9411b5e24437dcb8931a340f5c686fc/releases/RE-SPACE-CAUSALSIGNALCOST-001/CausalSignalCost-v0.1.0.zip) |
 | [OrbitRiskBox](projects/orbitriskbox/README.md) | Certifies safe, excluded and unresolved area under two shared orbital model parameters using exact tensor Bernstein bounds. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITRISKBOX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9fce5cb4253c2c766c9b01f046bf127553dec75b/releases/RE-SPACE-ORBITRISKBOX-001/OrbitRiskBox-v0.1.0.zip) |
 | [OverlapSignalCost](projects/overlapsignalcost/README.md) | Certifies costed adaptive menus when multiple labels are possible for each fixed profile, with an exact whole-policy oracle. | 5 tests | [v0.1.0](releases/RE-SPACE-OVERLAPSIGNALCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ea9a03ecb04a15ddc1a1688c0326eb938922993/releases/RE-SPACE-OVERLAPSIGNALCOST-001/OverlapSignalCost-v0.1.0.zip) |
+| [OrbitRiskSlice](projects/orbitriskslice/README.md) | Finds exact attained shortfall risk extrema on a convex rational polygon of shared model parameters. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITRISKSLICE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b7fdd977cae4465433977711c80fcd110555f57/releases/RE-SPACE-ORBITRISKSLICE-001/OrbitRiskSlice-v0.1.0.zip) |
 
 </details>
 
