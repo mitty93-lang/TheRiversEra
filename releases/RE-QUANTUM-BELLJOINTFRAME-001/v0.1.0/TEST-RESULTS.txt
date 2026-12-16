@@ -1,0 +1,10 @@
+test_identical_access_with_single_flags (test_belljointframe.Qualification.test_identical_access_with_single_flags) ... ok
+test_independent_exact_policy_games (test_belljointframe.Qualification.test_independent_exact_policy_games) ... ok
+test_invalid_scope (test_belljointframe.Qualification.test_invalid_scope) ... ok
+test_isolated_cli (test_belljointframe.Qualification.test_isolated_cli) ... ok
+test_joint_strictly_beats_all_separate (test_belljointframe.Qualification.test_joint_strictly_beats_all_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.177s
+
+OK

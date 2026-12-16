@@ -1,0 +1,52 @@
+{
+  "individual_greedy": {
+    "identity_probability": "25/93",
+    "mean_fidelity": "143/279"
+  },
+  "joint": {
+    "frames": [
+      {
+        "correction": "I",
+        "flags": [
+          "a",
+          "a"
+        ]
+      },
+      {
+        "correction": "Y",
+        "flags": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "correction": "Z",
+        "flags": [
+          "b",
+          "a"
+        ]
+      },
+      {
+        "correction": "Z",
+        "flags": [
+          "b",
+          "b"
+        ]
+      }
+    ],
+    "identity_probability": "131/465",
+    "mean_fidelity": "727/1395"
+  },
+  "separate_optimum": {
+    "identity_probability": "259/930",
+    "left_frames": {
+      "a": "Y",
+      "b": "Z"
+    },
+    "mean_fidelity": "724/1395",
+    "right_frames": {
+      "a": "X",
+      "b": "I"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# BellJointFrame v0.1.0
+
+Exact two-hop qubit-state simulation comparing a shared flag-pair decoder against separated per-link Pauli-frame choices. Each of two links provides its own declared rational joint law of residual Pauli and classical flag; the two link laws are independent. This is a mathematical composition of two single-qubit Pauli channels, not a protocol implementation, communication hardware, or flight/network claim. The goal is maximum end-to-end average pure-state fidelity, equivalently maximum probability of residual identity. Global phases are irrelevant.
+
+Each pair of flag values has four unnormalized candidate identity scores, obtained by convolution of the two residual Pauli rows on the four Pauli labels modulo phase. A joint decoder chooses its best final correction separately on each flag pair, so summing each row maximum gives the exact joint optimum. A separated decoder may only choose a function of each link's own flag, then compose the resulting Pauli frames. It is therefore restricted to tables of the form A(a) xor B(b). Enumerating all four-valued local functions gives the exact separated optimum, not merely the greedy per-link decoder. Randomization cannot improve this linear average beyond the best pure strategy within either family; there is no assertion about non-Pauli channels or correlations between actual links.
+
+For a two-by-two table to be expressible as separated Pauli frames its four entries must xor to identity, because each local choice appears twice. The condition is also sufficient by fixing one local value to identity and recovering all others from the top row and left column. In the synthetic example the unique joint choices are I, Y, Z, Z, whose xor is Y. No separated strategy can therefore achieve the joint score. Joint identity probability is 262/930, separated optimum is 259/930, and mean fidelities are respectively 727/1395 and 724/1395. These are synthetic comparisons, not evidence above any classical benchmark.
+
+Five extracted tests include 24 exact generated independent-link laws, a strict parity-gap case, and an equal-access case. An independent oracle applies Pauli matrices directly to the six eigenstates and enumerates entire joint and separated decoder policies. It does not use the xor convolution or the per-pair optimality logic. Historical context: Bennett et al., [Teleporting an Unknown Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels](https://doi.org/10.1103/PhysRevLett.70.1895), 1993.
+
+Run `python -B -I belljointframe.py EXAMPLE.json` and `python -B -m unittest -v` after extracting.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Original MIT release.
