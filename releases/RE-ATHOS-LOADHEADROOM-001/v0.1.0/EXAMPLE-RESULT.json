@@ -1,0 +1,25 @@
+{
+  "orders_compared": 2,
+  "nominally_admissible_orders": 2,
+  "total_load_capacity": "2",
+  "optimum": {
+    "max_shared_budget": "4/5",
+    "force_cap_budget": "4/5",
+    "mass_cap_budget": "2",
+    "order": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "worst_force_at_budget": "19/4",
+    "worst_mass_at_budget": "33/20",
+    "limiting_factors": [
+      "force_cap"
+    ]
+  }
+}

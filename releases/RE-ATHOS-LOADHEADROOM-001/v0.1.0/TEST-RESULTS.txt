@@ -1,0 +1,1 @@
+Four unittest checks passed, including 54 cases compared to an independent oracle with 4,753 direct propagation calls at exact feasible polytope vertices. The oracle computes control breakpoints independently from subsets of capacity limits. Nominal failure, cap equality, saturated limits, zero capacity, resource bound and isolated CLI fixture validated.
