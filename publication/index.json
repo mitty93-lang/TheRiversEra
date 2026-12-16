@@ -3050,6 +3050,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1c48b3298673291148db5ac89abe76e5fb8b32d0/releases/RE-SPACE-RETAINBUFFER-001/RetainBuffer-v0.1.0.zip",
       "sha256": "06978e5bb9e2c50a1c87134298d142a37ed977c2d7755243cffe21a50459e29a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-WEIGHTED-001",
+      "version": "0.1.0",
+      "name": "OrbitWeighted",
+      "source": "releases/RE-ATHOS-ORBIT-WEIGHTED-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-WEIGHTED-001/OrbitWeighted-v0.1.0.zip",
+      "project_page": "projects/orbitweighted/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-WEIGHTED-001/v0.1.0/README.md",
+      "evidence": "Size energy storage for unequal generation-loss weights and changing reserve targets.",
+      "tests": 4,
+      "artifact_commit": "a551c16667f754aaaec6e13aec6bd2177438b08d",
+      "sha256": "83abbf91266e00fc7c299334ed80d7e2552548756d8a3138d5252d8c2e3e5321",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a551c16667f754aaaec6e13aec6bd2177438b08d/releases/RE-ATHOS-ORBIT-WEIGHTED-001/OrbitWeighted-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
