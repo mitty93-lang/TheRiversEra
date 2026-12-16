@@ -3065,6 +3065,24 @@
       "sha256": "83abbf91266e00fc7c299334ed80d7e2552548756d8a3138d5252d8c2e3e5321",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a551c16667f754aaaec6e13aec6bd2177438b08d/releases/RE-ATHOS-ORBIT-WEIGHTED-001/OrbitWeighted-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-TETHERFRONT-001",
+      "name": "TetherFront",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-TETHERFRONT-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-TETHERFRONT-001/TetherFront-v0.1.0.zip",
+      "project_page": "projects/tetherfront/README.md",
+      "version_page": "releases/RE-ATHOS-TETHERFRONT-001/v0.1.0/README.md",
+      "evidence": "Finds exact mass and terminal-force tradeoffs under fixed segment order and entering loads; verified against 7,290 legal schedules.",
+      "tests": 6,
+      "artifact_commit": "ac707b443a0455b88a5681f97703347e58ae95d3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ac707b443a0455b88a5681f97703347e58ae95d3/releases/RE-ATHOS-TETHERFRONT-001/TetherFront-v0.1.0.zip",
+      "sha256": "ed483d8ce37d3475db118eb683cda72f473116aaa26ee873925438f3d5598a07",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "athos_scheduled_for": "2026-12-16T07:40:07Z",
+      "archive_bytes": 8102,
+      "expected_parent": "e676acf78e82b3a799cd40d8f76e004b5cc0e441"
     }
   ]
 }
