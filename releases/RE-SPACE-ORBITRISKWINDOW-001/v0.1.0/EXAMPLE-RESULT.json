@@ -1,0 +1,166 @@
+{
+  "interval": [
+    "0",
+    "1"
+  ],
+  "partition": [
+    {
+      "parameter_interval": [
+        "0",
+        "1/2"
+      ],
+      "risk_enclosure": [
+        "0",
+        "1/8"
+      ],
+      "status": "within_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "1/2",
+        "65/128"
+      ],
+      "risk_enclosure": [
+        "1/8",
+        "266175/2097152"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "parameter_interval": [
+        "65/128",
+        "33/64"
+      ],
+      "risk_enclosure": [
+        "266175/2097152",
+        "33759/262144"
+      ],
+      "status": "above_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "33/64",
+        "17/32"
+      ],
+      "risk_enclosure": [
+        "33759/262144",
+        "4335/32768"
+      ],
+      "status": "above_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "17/32",
+        "9/16"
+      ],
+      "risk_enclosure": [
+        "4335/32768",
+        "567/4096"
+      ],
+      "status": "above_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "9/16",
+        "5/8"
+      ],
+      "risk_enclosure": [
+        "567/4096",
+        "75/512"
+      ],
+      "status": "above_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "5/8",
+        "3/4"
+      ],
+      "risk_enclosure": [
+        "9/64",
+        "115/768"
+      ],
+      "status": "above_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "3/4",
+        "25/32"
+      ],
+      "risk_enclosure": [
+        "4375/32768",
+        "9/64"
+      ],
+      "status": "above_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "25/32",
+        "51/64"
+      ],
+      "risk_enclosure": [
+        "33813/262144",
+        "4375/32768"
+      ],
+      "status": "above_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "51/64",
+        "103/128"
+      ],
+      "risk_enclosure": [
+        "265225/2097152",
+        "33813/262144"
+      ],
+      "status": "above_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "103/128",
+        "13/16"
+      ],
+      "risk_enclosure": [
+        "507/4096",
+        "265225/2097152"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "parameter_interval": [
+        "13/16",
+        "7/8"
+      ],
+      "risk_enclosure": [
+        "49/512",
+        "507/4096"
+      ],
+      "status": "within_tolerance"
+    },
+    {
+      "parameter_interval": [
+        "7/8",
+        "1"
+      ],
+      "risk_enclosure": [
+        "0",
+        "49/512"
+      ],
+      "status": "within_tolerance"
+    }
+  ],
+  "risk_limit": "1/8",
+  "risk_polynomial": [
+    "0",
+    "0",
+    "1",
+    "-1"
+  ],
+  "unresolved_length": "1/64",
+  "verified_sampled_equalities": [
+    "1/2"
+  ],
+  "within_tolerance_length_enclosure": [
+    "11/16",
+    "45/64"
+  ]
+}
