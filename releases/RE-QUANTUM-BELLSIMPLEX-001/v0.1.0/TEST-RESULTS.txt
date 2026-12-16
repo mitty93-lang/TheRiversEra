@@ -1,0 +1,10 @@
+test_actual_isolated_cli (test_bellsimplex.Qualification.test_actual_isolated_cli) ... ok
+test_degenerate_identity (test_bellsimplex.Qualification.test_degenerate_identity) ... ok
+test_independent_statevector_dual_cases (test_bellsimplex.Qualification.test_independent_statevector_dual_cases) ... ok
+test_invalid_flag_count (test_bellsimplex.Qualification.test_invalid_flag_count) ... ok
+test_strict_three_policy_gap (test_bellsimplex.Qualification.test_strict_three_policy_gap) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.746s
+
+OK

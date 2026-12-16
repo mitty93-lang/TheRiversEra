@@ -1,0 +1,33 @@
+{
+  "axis_fidelities": {
+    "X": "1424/2145",
+    "Y": "1424/2145",
+    "Z": "1424/2145"
+  },
+  "best_deterministic_worst": "8/15",
+  "best_two_policy_worst": "61/96",
+  "best_unrestricted_worst": "1424/2145",
+  "witness": [
+    {
+      "policy": {
+        "a": "Y",
+        "b": "I"
+      },
+      "weight": "49/143"
+    },
+    {
+      "policy": {
+        "a": "Y",
+        "b": "X"
+      },
+      "weight": "63/143"
+    },
+    {
+      "policy": {
+        "a": "Y",
+        "b": "Y"
+      },
+      "weight": "31/143"
+    }
+  ]
+}

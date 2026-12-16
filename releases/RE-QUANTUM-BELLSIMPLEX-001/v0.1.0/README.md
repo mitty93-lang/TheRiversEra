@@ -1,0 +1,13 @@
+# BellSimplex v0.1.0
+
+Exact worst pure-qubit fidelity over all randomized mixtures of flag-conditioned Pauli correction policies. The one or two flags and their rational joint law with residual Pauli error are stipulated. A random policy is chosen independently of the input and realized flag. The recovery remains in this particular Pauli family; it is not a claim about arbitrary quantum channels, hardware, operations or network performance.
+
+A Pauli channel has pure-state fidelity a convex combination of its X, Z and Y axis fidelities with squared Bloch coefficients, so worst pure-state fidelity is their minimum. With one column per deterministic policy, a mixed policy puts nonnegative weights of total one on columns and maximizes a scalar lower bound z subject to the three axis inequalities. At an optimum choose a vertex of this bounded program (take 0≤z≤1). If z=0, all axis fidelities are nonnegative and a deterministic policy suffices; if z=1, any positive-weight policy in an attaining mixture must already attain 1 on all axes. For a strict interior z, a vertex with k positive policy weights has k free dimensions after normalization, including z. Thus at least k independent axis inequalities are tight and k≤3. One- and two-policy optima are inherited from BellMix; for a genuine three-policy optimum all three axes are equal. The exact 2×2 equations suffice, since a singular equality system cannot isolate that vertex.
+
+Synthetic deterministic optimum 8/15, best up-to-two optimum 61/96, unrestricted optimum 1424/2145 with policy weights 49/143, 63/143, 31/143. The three axis fidelities are equal. An independent upper certificate weights X, Z, Y by 63/143, 35/143, 45/143, respectively: the score of every pure policy is at most 1424/2145 and no mixture can do better. The independent verifier constructs its costs with direct Pauli eigenstate matrix application and solves the axis-side rational dual by vertex enumeration, verifying the full primal/dual equality across 24 further laws plus golden and degenerate controls. Five tests and exact packaged CLI. This strictly separates optimization over two policies from unrestricted mixtures without extrapolating to unrestricted recovery operations.
+
+Historical starting point: Bennett et al., [Teleporting an Unknown Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels](https://doi.org/10.1103/PhysRevLett.70.1895), 1993. The synthetic Pauli side-information problem and finite proof here are self-contained.
+
+Run `python -B -I bellsimplex.py EXAMPLE.json` and `python -B -m unittest -v` after extracting. Standard library only.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Original MIT release.
