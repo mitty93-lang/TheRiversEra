@@ -1,0 +1,26 @@
+{
+  "worst_fixed": "21/10",
+  "worst_mixed": "9/5",
+  "profile_means": [
+    "9/5",
+    "9/5"
+  ],
+  "mixture": [
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "probability": "1/2"
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "probability": "1/2"
+    }
+  ]
+}
