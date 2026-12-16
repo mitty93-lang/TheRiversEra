@@ -1,0 +1,17 @@
+# OrbitBurst v0.1.0
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/TheRiversEra
+
+Compute minimum storage and starting charge under a configurable maximum run of generation disruptions.
+
+ATHOS finite storage research. Input [maximum budget, maximum run, nonempty list of [generation, demand, minimum ending charge, modes]]. Use nonnegative integers with budget through 10000. A mode is [positive weight, reduced generation at most normal]. Each step runs normally for zero weight or uses one listed mode. At most the specified number of consecutive steps may use modes. Zero disables all disruptions. Total weight cannot exceed budget. Output [least initial charge, least capacity] for every budget from zero through maximum. Demand precedes spill. Storage has no rate limits or leakage.
+
+Proof. Expanding the capacity clamp gives the minimum of initial charge minus prefix deficit and capacity minus every suffix deficit including the empty suffix. Adding the endpoint charge target to each deficit gives necessary and sufficient bounds. Maximize over endpoints and allowed schedules. The full prefix is a suffix of itself, so the capacity bound covers initial charge. Keep independent maxima for prefix and suffix deficits at each exact weight and trailing run length. A normal step resets the run, a mode increments it, and the suffix may restart at zero. Future choices depend only on weight and run so each maximum propagates exactly. Any prefix can finish normally. Take cumulative maxima over weight to answer every budget. With B budget, R run bound, N steps and M modes, time is O((B+1)(R+1)(N+M)) and state space O((B+1)(R+1)).
+
+## Quick start
+
+Run `python main.py` with Python 3 and paste this JSON on standard input, then send EOF.
+
+`[2, 2, [[2, 2, 0, [[1, 0]]], [2, 2, 0, [[1, 0]]]]]`
+
+Expected JSON output is `[[0, 0], [2, 2], [4, 4]]`. Invalid input exits with code 2. The tool runs offline using the Python standard library. The examples are synthetic. Run `python test.py` to check the ordinary, invalid and regression fixtures and attribution. Rebuild with `python package.py OUTPUT.zip`.
