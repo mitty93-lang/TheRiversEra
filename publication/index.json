@@ -3098,6 +3098,24 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cacd3b05aa02d64de01a151605b59f6bb19d687b/releases/RE-SPACE-ORBITMENUGUARD-001/OrbitMenuGuard-v0.1.0.zip",
       "sha256": "65338a258314990f5b475a7dd9163a0be70e41f90f9acc023c16fb98fb22c0bc",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-TETHERBUDGETGUARD-001",
+      "name": "TetherBudgetGuard",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-TETHERBUDGETGUARD-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-TETHERBUDGETGUARD-001/TetherBudgetGuard-v0.1.0.zip",
+      "project_page": "projects/tetherbudgetguard/README.md",
+      "version_page": "releases/RE-ATHOS-TETHERBUDGETGUARD-001/v0.1.0/README.md",
+      "evidence": "Finds exact worst-case mass and force under a shared entering-load budget; 11,016 independent load/order checks.",
+      "tests": 5,
+      "artifact_commit": "6214baf7d842327a8bcc9defd9e0db4e688c0f62",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6214baf7d842327a8bcc9defd9e0db4e688c0f62/releases/RE-ATHOS-TETHERBUDGETGUARD-001/TetherBudgetGuard-v0.1.0.zip",
+      "sha256": "318f6a75b1d7ba660e90513ffbfda741e6c8498c54c3c76616557e4a0fdff050",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "athos_scheduled_for": "2026-12-16T08:10:07Z",
+      "archive_bytes": 8610,
+      "expected_parent": "012b1256053eec42e5c8e57de18293fe65efc59a"
     }
   ]
 }
