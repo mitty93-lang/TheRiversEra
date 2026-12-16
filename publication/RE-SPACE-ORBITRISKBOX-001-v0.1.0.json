@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-SPACE-ORBITRISKBOX-001",
+  "name": "OrbitRiskBox",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITRISKBOX-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITRISKBOX-001/OrbitRiskBox-v0.1.0.zip",
+  "project_page": "projects/orbitriskbox/README.md",
+  "version_page": "releases/RE-SPACE-ORBITRISKBOX-001/v0.1.0/README.md",
+  "evidence": "Certifies safe, excluded and unresolved area under two shared orbital model parameters using exact tensor Bernstein bounds.",
+  "tests": 5,
+  "artifact_commit": "9fce5cb4253c2c766c9b01f046bf127553dec75b",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9fce5cb4253c2c766c9b01f046bf127553dec75b/releases/RE-SPACE-ORBITRISKBOX-001/OrbitRiskBox-v0.1.0.zip",
+  "sha256": "56d1fc74a28d0d5e75b57e2ad5ba5e4beb1fba270ba07a7176c9dc93ab87de4a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T14:10:07Z",
+  "archive_bytes": 11840,
+  "expected_parent": "e6985a95cb5c3be4294eb7ded0be9c3e0f26ef96",
+  "scope": "ATHOS orbital storage mathematics: bivariate globally shared parameters and conservative risk-cap box certificates",
+  "independent_weighted_path_models": 600,
+  "illustrative_safe_area_enclosure": [
+    "295/512",
+    "637/1024"
+  ],
+  "illustrative_unresolved_area": "47/1024",
+  "primary_reference": "https://library.slmath.org/books/Book52/files/24roy.pdf"
+}

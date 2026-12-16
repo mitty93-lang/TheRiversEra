@@ -75,6 +75,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [CausalSignalCost](../projects/causalsignalcost/README.md) extends AdaptiveSignal by debiting profile- and branch-dependent observation costs at hard reserve checkpoints.
 
+[OrbitRiskBox](../projects/orbitriskbox/README.md) extends OrbitRiskWindow to a tensor basis over two fixed shared parameters.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
