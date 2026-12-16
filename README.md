@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [BellFrameBudget v0.1.0](releases/RE-QUANTUM-BELLFRAMEBUDGET-001/v0.1.0/README.md) Compare exact classical one-way message budgets for two modeled links. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78d313988c748814faa02ba7bf37caf9e0d67270/releases/RE-QUANTUM-BELLFRAMEBUDGET-001/BellFrameBudget-v0.1.0.zip).
+**Latest release:** [BellCouplingBounds v0.1.0](releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/v0.1.0/README.md) Bound fidelity without assuming independent link errors. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aadcd63fb55011aa94b53cb2632a51bdae87ccb8/releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/BellCouplingBounds-v0.1.0.zip).
+
+**Previous release:** [BellFrameBudget v0.1.0](releases/RE-QUANTUM-BELLFRAMEBUDGET-001/v0.1.0/README.md) Compare exact classical one-way message budgets for two modeled links. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78d313988c748814faa02ba7bf37caf9e0d67270/releases/RE-QUANTUM-BELLFRAMEBUDGET-001/BellFrameBudget-v0.1.0.zip).
 
 **Previous release:** [OrbitMassBox v0.1.0](releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0/README.md) Certify mass-and-moment feasibility under simultaneous finite atom bounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/09e47fa0f3a84da931f67e6bd0e40632fd27ca1f/releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip).
 
@@ -126,6 +128,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [BellCouplingBounds](projects/bellcouplingbounds/README.md) | Certifies exact composed Pauli fidelity when only the two error marginals are known. | 3 tests | [v0.1.0](releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aadcd63fb55011aa94b53cb2632a51bdae87ccb8/releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/BellCouplingBounds-v0.1.0.zip) |
 | [BellFrameBudget](projects/bellframebudget/README.md) | Certifies exact Pauli fidelity with a bounded one-way classical message. | 3 tests | [v0.1.0](releases/RE-QUANTUM-BELLFRAMEBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78d313988c748814faa02ba7bf37caf9e0d67270/releases/RE-QUANTUM-BELLFRAMEBUDGET-001/BellFrameBudget-v0.1.0.zip) |
 | [OrbitMassBox](projects/orbitmassbox/README.md) | Certifies exact finite-support moment feasibility under simultaneous atomwise mass bounds. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/09e47fa0f3a84da931f67e6bd0e40632fd27ca1f/releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip) |
 | [BellJointFrame](projects/belljointframe/README.md) | Proves when joint classical flags beat all separated Pauli frame policies for two independent synthetic links. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLJOINTFRAME-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1/releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip) |
@@ -264,7 +267,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (256 entries)</summary>
+<summary>Expand complete project directory (257 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -573,6 +576,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [BellJointFrame](projects/belljointframe/README.md) | Proves when joint classical flags beat all separated Pauli frame policies for two independent synthetic links. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLJOINTFRAME-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1/releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip) |
 | [OrbitMassBox](projects/orbitmassbox/README.md) | Certifies exact finite-support moment feasibility under simultaneous atomwise mass bounds. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/09e47fa0f3a84da931f67e6bd0e40632fd27ca1f/releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip) |
 | [BellFrameBudget](projects/bellframebudget/README.md) | Certifies exact Pauli fidelity with a bounded one-way classical message. | 3 tests | [v0.1.0](releases/RE-QUANTUM-BELLFRAMEBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78d313988c748814faa02ba7bf37caf9e0d67270/releases/RE-QUANTUM-BELLFRAMEBUDGET-001/BellFrameBudget-v0.1.0.zip) |
+| [BellCouplingBounds](projects/bellcouplingbounds/README.md) | Certifies exact composed Pauli fidelity when only the two error marginals are known. | 3 tests | [v0.1.0](releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aadcd63fb55011aa94b53cb2632a51bdae87ccb8/releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/BellCouplingBounds-v0.1.0.zip) |
 
 </details>
 

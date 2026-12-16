@@ -3875,6 +3875,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78d313988c748814faa02ba7bf37caf9e0d67270/releases/RE-QUANTUM-BELLFRAMEBUDGET-001/BellFrameBudget-v0.1.0.zip",
       "sha256": "c405b9fd36ff23faf1b39e499a73a8973d3497a38d905b19a04afcc0f1a1167b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-QUANTUM-BELLCOUPLINGBOUNDS-001",
+      "name": "BellCouplingBounds",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/BellCouplingBounds-v0.1.0.zip",
+      "project_page": "projects/bellcouplingbounds/README.md",
+      "version_page": "releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/v0.1.0/README.md",
+      "evidence": "Certifies exact composed Pauli fidelity when only the two error marginals are known.",
+      "tests": 3,
+      "artifact_commit": "aadcd63fb55011aa94b53cb2632a51bdae87ccb8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aadcd63fb55011aa94b53cb2632a51bdae87ccb8/releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/BellCouplingBounds-v0.1.0.zip",
+      "sha256": "135a949e0303f1b53cebd909790f0dbd5906dd6244f063c01c4e263d608a52de",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
