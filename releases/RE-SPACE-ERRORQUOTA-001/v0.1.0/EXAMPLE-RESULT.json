@@ -1,0 +1,238 @@
+{
+  "clean_pair": {
+    "charged_report_guarantee": 8,
+    "charged_report_policy": {
+      "00": {
+        "decision": {
+          "menu": "work_a",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "11": {
+        "decision": {
+          "menu": "work_b",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      }
+    },
+    "no_report": {
+      "menu": "mandatory",
+      "reward": 0
+    }
+  },
+  "corrupt_pair": {
+    "charged_report_guarantee": 0,
+    "charged_report_policy": {
+      "00": {
+        "decision": {
+          "menu": "work_a",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "01": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "a",
+          "b"
+        ]
+      },
+      "10": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "a",
+          "b"
+        ]
+      },
+      "11": {
+        "decision": {
+          "menu": "work_b",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      }
+    },
+    "no_report": {
+      "menu": "mandatory",
+      "reward": 0
+    }
+  },
+  "corrupt_triplet": {
+    "charged_report_guarantee": 8,
+    "charged_report_policy": {
+      "000": {
+        "decision": {
+          "menu": "work_a",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "001": {
+        "decision": {
+          "menu": "work_a",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "010": {
+        "decision": {
+          "menu": "work_a",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "011": {
+        "decision": {
+          "menu": "work_b",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      },
+      "100": {
+        "decision": {
+          "menu": "work_a",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "101": {
+        "decision": {
+          "menu": "work_b",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      },
+      "110": {
+        "decision": {
+          "menu": "work_b",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      },
+      "111": {
+        "decision": {
+          "menu": "work_b",
+          "reward": 8
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      }
+    },
+    "no_report": {
+      "menu": "mandatory",
+      "reward": 0
+    }
+  },
+  "triplet_excess_cost": {
+    "charged_report_guarantee": 0,
+    "charged_report_policy": {
+      "000": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "001": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "010": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "011": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      },
+      "100": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "a"
+        ]
+      },
+      "101": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      },
+      "110": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      },
+      "111": {
+        "decision": {
+          "menu": "mandatory",
+          "reward": 0
+        },
+        "possible_profiles": [
+          "b"
+        ]
+      }
+    },
+    "no_report": {
+      "menu": "mandatory",
+      "reward": 0
+    }
+  }
+}

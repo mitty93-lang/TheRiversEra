@@ -1,0 +1,234 @@
+{
+  "clean_pair": {
+    "words": {
+      "a": "00",
+      "b": "11"
+    },
+    "menus": {
+      "mandatory": {
+        "reward": 0,
+        "reserves": {
+          "a": [
+            4,
+            4
+          ],
+          "b": [
+            4,
+            4
+          ]
+        }
+      },
+      "work_a": {
+        "reward": 8,
+        "reserves": {
+          "a": [
+            3,
+            4
+          ],
+          "b": [
+            -1,
+            4
+          ]
+        }
+      },
+      "work_b": {
+        "reward": 8,
+        "reserves": {
+          "a": [
+            -1,
+            4
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "errors": 0,
+    "burden": {
+      "a": [
+        2,
+        0
+      ],
+      "b": [
+        2,
+        0
+      ]
+    }
+  },
+  "corrupt_pair": {
+    "words": {
+      "a": "00",
+      "b": "11"
+    },
+    "menus": {
+      "mandatory": {
+        "reward": 0,
+        "reserves": {
+          "a": [
+            4,
+            4
+          ],
+          "b": [
+            4,
+            4
+          ]
+        }
+      },
+      "work_a": {
+        "reward": 8,
+        "reserves": {
+          "a": [
+            3,
+            4
+          ],
+          "b": [
+            -1,
+            4
+          ]
+        }
+      },
+      "work_b": {
+        "reward": 8,
+        "reserves": {
+          "a": [
+            -1,
+            4
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "errors": 1,
+    "burden": {
+      "a": [
+        2,
+        0
+      ],
+      "b": [
+        2,
+        0
+      ]
+    }
+  },
+  "corrupt_triplet": {
+    "words": {
+      "a": "000",
+      "b": "111"
+    },
+    "menus": {
+      "mandatory": {
+        "reward": 0,
+        "reserves": {
+          "a": [
+            4,
+            4
+          ],
+          "b": [
+            4,
+            4
+          ]
+        }
+      },
+      "work_a": {
+        "reward": 8,
+        "reserves": {
+          "a": [
+            3,
+            4
+          ],
+          "b": [
+            -1,
+            4
+          ]
+        }
+      },
+      "work_b": {
+        "reward": 8,
+        "reserves": {
+          "a": [
+            -1,
+            4
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "errors": 1,
+    "burden": {
+      "a": [
+        3,
+        0
+      ],
+      "b": [
+        3,
+        0
+      ]
+    }
+  },
+  "triplet_excess_cost": {
+    "words": {
+      "a": "000",
+      "b": "111"
+    },
+    "menus": {
+      "mandatory": {
+        "reward": 0,
+        "reserves": {
+          "a": [
+            4,
+            4
+          ],
+          "b": [
+            4,
+            4
+          ]
+        }
+      },
+      "work_a": {
+        "reward": 8,
+        "reserves": {
+          "a": [
+            3,
+            4
+          ],
+          "b": [
+            -1,
+            4
+          ]
+        }
+      },
+      "work_b": {
+        "reward": 8,
+        "reserves": {
+          "a": [
+            -1,
+            4
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "errors": 1,
+    "burden": {
+      "a": [
+        4,
+        0
+      ],
+      "b": [
+        4,
+        0
+      ]
+    }
+  }
+}

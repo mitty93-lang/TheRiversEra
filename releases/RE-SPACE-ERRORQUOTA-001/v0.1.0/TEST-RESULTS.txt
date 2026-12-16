@@ -1,0 +1,10 @@
+test_actual_cli (test_errorquota.Qualification.test_actual_cli) ... ok
+test_complete_adversarial_policies (test_errorquota.Qualification.test_complete_adversarial_policies) ... ok
+test_infeasible_different_from_zero (test_errorquota.Qualification.test_infeasible_different_from_zero) ... ok
+test_redundancy_receipt (test_errorquota.Qualification.test_redundancy_receipt) ... ok
+test_robust_radius_monotonicity (test_errorquota.Qualification.test_robust_radius_monotonicity) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.059s
+
+OK
