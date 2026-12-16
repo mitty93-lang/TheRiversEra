@@ -1,0 +1,40 @@
+{
+  "independent_loss_policy": {
+    "correct": {
+      "a": "I",
+      "b": "Y"
+    },
+    "fallback": "I",
+    "independent_at_budget": "31/50",
+    "no_loss_axis_fidelities": {
+      "X": "13/20",
+      "Y": "4/5",
+      "Z": "13/20"
+    },
+    "robust_up_to_budget": "9/20",
+    "vulnerable_mass_by_axis": {
+      "X": "2/5",
+      "Y": "0",
+      "Z": "7/20"
+    }
+  },
+  "robust_policy": {
+    "correct": {
+      "a": "I",
+      "b": "I"
+    },
+    "fallback": "I",
+    "independent_at_budget": "1/2",
+    "no_loss_axis_fidelities": {
+      "X": "1/2",
+      "Y": "4/5",
+      "Z": "3/5"
+    },
+    "robust_up_to_budget": "1/2",
+    "vulnerable_mass_by_axis": {
+      "X": "0",
+      "Y": "0",
+      "Z": "0"
+    }
+  }
+}

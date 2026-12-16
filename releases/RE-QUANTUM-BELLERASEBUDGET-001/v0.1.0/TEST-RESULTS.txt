@@ -1,0 +1,10 @@
+test_actual_cli (test_bellerasebudget.Qualification.test_actual_cli) ... ok
+test_independent_allocation_and_statevector_cases (test_bellerasebudget.Qualification.test_independent_allocation_and_statevector_cases) ... ok
+test_invalid_loss (test_bellerasebudget.Qualification.test_invalid_loss) ... ok
+test_synthetic_loss_gap (test_bellerasebudget.Qualification.test_synthetic_loss_gap) ... ok
+test_zero_loss_equals_nominal (test_bellerasebudget.Qualification.test_zero_loss_equals_nominal) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.332s
+
+OK
