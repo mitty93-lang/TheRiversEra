@@ -1,0 +1,10 @@
+test_actual_cli (test_orbitmomentband.Qualification.test_actual_cli) ... ok
+test_band_boundaries_bind (test_orbitmomentband.Qualification.test_band_boundaries_bind) ... ok
+test_distinct_interior_and_endpoint_witnesses (test_orbitmomentband.Qualification.test_distinct_interior_and_endpoint_witnesses) ... ok
+test_independent_exact_affine_fiber (test_orbitmomentband.Qualification.test_independent_exact_affine_fiber) ... ok
+test_valid_band_but_impossible_finite_support (test_orbitmomentband.Qualification.test_valid_band_but_impossible_finite_support) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.442s
+
+OK

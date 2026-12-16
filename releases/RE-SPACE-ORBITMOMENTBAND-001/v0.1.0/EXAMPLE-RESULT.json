@@ -1,0 +1,34 @@
+{
+  "maximum": {
+    "mean": "1/2",
+    "placement": "strict_interior",
+    "risk": "1/8",
+    "weights": [
+      [
+        "1/2",
+        "1"
+      ]
+    ]
+  },
+  "mean_band": [
+    "1/4",
+    "11/20"
+  ],
+  "minimum": {
+    "mean": "1/4",
+    "placement": "active_bound",
+    "risk": "0",
+    "weights": [
+      [
+        "0",
+        "3/4"
+      ],
+      [
+        "1",
+        "1/4"
+      ]
+    ]
+  },
+  "second_moment": "1/4",
+  "status": "attained"
+}
