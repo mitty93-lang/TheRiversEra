@@ -1,0 +1,11 @@
+test_cli_example (test_tetherchains.Chains.test_cli_example) ... ok
+test_cli_invalid (test_tetherchains.Chains.test_cli_invalid) ... ok
+test_exact_extrema_and_witnesses (test_tetherchains.Chains.test_exact_extrema_and_witnesses) ... ok
+test_greedy_counterexample (test_tetherchains.Chains.test_greedy_counterexample) ... ok
+test_input_limits (test_tetherchains.Chains.test_input_limits) ... ok
+test_single_chain_and_tied_segments (test_tetherchains.Chains.test_single_chain_and_tied_segments) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests
+
+OK
