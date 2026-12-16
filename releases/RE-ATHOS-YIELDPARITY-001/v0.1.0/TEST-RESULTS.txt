@@ -1,0 +1,7 @@
+test_even_odd_direct_count (test_yieldparity.Verification.test_even_odd_direct_count) ... ok
+test_full_joint_probability_oracle (test_yieldparity.Verification.test_full_joint_probability_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.174s
+
+OK
