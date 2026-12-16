@@ -1,0 +1,6 @@
+# TariffKink · The Rivers Era
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC · MIT
+
+OrbitTariff finds a periodic storage schedule at fixed tariffs. Here one phase's unit tariff varies over all nonnegative prices. Holding its purchases fixed at b, the ideal periodic model has a lowest other-phase cost a, found by carrying b in the reserve-state dynamic program. Future edges depend only on current reserve and b, so eliminating more expensive prefixes preserves the least a for every b. For each affine line a + b x, all inequalities against the other lines give an exact closed optimality interval. Ties and zero-width intervals remain visible. The minimum cost is piecewise linear, nondecreasing and concave. Free generation is consumed before purchases when producing any given reserve transition; explicit spilled reserve is outside the model.
+
+Example: with 4 units of later demand and early free generation of 1, purchasing early at tariff 2 vs later at variable x gives 3x at x<2 and 6 at x>2. All allocations of the remaining 3 units tie at x=2. An independent oracle enumerates actual free generation and purchase decisions and checks the cyclic prefix span; 3,840 exact case-price comparisons plus isolated CLI. Synthetic energy units, no procurement action, rates, losses or mission claims.

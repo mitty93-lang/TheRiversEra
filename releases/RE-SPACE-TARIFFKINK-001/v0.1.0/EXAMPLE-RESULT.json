@@ -1,0 +1,74 @@
+[
+  {
+    "purchased_at_variable_price": 0,
+    "fixed_cost": 6,
+    "from_price": "2",
+    "through_price": null,
+    "witness": [
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "purchased_at_variable_price": 1,
+    "fixed_cost": 4,
+    "from_price": "2",
+    "through_price": "2",
+    "witness": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        3,
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "purchased_at_variable_price": 2,
+    "fixed_cost": 2,
+    "from_price": "2",
+    "through_price": "2",
+    "witness": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ]
+    ]
+  },
+  {
+    "purchased_at_variable_price": 3,
+    "fixed_cost": 0,
+    "from_price": "0",
+    "through_price": "2",
+    "witness": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        3
+      ]
+    ]
+  }
+]
