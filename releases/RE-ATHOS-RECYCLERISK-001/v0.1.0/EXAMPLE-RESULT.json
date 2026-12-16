@@ -1,0 +1,21 @@
+{
+  "risk_by_outage_count": [
+    "0",
+    "0",
+    "1/3",
+    "1",
+    "1"
+  ],
+  "lower": {
+    "risk": "0",
+    "count_a": 0,
+    "count_b": 1,
+    "probability_b": "1"
+  },
+  "upper": {
+    "risk": "1/3",
+    "count_a": 0,
+    "count_b": 3,
+    "probability_b": "1/3"
+  }
+}

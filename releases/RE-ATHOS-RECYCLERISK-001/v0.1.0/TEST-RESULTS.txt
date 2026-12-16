@@ -1,0 +1,7 @@
+test_distribution_grid (test_recyclerisk.Independent.test_distribution_grid) ... ok
+test_full_history_risk_curve (test_recyclerisk.Independent.test_full_history_risk_curve) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.022s
+
+OK
