@@ -2822,6 +2822,21 @@
       "sha256": "14703038f3825dd13b51a81fbbe7f766a018e4e5ff96a108d31aceeb827ce379",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2677ba14232b6ff946692b6635020efe888f1cf3/releases/RE-ATHOS-ORBIT-STARTMAP-001/OrbitStartMap-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-SCATTER-001",
+      "version": "0.1.0",
+      "name": "OrbitScatter",
+      "source": "releases/RE-ATHOS-ORBIT-SCATTER-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-SCATTER-001/OrbitScatter-v0.1.0.zip",
+      "project_page": "projects/orbitscatter/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-SCATTER-001/v0.1.0/README.md",
+      "evidence": "Determine starting reserve for any placement of up to a specified number of lost generation steps.",
+      "tests": 4,
+      "artifact_commit": "459b8f31d669b64e9bb5900a4616d2b4ba584772",
+      "sha256": "6eb4af032359437b4712f3e1b4a2e66794f5a005c386363a18a352dcbbcff034",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/459b8f31d669b64e9bb5900a4616d2b4ba584772/releases/RE-ATHOS-ORBIT-SCATTER-001/OrbitScatter-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
