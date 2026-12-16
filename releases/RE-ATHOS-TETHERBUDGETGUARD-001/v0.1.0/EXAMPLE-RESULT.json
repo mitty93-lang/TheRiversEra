@@ -1,0 +1,71 @@
+{
+  "orders_compared": 2,
+  "frontier": [
+    {
+      "worst_terminal_force": "19/4",
+      "worst_mass": "31/16",
+      "order": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "terminal_force_witness": [
+        "1",
+        "0"
+      ],
+      "mass_witness": [
+        "1",
+        "0"
+      ]
+    },
+    {
+      "worst_terminal_force": "5",
+      "worst_mass": "7/4",
+      "order": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "terminal_force_witness": [
+        "1",
+        "0"
+      ],
+      "mass_witness": [
+        "1",
+        "0"
+      ]
+    }
+  ],
+  "minimum_worst_mass_within_force_cap": {
+    "worst_terminal_force": "19/4",
+    "worst_mass": "31/16",
+    "order": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "terminal_force_witness": [
+      "1",
+      "0"
+    ],
+    "mass_witness": [
+      "1",
+      "0"
+    ]
+  }
+}

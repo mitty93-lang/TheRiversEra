@@ -1,0 +1,1 @@
+Compare both independently attained worst objectives and witnessed cap choice against exhaustive direct load propagation. Require force/mass tradeoff example, zero-budget regression, limit rejection and exact CLI output.

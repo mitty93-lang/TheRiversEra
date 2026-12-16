@@ -1,0 +1,10 @@
+test_actual_cli_and_input_rejection (test_tetherbudgetguard.BudgetGuard.test_actual_cli_and_input_rejection) ... ok
+test_force_cap_selects_different_robust_order (test_tetherbudgetguard.BudgetGuard.test_force_cap_selects_different_robust_order) ... ok
+test_independent_exhaustive_load_allocations_and_chains (test_tetherbudgetguard.BudgetGuard.test_independent_exhaustive_load_allocations_and_chains) ... ok
+test_large_enumeration_fails_closed (test_tetherbudgetguard.BudgetGuard.test_large_enumeration_fails_closed) ... ok
+test_zero_budget_recovers_tetherfront (test_tetherbudgetguard.BudgetGuard.test_zero_budget_recovers_tetherfront) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests
+
+OK

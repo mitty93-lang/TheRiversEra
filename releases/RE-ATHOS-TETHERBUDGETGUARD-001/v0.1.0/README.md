@@ -1,0 +1,11 @@
+# TetherBudgetGuard v0.1.0
+
+Choose an ideal static tether chain interleaving when point loads are uncertain but share a bounded total. Give each segment its signed acceleration, positive mass coefficient, nominal entering point load, and maximum upward deviation. The tool compares legal interleavings and reports the worst mass and the worst terminal force for each non-dominated choice. A force cap selects the least worst-case mass that meets it.
+
+For an ordered segment, the entering force is previous transmitted force plus its nominal load and its deviation. The segment adds entering force times its coefficient w and transmits entering force times t=1+gw, with t>0. For a fixed order both final objectives are linear in the nonnegative deviations. Sweeping backward, the force coefficient multiplies by t and the mass coefficient becomes w plus t times the remaining mass coefficient. Fill the largest available coefficient first, then the next until the shared budget is exhausted. Moving an amount from a lower coefficient to a higher one cannot lower the objective, so this exact fill attains the separate worst case. The mass- and force-maximizing allocations need not agree; the output labels each witness separately in order position.
+
+Run `python -I -B tetherbudgetguard.py EXAMPLE.json` and `python -B -m unittest discover -v`. The example's cap 19/4 selects worst mass 31/16; removing the cap permits worst mass 7/4 at force 5. With zero deviation budget the result recovers published [TetherFront](https://github.com/mitty93-lang/TheRiversEra/tree/5b43c8d2329eb95e58b6d7e23ee65b03e8002a77/projects/tetherfront). Input uses consistent units and escaped rational strings, with an explicit 20,000-order limit. Calculations are ideal static research, not structural dynamics, engineering deployment or a material qualification.
+
+Independent direct forward accumulation over all six legal orders per scenario and every feasible half-unit shock tuple checked 11,016 cases. On the tested half-unit bounds, any maximizing vertex lies on that grid because all but at most one coordinate are at the box bounds, and a remaining coordinate is fixed by the total budget.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
