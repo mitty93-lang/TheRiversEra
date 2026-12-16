@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-STARTMAP-001",
+  "version": "0.1.0",
+  "name": "OrbitStartMap",
+  "source": "releases/RE-ATHOS-ORBIT-STARTMAP-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-STARTMAP-001/OrbitStartMap-v0.1.0.zip",
+  "project_page": "projects/orbitstartmap/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-STARTMAP-001/v0.1.0/README.md",
+  "evidence": "Compute minimum starting energy for each possible outage position at fixed storage capacity.",
+  "tests": 4,
+  "artifact_commit": "2677ba14232b6ff946692b6635020efe888f1cf3",
+  "sha256": "14703038f3825dd13b51a81fbbe7f766a018e4e5ff96a108d31aceeb827ce379",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2677ba14232b6ff946692b6635020efe888f1cf3/releases/RE-ATHOS-ORBIT-STARTMAP-001/OrbitStartMap-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 9337
+}
