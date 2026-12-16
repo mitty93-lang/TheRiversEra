@@ -1,0 +1,3 @@
+PASS: seven clean extraction tests and exact isolated CLI.
+PASS: 972 independent direct state games; 2,430 explicit portfolio outcomes.
+PASS: synthetic 6/6/6/10 joint gain; NASA timing-only 18/18/18/18.

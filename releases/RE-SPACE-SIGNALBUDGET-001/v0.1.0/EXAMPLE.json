@@ -1,0 +1,201 @@
+{
+  "capacity_j": 0,
+  "reserve_j": 0,
+  "charge_w": 1,
+  "discharge_w": 1,
+  "eta_charge": 1,
+  "eta_discharge": 1,
+  "energy_step_j": 1,
+  "quotas": {
+    "survey": 1
+  },
+  "deadline_quotas": {
+    "slot0": {
+      "survey": 1
+    }
+  },
+  "slots": [
+    {
+      "id": "slot0",
+      "duration_s": 1,
+      "mandatory_w": 0,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "survey",
+          "extra_w": 1,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 2
+        }
+      ]
+    },
+    {
+      "id": "slot1",
+      "duration_s": 1,
+      "mandatory_w": 0,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "survey",
+          "extra_w": 1,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 4
+        }
+      ]
+    },
+    {
+      "id": "slot2",
+      "duration_s": 1,
+      "mandatory_w": 0,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "survey",
+          "extra_w": 1,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 8
+        }
+      ]
+    },
+    {
+      "id": "slot3",
+      "duration_s": 1,
+      "mandatory_w": 0,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "survey",
+          "extra_w": 1,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 8
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "early_a",
+      "phases": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "early_b",
+      "phases": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "late",
+      "phases": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "signal_support": {
+    "early_a": [
+      "view_a",
+      "view_b",
+      "view_extra"
+    ],
+    "early_b": [
+      "view_a",
+      "view_c",
+      "view_extra"
+    ],
+    "late": [
+      "view_b",
+      "view_c"
+    ]
+  },
+  "budget": 2,
+  "clarifications": [
+    {
+      "id": "alpha",
+      "profile": "early_a",
+      "label": "view_a",
+      "cost": 1,
+      "evidence": "declared_demo_alpha"
+    },
+    {
+      "id": "beta",
+      "profile": "early_a",
+      "label": "view_extra",
+      "cost": 1,
+      "evidence": "declared_demo_beta"
+    }
+  ]
+}

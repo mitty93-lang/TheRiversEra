@@ -1,0 +1,167 @@
+{
+  "budget": 2,
+  "energy_grid_states": 1,
+  "menu_count": 16,
+  "portfolios": [
+    {
+      "cost": 0,
+      "reward_lower": 6,
+      "reward_upper": 6,
+      "selected": []
+    },
+    {
+      "cost": 1,
+      "reward_lower": 6,
+      "reward_upper": 6,
+      "selected": [
+        {
+          "cost": 1,
+          "evidence": "declared_demo_alpha",
+          "id": "alpha",
+          "label": "view_a",
+          "profile": "early_a"
+        }
+      ]
+    },
+    {
+      "cost": 1,
+      "reward_lower": 6,
+      "reward_upper": 6,
+      "selected": [
+        {
+          "cost": 1,
+          "evidence": "declared_demo_beta",
+          "id": "beta",
+          "label": "view_extra",
+          "profile": "early_a"
+        }
+      ]
+    },
+    {
+      "cost": 2,
+      "reward_lower": 10,
+      "reward_upper": 10,
+      "selected": [
+        {
+          "cost": 1,
+          "evidence": "declared_demo_alpha",
+          "id": "alpha",
+          "label": "view_a",
+          "profile": "early_a"
+        },
+        {
+          "cost": 1,
+          "evidence": "declared_demo_beta",
+          "id": "beta",
+          "label": "view_extra",
+          "profile": "early_a"
+        }
+      ]
+    }
+  ],
+  "quota_and_deadline_menu_count": 8,
+  "reward_lower": 10,
+  "reward_upper": 10,
+  "status": "reward_exact",
+  "winning_lower_dispatch": {
+    "common_start_j": "0",
+    "dispatch": {
+      "view_a": {
+        "menu": {
+          "choices": {
+            "slot0": "survey",
+            "slot1": "survey",
+            "slot2": "idle",
+            "slot3": "survey"
+          },
+          "credits": {
+            "survey": 3
+          },
+          "reward": 14,
+          "work_j": "3"
+        },
+        "terminal_energy_j": {
+          "early_b": "0"
+        }
+      },
+      "view_b": {
+        "menu": {
+          "choices": {
+            "slot0": "survey",
+            "slot1": "idle",
+            "slot2": "survey",
+            "slot3": "idle"
+          },
+          "credits": {
+            "survey": 2
+          },
+          "reward": 10,
+          "work_j": "2"
+        },
+        "terminal_energy_j": {
+          "early_a": "0",
+          "late": "0"
+        }
+      },
+      "view_c": {
+        "menu": {
+          "choices": {
+            "slot0": "survey",
+            "slot1": "idle",
+            "slot2": "idle",
+            "slot3": "survey"
+          },
+          "credits": {
+            "survey": 2
+          },
+          "reward": 10,
+          "work_j": "2"
+        },
+        "terminal_energy_j": {
+          "early_b": "0",
+          "late": "0"
+        }
+      },
+      "view_extra": {
+        "menu": {
+          "choices": {
+            "slot0": "survey",
+            "slot1": "survey",
+            "slot2": "idle",
+            "slot3": "survey"
+          },
+          "credits": {
+            "survey": 3
+          },
+          "reward": 14,
+          "work_j": "3"
+        },
+        "terminal_energy_j": {
+          "early_b": "0"
+        }
+      }
+    },
+    "reward": 10
+  },
+  "winning_portfolio": {
+    "cost": 2,
+    "reward_lower": 10,
+    "reward_upper": 10,
+    "selected": [
+      {
+        "cost": 1,
+        "evidence": "declared_demo_alpha",
+        "id": "alpha",
+        "label": "view_a",
+        "profile": "early_a"
+      },
+      {
+        "cost": 1,
+        "evidence": "declared_demo_beta",
+        "id": "beta",
+        "label": "view_extra",
+        "profile": "early_a"
+      }
+    ]
+  }
+}

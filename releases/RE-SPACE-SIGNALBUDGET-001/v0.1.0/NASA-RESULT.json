@@ -1,0 +1,137 @@
+{
+  "budget": 2,
+  "energy_grid_states": 361,
+  "menu_count": 81,
+  "portfolios": [
+    {
+      "cost": 0,
+      "reward_lower": 18,
+      "reward_upper": 18,
+      "selected": []
+    },
+    {
+      "cost": 1,
+      "reward_lower": 18,
+      "reward_upper": 18,
+      "selected": [
+        {
+          "cost": 1,
+          "evidence": "synthetic_demo_alpha",
+          "id": "alpha",
+          "label": "unknown",
+          "profile": "dim"
+        }
+      ]
+    },
+    {
+      "cost": 1,
+      "reward_lower": 18,
+      "reward_upper": 18,
+      "selected": [
+        {
+          "cost": 1,
+          "evidence": "synthetic_demo_beta",
+          "id": "beta",
+          "label": "unknown",
+          "profile": "nominal"
+        }
+      ]
+    },
+    {
+      "cost": 2,
+      "reward_lower": 18,
+      "reward_upper": 18,
+      "selected": [
+        {
+          "cost": 1,
+          "evidence": "synthetic_demo_alpha",
+          "id": "alpha",
+          "label": "unknown",
+          "profile": "dim"
+        },
+        {
+          "cost": 1,
+          "evidence": "synthetic_demo_beta",
+          "id": "beta",
+          "label": "unknown",
+          "profile": "nominal"
+        }
+      ]
+    }
+  ],
+  "quota_and_deadline_menu_count": 21,
+  "reward_lower": 18,
+  "reward_upper": 18,
+  "status": "reward_exact",
+  "winning_lower_dispatch": {
+    "common_start_j": "0",
+    "dispatch": {
+      "degraded": {
+        "menu": {
+          "choices": {
+            "eclipse_early": "scan",
+            "eclipse_late": "calibrate",
+            "sun_early": "calibrate",
+            "sun_late": "scan"
+          },
+          "credits": {
+            "calibration": 2,
+            "survey": 3
+          },
+          "reward": 18,
+          "work_j": "1429500"
+        },
+        "terminal_energy_j": {
+          "afternoon_dim": "55000",
+          "dim": "60000"
+        }
+      },
+      "nominal": {
+        "menu": {
+          "choices": {
+            "eclipse_early": "scan",
+            "eclipse_late": "calibrate",
+            "sun_early": "scan",
+            "sun_late": "calibrate"
+          },
+          "credits": {
+            "calibration": 2,
+            "survey": 3
+          },
+          "reward": 18,
+          "work_j": "1432500"
+        },
+        "terminal_energy_j": {
+          "nominal": "315000"
+        }
+      },
+      "unknown": {
+        "menu": {
+          "choices": {
+            "eclipse_early": "scan",
+            "eclipse_late": "calibrate",
+            "sun_early": "calibrate",
+            "sun_late": "scan"
+          },
+          "credits": {
+            "calibration": 2,
+            "survey": 3
+          },
+          "reward": 18,
+          "work_j": "1429500"
+        },
+        "terminal_energy_j": {
+          "dim": "60000",
+          "nominal": "220000"
+        }
+      }
+    },
+    "reward": 18
+  },
+  "winning_portfolio": {
+    "cost": 0,
+    "reward_lower": 18,
+    "reward_upper": 18,
+    "selected": []
+  }
+}
