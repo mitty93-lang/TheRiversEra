@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "grid_unresolved": 0,
+    "optimistic_rejected": 2,
+    "quota_rejected": 7,
+    "rate_rejected": 0,
+    "robust_certified": 0
+  },
+  "energy_grid_states": 8,
+  "menu_count": 9,
+  "profiles": [
+    "dim",
+    "nominal"
+  ],
+  "reward_lower": null,
+  "reward_upper": null,
+  "status": "quota_impossible",
+  "winner": null
+}

@@ -1,0 +1,4 @@
+Programme: orbital electrical energy storage and useful work.
+Predecessors: OrbitQuota is an exact menu choice for one known periodic profile; OrbitBracket bounds constant loads under switching.
+New result: certify reward for one fixed quota-feasible schedule robust to any sequence of admitted orbital profiles.
+Acceptance: direct-state oracle on 72 scoped integer cases, independent switching counterexample, workload/per-stage rate controls and deterministic archive.

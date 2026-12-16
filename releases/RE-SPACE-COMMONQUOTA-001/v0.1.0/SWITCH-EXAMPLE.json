@@ -1,0 +1,76 @@
+{
+  "capacity_j": 3,
+  "charge_w": 10,
+  "discharge_w": 10,
+  "energy_step_j": 1,
+  "eta_charge": 1,
+  "eta_discharge": 1,
+  "profiles": [
+    {
+      "id": "first_low",
+      "phases": [
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "second_low",
+      "phases": [
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "quotas": {
+    "work": 1
+  },
+  "reserve_j": 0,
+  "slots": [
+    {
+      "choices": [
+        {
+          "credits": {},
+          "extra_w": 0,
+          "id": "idle",
+          "reward": 0
+        },
+        {
+          "credits": {
+            "work": 1
+          },
+          "extra_w": 1,
+          "id": "work",
+          "reward": 1
+        }
+      ],
+      "duration_s": 1,
+      "id": "first",
+      "mandatory_w": 3
+    },
+    {
+      "choices": [
+        {
+          "credits": {},
+          "extra_w": 0,
+          "id": "idle",
+          "reward": 0
+        }
+      ],
+      "duration_s": 1,
+      "id": "second",
+      "mandatory_w": 2
+    }
+  ]
+}

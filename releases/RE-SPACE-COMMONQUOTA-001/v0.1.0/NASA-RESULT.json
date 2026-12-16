@@ -1,0 +1,61 @@
+{
+  "counts": {
+    "grid_unresolved": 1,
+    "optimistic_rejected": 7,
+    "quota_rejected": 45,
+    "rate_rejected": 0,
+    "robust_certified": 28
+  },
+  "energy_grid_states": 361,
+  "menu_count": 81,
+  "profiles": [
+    "dim",
+    "nominal"
+  ],
+  "reward_lower": 19,
+  "reward_upper": 19,
+  "status": "reward_exact",
+  "winner": {
+    "choices": [
+      {
+        "menu": "scan",
+        "slot": "sun_early"
+      },
+      {
+        "menu": "scan",
+        "slot": "sun_late"
+      },
+      {
+        "menu": "calibrate",
+        "slot": "eclipse_early"
+      },
+      {
+        "menu": "idle",
+        "slot": "eclipse_late"
+      }
+    ],
+    "common_reserve_certificate": {
+      "edge_witnesses": {
+        "dim": {
+          "end_floor_j": "45000",
+          "start_j": "0"
+        },
+        "nominal": {
+          "end_floor_j": "305000",
+          "start_j": "0"
+        }
+      },
+      "feasible": true,
+      "least_energy_j": {
+        "start": "0"
+      },
+      "rounds": 1
+    },
+    "credits": {
+      "calibration": 1,
+      "survey": 4
+    },
+    "reward": 19,
+    "work_j": "1498500"
+  }
+}
