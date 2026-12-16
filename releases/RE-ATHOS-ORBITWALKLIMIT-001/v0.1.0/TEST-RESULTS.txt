@@ -1,0 +1,1 @@
+Four checks passed. Independent finite-state oracle evaluated 9,936 rational candidate loads across 324 finite graph and capacity cases. Exact limits and strictly higher first-probe failure matched. Preserved path/cycle witnesses and validated isolated CLI output. Synthetic mathematical evidence only.

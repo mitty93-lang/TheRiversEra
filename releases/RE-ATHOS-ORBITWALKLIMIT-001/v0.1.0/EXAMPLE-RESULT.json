@@ -1,0 +1,28 @@
+{
+  "maximum_sustainable_load": "2/3",
+  "binding_constraints": [
+    "simple_path"
+  ],
+  "path_bound": {
+    "load": "2/3",
+    "edge_indices": [
+      0,
+      1
+    ],
+    "duration": "3",
+    "generated_energy": "0"
+  },
+  "cycle_bound": {
+    "load": "2",
+    "edge_indices": [
+      0,
+      1,
+      2
+    ],
+    "duration": "4",
+    "generated_energy": "8"
+  },
+  "reachable_nodes": 3,
+  "simple_paths_checked": 6,
+  "simple_cycles_checked": 1
+}
