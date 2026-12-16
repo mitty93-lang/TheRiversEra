@@ -389,3 +389,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [YieldParity](projects/yieldparity/README.md): Proves an exact simulated batch-yield interval even when every proper subset of herald trials is independent. Both extremal witnesses pass complete finite-joint verification.
 
 - **OrbitFloor v0.1.0**. Size initial charge and storage to guarantee a terminal reserve despite arbitrary generation losses. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/6f5b05711f8ab3437d662f445d6477f9911a8d08/releases/RE-ATHOS-ORBIT-FLOOR-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6f5b05711f8ab3437d662f445d6477f9911a8d08/releases/RE-ATHOS-ORBIT-FLOOR-001/OrbitFloor-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-FLOOR-001-v0.1.0.json).
+
+- [RecoveryGate](projects/recoverygate/README.md): Finds minimum modeled recycler conversion yield over every outage start and uncertain capture interval using the original HabitatWater engine. Verified 36 independent equal-grid reference scenarios.
