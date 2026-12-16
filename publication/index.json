@@ -3149,6 +3149,21 @@
       "athos_scheduled_for": "2026-12-16T08:40:07Z",
       "archive_bytes": 8437,
       "expected_parent": "95388143c55588eff555b5db6d382e069e21a2b0"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-DERATE-001",
+      "version": "0.1.0",
+      "name": "OrbitDerate",
+      "source": "releases/RE-ATHOS-ORBIT-DERATE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-DERATE-001/OrbitDerate-v0.1.0.zip",
+      "project_page": "projects/orbitderate/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-DERATE-001/v0.1.0/README.md",
+      "evidence": "Size storage for partial generation losses with unequal event weights and changing reserve targets.",
+      "tests": 4,
+      "artifact_commit": "66e28de4462790d60d88d1b8910b1f6fb129debe",
+      "sha256": "d3fc2a8d9f4df5d180eaeea7724a979af1800cee27ab327f87f0ec37a47044bc",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e28de4462790d60d88d1b8910b1f6fb129debe/releases/RE-ATHOS-ORBIT-DERATE-001/OrbitDerate-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

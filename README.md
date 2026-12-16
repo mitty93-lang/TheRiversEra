@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitWeighted v0.1.0](releases/RE-ATHOS-ORBIT-WEIGHTED-001/v0.1.0/README.md) Size energy storage for unequal generation-loss weights and changing reserve targets. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a551c16667f754aaaec6e13aec6bd2177438b08d/releases/RE-ATHOS-ORBIT-WEIGHTED-001/OrbitWeighted-v0.1.0.zip).
+**Latest release:** [OrbitDerate v0.1.0](releases/RE-ATHOS-ORBIT-DERATE-001/v0.1.0/README.md) Size storage for partial generation losses with unequal event weights and changing reserve targets. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e28de4462790d60d88d1b8910b1f6fb129debe/releases/RE-ATHOS-ORBIT-DERATE-001/OrbitDerate-v0.1.0.zip).
+
+**Previous release:** [OrbitWeighted v0.1.0](releases/RE-ATHOS-ORBIT-WEIGHTED-001/v0.1.0/README.md) Size energy storage for unequal generation-loss weights and changing reserve targets. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a551c16667f754aaaec6e13aec6bd2177438b08d/releases/RE-ATHOS-ORBIT-WEIGHTED-001/OrbitWeighted-v0.1.0.zip).
 
 **Previous release:** [OrbitTargets v0.1.0](releases/RE-ATHOS-ORBIT-TARGETS-001/v0.1.0/README.md) Guarantee a different minimum stored energy after every step despite arbitrary generation losses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/OrbitTargets-v0.1.0.zip).
 
@@ -143,10 +145,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (203 entries)</summary>
+<summary>Expand complete project directory (209 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitDerate](projects/orbitderate/README.md) | Size storage for partial generation losses with unequal event weights and changing reserve targets. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-DERATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e28de4462790d60d88d1b8910b1f6fb129debe/releases/RE-ATHOS-ORBIT-DERATE-001/OrbitDerate-v0.1.0.zip) |
 | [OrbitWeighted](projects/orbitweighted/README.md) | Size energy storage for unequal generation-loss weights and changing reserve targets. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-WEIGHTED-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a551c16667f754aaaec6e13aec6bd2177438b08d/releases/RE-ATHOS-ORBIT-WEIGHTED-001/OrbitWeighted-v0.1.0.zip) |
 | [OrbitReserve](projects/orbitreserve/README.md) | Calculate the least starting energy for a supplied ideal reservoir schedule. | [Release record](publication/index.json) | [v0.1.0](releases/RE-ATHOS-ORBIT-RESERVE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a133192915de6a7e8b0994f5e9acaac701b84452/releases/RE-ATHOS-ORBIT-RESERVE-001/OrbitReserve-v0.1.0.zip) |
 | [OrbitLoadCeiling](projects/orbitloadceiling/README.md) | Exhaustive agreement over 9375 ideal reservoir schedules. | [Release record](publication/index.json) | [v0.1.0](releases/RE-ATHOS-ORBIT-LOAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/865f52b11af16f1a9995f2a919232dcda03373c1/releases/RE-ATHOS-ORBIT-LOAD-001/OrbitLoadCeiling-v0.1.0.zip) |
@@ -457,3 +460,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitTargets v0.1.0**. Guarantee a different minimum stored energy after every step despite arbitrary generation losses. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/OrbitTargets-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-TARGETS-001-v0.1.0.json).
 
 - **OrbitWeighted v0.1.0**. Size energy storage for unequal generation-loss weights and changing reserve targets. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/a551c16667f754aaaec6e13aec6bd2177438b08d/releases/RE-ATHOS-ORBIT-WEIGHTED-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a551c16667f754aaaec6e13aec6bd2177438b08d/releases/RE-ATHOS-ORBIT-WEIGHTED-001/OrbitWeighted-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-WEIGHTED-001-v0.1.0.json).
+
+- **OrbitDerate v0.1.0**. Size storage for partial generation losses with unequal event weights and changing reserve targets. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/66e28de4462790d60d88d1b8910b1f6fb129debe/releases/RE-ATHOS-ORBIT-DERATE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e28de4462790d60d88d1b8910b1f6fb129debe/releases/RE-ATHOS-ORBIT-DERATE-001/OrbitDerate-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-DERATE-001-v0.1.0.json).
