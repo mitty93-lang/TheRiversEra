@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ACCESS-SWITCHORDERMIX-001",
+  "name": "SwitchOrderMix",
+  "version": "0.1.0",
+  "source": "releases/RE-ACCESS-SWITCHORDERMIX-001/v0.1.0",
+  "archive": "releases/RE-ACCESS-SWITCHORDERMIX-001/SwitchOrderMix-v0.1.0.zip",
+  "project_page": "projects/switchordermix/README.md",
+  "version_page": "releases/RE-ACCESS-SWITCHORDERMIX-001/v0.1.0/README.md",
+  "evidence": "Computes exact minimax mixtures of session-fixed switch scanning orders.",
+  "tests": 2,
+  "artifact_commit": "61771c89c35c2deffb8acec2ce621b9a4d60e1aa",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61771c89c35c2deffb8acec2ce621b9a4d60e1aa/releases/RE-ACCESS-SWITCHORDERMIX-001/SwitchOrderMix-v0.1.0.zip",
+  "sha256": "3918d41255e56b44da31bfd7bdc89a9173cd1dbae82b52bf5fab04f80572fb37",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T22:20:00Z",
+  "archive_bytes": 5791,
+  "expected_parent": "12d9ea27c3c6ddcc3b816a4931fe177c61073a9a",
+  "scope": "Synthetic keyboard-only scanning first-selection timing",
+  "independent_case_count": 90,
+  "illustrative_worst_dwell_units": "9/5",
+  "primary_evidence": "Independent exact profile-weight dual oracle"
+}

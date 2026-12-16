@@ -4010,6 +4010,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ce027af0de84b1f9286df3a0615185efbdc7b77/releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip",
       "sha256": "f9f10ebd6452f1604125b5dfbd5fc520b250472bff9b941a6275cf99aefbe1fe",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ACCESS-SWITCHORDERMIX-001",
+      "name": "SwitchOrderMix",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-SWITCHORDERMIX-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-SWITCHORDERMIX-001/SwitchOrderMix-v0.1.0.zip",
+      "project_page": "projects/switchordermix/README.md",
+      "version_page": "releases/RE-ACCESS-SWITCHORDERMIX-001/v0.1.0/README.md",
+      "evidence": "Computes exact minimax mixtures of session-fixed switch scanning orders.",
+      "tests": 2,
+      "artifact_commit": "61771c89c35c2deffb8acec2ce621b9a4d60e1aa",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61771c89c35c2deffb8acec2ce621b9a4d60e1aa/releases/RE-ACCESS-SWITCHORDERMIX-001/SwitchOrderMix-v0.1.0.zip",
+      "sha256": "3918d41255e56b44da31bfd7bdc89a9173cd1dbae82b52bf5fab04f80572fb37",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
