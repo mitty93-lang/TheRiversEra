@@ -40,6 +40,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [ReviewDesk](projects/reviewdesk/README.md) | Adds explicit revision-bound previews and content bindings to the local assistive journal. Validated wrong proposal and stale approval rejection, Unicode, controlled display and undo. | 2 tests | [v0.1.0](releases/RE-ACCESS-REVIEWDESK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/641aedb203e2e2d45d7ca06d8903bbf5fa1ee3e9/releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-v0.1.0.zip) |
 | [YieldMoment](projects/yieldmoment/README.md) | Proves sharp first-round simulated herald count bounds with one- and two-trial moments, and constructs extremal witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-YIELDMOMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/62a53460117788610cf96243a86287b21a8c9bd9/releases/RE-ATHOS-YIELDMOMENT-001/YieldMoment-v0.1.0.zip) |
 | [DistillPlan](projects/distillplan/README.md) | Chooses a finite simulated Bell purification plan meeting both conditional identity and availability targets. Independently checked 12 exhaustive contract designs. | 1 tests | [v0.1.0](releases/RE-QUANTUM-DISTILLPLAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c544ee03151ab7f91dd5a5500bd6aad160ab9bd/releases/RE-QUANTUM-DISTILLPLAN-001/DistillPlan-v0.1.0.zip) |
 | [ServiceRestore](projects/servicerestore/README.md) | Optimizes discrete temporary service schedules while preserving terminal reserve in a modeled orbital energy system. Independently checked 162 exhaustive scenarios. | 2 tests | [v0.1.0](releases/RE-SPACE-SERVICERESTORE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a980548614360c171bbdb2a0aa5e89e8717483ed/releases/RE-SPACE-SERVICERESTORE-001/ServiceRestore-v0.1.0.zip) |
@@ -123,7 +124,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (191 entries)</summary>
+<summary>Expand complete project directory (192 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -362,6 +363,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [ServiceRestore](projects/servicerestore/README.md) | Optimizes discrete temporary service schedules while preserving terminal reserve in a modeled orbital energy system. Independently checked 162 exhaustive scenarios. | 2 tests | [v0.1.0](releases/RE-SPACE-SERVICERESTORE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a980548614360c171bbdb2a0aa5e89e8717483ed/releases/RE-SPACE-SERVICERESTORE-001/ServiceRestore-v0.1.0.zip) |
 | [DistillPlan](projects/distillplan/README.md) | Chooses a finite simulated Bell purification plan meeting both conditional identity and availability targets. Independently checked 12 exhaustive contract designs. | 1 tests | [v0.1.0](releases/RE-QUANTUM-DISTILLPLAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c544ee03151ab7f91dd5a5500bd6aad160ab9bd/releases/RE-QUANTUM-DISTILLPLAN-001/DistillPlan-v0.1.0.zip) |
 | [YieldMoment](projects/yieldmoment/README.md) | Proves sharp first-round simulated herald count bounds with one- and two-trial moments, and constructs extremal witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-YIELDMOMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/62a53460117788610cf96243a86287b21a8c9bd9/releases/RE-ATHOS-YIELDMOMENT-001/YieldMoment-v0.1.0.zip) |
+| [ReviewDesk](projects/reviewdesk/README.md) | Adds explicit revision-bound previews and content bindings to the local assistive journal. Validated wrong proposal and stale approval rejection, Unicode, controlled display and undo. | 2 tests | [v0.1.0](releases/RE-ACCESS-REVIEWDESK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/641aedb203e2e2d45d7ca06d8903bbf5fa1ee3e9/releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-v0.1.0.zip) |
 
 </details>
 

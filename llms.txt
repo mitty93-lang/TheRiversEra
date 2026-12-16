@@ -383,3 +383,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [YieldMoment](projects/yieldmoment/README.md): Proves sharp first-round simulated herald count bounds with one- and two-trial moments, and constructs extremal witnesses.
 
 - **OrbitSizing v0.1.0**. Size both initial reserve and finite storage for every budget of arbitrarily placed generation losses. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/04d5ff471e06a041fbb68775b5e3d3177c8774a5/releases/RE-ATHOS-ORBIT-SIZING-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/04d5ff471e06a041fbb68775b5e3d3177c8774a5/releases/RE-ATHOS-ORBIT-SIZING-001/OrbitSizing-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SIZING-001-v0.1.0.json).
+
+- [ReviewDesk](projects/reviewdesk/README.md): Adds explicit revision-bound previews and content bindings to the local assistive journal. Validated wrong proposal and stale approval rejection, Unicode, controlled display and undo.

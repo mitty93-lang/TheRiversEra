@@ -19,6 +19,8 @@ The Rivers Era develops and tests ambitious technologies through coherent resear
 
 [SwitchHoldout](../projects/switchholdout/README.md) adds independent synthetic validation before a revision-bound assistive text replay.
 
+[ReviewDesk](../projects/reviewdesk/README.md) brings explicit text previews, matching approval bindings and undo to the durable local assistive journal.
+
 ## Orbital energy and storage feasibility
 
 **Next evidence priority.** SunLedger establishes the time-varying energy supply and load assumptions. [OrbitReserve](../projects/orbitreserve/README.md), [OrbitLoadCeiling](../projects/orbitloadceiling/README.md) and [OrbitWitness](../projects/orbitwitness/README.md) provide ideal-storage mathematical reference cases. Those results answer reserve and demand questions under their stated ideal assumptions; they do not qualify an engineering storage design.
