@@ -1,0 +1,10 @@
+test_actual_cli (test_bellflag.Qualification.test_actual_cli) ... ok
+test_bad_joint_mass (test_bellflag.Qualification.test_bad_joint_mass) ... ok
+test_exact_flag_gain (test_bellflag.Qualification.test_exact_flag_gain) ... ok
+test_flag_does_not_help_independent_noise (test_bellflag.Qualification.test_flag_does_not_help_independent_noise) ... ok
+test_independent_statevector_policy_grid (test_bellflag.Qualification.test_independent_statevector_policy_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.072s
+
+OK
