@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitFloor v0.1.0](releases/RE-ATHOS-ORBIT-FLOOR-001/v0.1.0/README.md) Size initial charge and storage to guarantee a terminal reserve despite arbitrary generation losses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6f5b05711f8ab3437d662f445d6477f9911a8d08/releases/RE-ATHOS-ORBIT-FLOOR-001/OrbitFloor-v0.1.0.zip).
+**Latest release:** [OrbitTargets v0.1.0](releases/RE-ATHOS-ORBIT-TARGETS-001/v0.1.0/README.md) Guarantee a different minimum stored energy after every step despite arbitrary generation losses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/OrbitTargets-v0.1.0.zip).
+
+**Previous release:** [OrbitFloor v0.1.0](releases/RE-ATHOS-ORBIT-FLOOR-001/v0.1.0/README.md) Size initial charge and storage to guarantee a terminal reserve despite arbitrary generation losses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6f5b05711f8ab3437d662f445d6477f9911a8d08/releases/RE-ATHOS-ORBIT-FLOOR-001/OrbitFloor-v0.1.0.zip).
 
 **Previous release:** [OrbitSizing v0.1.0](releases/RE-ATHOS-ORBIT-SIZING-001/v0.1.0/README.md) Size both initial reserve and finite storage for every budget of arbitrarily placed generation losses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/04d5ff471e06a041fbb68775b5e3d3177c8774a5/releases/RE-ATHOS-ORBIT-SIZING-001/OrbitSizing-v0.1.0.zip).
 
@@ -131,10 +133,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (198 entries)</summary>
+<summary>Expand complete project directory (199 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTargets](projects/orbittargets/README.md) | Guarantee a different minimum stored energy after every step despite arbitrary generation losses. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-TARGETS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/OrbitTargets-v0.1.0.zip) |
 | [OrbitFloor](projects/orbitfloor/README.md) | Size initial charge and storage to guarantee a terminal reserve despite arbitrary generation losses. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-FLOOR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6f5b05711f8ab3437d662f445d6477f9911a8d08/releases/RE-ATHOS-ORBIT-FLOOR-001/OrbitFloor-v0.1.0.zip) |
 | [OrbitSizing](projects/orbitsizing/README.md) | Size both initial reserve and finite storage for every budget of arbitrarily placed generation losses. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SIZING-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/04d5ff471e06a041fbb68775b5e3d3177c8774a5/releases/RE-ATHOS-ORBIT-SIZING-001/OrbitSizing-v0.1.0.zip) |
 | [OrbitScatter](projects/orbitscatter/README.md) | Determine starting reserve for any placement of up to a specified number of lost generation steps. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SCATTER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/459b8f31d669b64e9bb5900a4616d2b4ba584772/releases/RE-ATHOS-ORBIT-SCATTER-001/OrbitScatter-v0.1.0.zip) |
@@ -426,3 +429,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitSizing v0.1.0**. Size both initial reserve and finite storage for every budget of arbitrarily placed generation losses. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/04d5ff471e06a041fbb68775b5e3d3177c8774a5/releases/RE-ATHOS-ORBIT-SIZING-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/04d5ff471e06a041fbb68775b5e3d3177c8774a5/releases/RE-ATHOS-ORBIT-SIZING-001/OrbitSizing-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SIZING-001-v0.1.0.json).
 
 - **OrbitFloor v0.1.0**. Size initial charge and storage to guarantee a terminal reserve despite arbitrary generation losses. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/6f5b05711f8ab3437d662f445d6477f9911a8d08/releases/RE-ATHOS-ORBIT-FLOOR-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6f5b05711f8ab3437d662f445d6477f9911a8d08/releases/RE-ATHOS-ORBIT-FLOOR-001/OrbitFloor-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-FLOOR-001-v0.1.0.json).
+
+- **OrbitTargets v0.1.0**. Guarantee a different minimum stored energy after every step despite arbitrary generation losses. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/OrbitTargets-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-TARGETS-001-v0.1.0.json).

@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-TARGETS-001",
+  "version": "0.1.0",
+  "name": "OrbitTargets",
+  "source": "releases/RE-ATHOS-ORBIT-TARGETS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-TARGETS-001/OrbitTargets-v0.1.0.zip",
+  "project_page": "projects/orbittargets/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-TARGETS-001/v0.1.0/README.md",
+  "evidence": "Guarantee a different minimum stored energy after every step despite arbitrary generation losses.",
+  "tests": 4,
+  "artifact_commit": "0d2422c28100091daed40e981f0b3c0ad2435e43",
+  "sha256": "316ca2f830b758f43a9e1ae7d534f84a316893c4f8cb38a12f2b482efa9292c2",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/OrbitTargets-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 9430
+}
