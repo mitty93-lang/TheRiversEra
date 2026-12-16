@@ -1,0 +1,152 @@
+{
+  "energy_grid_states": 1,
+  "menu_count": 16,
+  "modes": {
+    "fixed": {
+      "lower_policy": {
+        "common_start_j": "0",
+        "dispatch": {
+          "all": {
+            "menu": {
+              "choices": {
+                "slot0": "survey",
+                "slot1": "idle",
+                "slot2": "idle",
+                "slot3": "idle"
+              },
+              "credits": {
+                "survey": 1
+              },
+              "reward": 2,
+              "work_j": "1"
+            },
+            "terminal_energy_j": {
+              "early_a": "0",
+              "early_b": "0",
+              "late": "0"
+            }
+          }
+        },
+        "reward": 2
+      },
+      "reward_lower": 2,
+      "reward_upper": 2,
+      "status": "reward_exact"
+    },
+    "full": {
+      "lower_policy": {
+        "common_start_j": "0",
+        "dispatch": {
+          "early_a": {
+            "menu": {
+              "choices": {
+                "slot0": "survey",
+                "slot1": "survey",
+                "slot2": "survey",
+                "slot3": "idle"
+              },
+              "credits": {
+                "survey": 3
+              },
+              "reward": 14,
+              "work_j": "3"
+            },
+            "terminal_energy_j": {
+              "early_a": "0"
+            }
+          },
+          "early_b": {
+            "menu": {
+              "choices": {
+                "slot0": "survey",
+                "slot1": "survey",
+                "slot2": "idle",
+                "slot3": "survey"
+              },
+              "credits": {
+                "survey": 3
+              },
+              "reward": 14,
+              "work_j": "3"
+            },
+            "terminal_energy_j": {
+              "early_b": "0"
+            }
+          },
+          "late": {
+            "menu": {
+              "choices": {
+                "slot0": "survey",
+                "slot1": "idle",
+                "slot2": "survey",
+                "slot3": "survey"
+              },
+              "credits": {
+                "survey": 3
+              },
+              "reward": 18,
+              "work_j": "3"
+            },
+            "terminal_energy_j": {
+              "late": "0"
+            }
+          }
+        },
+        "reward": 14
+      },
+      "reward_lower": 14,
+      "reward_upper": 14,
+      "status": "reward_exact"
+    },
+    "partial": {
+      "lower_policy": {
+        "common_start_j": "0",
+        "dispatch": {
+          "partial_a": {
+            "menu": {
+              "choices": {
+                "slot0": "survey",
+                "slot1": "survey",
+                "slot2": "idle",
+                "slot3": "idle"
+              },
+              "credits": {
+                "survey": 2
+              },
+              "reward": 6,
+              "work_j": "2"
+            },
+            "terminal_energy_j": {
+              "early_a": "0",
+              "early_b": "0"
+            }
+          },
+          "partial_b": {
+            "menu": {
+              "choices": {
+                "slot0": "survey",
+                "slot1": "idle",
+                "slot2": "survey",
+                "slot3": "survey"
+              },
+              "credits": {
+                "survey": 3
+              },
+              "reward": 18,
+              "work_j": "3"
+            },
+            "terminal_energy_j": {
+              "late": "0"
+            }
+          }
+        },
+        "reward": 6
+      },
+      "reward_lower": 6,
+      "reward_upper": 6,
+      "status": "reward_exact"
+    }
+  },
+  "quota_and_deadline_menu_count": 8,
+  "status": "analyzed"
+}

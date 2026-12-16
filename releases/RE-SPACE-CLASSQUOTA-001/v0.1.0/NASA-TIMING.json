@@ -1,0 +1,206 @@
+{
+  "capacity_j": 2100000,
+  "reserve_j": 300000,
+  "charge_w": 600,
+  "discharge_w": 800,
+  "eta_charge": "9/10",
+  "eta_discharge": "9/10",
+  "quotas": {
+    "survey": 2,
+    "calibration": 1
+  },
+  "slots": [
+    {
+      "id": "sun_early",
+      "duration_s": 1800,
+      "mandatory_w": 350,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "scan",
+          "extra_w": 400,
+          "credits": {
+            "survey": 2
+          },
+          "reward": 8
+        },
+        {
+          "id": "calibrate",
+          "extra_w": 240,
+          "credits": {
+            "calibration": 1
+          },
+          "reward": 4
+        }
+      ]
+    },
+    {
+      "id": "sun_late",
+      "duration_s": 1500,
+      "mandatory_w": 350,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "scan",
+          "extra_w": 465,
+          "credits": {
+            "survey": 2
+          },
+          "reward": 9
+        },
+        {
+          "id": "calibrate",
+          "extra_w": 275,
+          "credits": {
+            "calibration": 1
+          },
+          "reward": 5
+        }
+      ]
+    },
+    {
+      "id": "eclipse_early",
+      "duration_s": 900,
+      "mandatory_w": 350,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "scan",
+          "extra_w": 200,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 3
+        },
+        {
+          "id": "calibrate",
+          "extra_w": 90,
+          "credits": {
+            "calibration": 1
+          },
+          "reward": 2
+        }
+      ]
+    },
+    {
+      "id": "eclipse_late",
+      "duration_s": 1200,
+      "mandatory_w": 350,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "scan",
+          "extra_w": 280,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 4
+        },
+        {
+          "id": "calibrate",
+          "extra_w": 100,
+          "credits": {
+            "calibration": 1
+          },
+          "reward": 2
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "nominal",
+      "phases": [
+        [
+          1250,
+          "999/1000"
+        ],
+        [
+          1120,
+          "999/1000"
+        ],
+        [
+          0,
+          "999/1000"
+        ],
+        [
+          0,
+          "997/1000"
+        ]
+      ]
+    },
+    {
+      "id": "dim",
+      "phases": [
+        [
+          1160,
+          "999/1000"
+        ],
+        [
+          1040,
+          "999/1000"
+        ],
+        [
+          0,
+          "999/1000"
+        ],
+        [
+          0,
+          "997/1000"
+        ]
+      ]
+    },
+    {
+      "id": "afternoon_dim",
+      "phases": [
+        [
+          1240,
+          "999/1000"
+        ],
+        [
+          1000,
+          "999/1000"
+        ],
+        [
+          0,
+          "999/1000"
+        ],
+        [
+          0,
+          "997/1000"
+        ]
+      ]
+    }
+  ],
+  "energy_step_j": 5000,
+  "observation_classes": {
+    "dim": "degraded",
+    "afternoon_dim": "degraded",
+    "nominal": "nominal"
+  },
+  "deadline_quotas": {
+    "sun_late": {
+      "calibration": 1
+    }
+  }
+}

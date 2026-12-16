@@ -1,0 +1,3 @@
+PASS: six extracted tests and exact fixture bytes.
+PASS: 2,187 independent exact finite-state portfolios; 6,561 mode comparisons; separate exact fractional-grid bound.
+PASS: observed policy witness 2/6/14; NASA historical timing illustration 18/18/18.
