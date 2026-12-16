@@ -1,0 +1,10 @@
+test_extracted_cli (test_causalsignalcost.Qualification.test_extracted_cli) ... ok
+test_free_gain_removed_by_charge (test_causalsignalcost.Qualification.test_free_gain_removed_by_charge) ... ok
+test_independent_games_and_monotone_debit (test_causalsignalcost.Qualification.test_independent_games_and_monotone_debit) ... ok
+test_negative_cost_rejected (test_causalsignalcost.Qualification.test_negative_cost_rejected) ... ok
+test_zero_cost_agrees_and_surplus_later_is_not_repair (test_causalsignalcost.Qualification.test_zero_cost_agrees_and_surplus_later_is_not_repair) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.350s
+
+OK
