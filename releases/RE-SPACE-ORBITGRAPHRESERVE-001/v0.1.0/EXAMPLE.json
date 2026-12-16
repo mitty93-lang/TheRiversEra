@@ -1,0 +1,1 @@
+{"edges":[{"id":"draw-first","from":"A","to":"B","segments":[[1,0,1],[1,8,1]]},{"id":"lossy","from":"B","to":"A","segments":[[2,"9/2","1/2"]]}],"start":"A","energy_step_j":"1/10","capacity_j":10,"reserve_j":0,"charge_w":10,"discharge_w":10,"eta_charge":1,"eta_discharge":1}

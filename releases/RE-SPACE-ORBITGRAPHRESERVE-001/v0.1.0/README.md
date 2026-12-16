@@ -1,0 +1,11 @@
+# OrbitGraphReserve v0.1.0
+
+Find the highest steady load a modeled storage system can serve when the next orbit profile follows an explicit transition graph. Each node is a known boundary state of the profile schedule, and each directed edge gives one allowed full-cycle generation profile. The calculation permits every outgoing edge, rather than assuming the operator selects the favorable one.
+
+Run `python -I -B orbitgraphreserve.py EXAMPLE.json` and `python -B -m unittest discover -v`. Input names a starting node, finite directed edges, equal-duration edge profiles, battery and reserve capacity, charge and discharge limits, and the usable-energy grid step. Each profile segment gives [seconds, source watts, retention fraction]. The solver uses the unchanged RetainBuffer interval converter for bounded charge/discharge and conversion losses. It rounds available usable energy down after each segment; a feasible grid result is conservative for the corresponding continuous model, and an infeasible grid result is not a proof of continuous infeasibility.
+
+For a fixed load the forward transition is nondecreasing in starting energy. Since each node permits a set of outgoing edges, a safe start must lie in the preimage of every target node’s safe interval. Start with all bins allowed, take those preimages and intersect across outgoing edges, and repeat until stable. Upward-closed intervals can be stored as integer lower thresholds. The finite grid ensures stabilization and the invariant implies service for every allowed path. Starting from all states proves this is the greatest viable set in the rounded model. The load search exploits monotonicity and reports the next failing grid-load. An independent explicit charge-state game verified 864 cases.
+
+For the same rounded input, unrestricted profile choice permits 3.600 W; requiring alternating transitions permits 3.700 W. The NASA-timed illustrative pair reaches 641.077 W on a 10,000 J grid. The [NASA historical ISS report](https://ntrs.nasa.gov/citations/20050192330) supplies the daylight/eclipse timing only, not the chosen power, retention, graph or engineering qualification. This is a static feasibility study, not an operating controller.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

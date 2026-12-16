@@ -1,0 +1,1 @@
+Verify exact fixed-point threshold against independent finite charge-state games; constrain one graph and compare to the same unrestricted rounded profile set. Check historical-timed illustrative example, neighboring load rejection and invalid/dead-end inputs.

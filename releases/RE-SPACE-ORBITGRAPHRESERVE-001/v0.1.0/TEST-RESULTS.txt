@@ -1,0 +1,11 @@
+test_actual_cli (test_orbitgraphreserve.OrbitGraph.test_actual_cli) ... ok
+test_independent_games_and_viability_thresholds (test_orbitgraphreserve.OrbitGraph.test_independent_games_and_viability_thresholds) ... ok
+test_invalid_node_and_limit (test_orbitgraphreserve.OrbitGraph.test_invalid_node_and_limit) ... ok
+test_nasa_timing_example_and_neighboring_grid_rejection (test_orbitgraphreserve.OrbitGraph.test_nasa_timing_example_and_neighboring_grid_rejection) ... ok
+test_same_grid_constrained_and_arbitrary (test_orbitgraphreserve.OrbitGraph.test_same_grid_constrained_and_arbitrary) ... ok
+test_unreachable_bad_node_does_not_poison_start (test_orbitgraphreserve.OrbitGraph.test_unreachable_bad_node_does_not_poison_start) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests
+
+OK

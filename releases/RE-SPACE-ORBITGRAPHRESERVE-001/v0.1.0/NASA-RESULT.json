@@ -1,0 +1,32 @@
+{
+  "maximum_load_mw": 641077,
+  "maximum": {
+    "feasible": true,
+    "rounds": 2,
+    "minimum_usable_j": {
+      "A": "0",
+      "B": "150000"
+    },
+    "edge_witnesses": {
+      "nominal": {
+        "starting_j": "0",
+        "ending_j": "150000"
+      },
+      "dim": {
+        "starting_j": "150000",
+        "ending_j": "0"
+      }
+    }
+  },
+  "next_load_mw": 641078,
+  "next": {
+    "feasible": false,
+    "rounds": 34,
+    "minimum_usable_j": {
+      "A": null,
+      "B": null
+    }
+  },
+  "energy_step_j": "10000",
+  "effective_usable_capacity_j": "1800000"
+}
