@@ -1,0 +1,2 @@
+PASS: four extracted tests, 1,200 independent weighted-path cases, and exact isolated CLI bytes.
+PASS: nested enclosures and distinct tolerance decisions. Example enclosure width 57/16777216.

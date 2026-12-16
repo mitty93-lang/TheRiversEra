@@ -1,0 +1,22 @@
+{
+  "decision": "certified_at_or_below",
+  "maximum_enclosure": [
+    "2485485/16777216",
+    "1242771/8388608"
+  ],
+  "maximum_sample_p": "171/256",
+  "minimum_enclosure": [
+    "0",
+    "0"
+  ],
+  "minimum_sample_p": "0",
+  "risk_limit": "3/20",
+  "risk_polynomial": [
+    "0",
+    "0",
+    "1",
+    "-1"
+  ],
+  "steps": 3,
+  "subintervals": 256
+}
