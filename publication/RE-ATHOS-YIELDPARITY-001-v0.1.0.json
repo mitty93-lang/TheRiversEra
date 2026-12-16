@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-ATHOS-YIELDPARITY-001",
+  "name": "YieldParity",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-YIELDPARITY-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-YIELDPARITY-001/YieldParity-v0.1.0.zip",
+  "project_page": "projects/yieldparity/README.md",
+  "version_page": "releases/RE-ATHOS-YIELDPARITY-001/v0.1.0/README.md",
+  "evidence": "Proves an exact simulated batch-yield interval even when every proper subset of herald trials is independent. Both extremal witnesses pass complete finite-joint verification.",
+  "tests": 2,
+  "artifact_commit": "579f2ddfd5fac1306393a3d5c802c816a3e5d846",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/579f2ddfd5fac1306393a3d5c802c816a3e5d846/releases/RE-ATHOS-YIELDPARITY-001/YieldParity-v0.1.0.zip",
+  "sha256": "30f6dfba494ef824a6819d2b61510994e64b618e471db0a571c0bd87127b9961",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-16T05:40:07Z",
+  "archive_bytes": 5581,
+  "expected_parent": "6c26bdad8500f3e432eb16a313c32434ca9fb9f9"
+}
