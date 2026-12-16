@@ -1,0 +1,3 @@
+PASS: five tests from a clean extraction; exact CLI fixture and malformed input.
+PASS: 30,132 independent complete weighted paths across 1,215 cases.
+PASS: one named stationary-family counterexample and its inverted witness; finite midpoint check and decimal regression.

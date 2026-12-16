@@ -1,0 +1,56 @@
+{
+  "capacity_results": [
+    {
+      "capacity_j": 0,
+      "fixed_interval": [
+        "0",
+        "0"
+      ],
+      "high_laws": [
+        "law_A",
+        "law_B"
+      ],
+      "low_laws": [
+        "law_A",
+        "law_B"
+      ],
+      "rectangular_interval": [
+        "0",
+        "1"
+      ],
+      "relaxation_upper_gap": "1",
+      "risk_by_law": {
+        "law_A": "0",
+        "law_B": "0"
+      }
+    },
+    {
+      "capacity_j": 1,
+      "fixed_interval": [
+        "0",
+        "0"
+      ],
+      "high_laws": [
+        "law_A",
+        "law_B"
+      ],
+      "low_laws": [
+        "law_A",
+        "law_B"
+      ],
+      "rectangular_interval": [
+        "0",
+        "0"
+      ],
+      "relaxation_upper_gap": "0",
+      "risk_by_law": {
+        "law_A": "0",
+        "law_B": "0"
+      }
+    }
+  ],
+  "fixed_minimum_capacity_j": 0,
+  "rectangular_minimum_capacity_j": 1,
+  "risk_limit": "1/4",
+  "steps": 2
+}
