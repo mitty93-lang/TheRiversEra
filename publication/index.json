@@ -2957,6 +2957,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98f72defdf41cb39d915c48ba0039ade2dd85c97/releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip",
       "sha256": "f357ee7d58ad022156c4fdf0f9890c602e08af9c134c717005e1f7b0c313cc98",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-HABITAT-WATERENERGY-001",
+      "name": "WaterEnergy",
+      "version": "0.1.0",
+      "source": "releases/RE-HABITAT-WATERENERGY-001/v0.1.0",
+      "archive": "releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-v0.1.0.zip",
+      "project_page": "projects/waterenergy/README.md",
+      "version_page": "releases/RE-HABITAT-WATERENERGY-001/v0.1.0/README.md",
+      "evidence": "Integrates habitat water operations with a finite usable-energy budget. Independently verified 64 exact scenarios against every binary processor calendar.",
+      "tests": 1,
+      "artifact_commit": "d73968955d9702313c07c1bac2f9a4bd7320d12d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d73968955d9702313c07c1bac2f9a4bd7320d12d/releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-v0.1.0.zip",
+      "sha256": "f5e1a522b5847a2f920a7a74e74a28fbd86d0d307b74adfada470b59c43e77ca",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

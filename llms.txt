@@ -393,3 +393,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [RecoveryGate](projects/recoverygate/README.md): Finds minimum modeled recycler conversion yield over every outage start and uncertain capture interval using the original HabitatWater engine. Verified 36 independent equal-grid reference scenarios.
 
 - [RecycleRisk](projects/recyclerisk/README.md): Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses.
+
+- [WaterEnergy](projects/waterenergy/README.md): Integrates habitat water operations with a finite usable-energy budget. Independently verified 64 exact scenarios against every binary processor calendar.
