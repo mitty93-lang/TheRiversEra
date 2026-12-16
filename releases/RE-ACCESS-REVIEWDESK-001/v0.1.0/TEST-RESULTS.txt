@@ -1,0 +1,7 @@
+test_diff_and_unapproved_preservation (test_reviewdesk.Tests.test_diff_and_unapproved_preservation) ... ok
+test_forged_cross_target_and_stale_never_commit (test_reviewdesk.Tests.test_forged_cross_target_and_stale_never_commit) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.007s
+
+OK

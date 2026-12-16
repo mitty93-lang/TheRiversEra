@@ -1,0 +1,19 @@
+{
+  "preview": {
+    "revision": 0,
+    "before": "total = 1\n",
+    "after": "total = 2\n",
+    "diff": [
+      "--- current",
+      "+++ candidate",
+      "@@ -1 +1 @@",
+      "-'total = 1\\n'",
+      "+'total = 2\\n'"
+    ],
+    "confirmation": "d056b60df98c0a7a22306306f702d52a1da0204691fe761f1b8177cba5571e2f"
+  },
+  "final": {
+    "revision": 1,
+    "text": "total = 2\n"
+  }
+}
