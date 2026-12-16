@@ -1,0 +1,23 @@
+{
+  "project_id": "RE-SPACE-ADAPTQUOTA-001",
+  "name": "AdaptQuota",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ADAPTQUOTA-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ADAPTQUOTA-001/AdaptQuota-v0.1.0.zip",
+  "project_page": "projects/adaptquota/README.md",
+  "version_page": "releases/RE-SPACE-ADAPTQUOTA-001/v0.1.0/README.md",
+  "evidence": "Certifies per-profile optional-work dispatch when the next complete orbit is known, checked against 243 independent state games.",
+  "tests": 6,
+  "artifact_commit": "1bc1f4fedde0e3af211f9a9aa6abbb09caef9390",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bc1f4fedde0e3af211f9a9aa6abbb09caef9390/releases/RE-SPACE-ADAPTQUOTA-001/AdaptQuota-v0.1.0.zip",
+  "sha256": "bf676d344bc80a378d63629c1b03c1a2150407a728804e575965ad0afafcb1ff",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T10:50:00Z",
+  "archive_bytes": 18102,
+  "expected_parent": "6e6fac1406132a33f4775460d109a28ba472dcbb",
+  "primary_source": "https://ntrs.nasa.gov/citations/20050192330",
+  "scope": "illustrative orbital electrical storage",
+  "nasa_timing_reward": 19,
+  "zero_storage_adaptive_reward": 5,
+  "zero_storage_fixed_feasible": false
+}
