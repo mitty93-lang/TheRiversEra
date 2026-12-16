@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformExcess v0.1.0](releases/RE-ATHOS-UNIFORMEXCESS-001/v0.1.0/README.md) Quantify tail severity on declared synthetic reserve contributors. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abf06ad0bc21d258f7304893cbb6b18eb0de2ea9/releases/RE-ATHOS-UNIFORMEXCESS-001/UniformExcess-v0.1.0.zip).
+**Latest release:** [BellBinaryGuard v0.1.0](releases/RE-QUANTUM-BELLBINARYGUARD-001/v0.1.0/README.md) Check robust binary Pauli recovery when coupling is unknown. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d1d4a9a65afa37b8816f120bc7351da685ecbbf0/releases/RE-QUANTUM-BELLBINARYGUARD-001/BellBinaryGuard-v0.1.0.zip).
+
+**Previous release:** [UniformExcess v0.1.0](releases/RE-ATHOS-UNIFORMEXCESS-001/v0.1.0/README.md) Quantify tail severity on declared synthetic reserve contributors. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abf06ad0bc21d258f7304893cbb6b18eb0de2ea9/releases/RE-ATHOS-UNIFORMEXCESS-001/UniformExcess-v0.1.0.zip).
 
 **Previous release:** [TariffKink v0.1.0](releases/RE-SPACE-TARIFFKINK-001/v0.1.0/README.md) Find the exact price points where optimal storage schedules change. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1effdb132e0af8818057ef2489d1f148b3f80912/releases/RE-SPACE-TARIFFKINK-001/TariffKink-v0.1.0.zip).
 
@@ -134,6 +136,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [BellBinaryGuard](projects/bellbinaryguard/README.md) | Finds exact minimax hidden correction for two binary Pauli links. | 2 tests | [v0.1.0](releases/RE-QUANTUM-BELLBINARYGUARD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d1d4a9a65afa37b8816f120bc7351da685ecbbf0/releases/RE-QUANTUM-BELLBINARYGUARD-001/BellBinaryGuard-v0.1.0.zip) |
 | [UniformExcess](projects/uniformexcess/README.md) | Computes exact threshold probability and mean excess for independent uniform sums. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMEXCESS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abf06ad0bc21d258f7304893cbb6b18eb0de2ea9/releases/RE-ATHOS-UNIFORMEXCESS-001/UniformExcess-v0.1.0.zip) |
 | [TariffKink](projects/tariffkink/README.md) | Certifies exact price regimes and ties for ideal cyclic storage. | 2 tests | [v0.1.0](releases/RE-SPACE-TARIFFKINK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1effdb132e0af8818057ef2489d1f148b3f80912/releases/RE-SPACE-TARIFFKINK-001/TariffKink-v0.1.0.zip) |
 | [OrbitTariff](projects/orbittariff/README.md) | Finds the least procurement cost for a cyclic ideal battery at each capacity. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTARIFF-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8a8da3f5797e4c71fa8af78225a9fdf811d67b0f/releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip) |
@@ -276,7 +279,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (260 entries)</summary>
+<summary>Expand complete project directory (261 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -589,6 +592,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTariff](projects/orbittariff/README.md) | Finds the least procurement cost for a cyclic ideal battery at each capacity. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTARIFF-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8a8da3f5797e4c71fa8af78225a9fdf811d67b0f/releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip) |
 | [TariffKink](projects/tariffkink/README.md) | Certifies exact price regimes and ties for ideal cyclic storage. | 2 tests | [v0.1.0](releases/RE-SPACE-TARIFFKINK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1effdb132e0af8818057ef2489d1f148b3f80912/releases/RE-SPACE-TARIFFKINK-001/TariffKink-v0.1.0.zip) |
 | [UniformExcess](projects/uniformexcess/README.md) | Computes exact threshold probability and mean excess for independent uniform sums. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMEXCESS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abf06ad0bc21d258f7304893cbb6b18eb0de2ea9/releases/RE-ATHOS-UNIFORMEXCESS-001/UniformExcess-v0.1.0.zip) |
+| [BellBinaryGuard](projects/bellbinaryguard/README.md) | Finds exact minimax hidden correction for two binary Pauli links. | 2 tests | [v0.1.0](releases/RE-QUANTUM-BELLBINARYGUARD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d1d4a9a65afa37b8816f120bc7351da685ecbbf0/releases/RE-QUANTUM-BELLBINARYGUARD-001/BellBinaryGuard-v0.1.0.zip) |
 
 </details>
 

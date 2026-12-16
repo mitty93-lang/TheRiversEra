@@ -3935,6 +3935,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abf06ad0bc21d258f7304893cbb6b18eb0de2ea9/releases/RE-ATHOS-UNIFORMEXCESS-001/UniformExcess-v0.1.0.zip",
       "sha256": "ef945c69d331f6b09aa4d328f110987e1e74b0abd0801ffeeaab5375b60e14ea",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-QUANTUM-BELLBINARYGUARD-001",
+      "name": "BellBinaryGuard",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-BELLBINARYGUARD-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-BELLBINARYGUARD-001/BellBinaryGuard-v0.1.0.zip",
+      "project_page": "projects/bellbinaryguard/README.md",
+      "version_page": "releases/RE-QUANTUM-BELLBINARYGUARD-001/v0.1.0/README.md",
+      "evidence": "Finds exact minimax hidden correction for two binary Pauli links.",
+      "tests": 2,
+      "artifact_commit": "d1d4a9a65afa37b8816f120bc7351da685ecbbf0",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d1d4a9a65afa37b8816f120bc7351da685ecbbf0/releases/RE-QUANTUM-BELLBINARYGUARD-001/BellBinaryGuard-v0.1.0.zip",
+      "sha256": "57045fd7c912a9601264bb21591ae097a29488dd4f62a9f924b2860336bcd602",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
