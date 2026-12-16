@@ -3455,6 +3455,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/72ef32590484a03c92115c12739542ff0f30449f/releases/RE-SPACE-SIGNALBUDGET-001/SignalBudget-v0.1.0.zip",
       "sha256": "090ab3e1cd624561e6cb9a30103573cd886bfbac187da89706fe2876d2cb0628",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITRISKWINDOW-001",
+      "name": "OrbitRiskWindow",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITRISKWINDOW-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITRISKWINDOW-001/OrbitRiskWindow-v0.1.0.zip",
+      "project_page": "projects/orbitriskwindow/README.md",
+      "version_page": "releases/RE-SPACE-ORBITRISKWINDOW-001/v0.1.0/README.md",
+      "evidence": "Certifies which fixed-law orbital parameters meet a risk limit and encloses the safe-set length; 1,200 independent exact weighted-path models.",
+      "tests": 4,
+      "artifact_commit": "251249f6a8f813c8d1f9fab319cf7038514894f9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/251249f6a8f813c8d1f9fab319cf7038514894f9/releases/RE-SPACE-ORBITRISKWINDOW-001/OrbitRiskWindow-v0.1.0.zip",
+      "sha256": "1d305090a4f77a6ef1ccb3986e5ab8374864005ca6b806c4b01cc5cb4b1060c1",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

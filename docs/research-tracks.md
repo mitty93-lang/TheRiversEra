@@ -67,6 +67,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [SignalBudget](../projects/signalbudget/README.md) extends AmbiguQuota from single ambiguities to costed clarification portfolios, distinguishing joint gains from individual gains.
 
+[OrbitRiskWindow](../projects/orbitriskwindow/README.md) extends CubicOrbit from global extrema enclosures to risk-threshold window inversion with certified safe, unsafe, and unresolved cells.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
