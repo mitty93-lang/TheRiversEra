@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-SIZING-001",
+  "version": "0.1.0",
+  "name": "OrbitSizing",
+  "source": "releases/RE-ATHOS-ORBIT-SIZING-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-SIZING-001/OrbitSizing-v0.1.0.zip",
+  "project_page": "projects/orbitsizing/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-SIZING-001/v0.1.0/README.md",
+  "evidence": "Size both initial reserve and finite storage for every budget of arbitrarily placed generation losses.",
+  "tests": 4,
+  "artifact_commit": "04d5ff471e06a041fbb68775b5e3d3177c8774a5",
+  "sha256": "840357c7799abaea416f9f89c24e22b9574521c7931137cb75eec6dac9d9fb4f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/04d5ff471e06a041fbb68775b5e3d3177c8774a5/releases/RE-ATHOS-ORBIT-SIZING-001/OrbitSizing-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 9313
+}

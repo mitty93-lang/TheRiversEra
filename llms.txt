@@ -381,3 +381,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [DistillPlan](projects/distillplan/README.md): Chooses a finite simulated Bell purification plan meeting both conditional identity and availability targets. Independently checked 12 exhaustive contract designs.
 
 - [YieldMoment](projects/yieldmoment/README.md): Proves sharp first-round simulated herald count bounds with one- and two-trial moments, and constructs extremal witnesses.
+
+- **OrbitSizing v0.1.0**. Size both initial reserve and finite storage for every budget of arbitrarily placed generation losses. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/04d5ff471e06a041fbb68775b5e3d3177c8774a5/releases/RE-ATHOS-ORBIT-SIZING-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/04d5ff471e06a041fbb68775b5e3d3177c8774a5/releases/RE-ATHOS-ORBIT-SIZING-001/OrbitSizing-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SIZING-001-v0.1.0.json).
