@@ -3245,6 +3245,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3750dadc978e81cc7ad9e003ce61ba77ee474517/releases/RE-SPACE-ORBITQUOTA-001/OrbitQuota-v0.1.0.zip",
       "sha256": "70c361838f084dca6f581ad6aa8f3fd172d42ae6320b196c9b550c8d49557d88",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITFINITEENVELOPE-001",
+      "name": "OrbitFiniteEnvelope",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITFINITEENVELOPE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITFINITEENVELOPE-001/OrbitFiniteEnvelope-v0.1.0.zip",
+      "project_page": "projects/orbitfiniteenvelope/README.md",
+      "version_page": "releases/RE-SPACE-ORBITFINITEENVELOPE-001/v0.1.0/README.md",
+      "evidence": "Exact load-to-storage curve over all completed walks within a finite orbital transition horizon; 4,176 independent rational comparisons.",
+      "tests": 4,
+      "artifact_commit": "4bbcd064ca8ca756f7f15da9199ddfc03ad5679a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4bbcd064ca8ca756f7f15da9199ddfc03ad5679a/releases/RE-SPACE-ORBITFINITEENVELOPE-001/OrbitFiniteEnvelope-v0.1.0.zip",
+      "sha256": "874492fb2a90e48299159630d0bb9c6e15111d4f8d2a4ec7204dd2e5e1ba4a62",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

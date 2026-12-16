@@ -1,0 +1,29 @@
+{
+  "project_id": "RE-SPACE-ORBITFINITEENVELOPE-001",
+  "name": "OrbitFiniteEnvelope",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITFINITEENVELOPE-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITFINITEENVELOPE-001/OrbitFiniteEnvelope-v0.1.0.zip",
+  "project_page": "projects/orbitfiniteenvelope/README.md",
+  "version_page": "releases/RE-SPACE-ORBITFINITEENVELOPE-001/v0.1.0/README.md",
+  "evidence": "Exact load-to-storage curve over all completed walks within a finite orbital transition horizon; 4,176 independent rational comparisons.",
+  "tests": 4,
+  "artifact_commit": "4bbcd064ca8ca756f7f15da9199ddfc03ad5679a",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4bbcd064ca8ca756f7f15da9199ddfc03ad5679a/releases/RE-SPACE-ORBITFINITEENVELOPE-001/OrbitFiniteEnvelope-v0.1.0.zip",
+  "sha256": "874492fb2a90e48299159630d0bb9c6e15111d4f8d2a4ec7204dd2e5e1ba4a62",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T10:10:07Z",
+  "archive_bytes": 8085,
+  "expected_parent": "23b45926fb53e055721fea31dab47036f3e0283f",
+  "scope": "Finite-horizon lossless storage sizing for illustrative orbital electrical transitions",
+  "independent_exact_load_checks": 4176,
+  "graph_horizon_combinations": 270,
+  "example_horizon_s": 5,
+  "example_load_w": "11/4",
+  "example_minimum_usable_capacity_j": "7/2",
+  "example_breakpoints_w": [
+    "0",
+    "2",
+    "3"
+  ]
+}
