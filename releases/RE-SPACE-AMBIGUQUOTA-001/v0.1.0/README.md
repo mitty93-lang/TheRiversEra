@@ -1,0 +1,17 @@
+# AmbiguQuota v0.1.0
+
+Can a coarse, fallible orbital power observation still help schedule work while preserving hard service deadlines? AmbiguQuota generalizes ClassQuota's partition to an overlapping relation: one true profile can legitimately emit multiple labels, and one label can represent several profiles. The label is known before selecting the full orbit menu. No survival or deadline result depends on a probability for the label or on excluding a listed profile–label pair.
+
+## Results
+
+The zero-storage study certifies **2 / 6 / 14 points** with no signal, the declared overlapping signals, and full true-profile knowledge. It also examines every legal one-pair clarification. Removing either of two particular ambiguous emissions from one label, but only after evidence establishes it is impossible, raises the guaranteed result from 6 to 10. Eliminating an allowed pair without evidence would invalidate that guarantee. One pair can be removed only if its true profile still has at least one admissible label.
+
+The separate four-window historical timing control gives **18 / 18 / 18 points** across all modes; every single tested clarification has zero gain. [NASA's ISS battery-life research](https://ntrs.nasa.gov/citations/20050192330) supplies only the approximate 55-minute sunlight / 35-minute eclipse timing. The slots within phases, generation, storage, rates, deadlines, signal support, and rewards are synthetic inputs, not ISS measurements or flight-operating advice.
+
+## Model and verification
+
+Invert every admissible profile–label pair to get its observation set. Filter work menus against cumulative credit deadlines and final quotas. At each reward threshold and starting charge, a label can choose one menu only if it preserves physical feasibility across *all* true profiles for that label. Compare the best guaranteed end charge for every label with the common start charge. The transition maps are monotone in charge; a common nondecreasing threshold therefore certifies arbitrary future sequences of admitted profile–label events. In the finite grid game, the minimum charge of any invariant set must itself have a menu for every label whose successors return to that set, so the criterion also finds the optimum for that rounded game. Running downward and upward rounding provides achievable and outer reward bounds; their equality certifies the declared model. Refined guaranteed gain is the nonnegative difference between its certified lower reward and the unrefined upper reward. The mode does not fit telemetry or learn a confusion matrix.
+
+Run `python -I ambiguquota.py EXAMPLE.json`, `python -I ambiguquota.py NASA-TIMING.json`, then `python -B -m unittest -v` with Python 3.10+ and no dependencies. Input extends CommonQuota with a nonempty exact array of labels per profile in `signal_support` and minimum cumulative credit by slot in `deadline_quotas`. There are at most eight labels and sixteen incidences, with an additional menu/grid budget. Results carry exact rounded reward bounds and witness menus per label; refinement results are sensitivity evidence, not requests to alter observed data. Seven tests include 2,187 independent exact state games (6,561 mode comparisons), 162 independent one-pair refinements, a fractional-grid comparison, invalid signal data and impossible deadlines, the NASA timing control, and exact isolated CLI output.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. MIT; inherited numerical code retains attribution.

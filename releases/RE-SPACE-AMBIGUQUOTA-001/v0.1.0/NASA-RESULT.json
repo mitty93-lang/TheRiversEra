@@ -1,0 +1,221 @@
+{
+  "energy_grid_states": 361,
+  "menu_count": 81,
+  "modes": {
+    "ambiguous": {
+      "lower_policy": {
+        "common_start_j": "0",
+        "dispatch": {
+          "degraded": {
+            "menu": {
+              "choices": {
+                "eclipse_early": "scan",
+                "eclipse_late": "calibrate",
+                "sun_early": "calibrate",
+                "sun_late": "scan"
+              },
+              "credits": {
+                "calibration": 2,
+                "survey": 3
+              },
+              "reward": 18,
+              "work_j": "1429500"
+            },
+            "terminal_energy_j": {
+              "afternoon_dim": "55000",
+              "dim": "60000"
+            }
+          },
+          "nominal": {
+            "menu": {
+              "choices": {
+                "eclipse_early": "scan",
+                "eclipse_late": "calibrate",
+                "sun_early": "scan",
+                "sun_late": "calibrate"
+              },
+              "credits": {
+                "calibration": 2,
+                "survey": 3
+              },
+              "reward": 18,
+              "work_j": "1432500"
+            },
+            "terminal_energy_j": {
+              "nominal": "315000"
+            }
+          },
+          "unknown": {
+            "menu": {
+              "choices": {
+                "eclipse_early": "scan",
+                "eclipse_late": "calibrate",
+                "sun_early": "calibrate",
+                "sun_late": "scan"
+              },
+              "credits": {
+                "calibration": 2,
+                "survey": 3
+              },
+              "reward": 18,
+              "work_j": "1429500"
+            },
+            "terminal_energy_j": {
+              "dim": "60000",
+              "nominal": "220000"
+            }
+          }
+        },
+        "reward": 18
+      },
+      "reward_lower": 18,
+      "reward_upper": 18,
+      "status": "reward_exact"
+    },
+    "full": {
+      "lower_policy": {
+        "common_start_j": "0",
+        "dispatch": {
+          "afternoon_dim": {
+            "menu": {
+              "choices": {
+                "eclipse_early": "scan",
+                "eclipse_late": "calibrate",
+                "sun_early": "scan",
+                "sun_late": "calibrate"
+              },
+              "credits": {
+                "calibration": 2,
+                "survey": 3
+              },
+              "reward": 18,
+              "work_j": "1432500"
+            },
+            "terminal_energy_j": {
+              "afternoon_dim": "135000"
+            }
+          },
+          "dim": {
+            "menu": {
+              "choices": {
+                "eclipse_early": "scan",
+                "eclipse_late": "calibrate",
+                "sun_early": "calibrate",
+                "sun_late": "scan"
+              },
+              "credits": {
+                "calibration": 2,
+                "survey": 3
+              },
+              "reward": 18,
+              "work_j": "1429500"
+            },
+            "terminal_energy_j": {
+              "dim": "60000"
+            }
+          },
+          "nominal": {
+            "menu": {
+              "choices": {
+                "eclipse_early": "scan",
+                "eclipse_late": "calibrate",
+                "sun_early": "scan",
+                "sun_late": "calibrate"
+              },
+              "credits": {
+                "calibration": 2,
+                "survey": 3
+              },
+              "reward": 18,
+              "work_j": "1432500"
+            },
+            "terminal_energy_j": {
+              "nominal": "315000"
+            }
+          }
+        },
+        "reward": 18
+      },
+      "reward_lower": 18,
+      "reward_upper": 18,
+      "status": "reward_exact"
+    },
+    "none": {
+      "lower_policy": {
+        "common_start_j": "0",
+        "dispatch": {
+          "all": {
+            "menu": {
+              "choices": {
+                "eclipse_early": "scan",
+                "eclipse_late": "calibrate",
+                "sun_early": "calibrate",
+                "sun_late": "scan"
+              },
+              "credits": {
+                "calibration": 2,
+                "survey": 3
+              },
+              "reward": 18,
+              "work_j": "1429500"
+            },
+            "terminal_energy_j": {
+              "afternoon_dim": "55000",
+              "dim": "60000",
+              "nominal": "220000"
+            }
+          }
+        },
+        "reward": 18
+      },
+      "reward_lower": 18,
+      "reward_upper": 18,
+      "status": "reward_exact"
+    }
+  },
+  "quota_and_deadline_menu_count": 21,
+  "signal_profile_sets": {
+    "degraded": [
+      "afternoon_dim",
+      "dim"
+    ],
+    "nominal": [
+      "nominal"
+    ],
+    "unknown": [
+      "dim",
+      "nominal"
+    ]
+  },
+  "single_incidence_refinements": [
+    {
+      "exclude_label": "degraded",
+      "exclude_profile": "dim",
+      "gain_certified_at_least": 0,
+      "reward_lower": 18,
+      "reward_upper": 18
+    },
+    {
+      "exclude_label": "unknown",
+      "exclude_profile": "dim",
+      "gain_certified_at_least": 0,
+      "reward_lower": 18,
+      "reward_upper": 18
+    },
+    {
+      "exclude_label": "nominal",
+      "exclude_profile": "nominal",
+      "gain_certified_at_least": 0,
+      "reward_lower": 18,
+      "reward_upper": 18
+    },
+    {
+      "exclude_label": "unknown",
+      "exclude_profile": "nominal",
+      "gain_certified_at_least": 0,
+      "reward_lower": 18,
+      "reward_upper": 18
+    }
+  ],
+  "status": "analyzed"
+}

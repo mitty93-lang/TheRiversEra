@@ -1,0 +1,3 @@
+PASS: seven clean extraction tests including exact isolated CLI.
+PASS: 2,187 independent exact state games; 6,561 mode comparisons; 162 independent incidence refinements.
+PASS: illustrative 2/6/14 with a +4 clarification; NASA historical timing control 18/18/18.
