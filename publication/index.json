@@ -3083,6 +3083,21 @@
       "athos_scheduled_for": "2026-12-16T07:40:07Z",
       "archive_bytes": 8102,
       "expected_parent": "e676acf78e82b3a799cd40d8f76e004b5cc0e441"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITMENUGUARD-001",
+      "name": "OrbitMenuGuard",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITMENUGUARD-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITMENUGUARD-001/OrbitMenuGuard-v0.1.0.zip",
+      "project_page": "projects/orbitmenuguard/README.md",
+      "version_page": "releases/RE-SPACE-ORBITMENUGUARD-001/v0.1.0/README.md",
+      "evidence": "Finds a shared storage reserve for arbitrary switching between modeled orbit profiles; verified against 1,280 independent state games.",
+      "tests": 6,
+      "artifact_commit": "cacd3b05aa02d64de01a151605b59f6bb19d687b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cacd3b05aa02d64de01a151605b59f6bb19d687b/releases/RE-SPACE-ORBITMENUGUARD-001/OrbitMenuGuard-v0.1.0.zip",
+      "sha256": "65338a258314990f5b475a7dd9163a0be70e41f90f9acc023c16fb98fb22c0bc",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
