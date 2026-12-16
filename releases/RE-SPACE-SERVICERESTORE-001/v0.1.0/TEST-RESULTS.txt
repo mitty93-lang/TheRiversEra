@@ -1,0 +1,7 @@
+test_every_mode_sequence (test_servicerestore.Reference.test_every_mode_sequence) ... ok
+test_infeasible_is_explicit (test_servicerestore.Reference.test_infeasible_is_explicit) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.038s
+
+OK

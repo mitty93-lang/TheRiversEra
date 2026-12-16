@@ -1,0 +1,11 @@
+{
+  "feasible": true,
+  "service_score": "17700",
+  "terminal_j": "1600000",
+  "mode_per_segment": [
+    0,
+    2,
+    0,
+    2
+  ]
+}
