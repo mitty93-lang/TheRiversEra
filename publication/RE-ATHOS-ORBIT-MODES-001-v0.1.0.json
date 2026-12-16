@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-MODES-001",
+  "version": "0.1.0",
+  "name": "OrbitModes",
+  "source": "releases/RE-ATHOS-ORBIT-MODES-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-MODES-001/OrbitModes-v0.1.0.zip",
+  "project_page": "projects/orbitmodes/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-MODES-001/v0.1.0/README.md",
+  "evidence": "Size storage when each step admits several mutually exclusive levels of generation loss.",
+  "tests": 4,
+  "artifact_commit": "831a6b174e0348409bfb86e718f9eb168b80004c",
+  "sha256": "6419c15b55c3421786aaafd97e2d3afddc7afdfc787c18290303a7e603819cb8",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/831a6b174e0348409bfb86e718f9eb168b80004c/releases/RE-ATHOS-ORBIT-MODES-001/OrbitModes-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 10531
+}
