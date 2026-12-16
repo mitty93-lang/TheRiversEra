@@ -1,0 +1,10 @@
+test_actual_packaged_cli (test_orbitriskslice.Qualification.test_actual_packaged_cli) ... ok
+test_clockwise_rejected (test_orbitriskslice.Qualification.test_clockwise_rejected) ... ok
+test_correlated_triangle_sharp_witness (test_orbitriskslice.Qualification.test_correlated_triangle_sharp_witness) ... ok
+test_independent_paths_and_attainable_bounds (test_orbitriskslice.Qualification.test_independent_paths_and_attainable_bounds) ... ok
+test_stationary_interior_and_singular_ridge (test_orbitriskslice.Qualification.test_stationary_interior_and_singular_ridge) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.482s
+
+OK

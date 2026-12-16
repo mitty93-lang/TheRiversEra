@@ -1,0 +1,27 @@
+{
+  "candidate_count": 4,
+  "maximum": {
+    "kind": "edge stationary",
+    "parameter": [
+      "1/2",
+      "1/2"
+    ],
+    "risk": "1/4"
+  },
+  "minimum": {
+    "kind": "vertex",
+    "parameter": [
+      "0",
+      "0"
+    ],
+    "risk": "0"
+  },
+  "power_terms": [
+    [
+      1,
+      1,
+      "1"
+    ]
+  ],
+  "unit_square_comparator_maximum": "1"
+}
