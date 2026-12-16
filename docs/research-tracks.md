@@ -31,6 +31,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [ChargeFront](../projects/chargefront/README.md) adds exact charge-rating and capacity thresholds for a varying periodic generation and demand profile.
 
+[RetainBuffer](../projects/retainbuffer/README.md) adds interval carryover loss to finite charge/discharge power and conversion efficiency. The same illustrative orbit reaches 670.547 W with loss versus 672.030 W without it.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
