@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-DRAW-001",
+  "version": "0.1.0",
+  "name": "OrbitDraw",
+  "source": "releases/RE-ATHOS-ORBIT-DRAW-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-DRAW-001/OrbitDraw-v0.1.0.zip",
+  "project_page": "projects/orbitdraw/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-DRAW-001/v0.1.0/README.md",
+  "evidence": "Detect discharge bottlenecks that no storage capacity can resolve under generation disruptions.",
+  "tests": 4,
+  "artifact_commit": "0e3caeef9b836dbf9d55081e57dd006d8e4712e7",
+  "sha256": "d4bf76848627be7b27cf5c4265c9849586e75e60c572334fea28e9f2b9f0fc42",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e3caeef9b836dbf9d55081e57dd006d8e4712e7/releases/RE-ATHOS-ORBIT-DRAW-001/OrbitDraw-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 13517
+}
