@@ -1,0 +1,1 @@
+The full dynamic frontier and cap-constrained selection must equal independently enumerated legal chain interleavings. Verify the loaded tradeoff, zero-load transfer invariance, finite budget and CLI behavior.

@@ -1,0 +1,48 @@
+{
+  "frontier": [
+    {
+      "terminal_force": "7/2",
+      "mass": "11/8",
+      "order": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "terminal_force": "15/4",
+      "mass": "5/4",
+      "order": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  ],
+  "minimum_mass_within_cap": {
+    "terminal_force": "7/2",
+    "mass": "11/8",
+    "order": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "terminal_force_cap": "7/2",
+  "transitions": 4
+}

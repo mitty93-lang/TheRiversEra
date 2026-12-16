@@ -1,0 +1,11 @@
+# TetherFront v0.1.0
+
+Find which legal interleavings of ordered ideal static tether segments trade lower mass for lower terminal force. Until now, the TetherChains benchmark could optimize on mass alone because the same segments always produced the same terminal force. The interface loads in this benchmark make the final force order-dependent.
+
+Feed a positive initial force, an optional terminal force cap, and a list of nonempty ordered chains. Each segment is [signed acceleration g, positive mass coefficient w, nonnegative entering point load p], in consistent units. After adding its interface load, the segment adds mass w(T+p) and transmits force (1+gw)(T+p). Multipliers must remain positive. Results list all non-dominated terminal-force/mass pairs, with an exact witness for each, and the least mass meeting the given cap if one exists.
+
+At a fixed chain-prefix state, every continuation has the same available suffix choices. If one prefix has both lower or equal force and lower or equal mass than another, a common segment preserves both inequalities because its transition is monotone in both arguments. If either quantity was strictly better, at least one remains strictly better. Every dominated prefix can therefore be discarded without losing a final frontier point. Sorting by force and keeping successively lower mass computes that partial order exactly. One witness is kept for duplicate pairs. The CLI reports if its finite enumeration bound is exceeded rather than returning an incomplete frontier.
+
+Run `python -I -B tetherfront.py EXAMPLE.json`. Run `python -B -m unittest discover -v` for six checks, including 7,290 independently evaluated full legal orders across 243 signed-acceleration cases. In the illustrative example, the lighter order has mass 5/4 and terminal force 15/4; imposing a force cap of 7/2 chooses an order of mass 11/8. Zero point load reduces to the [TetherChains](https://github.com/mitty93-lang/TheRiversEra/tree/547ace0dc812d26992979c920af9a01a2fc40274/projects/tetherchains) mathematical case. This is a static idealized comparison, not a physically reorderable orbital tether, a material qualification or a deployment plan.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

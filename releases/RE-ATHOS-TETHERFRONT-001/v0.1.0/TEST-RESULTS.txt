@@ -1,0 +1,11 @@
+test_actual_cli (test_tetherfront.Frontier.test_actual_cli) ... ok
+test_finite_budget (test_tetherfront.Frontier.test_finite_budget) ... ok
+test_force_limit_changes_best_order (test_tetherfront.Frontier.test_force_limit_changes_best_order) ... ok
+test_full_frontier_matches_exhaustive_orders (test_tetherfront.Frontier.test_full_frontier_matches_exhaustive_orders) ... ok
+test_invalid_cli (test_tetherfront.Frontier.test_invalid_cli) ... ok
+test_zero_load_matches_order_invariant_terminal_force (test_tetherfront.Frontier.test_zero_load_matches_order_invariant_terminal_force) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests
+
+OK
