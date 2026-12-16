@@ -2942,6 +2942,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe4d4242b3c9c9674b2b9d0b9a6a9e1cbd222ed9/releases/RE-HABITAT-RECOVERYGATE-001/RecoveryGate-v0.1.0.zip",
       "sha256": "db4068180a56cf2765665ee8cabafd855ec66f8e7627d52b2005a20c9665b63c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RECYCLERISK-001",
+      "name": "RecycleRisk",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RECYCLERISK-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip",
+      "project_page": "projects/recyclerisk/README.md",
+      "version_page": "releases/RE-ATHOS-RECYCLERISK-001/v0.1.0/README.md",
+      "evidence": "Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses.",
+      "tests": 2,
+      "artifact_commit": "98f72defdf41cb39d915c48ba0039ade2dd85c97",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98f72defdf41cb39d915c48ba0039ade2dd85c97/releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip",
+      "sha256": "f357ee7d58ad022156c4fdf0f9890c602e08af9c134c717005e1f7b0c313cc98",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

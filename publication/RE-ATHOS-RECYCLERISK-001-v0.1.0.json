@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-ATHOS-RECYCLERISK-001",
+  "name": "RecycleRisk",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RECYCLERISK-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip",
+  "project_page": "projects/recyclerisk/README.md",
+  "version_page": "releases/RE-ATHOS-RECYCLERISK-001/v0.1.0/README.md",
+  "evidence": "Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses.",
+  "tests": 2,
+  "artifact_commit": "98f72defdf41cb39d915c48ba0039ade2dd85c97",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98f72defdf41cb39d915c48ba0039ade2dd85c97/releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip",
+  "sha256": "f357ee7d58ad022156c4fdf0f9890c602e08af9c134c717005e1f7b0c313cc98",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-16T06:10:07Z",
+  "archive_bytes": 9025,
+  "expected_parent": "8fd162261ecc91cf6287728b26bdda8e8f3fee40"
+}

@@ -42,6 +42,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [RecycleRisk](projects/recyclerisk/README.md) | Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECYCLERISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98f72defdf41cb39d915c48ba0039ade2dd85c97/releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip) |
 | [RecoveryGate](projects/recoverygate/README.md) | Finds minimum modeled recycler conversion yield over every outage start and uncertain capture interval using the original HabitatWater engine. Verified 36 independent equal-grid reference scenarios. | 1 tests | [v0.1.0](releases/RE-HABITAT-RECOVERYGATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe4d4242b3c9c9674b2b9d0b9a6a9e1cbd222ed9/releases/RE-HABITAT-RECOVERYGATE-001/RecoveryGate-v0.1.0.zip) |
 | [YieldParity](projects/yieldparity/README.md) | Proves an exact simulated batch-yield interval even when every proper subset of herald trials is independent. Both extremal witnesses pass complete finite-joint verification. | 2 tests | [v0.1.0](releases/RE-ATHOS-YIELDPARITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/579f2ddfd5fac1306393a3d5c802c816a3e5d846/releases/RE-ATHOS-YIELDPARITY-001/YieldParity-v0.1.0.zip) |
 | [ReviewDesk](projects/reviewdesk/README.md) | Adds explicit revision-bound previews and content bindings to the local assistive journal. Validated wrong proposal and stale approval rejection, Unicode, controlled display and undo. | 2 tests | [v0.1.0](releases/RE-ACCESS-REVIEWDESK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/641aedb203e2e2d45d7ca06d8903bbf5fa1ee3e9/releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-v0.1.0.zip) |
@@ -128,7 +129,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (195 entries)</summary>
+<summary>Expand complete project directory (196 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -371,6 +372,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [ReviewDesk](projects/reviewdesk/README.md) | Adds explicit revision-bound previews and content bindings to the local assistive journal. Validated wrong proposal and stale approval rejection, Unicode, controlled display and undo. | 2 tests | [v0.1.0](releases/RE-ACCESS-REVIEWDESK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/641aedb203e2e2d45d7ca06d8903bbf5fa1ee3e9/releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-v0.1.0.zip) |
 | [YieldParity](projects/yieldparity/README.md) | Proves an exact simulated batch-yield interval even when every proper subset of herald trials is independent. Both extremal witnesses pass complete finite-joint verification. | 2 tests | [v0.1.0](releases/RE-ATHOS-YIELDPARITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/579f2ddfd5fac1306393a3d5c802c816a3e5d846/releases/RE-ATHOS-YIELDPARITY-001/YieldParity-v0.1.0.zip) |
 | [RecoveryGate](projects/recoverygate/README.md) | Finds minimum modeled recycler conversion yield over every outage start and uncertain capture interval using the original HabitatWater engine. Verified 36 independent equal-grid reference scenarios. | 1 tests | [v0.1.0](releases/RE-HABITAT-RECOVERYGATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe4d4242b3c9c9674b2b9d0b9a6a9e1cbd222ed9/releases/RE-HABITAT-RECOVERYGATE-001/RecoveryGate-v0.1.0.zip) |
+| [RecycleRisk](projects/recyclerisk/README.md) | Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECYCLERISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98f72defdf41cb39d915c48ba0039ade2dd85c97/releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip) |
 
 </details>
 
