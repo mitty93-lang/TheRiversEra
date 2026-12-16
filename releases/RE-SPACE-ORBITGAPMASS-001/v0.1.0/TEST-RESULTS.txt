@@ -1,0 +1,10 @@
+test_actual_cli_exact (test_orbitgapmass.Qualification.test_actual_cli_exact) ... ok
+test_degenerate_bands_and_one_branch (test_orbitgapmass.Qualification.test_degenerate_bands_and_one_branch) ... ok
+test_example_sharp_and_interpolated (test_orbitgapmass.Qualification.test_example_sharp_and_interpolated) ... ok
+test_independent_finite_primal_grid (test_orbitgapmass.Qualification.test_independent_finite_primal_grid) ... ok
+test_infeasible_and_invalid_distinct (test_orbitgapmass.Qualification.test_infeasible_and_invalid_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.323s
+
+OK
