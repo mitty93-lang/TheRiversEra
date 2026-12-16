@@ -3500,6 +3500,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1abb58639df0f5a7965eea4abd7c2405bec07165/releases/RE-SPACE-ORBITJOINTWINDOW-001/OrbitJointWindow-v0.1.0.zip",
       "sha256": "9de112b56eb00597d95c6029d4ba9adfcc878b12b7258764648873bbf2407316",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-CAUSALSIGNALCOST-001",
+      "name": "CausalSignalCost",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-CAUSALSIGNALCOST-001/v0.1.0",
+      "archive": "releases/RE-SPACE-CAUSALSIGNALCOST-001/CausalSignalCost-v0.1.0.zip",
+      "project_page": "projects/causalsignalcost/README.md",
+      "version_page": "releases/RE-SPACE-CAUSALSIGNALCOST-001/v0.1.0/README.md",
+      "evidence": "Prices branch-dependent observation costs against hard prefix reserves and distinguishes free information from net feasible benefit.",
+      "tests": 5,
+      "artifact_commit": "fe9cd10ea9411b5e24437dcb8931a340f5c686fc",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe9cd10ea9411b5e24437dcb8931a340f5c686fc/releases/RE-SPACE-CAUSALSIGNALCOST-001/CausalSignalCost-v0.1.0.zip",
+      "sha256": "5fa7ceeccff66976b00fcf76a82f343dd47dc81d35917ba9969d35e6b1f45bb4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

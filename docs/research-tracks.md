@@ -73,6 +73,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitJointWindow](../projects/orbitjointwindow/README.md) extends OrbitRiskWindow to simultaneous caps and pair-sum exclusion certificates.
 
+[CausalSignalCost](../projects/causalsignalcost/README.md) extends AdaptiveSignal by debiting profile- and branch-dependent observation costs at hard reserve checkpoints.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

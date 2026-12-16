@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-SPACE-CAUSALSIGNALCOST-001",
+  "name": "CausalSignalCost",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-CAUSALSIGNALCOST-001/v0.1.0",
+  "archive": "releases/RE-SPACE-CAUSALSIGNALCOST-001/CausalSignalCost-v0.1.0.zip",
+  "project_page": "projects/causalsignalcost/README.md",
+  "version_page": "releases/RE-SPACE-CAUSALSIGNALCOST-001/v0.1.0/README.md",
+  "evidence": "Prices branch-dependent observation costs against hard prefix reserves and distinguishes free information from net feasible benefit.",
+  "tests": 5,
+  "artifact_commit": "fe9cd10ea9411b5e24437dcb8931a340f5c686fc",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe9cd10ea9411b5e24437dcb8931a340f5c686fc/releases/RE-SPACE-CAUSALSIGNALCOST-001/CausalSignalCost-v0.1.0.zip",
+  "sha256": "5fa7ceeccff66976b00fcf76a82f343dd47dc81d35917ba9969d35e6b1f45bb4",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T13:50:00Z",
+  "archive_bytes": 9060,
+  "expected_parent": "0520f04699295227660fbdace013d359686a5165",
+  "scope": "Ordinary orbital energy and storage programme: causal adaptive observations with a separate budget and per-checkpoint reserve burdens",
+  "independent_case_count": 768,
+  "no_free_charged": [
+    0,
+    9,
+    0
+  ],
+  "primary_reference": "https://ntrs.nasa.gov/citations/20050192330"
+}

@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitJointWindow v0.1.0](releases/RE-SPACE-ORBITJOINTWINDOW-001/v0.1.0/README.md) Certify shared parameter windows satisfying multiple declared orbital risk caps. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1abb58639df0f5a7965eea4abd7c2405bec07165/releases/RE-SPACE-ORBITJOINTWINDOW-001/OrbitJointWindow-v0.1.0.zip).
+**Latest release:** [CausalSignalCost v0.1.0](releases/RE-SPACE-CAUSALSIGNALCOST-001/v0.1.0/README.md) Check whether costly adaptive clarification still helps after mandatory service. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe9cd10ea9411b5e24437dcb8931a340f5c686fc/releases/RE-SPACE-CAUSALSIGNALCOST-001/CausalSignalCost-v0.1.0.zip).
+
+**Previous release:** [OrbitJointWindow v0.1.0](releases/RE-SPACE-ORBITJOINTWINDOW-001/v0.1.0/README.md) Certify shared parameter windows satisfying multiple declared orbital risk caps. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1abb58639df0f5a7965eea4abd7c2405bec07165/releases/RE-SPACE-ORBITJOINTWINDOW-001/OrbitJointWindow-v0.1.0.zip).
 
 **Previous release:** [AdaptiveSignal v0.1.0](releases/RE-SPACE-ADAPTIVESIGNAL-001/v0.1.0/README.md) Choose a second clarification after seeing the first result without exceeding the same hard budget. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6080cc209bac4143e8864de48175f8f5c552334f/releases/RE-SPACE-ADAPTIVESIGNAL-001/AdaptiveSignal-v0.1.0.zip).
 
@@ -76,6 +78,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [CausalSignalCost](projects/causalsignalcost/README.md) | Prices branch-dependent observation costs against hard prefix reserves and distinguishes free information from net feasible benefit. | 5 tests | [v0.1.0](releases/RE-SPACE-CAUSALSIGNALCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe9cd10ea9411b5e24437dcb8931a340f5c686fc/releases/RE-SPACE-CAUSALSIGNALCOST-001/CausalSignalCost-v0.1.0.zip) |
 | [OrbitJointWindow](projects/orbitjointwindow/README.md) | Certifies common parameter ranges for simultaneous orbital risk caps using exact single and pair-sum certificates. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITJOINTWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1abb58639df0f5a7965eea4abd7c2405bec07165/releases/RE-SPACE-ORBITJOINTWINDOW-001/OrbitJointWindow-v0.1.0.zip) |
 | [AdaptiveSignal](projects/adaptivesignal/README.md) | Compares contingent and fixed observation policies under equal budgets and hard prefix reserves; exact whole-policy oracle. | 5 tests | [v0.1.0](releases/RE-SPACE-ADAPTIVESIGNAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6080cc209bac4143e8864de48175f8f5c552334f/releases/RE-SPACE-ADAPTIVESIGNAL-001/AdaptiveSignal-v0.1.0.zip) |
 | [OrbitRiskWindow](projects/orbitriskwindow/README.md) | Certifies which fixed-law orbital parameters meet a risk limit and encloses the safe-set length; 1,200 independent exact weighted-path models. | 4 tests | [v0.1.0](releases/RE-SPACE-ORBITRISKWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/251249f6a8f813c8d1f9fab319cf7038514894f9/releases/RE-SPACE-ORBITRISKWINDOW-001/OrbitRiskWindow-v0.1.0.zip) |
@@ -193,7 +196,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (231 entries)</summary>
+<summary>Expand complete project directory (232 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -477,6 +480,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitRiskWindow](projects/orbitriskwindow/README.md) | Certifies which fixed-law orbital parameters meet a risk limit and encloses the safe-set length; 1,200 independent exact weighted-path models. | 4 tests | [v0.1.0](releases/RE-SPACE-ORBITRISKWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/251249f6a8f813c8d1f9fab319cf7038514894f9/releases/RE-SPACE-ORBITRISKWINDOW-001/OrbitRiskWindow-v0.1.0.zip) |
 | [AdaptiveSignal](projects/adaptivesignal/README.md) | Compares contingent and fixed observation policies under equal budgets and hard prefix reserves; exact whole-policy oracle. | 5 tests | [v0.1.0](releases/RE-SPACE-ADAPTIVESIGNAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6080cc209bac4143e8864de48175f8f5c552334f/releases/RE-SPACE-ADAPTIVESIGNAL-001/AdaptiveSignal-v0.1.0.zip) |
 | [OrbitJointWindow](projects/orbitjointwindow/README.md) | Certifies common parameter ranges for simultaneous orbital risk caps using exact single and pair-sum certificates. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITJOINTWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1abb58639df0f5a7965eea4abd7c2405bec07165/releases/RE-SPACE-ORBITJOINTWINDOW-001/OrbitJointWindow-v0.1.0.zip) |
+| [CausalSignalCost](projects/causalsignalcost/README.md) | Prices branch-dependent observation costs against hard prefix reserves and distinguishes free information from net feasible benefit. | 5 tests | [v0.1.0](releases/RE-SPACE-CAUSALSIGNALCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe9cd10ea9411b5e24437dcb8931a340f5c686fc/releases/RE-SPACE-CAUSALSIGNALCOST-001/CausalSignalCost-v0.1.0.zip) |
 
 </details>
 
