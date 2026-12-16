@@ -1,0 +1,8 @@
+test_all_tiny (test_orbittariff.Tariff.test_all_tiny) ... ok
+test_example (test_orbittariff.Tariff.test_example) ... ok
+test_reject (test_orbittariff.Tariff.test_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests.
+
+OK
