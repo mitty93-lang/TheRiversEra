@@ -44,6 +44,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [TetherInventory](projects/tetherinventory/README.md) | Selects fixed-geometry static tether material assignments under installed material stock and area limits. Checked independently against coupled Runge Kutta enumeration. | 1 tests | [v0.1.0](releases/RE-SPACE-TETHERINVENTORY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8cdda3631c11d9aebd4971189e46c189d348456/releases/RE-SPACE-TETHERINVENTORY-001/TetherInventory-v0.1.0.zip) |
 | [TetherOrder](projects/tetherorder/README.md) | Proves the exact order-dependent static mass bounds for ideal signed-acceleration tether segments; 15000 independent complete permutation checks. | 1 tests | [v0.1.0](releases/RE-ATHOS-TETHERORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b0d0b70c4f26487c58d41ba3453fbb59668fa035/releases/RE-ATHOS-TETHERORDER-001/TetherOrder-v0.1.0.zip) |
 | [WaterEnergy](projects/waterenergy/README.md) | Integrates habitat water operations with a finite usable-energy budget. Independently verified 64 exact scenarios against every binary processor calendar. | 1 tests | [v0.1.0](releases/RE-HABITAT-WATERENERGY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d73968955d9702313c07c1bac2f9a4bd7320d12d/releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-v0.1.0.zip) |
 | [RecycleRisk](projects/recyclerisk/README.md) | Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECYCLERISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98f72defdf41cb39d915c48ba0039ade2dd85c97/releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip) |
@@ -133,7 +134,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (199 entries)</summary>
+<summary>Expand complete project directory (200 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -380,6 +381,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [RecycleRisk](projects/recyclerisk/README.md) | Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECYCLERISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98f72defdf41cb39d915c48ba0039ade2dd85c97/releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip) |
 | [WaterEnergy](projects/waterenergy/README.md) | Integrates habitat water operations with a finite usable-energy budget. Independently verified 64 exact scenarios against every binary processor calendar. | 1 tests | [v0.1.0](releases/RE-HABITAT-WATERENERGY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d73968955d9702313c07c1bac2f9a4bd7320d12d/releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-v0.1.0.zip) |
 | [TetherOrder](projects/tetherorder/README.md) | Proves the exact order-dependent static mass bounds for ideal signed-acceleration tether segments; 15000 independent complete permutation checks. | 1 tests | [v0.1.0](releases/RE-ATHOS-TETHERORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b0d0b70c4f26487c58d41ba3453fbb59668fa035/releases/RE-ATHOS-TETHERORDER-001/TetherOrder-v0.1.0.zip) |
+| [TetherInventory](projects/tetherinventory/README.md) | Selects fixed-geometry static tether material assignments under installed material stock and area limits. Checked independently against coupled Runge Kutta enumeration. | 1 tests | [v0.1.0](releases/RE-SPACE-TETHERINVENTORY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8cdda3631c11d9aebd4971189e46c189d348456/releases/RE-SPACE-TETHERINVENTORY-001/TetherInventory-v0.1.0.zip) |
 
 </details>
 

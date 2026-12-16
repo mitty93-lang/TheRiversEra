@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-SPACE-TETHERINVENTORY-001",
+  "name": "TetherInventory",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-TETHERINVENTORY-001/v0.1.0",
+  "archive": "releases/RE-SPACE-TETHERINVENTORY-001/TetherInventory-v0.1.0.zip",
+  "project_page": "projects/tetherinventory/README.md",
+  "version_page": "releases/RE-SPACE-TETHERINVENTORY-001/v0.1.0/README.md",
+  "evidence": "Selects fixed-geometry static tether material assignments under installed material stock and area limits. Checked independently against coupled Runge Kutta enumeration.",
+  "tests": 1,
+  "artifact_commit": "e8cdda3631c11d9aebd4971189e46c189d348456",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8cdda3631c11d9aebd4971189e46c189d348456/releases/RE-SPACE-TETHERINVENTORY-001/TetherInventory-v0.1.0.zip",
+  "sha256": "0fad013973314d57e1f370ca4ccba02b97efec3e044404662e56f7c8c47bd04c",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T06:50:00Z",
+  "archive_bytes": 8409,
+  "expected_parent": "2508309b25b688012e0f369be0fd0e276747a427"
+}
