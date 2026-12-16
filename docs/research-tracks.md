@@ -99,6 +99,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [BellMix](../projects/bellmix/README.md) extends BellFlag with exact randomized worst-state recovery rather than average optimization.
 
+[OrbitTailMoment](../projects/orbittailmoment/README.md) extends OrbitContinuumMoment from expected cubic risk to the worst bounded-parameter inclusive tail.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

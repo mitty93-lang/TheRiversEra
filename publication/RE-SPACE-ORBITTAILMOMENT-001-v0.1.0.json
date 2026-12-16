@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-SPACE-ORBITTAILMOMENT-001",
+  "name": "OrbitTailMoment",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTAILMOMENT-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTAILMOMENT-001/OrbitTailMoment-v0.1.0.zip",
+  "project_page": "projects/orbittailmoment/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTAILMOMENT-001/v0.1.0/README.md",
+  "evidence": "Certifies the exact worst-case inclusive parameter tail over all bounded laws with two declared raw moments.",
+  "tests": 5,
+  "artifact_commit": "af6740f84d547c2eada5f92a52667e56a45b6e20",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/af6740f84d547c2eada5f92a52667e56a45b6e20/releases/RE-SPACE-ORBITTAILMOMENT-001/OrbitTailMoment-v0.1.0.zip",
+  "sha256": "e39f3f900a75aac8948753326c8d99815f4a1639039f065aa9b3f009eaa895a5",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T17:10:07Z",
+  "archive_bytes": 9670,
+  "expected_parent": "4fd8afaea8fc9a7ba260e247efa17bcc821314ea",
+  "scope": "ATHOS orbital storage mathematics: sharp inclusive parameter tail and explicit quadratic majorants",
+  "independent_tail_cases": 180,
+  "illustrative_sharp_tail_maxima": [
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "primary_reference": "https://doi.org/10.1137/S1052623401399903"
+}
