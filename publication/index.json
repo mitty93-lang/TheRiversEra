@@ -3665,6 +3665,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db3e6ddab6b0f2818df6905ecfc3bf5fc29f8c5/releases/RE-SPACE-ORBITMOMENTBAND-001/OrbitMomentBand-v0.1.0.zip",
       "sha256": "8fec9bf8daf2a1a28782f506cf39443f7464983d13aa8ec7fc756a94c520e2b2",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-QUANTUM-BELLFLAG-001",
+      "name": "BellFlag",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-BELLFLAG-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-BELLFLAG-001/BellFlag-v0.1.0.zip",
+      "project_page": "projects/bellflag/README.md",
+      "version_page": "releases/RE-QUANTUM-BELLFLAG-001/v0.1.0/README.md",
+      "evidence": "Derives optimal flag-conditioned Pauli correction and verifies standalone qubit fidelity by independent statevector policies.",
+      "tests": 5,
+      "artifact_commit": "f0064339189852e33e547a2480f09c1adc446184",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0064339189852e33e547a2480f09c1adc446184/releases/RE-QUANTUM-BELLFLAG-001/BellFlag-v0.1.0.zip",
+      "sha256": "b58c2684146b43e74ae3dbf5c6ec662248ced55dfbcb97f1b82fa327ce5196f8",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

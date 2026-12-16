@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitMomentBand v0.1.0](releases/RE-SPACE-ORBITMOMENTBAND-001/v0.1.0/README.md) Find sharp expected shortfall under an interval mean and fixed second moment. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db3e6ddab6b0f2818df6905ecfc3bf5fc29f8c5/releases/RE-SPACE-ORBITMOMENTBAND-001/OrbitMomentBand-v0.1.0.zip).
+**Latest release:** [BellFlag v0.1.0](releases/RE-QUANTUM-BELLFLAG-001/v0.1.0/README.md) Compare exact qubit fidelity with and without classical recovery flags. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0064339189852e33e547a2480f09c1adc446184/releases/RE-QUANTUM-BELLFLAG-001/BellFlag-v0.1.0.zip).
+
+**Previous release:** [OrbitMomentBand v0.1.0](releases/RE-SPACE-ORBITMOMENTBAND-001/v0.1.0/README.md) Find sharp expected shortfall under an interval mean and fixed second moment. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db3e6ddab6b0f2818df6905ecfc3bf5fc29f8c5/releases/RE-SPACE-ORBITMOMENTBAND-001/OrbitMomentBand-v0.1.0.zip).
 
 **Previous release:** [ReportPuncture v0.1.0](releases/RE-SPACE-REPORTPUNCTURE-001/v0.1.0/README.md) Choose the least-cost affordable report redundancy for a hard reserve quota. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/00053a2ed47f654709d0ef12fa217f2080d05736/releases/RE-SPACE-REPORTPUNCTURE-001/ReportPuncture-v0.1.0.zip).
 
@@ -98,6 +100,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [BellFlag](projects/bellflag/README.md) | Derives optimal flag-conditioned Pauli correction and verifies standalone qubit fidelity by independent statevector policies. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLFLAG-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0064339189852e33e547a2480f09c1adc446184/releases/RE-QUANTUM-BELLFLAG-001/BellFlag-v0.1.0.zip) |
 | [OrbitMomentBand](projects/orbitmomentband/README.md) | Certifies attained finite-support expected shortfall with an interval mean and a fixed second moment. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMOMENTBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db3e6ddab6b0f2818df6905ecfc3bf5fc29f8c5/releases/RE-SPACE-ORBITMOMENTBAND-001/OrbitMomentBand-v0.1.0.zip) |
 | [ReportPuncture](projects/reportpuncture/README.md) | Finds the exact cost-reward frontier for selecting robust report coordinates under hard reserve checkpoints. | 5 tests | [v0.1.0](releases/RE-SPACE-REPORTPUNCTURE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/00053a2ed47f654709d0ef12fa217f2080d05736/releases/RE-SPACE-REPORTPUNCTURE-001/ReportPuncture-v0.1.0.zip) |
 | [OrbitSecondMoment](projects/orbitsecondmoment/README.md) | Finds sharp expected shortfall with fixed finite law support and both first and second moments. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip) |
@@ -225,7 +228,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (242 entries)</summary>
+<summary>Expand complete project directory (243 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -520,6 +523,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitSecondMoment](projects/orbitsecondmoment/README.md) | Finds sharp expected shortfall with fixed finite law support and both first and second moments. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip) |
 | [ReportPuncture](projects/reportpuncture/README.md) | Finds the exact cost-reward frontier for selecting robust report coordinates under hard reserve checkpoints. | 5 tests | [v0.1.0](releases/RE-SPACE-REPORTPUNCTURE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/00053a2ed47f654709d0ef12fa217f2080d05736/releases/RE-SPACE-REPORTPUNCTURE-001/ReportPuncture-v0.1.0.zip) |
 | [OrbitMomentBand](projects/orbitmomentband/README.md) | Certifies attained finite-support expected shortfall with an interval mean and a fixed second moment. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMOMENTBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db3e6ddab6b0f2818df6905ecfc3bf5fc29f8c5/releases/RE-SPACE-ORBITMOMENTBAND-001/OrbitMomentBand-v0.1.0.zip) |
+| [BellFlag](projects/bellflag/README.md) | Derives optimal flag-conditioned Pauli correction and verifies standalone qubit fidelity by independent statevector policies. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLFLAG-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0064339189852e33e547a2480f09c1adc446184/releases/RE-QUANTUM-BELLFLAG-001/BellFlag-v0.1.0.zip) |
 
 </details>
 
