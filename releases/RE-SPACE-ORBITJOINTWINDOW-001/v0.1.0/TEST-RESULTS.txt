@@ -1,0 +1,10 @@
+test_boundary_singleton_not_excluded (test_orbitjointwindow.Qualification.test_boundary_singleton_not_excluded) ... ok
+test_exact_common_nonempty_window (test_orbitjointwindow.Qualification.test_exact_common_nonempty_window) ... ok
+test_packaged_cli_exact_and_invalid (test_orbitjointwindow.Qualification.test_packaged_cli_exact_and_invalid) ... ok
+test_positive_sum_excludes_when_individual_caps_are_possible (test_orbitjointwindow.Qualification.test_positive_sum_excludes_when_individual_caps_are_possible) ... ok
+test_weighted_path_enclosure_and_nested_partition (test_orbitjointwindow.Qualification.test_weighted_path_enclosure_and_nested_partition) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.398s
+
+OK

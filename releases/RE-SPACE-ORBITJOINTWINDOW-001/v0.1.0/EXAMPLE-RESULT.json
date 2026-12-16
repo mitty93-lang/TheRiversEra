@@ -1,0 +1,50 @@
+{
+  "length_enclosure": [
+    "0",
+    "0"
+  ],
+  "models": {
+    "A": {
+      "risk_limit": "2/5",
+      "risk_polynomial": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    "B": {
+      "risk_limit": "2/5",
+      "risk_polynomial": [
+        "1",
+        "-1",
+        "0",
+        "0"
+      ]
+    }
+  },
+  "partition": [
+    {
+      "excess_enclosures": {
+        "A": [
+          "-2/5",
+          "3/5"
+        ],
+        "B": [
+          "-2/5",
+          "3/5"
+        ]
+      },
+      "interval": [
+        "0",
+        "1"
+      ],
+      "positive_sum_witness": [
+        "A",
+        "B"
+      ],
+      "status": "excluded"
+    }
+  ],
+  "unresolved_length": "0"
+}
