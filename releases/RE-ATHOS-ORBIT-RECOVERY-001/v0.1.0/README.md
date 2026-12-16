@@ -1,0 +1,17 @@
+# OrbitRecovery v0.1.0
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/TheRiversEra
+
+Size storage for weighted generation disruptions separated by a required number of normal steps.
+
+ATHOS finite storage research. Input [maximum budget, recovery gap, nonempty list of [generation, demand, minimum ending charge, modes]]. Use nonnegative integers with budget through 10000. A mode is [positive weight, reduced generation at most normal]. Each step runs normally for zero weight or uses one listed mode. Between successive modes require at least the specified number of normal steps. Zero allows consecutive modes. The horizon starts available and requires no terminal recovery. Total weight cannot exceed budget. Output [least initial charge, least capacity] for every budget from zero through maximum. Demand precedes spill. Storage has no rate limits or leakage.
+
+Proof. Expanding the capacity clamp gives the minimum of initial charge minus prefix deficit and capacity minus every suffix deficit including the empty suffix. Adding the endpoint charge target to each deficit gives necessary and sufficient bounds. Maximize over endpoints and allowed schedules. The full prefix is a suffix of itself, so the capacity bound covers initial charge. Keep independent maxima for prefix and suffix deficits at each exact weight and remaining recovery time. A normal step reduces remaining recovery by one down to zero, a mode requires zero and sets the full gap, and the suffix may restart at zero. Future choices depend only on weight and remaining recovery so each maximum propagates exactly. Any prefix can finish normally. Take cumulative maxima over weight to answer every budget. With B budget, R recovery gap, N steps and M modes, time is O((B+1)(R+1)(N+M)) and state space O((B+1)(R+1)).
+
+## Quick start
+
+Run `python main.py` with Python 3 and paste this JSON on standard input, then send EOF.
+
+`[2, 2, [[2, 2, 0, [[1, 0]]], [0, 0, 0, []], [2, 2, 0, [[1, 0]]]]]`
+
+Expected JSON output is `[[0, 0], [2, 2], [2, 2]]`. Invalid input exits with code 2. The tool runs offline using the Python standard library. The examples are synthetic. Run `python test.py` to check the ordinary, invalid and regression fixtures and attribution. Rebuild with `python package.py OUTPUT.zip`.
