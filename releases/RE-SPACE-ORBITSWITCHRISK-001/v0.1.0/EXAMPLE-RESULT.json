@@ -1,0 +1,23 @@
+{
+  "first_shortfall_probability_by_step": [
+    "0",
+    "1/3",
+    "1/6"
+  ],
+  "shortfall_probability": "1/2",
+  "survival_probability": "1/2",
+  "expected_first_unserved_j": "1/2",
+  "conditional_first_unserved_j": "1",
+  "survivor_terminal_distribution": [
+    [
+      0,
+      3,
+      "7/24"
+    ],
+    [
+      1,
+      1,
+      "5/24"
+    ]
+  ]
+}

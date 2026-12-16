@@ -1,0 +1,2 @@
+PASS: four packaged unit tests including isolated exact-byte CLI fixture.
+PASS: 9,144 independent complete weighted histories (504 cases).
