@@ -37,6 +37,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitGraphReserve](../projects/orbitgraphreserve/README.md) extends OrbitMenuGuard to a declared transition graph. A finite-grid viability check makes the resulting reserve conservative for the continuous model.
 
+[OrbitBracket](../projects/orbitbracket/README.md) adds an optimistic ceiling to the conservative graph result and certifies a sustained-load interval with explicit grid uncertainty.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

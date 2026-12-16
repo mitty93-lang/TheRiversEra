@@ -1,0 +1,29 @@
+{
+  "project_id": "RE-SPACE-ORBITBRACKET-001",
+  "name": "OrbitBracket",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITBRACKET-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITBRACKET-001/OrbitBracket-v0.1.0.zip",
+  "project_page": "projects/orbitbracket/README.md",
+  "version_page": "releases/RE-SPACE-ORBITBRACKET-001/v0.1.0/README.md",
+  "evidence": "Certifies lower and upper sustained-load bounds in a declared orbit-profile graph; verified against 1,500 independent state games.",
+  "tests": 7,
+  "artifact_commit": "7b3a2c71db57c972f5e9f3c765452704df00ed88",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7b3a2c71db57c972f5e9f3c765452704df00ed88/releases/RE-SPACE-ORBITBRACKET-001/OrbitBracket-v0.1.0.zip",
+  "sha256": "0c1bcdf263bf5e7721a9808697a85030fdce57a17bcbec83bc54e53cd1402427",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T08:50:00Z",
+  "archive_bytes": 13551,
+  "expected_parent": "eeaa9f3fbc7dec0ca0a400d8116a49b0e743dd04",
+  "primary_source": "https://ntrs.nasa.gov/citations/20050192330",
+  "scope": "illustrative orbital electrical storage",
+  "small_exact_integer_mw": 3714,
+  "coarse_interval_mw": [
+    641077,
+    644441
+  ],
+  "refined_interval_mw": [
+    642037,
+    642878
+  ]
+}

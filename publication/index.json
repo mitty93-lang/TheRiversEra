@@ -3164,6 +3164,21 @@
       "sha256": "d3fc2a8d9f4df5d180eaeea7724a979af1800cee27ab327f87f0ec37a47044bc",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e28de4462790d60d88d1b8910b1f6fb129debe/releases/RE-ATHOS-ORBIT-DERATE-001/OrbitDerate-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITBRACKET-001",
+      "name": "OrbitBracket",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITBRACKET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITBRACKET-001/OrbitBracket-v0.1.0.zip",
+      "project_page": "projects/orbitbracket/README.md",
+      "version_page": "releases/RE-SPACE-ORBITBRACKET-001/v0.1.0/README.md",
+      "evidence": "Certifies lower and upper sustained-load bounds in a declared orbit-profile graph; verified against 1,500 independent state games.",
+      "tests": 7,
+      "artifact_commit": "7b3a2c71db57c972f5e9f3c765452704df00ed88",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7b3a2c71db57c972f5e9f3c765452704df00ed88/releases/RE-SPACE-ORBITBRACKET-001/OrbitBracket-v0.1.0.zip",
+      "sha256": "0c1bcdf263bf5e7721a9808697a85030fdce57a17bcbec83bc54e53cd1402427",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
