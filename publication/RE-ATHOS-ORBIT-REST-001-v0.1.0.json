@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-REST-001",
+  "version": "0.1.0",
+  "name": "OrbitRest",
+  "source": "releases/RE-ATHOS-ORBIT-REST-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-REST-001/OrbitRest-v0.1.0.zip",
+  "project_page": "projects/orbitrest/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-REST-001/v0.1.0/README.md",
+  "evidence": "Find storage requirements when each generation disruption has its own recovery time.",
+  "tests": 4,
+  "artifact_commit": "82977fa0051181c321ab1e2deefedbf7fa75ce95",
+  "sha256": "56edf14b3de8e5de78ae7c20877110c21414a689b17ae82b42414eea00de8f2c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/82977fa0051181c321ab1e2deefedbf7fa75ce95/releases/RE-ATHOS-ORBIT-REST-001/OrbitRest-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 11581
+}
