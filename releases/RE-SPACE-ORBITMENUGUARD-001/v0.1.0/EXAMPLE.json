@@ -1,0 +1,1 @@
+{"profiles":[{"name":"draw-first","segments":[[1,0,1],[1,8,1]]},{"name":"lossy","segments":[[2,"9/2","1/2"]]}],"capacity_j":10,"reserve_j":0,"charge_w":10,"discharge_w":10,"eta_charge":1,"eta_discharge":1}

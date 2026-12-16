@@ -1,0 +1,34 @@
+{
+  "maximum_load_mw": 3600,
+  "maximum": {
+    "feasible": true,
+    "common_start_j": "18/5",
+    "states_above_reserve_j": {
+      "draw-first": [
+        "18/5",
+        "0",
+        "22/5"
+      ],
+      "lossy": [
+        "18/5",
+        "18/5"
+      ]
+    },
+    "one_cycle_minima_j": {
+      "draw-first": "18/5",
+      "lossy": "0"
+    }
+  },
+  "next_load_mw": 3601,
+  "next": {
+    "feasible": false,
+    "profile": "lossy",
+    "reason": "switching_reserve_not_restored",
+    "required_common_start_j": "3601/1000",
+    "ending_j": "7197/2000",
+    "one_cycle_minima_j": {
+      "draw-first": "3601/1000",
+      "lossy": "0"
+    }
+  }
+}

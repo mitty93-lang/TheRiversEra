@@ -1,0 +1,11 @@
+test_discharge_and_capacity_distinct (test_orbitmenuguard.OrbitMenu.test_discharge_and_capacity_distinct) ... ok
+test_exact_cli (test_orbitmenuguard.OrbitMenu.test_exact_cli) ... ok
+test_independent_state_game_agrees (test_orbitmenuguard.OrbitMenu.test_independent_state_game_agrees) ... ok
+test_invalid_duration (test_orbitmenuguard.OrbitMenu.test_invalid_duration) ... ok
+test_nasa_timing_dim_orbit_analytic_upper_bound (test_orbitmenuguard.OrbitMenu.test_nasa_timing_dim_orbit_analytic_upper_bound) ... ok
+test_switching_can_be_stricter_than_separate_orbits (test_orbitmenuguard.OrbitMenu.test_switching_can_be_stricter_than_separate_orbits) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests
+
+OK

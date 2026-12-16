@@ -1,0 +1,11 @@
+# OrbitMenuGuard v0.1.0
+
+Find the largest constant electrical load an orbital storage model can carry when any supplied profile can occur on the next cycle. Unlike finding a separately repeatable state for each profile, this calculation requires one reserve at their common boundary, so switching between individually feasible profiles cannot surprise the model.
+
+Run `python -I -B orbitmenuguard.py EXAMPLE.json` and `python -B -m unittest discover -v`. Profiles share one total duration and contain [duration seconds, power generated in watts, retained fraction of usable storage] segments. Input sets gross capacity and protected reserve in joules, bus charge and discharge power limits in watts, and two conversion-efficiency fractions. The model uses fixed piecewise generation, discrete retention of usable energy and spill when full.
+
+The unchanged RetainBuffer interval converter maps a chosen load to storage-side changes. Backward work through each profile with terminal requirement zero gives its minimum viable starting stock r_i under the capacity cap. At a shared boundary any profile may occur, so every robust strategy must have stock at least r=max(r_i). Greedy charging gives the greatest reachable stock and a profile map f_i that is increasing and 1-Lipschitz. If every f_i(r)≥r, [r,capacity] is invariant and the reported forward traces prove feasibility. If f_i(r)<r, then for every x≥r, f_i(x)−x≤f_i(r)−r<0. Repeating that profile drains the stock below r in finitely many cycles, ruling out any robust strategy. The greatest feasible milliwatt is found by monotone bisection. An independent finite-state game enumerating discretionary charge choices verified 1,280 integer-capacity cases.
+
+The two-profile example supports 3.600 W under arbitrary switching, versus 4.000 W and 4.500 W for independent repetition. The [NASA historical planning report](https://ntrs.nasa.gov/citations/20050192330) supplies only the 55-minute daylight and 35-minute eclipse durations for a second illustrative example. The hypothetical dim cycle limits robust load to 614.668 W. Power, storage, losses, and switching are analyst assumptions, not real flight telemetry or operating advice.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

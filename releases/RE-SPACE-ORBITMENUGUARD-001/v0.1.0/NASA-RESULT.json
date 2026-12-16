@@ -1,0 +1,35 @@
+{
+  "maximum_load_mw": 614668,
+  "maximum": {
+    "feasible": true,
+    "common_start_j": "0",
+    "states_above_reserve_j": {
+      "nominal": [
+        "0",
+        "43460901/25",
+        "4432777897/15000"
+      ],
+      "dim": [
+        "0",
+        "36035901/25",
+        "52897/15000"
+      ]
+    },
+    "one_cycle_minima_j": {
+      "nominal": "0",
+      "dim": "0"
+    }
+  },
+  "next_load_mw": 614669,
+  "next": {
+    "feasible": false,
+    "profile": "dim",
+    "reason": "switching_reserve_not_restored",
+    "required_common_start_j": "1057210/596403",
+    "ending_j": "0",
+    "one_cycle_minima_j": {
+      "nominal": "0",
+      "dim": "1057210/596403"
+    }
+  }
+}

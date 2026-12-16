@@ -1,0 +1,1 @@
+{"profiles":[{"name":"nominal","segments":[[3300,1200,"999/1000"],[2100,0,"199/200"]]},{"name":"dim","segments":[[3300,1100,"999/1000"],[2100,0,"199/200"]]}],"capacity_j":2100000,"reserve_j":300000,"charge_w":600,"discharge_w":800,"eta_charge":"9/10","eta_discharge":"9/10"}

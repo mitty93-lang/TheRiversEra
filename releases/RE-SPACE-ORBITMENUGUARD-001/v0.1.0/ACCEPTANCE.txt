@@ -1,0 +1,1 @@
+Independently verify robust viability rather than separate profile feasibility; check finite-state game, two-phase analytical fixture, exact CLI, rating and capacity distinctions, and duration validation.
