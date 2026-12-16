@@ -1,0 +1,35 @@
+{
+  "horizon_s": 5,
+  "load_w": "11/4",
+  "minimum_usable_capacity_j": "7/2",
+  "critical_walk": [
+    0
+  ],
+  "curve": [
+    {
+      "from_load_w": "0",
+      "duration_s": 1,
+      "generated_j": "0",
+      "walk": [
+        1
+      ]
+    },
+    {
+      "from_load_w": "2",
+      "duration_s": 2,
+      "generated_j": "2",
+      "walk": [
+        0
+      ]
+    },
+    {
+      "from_load_w": "3",
+      "duration_s": 5,
+      "generated_j": "11",
+      "walk": [
+        0,
+        2
+      ]
+    }
+  ]
+}

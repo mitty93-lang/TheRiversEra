@@ -1,0 +1,2 @@
+PASS: 4 packaged unit tests, including the exact CLI fixture and malformed input.
+PASS: 4,176 exact forward-state load checks over 270 graph/horizon combinations.
