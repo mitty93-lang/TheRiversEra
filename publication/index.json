@@ -3470,6 +3470,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/251249f6a8f813c8d1f9fab319cf7038514894f9/releases/RE-SPACE-ORBITRISKWINDOW-001/OrbitRiskWindow-v0.1.0.zip",
       "sha256": "1d305090a4f77a6ef1ccb3986e5ab8374864005ca6b806c4b01cc5cb4b1060c1",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ADAPTIVESIGNAL-001",
+      "name": "AdaptiveSignal",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ADAPTIVESIGNAL-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ADAPTIVESIGNAL-001/AdaptiveSignal-v0.1.0.zip",
+      "project_page": "projects/adaptivesignal/README.md",
+      "version_page": "releases/RE-SPACE-ADAPTIVESIGNAL-001/v0.1.0/README.md",
+      "evidence": "Compares contingent and fixed observation policies under equal budgets and hard prefix reserves; exact whole-policy oracle.",
+      "tests": 5,
+      "artifact_commit": "6080cc209bac4143e8864de48175f8f5c552334f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6080cc209bac4143e8864de48175f8f5c552334f/releases/RE-SPACE-ADAPTIVESIGNAL-001/AdaptiveSignal-v0.1.0.zip",
+      "sha256": "049a0e0ba4b520cecd8d7c7dc198cfa0b84f899eee00a4bdce59bc5e24ff1511",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
