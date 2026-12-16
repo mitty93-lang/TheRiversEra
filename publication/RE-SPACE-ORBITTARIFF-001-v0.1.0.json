@@ -1,0 +1,28 @@
+{
+  "project_id": "RE-SPACE-ORBITTARIFF-001",
+  "name": "OrbitTariff",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTARIFF-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip",
+  "project_page": "projects/orbittariff/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTARIFF-001/v0.1.0/README.md",
+  "evidence": "Finds the least procurement cost for a cyclic ideal battery at each capacity.",
+  "tests": 3,
+  "artifact_commit": "8a8da3f5797e4c71fa8af78225a9fdf811d67b0f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8a8da3f5797e4c71fa8af78225a9fdf811d67b0f/releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip",
+  "sha256": "6ea19d4c857a3c23c4f5faf6615c5ce35dcb5dcf1e761b11cb1f8ae157e1d7c1",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T20:20:00Z",
+  "archive_bytes": 6224,
+  "expected_parent": "988ac9d8685b75805a37bd525f2d3f446e8e8837",
+  "scope": "Discrete civilian cyclic energy storage with time-varying illustrative tariffs",
+  "independent_case_count": 12288,
+  "illustrative_capacity_costs": [
+    null,
+    27,
+    20,
+    13,
+    6
+  ],
+  "primary_evidence": "Independent exhaustive purchase-and-generation oracle"
+}

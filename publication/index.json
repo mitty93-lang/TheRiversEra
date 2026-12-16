@@ -3890,6 +3890,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aadcd63fb55011aa94b53cb2632a51bdae87ccb8/releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/BellCouplingBounds-v0.1.0.zip",
       "sha256": "135a949e0303f1b53cebd909790f0dbd5906dd6244f063c01c4e263d608a52de",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTARIFF-001",
+      "name": "OrbitTariff",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTARIFF-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip",
+      "project_page": "projects/orbittariff/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTARIFF-001/v0.1.0/README.md",
+      "evidence": "Finds the least procurement cost for a cyclic ideal battery at each capacity.",
+      "tests": 3,
+      "artifact_commit": "8a8da3f5797e4c71fa8af78225a9fdf811d67b0f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8a8da3f5797e4c71fa8af78225a9fdf811d67b0f/releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip",
+      "sha256": "6ea19d4c857a3c23c4f5faf6615c5ce35dcb5dcf1e761b11cb1f8ae157e1d7c1",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

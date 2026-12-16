@@ -117,6 +117,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [BellCouplingBounds](../projects/bellcouplingbounds/README.md) extends the two-link programme by removing the independent error assumption.
 
+[OrbitTariff](../projects/orbittariff/README.md) extends the orbital storage programme with exact time-varying procurement pricing.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
