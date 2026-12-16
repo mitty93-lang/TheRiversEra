@@ -1,0 +1,19 @@
+{
+  "examined_nonempty": 15,
+  "frontier": [
+    {
+      "coordinates": [],
+      "cost": 0,
+      "reward": 0
+    },
+    {
+      "coordinates": [
+        1,
+        2,
+        3
+      ],
+      "cost": 5,
+      "reward": 8
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+test_actual_isolated_cli (test_reportpuncture.Qualification.test_actual_isolated_cli) ... ok
+test_all_case_budget_frontiers (test_reportpuncture.Qualification.test_all_case_budget_frontiers) ... ok
+test_excess_cost_reduces_gain (test_reportpuncture.Qualification.test_excess_cost_reduces_gain) ... ok
+test_invalid_coordinate (test_reportpuncture.Qualification.test_invalid_coordinate) ... ok
+test_unique_affordable_redundancy (test_reportpuncture.Qualification.test_unique_affordable_redundancy) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.287s
+
+OK
