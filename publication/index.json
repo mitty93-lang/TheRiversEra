@@ -3335,6 +3335,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94c1db170169d6a05303cd34dac2d0164fc0c118/releases/RE-SPACE-ORBITRISKBOUNDS-001/OrbitRiskBounds-v0.1.0.zip",
       "sha256": "d2ca79006b30823832f5414cd0ff2c1920adbe9e19d191413fc0f61401ea8fd5",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-CLASSQUOTA-001",
+      "name": "ClassQuota",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-CLASSQUOTA-001/v0.1.0",
+      "archive": "releases/RE-SPACE-CLASSQUOTA-001/ClassQuota-v0.1.0.zip",
+      "project_page": "projects/classquota/README.md",
+      "version_page": "releases/RE-SPACE-CLASSQUOTA-001/v0.1.0/README.md",
+      "evidence": "Quantifies the value of partial orbital profile observation for deadline-constrained optional work; verified with 2,187 independent finite-state portfolios.",
+      "tests": 6,
+      "artifact_commit": "e9ed01de01b1f6e9cffec28c2348df73cb491f81",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e9ed01de01b1f6e9cffec28c2348df73cb491f81/releases/RE-SPACE-CLASSQUOTA-001/ClassQuota-v0.1.0.zip",
+      "sha256": "c7e4e1db5678498d3a16f6672e1c801bede35223d1bc3fbae1f2fcff090836e0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

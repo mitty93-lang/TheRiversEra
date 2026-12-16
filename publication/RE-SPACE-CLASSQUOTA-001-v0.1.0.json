@@ -1,0 +1,32 @@
+{
+  "project_id": "RE-SPACE-CLASSQUOTA-001",
+  "name": "ClassQuota",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-CLASSQUOTA-001/v0.1.0",
+  "archive": "releases/RE-SPACE-CLASSQUOTA-001/ClassQuota-v0.1.0.zip",
+  "project_page": "projects/classquota/README.md",
+  "version_page": "releases/RE-SPACE-CLASSQUOTA-001/v0.1.0/README.md",
+  "evidence": "Quantifies the value of partial orbital profile observation for deadline-constrained optional work; verified with 2,187 independent finite-state portfolios.",
+  "tests": 6,
+  "artifact_commit": "e9ed01de01b1f6e9cffec28c2348df73cb491f81",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e9ed01de01b1f6e9cffec28c2348df73cb491f81/releases/RE-SPACE-CLASSQUOTA-001/ClassQuota-v0.1.0.zip",
+  "sha256": "c7e4e1db5678498d3a16f6672e1c801bede35223d1bc3fbae1f2fcff090836e0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T11:20:00Z",
+  "archive_bytes": 20340,
+  "expected_parent": "f5973f65e02225ab1462acf1088d0e85eedac1bd",
+  "scope": "Ordinary orbital energy and storage programme: fixed/partial/full observation with hard service deadlines",
+  "independent_portfolios": 2187,
+  "independent_mode_comparisons": 6561,
+  "zero_storage_fixed_partial_full": [
+    2,
+    6,
+    14
+  ],
+  "nasa_timing_fixed_partial_full": [
+    18,
+    18,
+    18
+  ],
+  "primary_reference": "https://ntrs.nasa.gov/citations/20050192330"
+}

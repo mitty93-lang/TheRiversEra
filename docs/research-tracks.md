@@ -53,6 +53,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitRiskBounds](../projects/orbitriskbounds/README.md) bounds finite-horizon first-shortfall probability when transition probabilities vary by state and step within stated intervals; this complements the point-law OrbitSwitchRisk and deterministic OrbitFiniteEnvelope.
 
+[ClassQuota](../projects/classquota/README.md) advances AdaptQuota using a coarse observation class and in-orbit service deadlines, quantifying the gap between no and full profile information.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
