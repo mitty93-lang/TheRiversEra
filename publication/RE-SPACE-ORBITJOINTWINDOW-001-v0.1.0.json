@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-SPACE-ORBITJOINTWINDOW-001",
+  "name": "OrbitJointWindow",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITJOINTWINDOW-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITJOINTWINDOW-001/OrbitJointWindow-v0.1.0.zip",
+  "project_page": "projects/orbitjointwindow/README.md",
+  "version_page": "releases/RE-SPACE-ORBITJOINTWINDOW-001/v0.1.0/README.md",
+  "evidence": "Certifies common parameter ranges for simultaneous orbital risk caps using exact single and pair-sum certificates.",
+  "tests": 5,
+  "artifact_commit": "1abb58639df0f5a7965eea4abd7c2405bec07165",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1abb58639df0f5a7965eea4abd7c2405bec07165/releases/RE-SPACE-ORBITJOINTWINDOW-001/OrbitJointWindow-v0.1.0.zip",
+  "sha256": "9de112b56eb00597d95c6029d4ba9adfcc878b12b7258764648873bbf2407316",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T13:40:07Z",
+  "archive_bytes": 10283,
+  "expected_parent": "45a117dc6c090a6ca6795918c4170cc336ae1ad2",
+  "scope": "ATHOS orbital storage mathematics: common parameter windows under multiple modeled shortfall ceilings",
+  "independent_weighted_path_pairs": 576,
+  "illustrative_common_length_enclosure": [
+    "0",
+    "0"
+  ],
+  "illustrative_positive_sum_excess": "1/5",
+  "primary_reference": "https://library.slmath.org/books/Book52/files/24roy.pdf"
+}

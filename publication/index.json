@@ -3485,6 +3485,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6080cc209bac4143e8864de48175f8f5c552334f/releases/RE-SPACE-ADAPTIVESIGNAL-001/AdaptiveSignal-v0.1.0.zip",
       "sha256": "049a0e0ba4b520cecd8d7c7dc198cfa0b84f899eee00a4bdce59bc5e24ff1511",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITJOINTWINDOW-001",
+      "name": "OrbitJointWindow",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITJOINTWINDOW-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITJOINTWINDOW-001/OrbitJointWindow-v0.1.0.zip",
+      "project_page": "projects/orbitjointwindow/README.md",
+      "version_page": "releases/RE-SPACE-ORBITJOINTWINDOW-001/v0.1.0/README.md",
+      "evidence": "Certifies common parameter ranges for simultaneous orbital risk caps using exact single and pair-sum certificates.",
+      "tests": 5,
+      "artifact_commit": "1abb58639df0f5a7965eea4abd7c2405bec07165",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1abb58639df0f5a7965eea4abd7c2405bec07165/releases/RE-SPACE-ORBITJOINTWINDOW-001/OrbitJointWindow-v0.1.0.zip",
+      "sha256": "9de112b56eb00597d95c6029d4ba9adfcc878b12b7258764648873bbf2407316",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
