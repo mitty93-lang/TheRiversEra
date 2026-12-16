@@ -1,0 +1,10 @@
+test_actual_cli (test_orbitmomentlaw.Qualification.test_actual_cli) ... ok
+test_independent_grid_probability_laws (test_orbitmomentlaw.Qualification.test_independent_grid_probability_laws) ... ok
+test_invalid_mean (test_orbitmomentlaw.Qualification.test_invalid_mean) ... ok
+test_plugin_not_an_expectation (test_orbitmomentlaw.Qualification.test_plugin_not_an_expectation) ... ok
+test_singleton_boundary (test_orbitmomentlaw.Qualification.test_singleton_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.350s
+
+OK
