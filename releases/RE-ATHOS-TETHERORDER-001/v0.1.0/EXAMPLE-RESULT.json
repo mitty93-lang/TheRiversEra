@@ -1,0 +1,32 @@
+{
+  "minimum": {
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "mass": "92",
+    "terminal_force": "144"
+  },
+  "maximum": {
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "mass": "151",
+    "terminal_force": "144"
+  },
+  "given": {
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mass": "106",
+    "terminal_force": "144"
+  }
+}

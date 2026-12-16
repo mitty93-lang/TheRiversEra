@@ -1,0 +1,6 @@
+test_all_permutations (test_tetherorder.Independent.test_all_permutations) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.337s
+
+OK
