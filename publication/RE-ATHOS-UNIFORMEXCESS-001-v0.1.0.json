@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMEXCESS-001",
+  "name": "UniformExcess",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMEXCESS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMEXCESS-001/UniformExcess-v0.1.0.zip",
+  "project_page": "projects/uniformexcess/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMEXCESS-001/v0.1.0/README.md",
+  "evidence": "Computes exact threshold probability and mean excess for independent uniform sums.",
+  "tests": 2,
+  "artifact_commit": "abf06ad0bc21d258f7304893cbb6b18eb0de2ea9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/abf06ad0bc21d258f7304893cbb6b18eb0de2ea9/releases/RE-ATHOS-UNIFORMEXCESS-001/UniformExcess-v0.1.0.zip",
+  "sha256": "ef945c69d331f6b09aa4d328f110987e1e74b0abd0801ffeeaab5375b60e14ea",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T21:10:07Z",
+  "archive_bytes": 5868,
+  "expected_parent": "fcaee6a6e074cffef7c97ddfc64b1ca80d51c097",
+  "scope": "Civilian synthetic independent uniform energy-budget contributors",
+  "independent_case_count": 2052,
+  "illustrative_expected_excess": "1/24",
+  "primary_evidence": "Independent exact piecewise quadrature oracle"
+}
