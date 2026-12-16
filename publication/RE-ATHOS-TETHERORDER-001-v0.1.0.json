@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-ATHOS-TETHERORDER-001",
+  "name": "TetherOrder",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-TETHERORDER-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-TETHERORDER-001/TetherOrder-v0.1.0.zip",
+  "project_page": "projects/tetherorder/README.md",
+  "version_page": "releases/RE-ATHOS-TETHERORDER-001/v0.1.0/README.md",
+  "evidence": "Proves the exact order-dependent static mass bounds for ideal signed-acceleration tether segments; 15000 independent complete permutation checks.",
+  "tests": 1,
+  "artifact_commit": "b0d0b70c4f26487c58d41ba3453fbb59668fa035",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b0d0b70c4f26487c58d41ba3453fbb59668fa035/releases/RE-ATHOS-TETHERORDER-001/TetherOrder-v0.1.0.zip",
+  "sha256": "95243f51c029bb873c2393e46480f04909d7a687ce2987a452f1fa66bf29c80d",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "athos_scheduled_for": "2026-12-16T06:40:07Z",
+  "archive_bytes": 5573,
+  "expected_parent": "36cddbbe6161b13ba4a4217592bd0e6f39f6f90b"
+}

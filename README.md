@@ -42,6 +42,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [TetherOrder](projects/tetherorder/README.md) | Proves the exact order-dependent static mass bounds for ideal signed-acceleration tether segments; 15000 independent complete permutation checks. | 1 tests | [v0.1.0](releases/RE-ATHOS-TETHERORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b0d0b70c4f26487c58d41ba3453fbb59668fa035/releases/RE-ATHOS-TETHERORDER-001/TetherOrder-v0.1.0.zip) |
 | [WaterEnergy](projects/waterenergy/README.md) | Integrates habitat water operations with a finite usable-energy budget. Independently verified 64 exact scenarios against every binary processor calendar. | 1 tests | [v0.1.0](releases/RE-HABITAT-WATERENERGY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d73968955d9702313c07c1bac2f9a4bd7320d12d/releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-v0.1.0.zip) |
 | [RecycleRisk](projects/recyclerisk/README.md) | Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECYCLERISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98f72defdf41cb39d915c48ba0039ade2dd85c97/releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip) |
 | [RecoveryGate](projects/recoverygate/README.md) | Finds minimum modeled recycler conversion yield over every outage start and uncertain capture interval using the original HabitatWater engine. Verified 36 independent equal-grid reference scenarios. | 1 tests | [v0.1.0](releases/RE-HABITAT-RECOVERYGATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe4d4242b3c9c9674b2b9d0b9a6a9e1cbd222ed9/releases/RE-HABITAT-RECOVERYGATE-001/RecoveryGate-v0.1.0.zip) |
@@ -130,7 +131,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (197 entries)</summary>
+<summary>Expand complete project directory (198 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -375,6 +376,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [RecoveryGate](projects/recoverygate/README.md) | Finds minimum modeled recycler conversion yield over every outage start and uncertain capture interval using the original HabitatWater engine. Verified 36 independent equal-grid reference scenarios. | 1 tests | [v0.1.0](releases/RE-HABITAT-RECOVERYGATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fe4d4242b3c9c9674b2b9d0b9a6a9e1cbd222ed9/releases/RE-HABITAT-RECOVERYGATE-001/RecoveryGate-v0.1.0.zip) |
 | [RecycleRisk](projects/recyclerisk/README.md) | Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECYCLERISK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98f72defdf41cb39d915c48ba0039ade2dd85c97/releases/RE-ATHOS-RECYCLERISK-001/RecycleRisk-v0.1.0.zip) |
 | [WaterEnergy](projects/waterenergy/README.md) | Integrates habitat water operations with a finite usable-energy budget. Independently verified 64 exact scenarios against every binary processor calendar. | 1 tests | [v0.1.0](releases/RE-HABITAT-WATERENERGY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d73968955d9702313c07c1bac2f9a4bd7320d12d/releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-v0.1.0.zip) |
+| [TetherOrder](projects/tetherorder/README.md) | Proves the exact order-dependent static mass bounds for ideal signed-acceleration tether segments; 15000 independent complete permutation checks. | 1 tests | [v0.1.0](releases/RE-ATHOS-TETHERORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b0d0b70c4f26487c58d41ba3453fbb59668fa035/releases/RE-ATHOS-TETHERORDER-001/TetherOrder-v0.1.0.zip) |
 
 </details>
 

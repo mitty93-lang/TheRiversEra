@@ -395,3 +395,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [RecycleRisk](projects/recyclerisk/README.md): Derives exact water-reserve risk intervals under exchangeable recycler outage placement and fixed mean outage count, with independent forward histories and attaining witnesses.
 
 - [WaterEnergy](projects/waterenergy/README.md): Integrates habitat water operations with a finite usable-energy budget. Independently verified 64 exact scenarios against every binary processor calendar.
+
+- [TetherOrder](projects/tetherorder/README.md): Proves the exact order-dependent static mass bounds for ideal signed-acceleration tether segments; 15000 independent complete permutation checks.
