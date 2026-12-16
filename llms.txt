@@ -397,6 +397,7 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [WaterEnergy](projects/waterenergy/README.md): Integrates habitat water operations with a finite usable-energy budget. Independently verified 64 exact scenarios against every binary processor calendar.
 
 - [TetherOrder](projects/tetherorder/README.md): Proves the exact order-dependent static mass bounds for ideal signed-acceleration tether segments; 15000 independent complete permutation checks.
+- [TetherChains](projects/tetherchains/README.md): Computes exact mass extrema under fixed segment chains; independently checked 7,290 legal orders across 243 cases. [Version](releases/RE-ATHOS-TETHERCHAINS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f6244fb4acfaed78480f73372e36f6e183f9c7eb/releases/RE-ATHOS-TETHERCHAINS-001/TetherChains-v0.1.0.zip)
 
 - **OrbitTargets v0.1.0**. Guarantee a different minimum stored energy after every step despite arbitrary generation losses. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d2422c28100091daed40e981f0b3c0ad2435e43/releases/RE-ATHOS-ORBIT-TARGETS-001/OrbitTargets-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-TARGETS-001-v0.1.0.json).
 

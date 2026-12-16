@@ -3017,6 +3017,24 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e8cdda3631c11d9aebd4971189e46c189d348456/releases/RE-SPACE-TETHERINVENTORY-001/TetherInventory-v0.1.0.zip",
       "sha256": "0fad013973314d57e1f370ca4ccba02b97efec3e044404662e56f7c8c47bd04c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-TETHERCHAINS-001",
+      "name": "TetherChains",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-TETHERCHAINS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-TETHERCHAINS-001/TetherChains-v0.1.0.zip",
+      "project_page": "projects/tetherchains/README.md",
+      "version_page": "releases/RE-ATHOS-TETHERCHAINS-001/v0.1.0/README.md",
+      "evidence": "Computes exact mass extrema under fixed segment chains; independently checked 7,290 legal orders across 243 cases.",
+      "tests": 6,
+      "artifact_commit": "f6244fb4acfaed78480f73372e36f6e183f9c7eb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f6244fb4acfaed78480f73372e36f6e183f9c7eb/releases/RE-ATHOS-TETHERCHAINS-001/TetherChains-v0.1.0.zip",
+      "sha256": "38f4169b31af66345e1b5f1a012db888743bcb6c23b2051ab506f061eca8f873",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "athos_scheduled_for": "2026-12-16T07:10:07Z",
+      "archive_bytes": 6431,
+      "expected_parent": "e28748b5f19baed5197ea16f384cde3b418f6476"
     }
   ]
 }
