@@ -1,0 +1,10 @@
+test_actual_cli (test_orbitsecondmoment.Qualification.test_actual_cli) ... ok
+test_boundary_unique_support (test_orbitsecondmoment.Qualification.test_boundary_unique_support) ... ok
+test_fixture_strictly_tighter (test_orbitsecondmoment.Qualification.test_fixture_strictly_tighter) ... ok
+test_independent_affine_line_oracle (test_orbitsecondmoment.Qualification.test_independent_affine_line_oracle) ... ok
+test_second_moment_consistent_continuum_not_support (test_orbitsecondmoment.Qualification.test_second_moment_consistent_continuum_not_support) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.743s
+
+OK

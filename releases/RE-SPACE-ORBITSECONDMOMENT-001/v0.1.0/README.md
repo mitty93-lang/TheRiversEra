@@ -1,0 +1,11 @@
+# OrbitSecondMoment v0.1.0
+
+Sharp finite-support expected first-shortfall probability when the transition parameter is drawn once per synthetic trajectory, then held fixed, with a known mean and a known second raw moment. The inherited exact conditional risk model admits at most three transitions and affine weights; this release changes the uncertainty over the fixed parameter, not the transition model. It compares the sharper set of allowed laws with the same support and mean alone.
+
+A feasible law is a nonnegative vector satisfying total mass, first moment and second raw moment. An extreme point cannot have more than three positive coordinates: on four positive coordinates a nonzero vector lies in the kernel of the three equality constraints, and sufficiently short steps in both directions split the law into two distinct feasible laws. The linear expected risk attains both optima at extreme points of this compact finite polytope. Check singleton and pair supports and solve each triple exactly. For distinct x,y,z, the probability at x is the expectation of the Lagrange basis polynomial (P-y)(P-z)/((x-y)(x-z)), hence (second-(y+z)mean+yz)/((x-y)(x-z)). Validate nonnegativity and all three moments for every witness. If no candidate meets them the declared finite support is infeasible. Winkler's [Extreme Points of Moment Sets](https://pubsonline.informs.org/doi/abs/10.1287/moor.13.4.581) provides the broader mathematical context; the finite proof above is self-contained.
+
+For synthetic p squared times (1-p), support {0, 1/4, 3/4, 1} and mean 1/2, the sharp mean-only interval is [0, 3/32]. Adding second raw moment 13/32 tightens it to [3/128, 9/128]; both answers have explicit attaining three-point laws. The independent oracle expands exact paths and computes the feasible interval along the one-dimensional null direction for a separate four-point equally spaced support, then checks both extrema and witnesses over 840 cases. Five tests also check infeasible-support distinctions and isolated CLI exactness.
+
+Validated support is finite, bounded and stipulated. No physical inference, probability estimation, higher-moment bound, or continuous support claim. Run `python -B -I orbitsecondmoment.py EXAMPLE.json` and `python -B -m unittest -v` after extraction.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Original MIT release.
