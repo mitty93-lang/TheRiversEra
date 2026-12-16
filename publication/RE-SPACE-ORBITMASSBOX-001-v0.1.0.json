@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-SPACE-ORBITMASSBOX-001",
+  "name": "OrbitMassBox",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip",
+  "project_page": "projects/orbitmassbox/README.md",
+  "version_page": "releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0/README.md",
+  "evidence": "Certifies exact finite-support moment feasibility under simultaneous atomwise mass bounds.",
+  "tests": 5,
+  "artifact_commit": "09e47fa0f3a84da931f67e6bd0e40632fd27ca1f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/09e47fa0f3a84da931f67e6bd0e40632fd27ca1f/releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip",
+  "sha256": "7ed5b2b9a60c8b7f65ea39969992448e20b77ae9ee21a18cb89a890c73f096df",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T18:40:07Z",
+  "archive_bytes": 9794,
+  "expected_parent": "a1338caa2c2fef7d0e87db10a83770a24aa0fe9a",
+  "scope": "ATHOS orbital storage mathematics: finite atomwise probability bounds and exact fixed-mean moment feasibility",
+  "independent_lp_cases": 576,
+  "illustrative_second_moment_envelope": [
+    "23/64",
+    "13/32"
+  ],
+  "primary_reference": "https://pubsonline.informs.org/doi/abs/10.1287/moor.13.4.581"
+}

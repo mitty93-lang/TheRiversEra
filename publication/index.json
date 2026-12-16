@@ -3845,6 +3845,21 @@
       "sha256": "32cbb03bbf41549f75121e444f62a3736df2dd58beb040a7226897fed76f7aa8",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITMASSBOX-001",
+      "name": "OrbitMassBox",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip",
+      "project_page": "projects/orbitmassbox/README.md",
+      "version_page": "releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0/README.md",
+      "evidence": "Certifies exact finite-support moment feasibility under simultaneous atomwise mass bounds.",
+      "tests": 5,
+      "artifact_commit": "09e47fa0f3a84da931f67e6bd0e40632fd27ca1f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/09e47fa0f3a84da931f67e6bd0e40632fd27ca1f/releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip",
+      "sha256": "7ed5b2b9a60c8b7f65ea39969992448e20b77ae9ee21a18cb89a890c73f096df",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

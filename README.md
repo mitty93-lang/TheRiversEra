@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitChargeCap v0.1.0](releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0/README.md) Compute minimum storage under step-specific charging limits and disruption recovery times. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip).
+**Latest release:** [OrbitMassBox v0.1.0](releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0/README.md) Certify mass-and-moment feasibility under simultaneous finite atom bounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/09e47fa0f3a84da931f67e6bd0e40632fd27ca1f/releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip).
+
+**Previous release:** [OrbitChargeCap v0.1.0](releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0/README.md) Compute minimum storage under step-specific charging limits and disruption recovery times. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip).
 
 **Previous release:** [BellJointFrame v0.1.0](releases/RE-QUANTUM-BELLJOINTFRAME-001/v0.1.0/README.md) Compare joint and separated flag-optimal Pauli frames on two independent modeled links. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1/releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip).
 
@@ -122,6 +124,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitMassBox](projects/orbitmassbox/README.md) | Certifies exact finite-support moment feasibility under simultaneous atomwise mass bounds. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/09e47fa0f3a84da931f67e6bd0e40632fd27ca1f/releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip) |
 | [BellJointFrame](projects/belljointframe/README.md) | Proves when joint classical flags beat all separated Pauli frame policies for two independent synthetic links. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLJOINTFRAME-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1/releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip) |
 | [OrbitMultiBand](projects/orbitmultiband/README.md) | Certifies sharp second moments for up to eight prescribed-mass bands via rational clamping and secant allocation. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMULTIBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/124c20f513081fcc6575d5f5e139dcebacbdbb25/releases/RE-SPACE-ORBITMULTIBAND-001/OrbitMultiBand-v0.1.0.zip) |
 | [BellEraseBudget](projects/bellerasebudget/README.md) | Finds sharp deterministic Pauli recovery guarantees under observed, bounded-mass correlated flag erasures. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLERASEBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3aa283ac1b6602da826fdb119df764ee4a3e75c1/releases/RE-QUANTUM-BELLERASEBUDGET-001/BellEraseBudget-v0.1.0.zip) |
@@ -258,7 +261,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (254 entries)</summary>
+<summary>Expand complete project directory (255 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -565,6 +568,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [BellEraseBudget](projects/bellerasebudget/README.md) | Finds sharp deterministic Pauli recovery guarantees under observed, bounded-mass correlated flag erasures. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLERASEBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3aa283ac1b6602da826fdb119df764ee4a3e75c1/releases/RE-QUANTUM-BELLERASEBUDGET-001/BellEraseBudget-v0.1.0.zip) |
 | [OrbitMultiBand](projects/orbitmultiband/README.md) | Certifies sharp second moments for up to eight prescribed-mass bands via rational clamping and secant allocation. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMULTIBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/124c20f513081fcc6575d5f5e139dcebacbdbb25/releases/RE-SPACE-ORBITMULTIBAND-001/OrbitMultiBand-v0.1.0.zip) |
 | [BellJointFrame](projects/belljointframe/README.md) | Proves when joint classical flags beat all separated Pauli frame policies for two independent synthetic links. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLJOINTFRAME-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1/releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip) |
+| [OrbitMassBox](projects/orbitmassbox/README.md) | Certifies exact finite-support moment feasibility under simultaneous atomwise mass bounds. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITMASSBOX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/09e47fa0f3a84da931f67e6bd0e40632fd27ca1f/releases/RE-SPACE-ORBITMASSBOX-001/OrbitMassBox-v0.1.0.zip) |
 
 </details>
 

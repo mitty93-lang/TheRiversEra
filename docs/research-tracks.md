@@ -111,6 +111,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [BellJointFrame](../projects/belljointframe/README.md) extends BellFlag to exact joint-versus-separated frame choice for independent cascaded links.
 
+[OrbitMassBox](../projects/orbitmassbox/README.md) extends the moment programme to finite variable masses with explicit per-atom upper and lower bounds.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
