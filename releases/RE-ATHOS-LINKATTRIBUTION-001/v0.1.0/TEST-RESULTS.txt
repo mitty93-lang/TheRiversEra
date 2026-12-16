@@ -1,0 +1,6 @@
+test_exact_independent_convolution_grid (test_linkattribution.Forward.test_exact_independent_convolution_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.458s
+
+OK

@@ -1,0 +1,85 @@
+{
+  "unique": false,
+  "components": [
+    {
+      "minimum": {
+        "probability": "0",
+        "witness": [
+          "0",
+          "3/4",
+          "0",
+          "1/4"
+        ]
+      },
+      "maximum": {
+        "probability": "3/4",
+        "witness": [
+          "3/4",
+          "0",
+          "1/4",
+          "0"
+        ]
+      }
+    },
+    {
+      "minimum": {
+        "probability": "0",
+        "witness": [
+          "3/4",
+          "0",
+          "0",
+          "1/4"
+        ]
+      },
+      "maximum": {
+        "probability": "3/4",
+        "witness": [
+          "0",
+          "3/4",
+          "1/4",
+          "0"
+        ]
+      }
+    },
+    {
+      "minimum": {
+        "probability": "0",
+        "witness": [
+          "0",
+          "3/4",
+          "0",
+          "1/4"
+        ]
+      },
+      "maximum": {
+        "probability": "1/4",
+        "witness": [
+          "3/4",
+          "0",
+          "1/4",
+          "0"
+        ]
+      }
+    },
+    {
+      "minimum": {
+        "probability": "0",
+        "witness": [
+          "0",
+          "3/4",
+          "1/4",
+          "0"
+        ]
+      },
+      "maximum": {
+        "probability": "1/4",
+        "witness": [
+          "3/4",
+          "0",
+          "0",
+          "1/4"
+        ]
+      }
+    }
+  ]
+}
