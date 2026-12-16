@@ -371,3 +371,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [LinkAttribution](projects/linkattribution/README.md): Derives sharp feasible Bell weights after a known simulated link convolution, including singular cases. Independently verified 1225 forward grid pairs and exact witnesses.
 
 - **OrbitExposure v0.1.0**. Count survivable outage starts at every duration for a finite energy schedule. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/710812990957695f6b1b852a9c3c00b20a2f09d9/releases/RE-ATHOS-ORBIT-EXPOSURE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/710812990957695f6b1b852a9c3c00b20a2f09d9/releases/RE-ATHOS-ORBIT-EXPOSURE-001/OrbitExposure-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-EXPOSURE-001-v0.1.0.json).
+
+- [ServiceRestore](projects/servicerestore/README.md): Optimizes discrete temporary service schedules while preserving terminal reserve in a modeled orbital energy system. Independently checked 162 exhaustive scenarios.

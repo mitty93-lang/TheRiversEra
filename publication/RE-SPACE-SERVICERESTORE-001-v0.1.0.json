@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-SPACE-SERVICERESTORE-001",
+  "name": "ServiceRestore",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-SERVICERESTORE-001/v0.1.0",
+  "archive": "releases/RE-SPACE-SERVICERESTORE-001/ServiceRestore-v0.1.0.zip",
+  "project_page": "projects/servicerestore/README.md",
+  "version_page": "releases/RE-SPACE-SERVICERESTORE-001/v0.1.0/README.md",
+  "evidence": "Optimizes discrete temporary service schedules while preserving terminal reserve in a modeled orbital energy system. Independently checked 162 exhaustive scenarios.",
+  "tests": 2,
+  "artifact_commit": "a980548614360c171bbdb2a0aa5e89e8717483ed",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a980548614360c171bbdb2a0aa5e89e8717483ed/releases/RE-SPACE-SERVICERESTORE-001/ServiceRestore-v0.1.0.zip",
+  "sha256": "7dc9b633e6b6e80b2d82a5a9864033c33d5bef590825070e57afe16c29713e6d",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-15T23:50:00Z",
+  "archive_bytes": 6366,
+  "expected_parent": "b18ce3708b71794711cebcdc5e5dbcdb210b6161"
+}
