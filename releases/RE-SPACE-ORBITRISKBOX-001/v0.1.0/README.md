@@ -1,0 +1,13 @@
+# OrbitRiskBox v0.1.0
+
+Exact rational certificates for a two-dimensional region of globally shared transition parameters in a declared orbital storage shortfall model. Each affine transition weight uses the same pair (p,q) throughout a run. The first shortfall is absorbing for the risk calculation. The method accepts up to three transitions, with at most 12 states, 80 outcomes and five subdivision levels. It validates affine normalization and valid probabilities at every box corner, sufficient throughout the rectangle because probabilities are affine. It does not infer a real parameter distribution.
+
+The complement of the surviving probability mass gives a bivariate power polynomial of total degree at most three. Elevate each coordinate to Bernstein degree three on the same rational box. Since the tensor product of the nonnegative basis forms a partition of unity, the smallest and largest control values enclose the entire box. A box is within the cap if its upper bound is at most the cap; it is above the cap if its lower bound is strictly greater. Otherwise split both nondegenerate axes or report unresolved at the configured depth. Subdivision tightens these bounds by convex combinations. Safe area plus unresolved area is an upper bound on the cap-meeting area; safe area alone is a lower bound. Shared boundaries do not affect area; a zero-area result alone does not imply emptiness. These are area certificates, not parameter probabilities or exact boundary coordinates.
+
+The synthetic model's two-transition shortfall probability is pq. With a cap of 1/4 on the unit square, independent integration of min(1,1/(4p)) gives the true area 1/4 + log(4)/4. At depth five the rational certificate is [295/512,637/1024] with unresolved area 47/1024 and 130 reported boxes. The independent qualification propagates actual path weights numerically but with exact rational arithmetic across 600 models, horizons, capacities and boxes; it checks polynomial identities at sampled points, enclosure, strict exclusion and nested refinement. A degenerate equality point and invalid affine probability are also tested.
+
+Method reference: Mourrain, Rouillier and Roy, [The Bernstein Basis and Real Root Isolation](https://library.slmath.org/books/Book52/files/24roy.pdf), for the one-dimensional basis. The tensor product is justified above; this code does not implement general root isolation. All input examples are synthetic. This is not a hardware or flight-operations qualification.
+
+After extraction, run `python -B -I orbitriskbox.py EXAMPLE.json` and `python -B -m unittest -v`. Standard library only.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. MIT.

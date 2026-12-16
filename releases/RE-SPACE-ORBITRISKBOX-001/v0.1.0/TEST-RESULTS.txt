@@ -1,0 +1,10 @@
+test_actual_packaged_cli (test_orbitriskbox.Qualification.test_actual_packaged_cli) ... ok
+test_cross_term_and_nonempty_unresolved (test_orbitriskbox.Qualification.test_cross_term_and_nonempty_unresolved) ... ok
+test_independent_exact_paths_and_refinement (test_orbitriskbox.Qualification.test_independent_exact_paths_and_refinement) ... ok
+test_nonphysical_corner_rejected (test_orbitriskbox.Qualification.test_nonphysical_corner_rejected) ... ok
+test_singleton_boundary (test_orbitriskbox.Qualification.test_singleton_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.879s
+
+OK
