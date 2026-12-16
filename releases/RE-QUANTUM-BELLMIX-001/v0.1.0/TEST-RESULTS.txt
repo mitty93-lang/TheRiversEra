@@ -1,0 +1,10 @@
+test_actual_cli (test_bellmix.Qualification.test_actual_cli) ... ok
+test_independent_exact_statevector_inequalities (test_bellmix.Qualification.test_independent_exact_statevector_inequalities) ... ok
+test_invalid_flag_bound (test_bellmix.Qualification.test_invalid_flag_bound) ... ok
+test_mixing_improves_global_deterministic_worst (test_bellmix.Qualification.test_mixing_improves_global_deterministic_worst) ... ok
+test_single_identity (test_bellmix.Qualification.test_single_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.428s
+
+OK
