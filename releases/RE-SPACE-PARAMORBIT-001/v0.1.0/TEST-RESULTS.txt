@@ -1,0 +1,2 @@
+PASS: four extracted tests, including exact isolated CLI output and rejection.
+PASS: 2,025 independent weighted-path cases with separate exact interpolation and extrema.

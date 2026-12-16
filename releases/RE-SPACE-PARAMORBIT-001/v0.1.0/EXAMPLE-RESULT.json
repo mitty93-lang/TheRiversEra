@@ -1,0 +1,34 @@
+{
+  "by_step_polynomial": [
+    "0",
+    "1",
+    "0",
+    "-1"
+  ],
+  "by_step_risk": {
+    "maximum": "1",
+    "maximum_p_by_step": [
+      "1",
+      "0"
+    ],
+    "minimum": "0",
+    "minimum_p_by_step": [
+      "0",
+      "0"
+    ]
+  },
+  "fixed_polynomial": [
+    "0",
+    "1",
+    "-1"
+  ],
+  "fixed_risk": {
+    "maximum": "1/4",
+    "maximum_p": "1/2",
+    "minimum": "0",
+    "minimum_p": "0"
+  },
+  "interior_stationary_p": "1/2",
+  "steps": 2,
+  "upper_relaxation_gap": "3/4"
+}
