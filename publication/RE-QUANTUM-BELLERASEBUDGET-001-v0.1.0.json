@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-QUANTUM-BELLERASEBUDGET-001",
+  "name": "BellEraseBudget",
+  "version": "0.1.0",
+  "source": "releases/RE-QUANTUM-BELLERASEBUDGET-001/v0.1.0",
+  "archive": "releases/RE-QUANTUM-BELLERASEBUDGET-001/BellEraseBudget-v0.1.0.zip",
+  "project_page": "projects/bellerasebudget/README.md",
+  "version_page": "releases/RE-QUANTUM-BELLERASEBUDGET-001/v0.1.0/README.md",
+  "evidence": "Finds sharp deterministic Pauli recovery guarantees under observed, bounded-mass correlated flag erasures.",
+  "tests": 5,
+  "artifact_commit": "3aa283ac1b6602da826fdb119df764ee4a3e75c1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3aa283ac1b6602da826fdb119df764ee4a3e75c1/releases/RE-QUANTUM-BELLERASEBUDGET-001/BellEraseBudget-v0.1.0.zip",
+  "sha256": "7c24e369fcaeef30153bbc5676112ac1105bbb52065f62b3a4e1449ae6c38f7f",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T17:50:00Z",
+  "archive_bytes": 8532,
+  "expected_parent": "4e675e2d7f26a6adfc7dffce5fec59d94eb2ad60",
+  "scope": "Ordinary quantum information programme: robust deterministic Pauli recovery under budgeted correlated flag loss",
+  "independent_case_count": 24,
+  "synthetic_worst_fidelities": [
+    "31/50",
+    "9/20",
+    "1/2"
+  ],
+  "primary_reference": "https://doi.org/10.1103/PhysRevLett.70.1895"
+}
