@@ -1,0 +1,7 @@
+test_cli (test_tail_covariance.Cases.test_cli) ... ok
+test_independent_slicing (test_tail_covariance.Cases.test_independent_slicing) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.361s
+
+OK

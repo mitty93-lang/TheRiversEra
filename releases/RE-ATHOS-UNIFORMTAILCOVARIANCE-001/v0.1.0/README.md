@@ -1,0 +1,8 @@
+# UniformTailCovariance v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC · MIT.
+
+UniformTailContributors computes conditional component means when a synthetic sum exceeds a threshold. This extension measures whether two previously independent components still vary independently in the exceeding group. With three independent unit uniforms and a total above 2 (probability 1/6), two distinct coordinates have covariance −1/80, versus zero before selection. Covariance here is a second-moment descriptor, not a causal link or general statement about every distribution.
+
+Reflect about upper endpoints to obtain a lower simplex clipped by independent uniform box faces. After translating a subset of crossed faces, the unrestricted simplex with intercept q has volume V=q^n/n!, single-coordinate first integral M=q^(n+1)/(n+1)!, and distinct-coordinate product integral Q=q^(n+2)/(n+2)!. These monomial formulas follow by successive coordinate integration over a simplex (integrating one more degree increases the factorial denominator). For shifts x and y, the restored product integral is Q+(x+y)M+xyV. Inclusion-exclusion yields the first and mixed moments; divide by the conditioned volume and subtract the product of the conditioned means. Reflecting both coordinates does not change covariance. An almost-sure event preserves the original zero covariance; null events return undefined.
+
+An independent direct-slice oracle integrates the probability, the two first moments and the mixed moment via exact piecewise cubic quadrature in two dimensions, checking 1,275 translated cases plus the separate three-input CLI example. Exact fractions and bounded dimension; no hardware, operations, empirical or mission claims.
