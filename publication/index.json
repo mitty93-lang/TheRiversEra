@@ -3530,6 +3530,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9fce5cb4253c2c766c9b01f046bf127553dec75b/releases/RE-SPACE-ORBITRISKBOX-001/OrbitRiskBox-v0.1.0.zip",
       "sha256": "56d1fc74a28d0d5e75b57e2ad5ba5e4beb1fba270ba07a7176c9dc93ab87de4a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-OVERLAPSIGNALCOST-001",
+      "name": "OverlapSignalCost",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-OVERLAPSIGNALCOST-001/v0.1.0",
+      "archive": "releases/RE-SPACE-OVERLAPSIGNALCOST-001/OverlapSignalCost-v0.1.0.zip",
+      "project_page": "projects/overlapsignalcost/README.md",
+      "version_page": "releases/RE-SPACE-OVERLAPSIGNALCOST-001/v0.1.0/README.md",
+      "evidence": "Certifies costed adaptive menus when multiple labels are possible for each fixed profile, with an exact whole-policy oracle.",
+      "tests": 5,
+      "artifact_commit": "4ea9a03ecb04a15ddc1a1688c0326eb938922993",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ea9a03ecb04a15ddc1a1688c0326eb938922993/releases/RE-SPACE-OVERLAPSIGNALCOST-001/OverlapSignalCost-v0.1.0.zip",
+      "sha256": "0762a08ca3264bc1af2138936662bb8686b3960d4d3a68e847c4b94fd8dac8a9",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
