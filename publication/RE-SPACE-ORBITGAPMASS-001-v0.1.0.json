@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-SPACE-ORBITGAPMASS-001",
+  "name": "OrbitGapMass",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITGAPMASS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITGAPMASS-001/OrbitGapMass-v0.1.0.zip",
+  "project_page": "projects/orbitgapmass/README.md",
+  "version_page": "releases/RE-SPACE-ORBITGAPMASS-001/v0.1.0/README.md",
+  "evidence": "Certifies the attainable second-moment envelope under disconnected parameter support and fixed band mass.",
+  "tests": 5,
+  "artifact_commit": "ea59f5d0aaa17fc1e46aee7de9d2209628ccd28d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ea59f5d0aaa17fc1e46aee7de9d2209628ccd28d/releases/RE-SPACE-ORBITGAPMASS-001/OrbitGapMass-v0.1.0.zip",
+  "sha256": "28e620ec67868a5148e10a5090bd90430e55b561c8f72841b008c32f8c227945",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T17:40:07Z",
+  "archive_bytes": 9542,
+  "expected_parent": "f44483683eb9a42026a582992acd8119c067d042",
+  "scope": "ATHOS orbital storage mathematics: disconnected parameter support with fixed branch mass and exact moment feasibility",
+  "independent_lp_cases": 324,
+  "illustrative_second_moment_envelope": [
+    "5/16",
+    "1/2"
+  ],
+  "primary_reference": "https://doi.org/10.1080/00029890.2000.12005203"
+}

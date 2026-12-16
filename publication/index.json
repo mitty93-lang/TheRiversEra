@@ -3755,6 +3755,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77bda8ae9b19e6e2deeb56548f6a21bbb97697d0/releases/RE-QUANTUM-BELLSIMPLEX-001/BellSimplex-v0.1.0.zip",
       "sha256": "149cdddecdb7c1e95ab1de9182be4b6a4f27e952d813fe57c5b00630c72aeaee",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITGAPMASS-001",
+      "name": "OrbitGapMass",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITGAPMASS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITGAPMASS-001/OrbitGapMass-v0.1.0.zip",
+      "project_page": "projects/orbitgapmass/README.md",
+      "version_page": "releases/RE-SPACE-ORBITGAPMASS-001/v0.1.0/README.md",
+      "evidence": "Certifies the attainable second-moment envelope under disconnected parameter support and fixed band mass.",
+      "tests": 5,
+      "artifact_commit": "ea59f5d0aaa17fc1e46aee7de9d2209628ccd28d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ea59f5d0aaa17fc1e46aee7de9d2209628ccd28d/releases/RE-SPACE-ORBITGAPMASS-001/OrbitGapMass-v0.1.0.zip",
+      "sha256": "28e620ec67868a5148e10a5090bd90430e55b561c8f72841b008c32f8c227945",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

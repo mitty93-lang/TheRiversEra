@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [BellSimplex v0.1.0](releases/RE-QUANTUM-BELLSIMPLEX-001/v0.1.0/README.md) Optimize worst-state fidelity over unrestricted Pauli policy mixtures. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77bda8ae9b19e6e2deeb56548f6a21bbb97697d0/releases/RE-QUANTUM-BELLSIMPLEX-001/BellSimplex-v0.1.0.zip).
+**Latest release:** [OrbitGapMass v0.1.0](releases/RE-SPACE-ORBITGAPMASS-001/v0.1.0/README.md) Certify attainable moments when a shared parameter lies on disconnected bands. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ea59f5d0aaa17fc1e46aee7de9d2209628ccd28d/releases/RE-SPACE-ORBITGAPMASS-001/OrbitGapMass-v0.1.0.zip).
+
+**Previous release:** [BellSimplex v0.1.0](releases/RE-QUANTUM-BELLSIMPLEX-001/v0.1.0/README.md) Optimize worst-state fidelity over unrestricted Pauli policy mixtures. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77bda8ae9b19e6e2deeb56548f6a21bbb97697d0/releases/RE-QUANTUM-BELLSIMPLEX-001/BellSimplex-v0.1.0.zip).
 
 **Previous release:** [OrbitTailMoment v0.1.0](releases/RE-SPACE-ORBITTAILMOMENT-001/v0.1.0/README.md) Certify the exact upper tail of a shared parameter given two moments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/af6740f84d547c2eada5f92a52667e56a45b6e20/releases/RE-SPACE-ORBITTAILMOMENT-001/OrbitTailMoment-v0.1.0.zip).
 
@@ -110,6 +112,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitGapMass](projects/orbitgapmass/README.md) | Certifies the attainable second-moment envelope under disconnected parameter support and fixed band mass. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITGAPMASS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ea59f5d0aaa17fc1e46aee7de9d2209628ccd28d/releases/RE-SPACE-ORBITGAPMASS-001/OrbitGapMass-v0.1.0.zip) |
 | [BellSimplex](projects/bellsimplex/README.md) | Finds exact worst-state fidelity over unrestricted Pauli policy mixtures and gives an attained three-policy witness. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLSIMPLEX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77bda8ae9b19e6e2deeb56548f6a21bbb97697d0/releases/RE-QUANTUM-BELLSIMPLEX-001/BellSimplex-v0.1.0.zip) |
 | [OrbitTailMoment](projects/orbittailmoment/README.md) | Certifies the exact worst-case inclusive parameter tail over all bounded laws with two declared raw moments. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITTAILMOMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/af6740f84d547c2eada5f92a52667e56a45b6e20/releases/RE-SPACE-ORBITTAILMOMENT-001/OrbitTailMoment-v0.1.0.zip) |
 | [BellMix](projects/bellmix/README.md) | Finds exact worst-state fidelity over two-policy Pauli recovery mixtures using rational axis intersections. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLMIX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ec5b51da8c6ca1a1ab5d673a685460a70ba6fc1f/releases/RE-QUANTUM-BELLMIX-001/BellMix-v0.1.0.zip) |
@@ -242,7 +245,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (248 entries)</summary>
+<summary>Expand complete project directory (249 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -543,6 +546,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [BellMix](projects/bellmix/README.md) | Finds exact worst-state fidelity over two-policy Pauli recovery mixtures using rational axis intersections. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLMIX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ec5b51da8c6ca1a1ab5d673a685460a70ba6fc1f/releases/RE-QUANTUM-BELLMIX-001/BellMix-v0.1.0.zip) |
 | [OrbitTailMoment](projects/orbittailmoment/README.md) | Certifies the exact worst-case inclusive parameter tail over all bounded laws with two declared raw moments. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITTAILMOMENT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/af6740f84d547c2eada5f92a52667e56a45b6e20/releases/RE-SPACE-ORBITTAILMOMENT-001/OrbitTailMoment-v0.1.0.zip) |
 | [BellSimplex](projects/bellsimplex/README.md) | Finds exact worst-state fidelity over unrestricted Pauli policy mixtures and gives an attained three-policy witness. | 5 tests | [v0.1.0](releases/RE-QUANTUM-BELLSIMPLEX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77bda8ae9b19e6e2deeb56548f6a21bbb97697d0/releases/RE-QUANTUM-BELLSIMPLEX-001/BellSimplex-v0.1.0.zip) |
+| [OrbitGapMass](projects/orbitgapmass/README.md) | Certifies the attainable second-moment envelope under disconnected parameter support and fixed band mass. | 5 tests | [v0.1.0](releases/RE-SPACE-ORBITGAPMASS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ea59f5d0aaa17fc1e46aee7de9d2209628ccd28d/releases/RE-SPACE-ORBITGAPMASS-001/OrbitGapMass-v0.1.0.zip) |
 
 </details>
 
