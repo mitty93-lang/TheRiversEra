@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTolerance v0.1.0](releases/RE-ATHOS-ORBIT-TOLERANCE-001/v0.1.0/README.md) Find the longest generation outage guaranteed survivable at every start and a shortest failing interval. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/OrbitTolerance-v0.1.0.zip).
+**Latest release:** [OrbitExposure v0.1.0](releases/RE-ATHOS-ORBIT-EXPOSURE-001/v0.1.0/README.md) Count survivable outage starts at every duration for a finite energy schedule. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/710812990957695f6b1b852a9c3c00b20a2f09d9/releases/RE-ATHOS-ORBIT-EXPOSURE-001/OrbitExposure-v0.1.0.zip).
+
+**Previous release:** [OrbitTolerance v0.1.0](releases/RE-ATHOS-ORBIT-TOLERANCE-001/v0.1.0/README.md) Find the longest generation outage guaranteed survivable at every start and a shortest failing interval. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/OrbitTolerance-v0.1.0.zip).
 
 **Previous release:** [OrbitSpan v0.1.0](releases/RE-ATHOS-ORBIT-SPAN-001/v0.1.0/README.md) Size finite storage and initial reserve for a contiguous generation outage of prescribed length. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/OrbitSpan-v0.1.0.zip).
 
@@ -112,10 +114,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (184 entries)</summary>
+<summary>Expand complete project directory (185 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitExposure](projects/orbitexposure/README.md) | Count survivable outage starts at every duration for a finite energy schedule. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-EXPOSURE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/710812990957695f6b1b852a9c3c00b20a2f09d9/releases/RE-ATHOS-ORBIT-EXPOSURE-001/OrbitExposure-v0.1.0.zip) |
 | [OrbitTolerance](projects/orbittolerance/README.md) | Find the longest generation outage guaranteed survivable at every start and a shortest failing interval. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-TOLERANCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/OrbitTolerance-v0.1.0.zip) |
 | [OrbitSpan](projects/orbitspan/README.md) | Size finite storage and initial reserve for a contiguous generation outage of prescribed length. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SPAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/OrbitSpan-v0.1.0.zip) |
 | [OrbitSpill](projects/orbitspill/README.md) | Size both starting reserve and finite storage capacity for loss of any single generation step. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SPILL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e51789b1c2151e443f887d891d0ea638904fd81c/releases/RE-ATHOS-ORBIT-SPILL-001/OrbitSpill-v0.1.0.zip) |
@@ -383,3 +386,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitSpan v0.1.0**. Size finite storage and initial reserve for a contiguous generation outage of prescribed length. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73b1f29712f71cbeb9cb6a4be59281bc81f04e89/releases/RE-ATHOS-ORBIT-SPAN-001/OrbitSpan-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SPAN-001-v0.1.0.json).
 
 - **OrbitTolerance v0.1.0**. Find the longest generation outage guaranteed survivable at every start and a shortest failing interval. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cd3f7acf1beea62e839a30d777e549808cf0014/releases/RE-ATHOS-ORBIT-TOLERANCE-001/OrbitTolerance-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-TOLERANCE-001-v0.1.0.json).
+
+- **OrbitExposure v0.1.0**. Count survivable outage starts at every duration for a finite energy schedule. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/710812990957695f6b1b852a9c3c00b20a2f09d9/releases/RE-ATHOS-ORBIT-EXPOSURE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/710812990957695f6b1b852a9c3c00b20a2f09d9/releases/RE-ATHOS-ORBIT-EXPOSURE-001/OrbitExposure-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-EXPOSURE-001-v0.1.0.json).

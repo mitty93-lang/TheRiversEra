@@ -369,3 +369,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [SwitchJournal](projects/switchjournal/README.md): Persists assistive draft approval and undo in a local revision-bound journal. Tested 20 concurrent approval races and separate Unicode CLI restart workflows.
 
 - [LinkAttribution](projects/linkattribution/README.md): Derives sharp feasible Bell weights after a known simulated link convolution, including singular cases. Independently verified 1225 forward grid pairs and exact witnesses.
+
+- **OrbitExposure v0.1.0**. Count survivable outage starts at every duration for a finite energy schedule. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/710812990957695f6b1b852a9c3c00b20a2f09d9/releases/RE-ATHOS-ORBIT-EXPOSURE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/710812990957695f6b1b852a9c3c00b20a2f09d9/releases/RE-ATHOS-ORBIT-EXPOSURE-001/OrbitExposure-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-EXPOSURE-001-v0.1.0.json).

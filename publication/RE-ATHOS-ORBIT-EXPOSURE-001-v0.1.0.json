@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-EXPOSURE-001",
+  "version": "0.1.0",
+  "name": "OrbitExposure",
+  "source": "releases/RE-ATHOS-ORBIT-EXPOSURE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-EXPOSURE-001/OrbitExposure-v0.1.0.zip",
+  "project_page": "projects/orbitexposure/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-EXPOSURE-001/v0.1.0/README.md",
+  "evidence": "Count survivable outage starts at every duration for a finite energy schedule.",
+  "tests": 4,
+  "artifact_commit": "710812990957695f6b1b852a9c3c00b20a2f09d9",
+  "sha256": "43fe186a0643f47bc968f6967ee85789b5022fb95b135a2491947e3890873aa3",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/710812990957695f6b1b852a9c3c00b20a2f09d9/releases/RE-ATHOS-ORBIT-EXPOSURE-001/OrbitExposure-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 9556
+}
