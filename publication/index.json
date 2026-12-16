@@ -3425,6 +3425,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afafbdcb72d06644d7a901dcca12fc8eebd59a03/releases/RE-SPACE-AMBIGUQUOTA-001/AmbiguQuota-v0.1.0.zip",
       "sha256": "1e7af430b17211c84b8e98cdc54b70b31e5db1886101df2a057f05612d00116e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-CUBICORBIT-001",
+      "name": "CubicOrbit",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-CUBICORBIT-001/v0.1.0",
+      "archive": "releases/RE-SPACE-CUBICORBIT-001/CubicOrbit-v0.1.0.zip",
+      "project_page": "projects/cubicorbit/README.md",
+      "version_page": "releases/RE-SPACE-CUBICORBIT-001/v0.1.0/README.md",
+      "evidence": "Certifies rational bounds on first-shortfall extrema for up to three orbital transitions by subdividing Bernstein controls; 1,200 independent path cases.",
+      "tests": 4,
+      "artifact_commit": "48e20389b37dd256b5e610a7d0e46d2113cc3397",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/48e20389b37dd256b5e610a7d0e46d2113cc3397/releases/RE-SPACE-CUBICORBIT-001/CubicOrbit-v0.1.0.zip",
+      "sha256": "b2081f3a016a889f796624bae5409e7df8f1dc9afe414c3cdb789dcd3cd49932",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

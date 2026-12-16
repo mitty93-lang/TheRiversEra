@@ -1,0 +1,27 @@
+{
+  "project_id": "RE-SPACE-CUBICORBIT-001",
+  "name": "CubicOrbit",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-CUBICORBIT-001/v0.1.0",
+  "archive": "releases/RE-SPACE-CUBICORBIT-001/CubicOrbit-v0.1.0.zip",
+  "project_page": "projects/cubicorbit/README.md",
+  "version_page": "releases/RE-SPACE-CUBICORBIT-001/v0.1.0/README.md",
+  "evidence": "Certifies rational bounds on first-shortfall extrema for up to three orbital transitions by subdividing Bernstein controls; 1,200 independent path cases.",
+  "tests": 4,
+  "artifact_commit": "48e20389b37dd256b5e610a7d0e46d2113cc3397",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/48e20389b37dd256b5e610a7d0e46d2113cc3397/releases/RE-SPACE-CUBICORBIT-001/CubicOrbit-v0.1.0.zip",
+  "sha256": "b2081f3a016a889f796624bae5409e7df8f1dc9afe414c3cdb789dcd3cd49932",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T12:40:07Z",
+  "archive_bytes": 8974,
+  "expected_parent": "68fd0551e479a6ac3c94c79fead69dcb4d4f4f7c",
+  "scope": "ATHOS orbital storage mathematics: certified cubic risk enclosures for one fixed shared scalar",
+  "independent_weighted_path_cases": 1200,
+  "illustrative_maximum_enclosure": [
+    "2485485/16777216",
+    "1242771/8388608"
+  ],
+  "illustrative_exact_enclosure_width": "57/16777216",
+  "sample_maximum_p": "171/256",
+  "primary_reference": "https://doi.org/10.1016/j.cagd.2012.03.001"
+}
