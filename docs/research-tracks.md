@@ -47,6 +47,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [CommonQuota](../projects/commonquota/README.md) keeps hard quotas under unpredictable profile switching by certifying one common fixed schedule.
 
+[OrbitSwitchRisk](../projects/orbitswitchrisk/README.md) computes finite-horizon first-shortfall probabilities under a fully specified stochastic switching law, separate from worst-case sizing and optional-work menus.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

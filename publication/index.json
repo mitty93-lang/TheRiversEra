@@ -3275,6 +3275,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bbbd35026066135925f3fb7d23bf7be8dcc091b/releases/RE-SPACE-COMMONQUOTA-001/CommonQuota-v0.1.0.zip",
       "sha256": "e6a4ab5a7e64b16b0254e167fbd3aa843d94c42f7032cb906efdc52096354499",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITSWITCHRISK-001",
+      "name": "OrbitSwitchRisk",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITSWITCHRISK-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITSWITCHRISK-001/OrbitSwitchRisk-v0.1.0.zip",
+      "project_page": "projects/orbitswitchrisk/README.md",
+      "version_page": "releases/RE-SPACE-ORBITSWITCHRISK-001/v0.1.0/README.md",
+      "evidence": "Exact first-shortfall probability for declared stochastic orbital profile switches; independently verified over 9,144 weighted histories.",
+      "tests": 4,
+      "artifact_commit": "1206c82d6fc03f0e0fba4f9e0fe28dc2735a0f68",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1206c82d6fc03f0e0fba4f9e0fe28dc2735a0f68/releases/RE-SPACE-ORBITSWITCHRISK-001/OrbitSwitchRisk-v0.1.0.zip",
+      "sha256": "19ad9299e2167e8640f496038e56b5c7195cda8a532b064ec9b89508c039f868",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
