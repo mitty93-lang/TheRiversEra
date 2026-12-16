@@ -109,6 +109,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitMultiBand](../projects/orbitmultiband/README.md) extends OrbitGapMass to multiple bands using clipped common means and greedy endpoint mixtures.
 
+[BellJointFrame](../projects/belljointframe/README.md) extends BellFlag to exact joint-versus-separated frame choice for independent cascaded links.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

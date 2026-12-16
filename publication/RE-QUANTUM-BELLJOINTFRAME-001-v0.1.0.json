@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-QUANTUM-BELLJOINTFRAME-001",
+  "name": "BellJointFrame",
+  "version": "0.1.0",
+  "source": "releases/RE-QUANTUM-BELLJOINTFRAME-001/v0.1.0",
+  "archive": "releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip",
+  "project_page": "projects/belljointframe/README.md",
+  "version_page": "releases/RE-QUANTUM-BELLJOINTFRAME-001/v0.1.0/README.md",
+  "evidence": "Proves when joint classical flags beat all separated Pauli frame policies for two independent synthetic links.",
+  "tests": 5,
+  "artifact_commit": "347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347caa7c1c724b2bcad8ceddb1b8f0039e7d15a1/releases/RE-QUANTUM-BELLJOINTFRAME-001/BellJointFrame-v0.1.0.zip",
+  "sha256": "19d0e9fecf6aa916a1290c8933ddb152ec2b51847f7acb089547df252be8a6c3",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T18:20:00Z",
+  "archive_bytes": 8431,
+  "expected_parent": "d7d52c7d8ad5cff2646e969ec6a67855696ad61c",
+  "scope": "Ordinary quantum information programme: joint flag-pair and separated Pauli recovery for independent synthetic links",
+  "independent_case_count": 24,
+  "synthetic_mean_fidelities": [
+    "727/1395",
+    "724/1395"
+  ],
+  "primary_reference": "https://doi.org/10.1103/PhysRevLett.70.1895"
+}
