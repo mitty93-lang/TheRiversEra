@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitContinuumMoment v0.1.0](releases/RE-SPACE-ORBITCONTINUUMMOMENT-001/v0.1.0/README.md) Find sharp continuum-law expected shortfall for cubic risk and known moments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2c1948429d122f4c392d3ac1f02aede5902e6d35/releases/RE-SPACE-ORBITCONTINUUMMOMENT-001/OrbitContinuumMoment-v0.1.0.zip).
+**Latest release:** [OrbitRecovery v0.1.0](releases/RE-ATHOS-ORBIT-RECOVERY-001/v0.1.0/README.md) Size storage for weighted generation disruptions separated by a required number of normal steps. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aead6d7a73b9ce42dc7562a46b9f49efeb5ade45/releases/RE-ATHOS-ORBIT-RECOVERY-001/OrbitRecovery-v0.1.0.zip).
+
+**Previous release:** [OrbitContinuumMoment v0.1.0](releases/RE-SPACE-ORBITCONTINUUMMOMENT-001/v0.1.0/README.md) Find sharp continuum-law expected shortfall for cubic risk and known moments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2c1948429d122f4c392d3ac1f02aede5902e6d35/releases/RE-SPACE-ORBITCONTINUUMMOMENT-001/OrbitContinuumMoment-v0.1.0.zip).
 
 **Previous release:** [BellFlag v0.1.0](releases/RE-QUANTUM-BELLFLAG-001/v0.1.0/README.md) Compare exact qubit fidelity with and without classical recovery flags. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0064339189852e33e547a2480f09c1adc446184/releases/RE-QUANTUM-BELLFLAG-001/BellFlag-v0.1.0.zip).
 
@@ -231,10 +233,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (244 entries)</summary>
+<summary>Expand complete project directory (245 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitRecovery](projects/orbitrecovery/README.md) | Size storage for weighted generation disruptions separated by a required number of normal steps. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-RECOVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aead6d7a73b9ce42dc7562a46b9f49efeb5ade45/releases/RE-ATHOS-ORBIT-RECOVERY-001/OrbitRecovery-v0.1.0.zip) |
 | [OrbitBurst](projects/orbitburst/README.md) | Compute minimum storage and starting charge under a configurable maximum run of generation disruptions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-BURST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df5001051707a2399357e2d87bb77955ccda1b09/releases/RE-ATHOS-ORBIT-BURST-001/OrbitBurst-v0.1.0.zip) |
 | [OrbitCooldown](projects/orbitcooldown/README.md) | Size energy storage when any two generation disruptions must have at least one normal step between them. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-COOLDOWN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/08867208e008455640e5566f212bac349a664126/releases/RE-ATHOS-ORBIT-COOLDOWN-001/OrbitCooldown-v0.1.0.zip) |
 | [OrbitModes](projects/orbitmodes/README.md) | Size storage when each step admits several mutually exclusive levels of generation loss. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-MODES-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/831a6b174e0348409bfb86e718f9eb168b80004c/releases/RE-ATHOS-ORBIT-MODES-001/OrbitModes-v0.1.0.zip) |
@@ -589,3 +592,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitCooldown v0.1.0**. Size energy storage when any two generation disruptions must have at least one normal step between them. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/08867208e008455640e5566f212bac349a664126/releases/RE-ATHOS-ORBIT-COOLDOWN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/08867208e008455640e5566f212bac349a664126/releases/RE-ATHOS-ORBIT-COOLDOWN-001/OrbitCooldown-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-COOLDOWN-001-v0.1.0.json).
 
 - **OrbitBurst v0.1.0**. Compute minimum storage and starting charge under a configurable maximum run of generation disruptions. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/df5001051707a2399357e2d87bb77955ccda1b09/releases/RE-ATHOS-ORBIT-BURST-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df5001051707a2399357e2d87bb77955ccda1b09/releases/RE-ATHOS-ORBIT-BURST-001/OrbitBurst-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-BURST-001-v0.1.0.json).
+
+- **OrbitRecovery v0.1.0**. Size storage for weighted generation disruptions separated by a required number of normal steps. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/aead6d7a73b9ce42dc7562a46b9f49efeb5ade45/releases/RE-ATHOS-ORBIT-RECOVERY-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aead6d7a73b9ce42dc7562a46b9f49efeb5ade45/releases/RE-ATHOS-ORBIT-RECOVERY-001/OrbitRecovery-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-RECOVERY-001-v0.1.0.json).
