@@ -3197,6 +3197,21 @@
       "athos_scheduled_for": "2026-12-16T09:10:07Z",
       "archive_bytes": 8155,
       "expected_parent": "24391bb02c619891008beb50253af0a999beb123"
+    },
+    {
+      "project_id": "RE-SPACE-DUTYSLOT-001",
+      "name": "DutySlot",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-DUTYSLOT-001/v0.1.0",
+      "archive": "releases/RE-SPACE-DUTYSLOT-001/DutySlot-v0.1.0.zip",
+      "project_page": "projects/dutyslot/README.md",
+      "version_page": "releases/RE-SPACE-DUTYSLOT-001/v0.1.0/README.md",
+      "evidence": "Certifies optional work-window power while preserving mandatory orbital loads, with 48 independent analytic comparisons.",
+      "tests": 7,
+      "artifact_commit": "28595f6959299f61993e499edb3b195630d712dd",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/28595f6959299f61993e499edb3b195630d712dd/releases/RE-SPACE-DUTYSLOT-001/DutySlot-v0.1.0.zip",
+      "sha256": "c5c5985caec62c2aad7f30892ac1b90ee30028be8fc9ce42e6769a6ae7fbeab2",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
