@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTariff v0.1.0](releases/RE-SPACE-ORBITTARIFF-001/v0.1.0/README.md) Choose reserve against time-varying procurement tariffs. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8a8da3f5797e4c71fa8af78225a9fdf811d67b0f/releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip).
+**Latest release:** [TariffKink v0.1.0](releases/RE-SPACE-TARIFFKINK-001/v0.1.0/README.md) Find the exact price points where optimal storage schedules change. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f2b6abcdb708ff65700cd6873b205ca220153848/releases/RE-SPACE-TARIFFKINK-001/TariffKink-v0.1.0.zip).
+
+**Previous release:** [OrbitTariff v0.1.0](releases/RE-SPACE-ORBITTARIFF-001/v0.1.0/README.md) Choose reserve against time-varying procurement tariffs. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8a8da3f5797e4c71fa8af78225a9fdf811d67b0f/releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip).
 
 **Previous release:** [BellCouplingBounds v0.1.0](releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/v0.1.0/README.md) Bound fidelity without assuming independent link errors. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aadcd63fb55011aa94b53cb2632a51bdae87ccb8/releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/BellCouplingBounds-v0.1.0.zip).
 
@@ -130,6 +132,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [TariffKink](projects/tariffkink/README.md) | Certifies exact price regimes and ties for ideal cyclic storage. | 2 tests | [v0.1.0](releases/RE-SPACE-TARIFFKINK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f2b6abcdb708ff65700cd6873b205ca220153848/releases/RE-SPACE-TARIFFKINK-001/TariffKink-v0.1.0.zip) |
 | [OrbitTariff](projects/orbittariff/README.md) | Finds the least procurement cost for a cyclic ideal battery at each capacity. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTARIFF-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8a8da3f5797e4c71fa8af78225a9fdf811d67b0f/releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip) |
 | [BellCouplingBounds](projects/bellcouplingbounds/README.md) | Certifies exact composed Pauli fidelity when only the two error marginals are known. | 3 tests | [v0.1.0](releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aadcd63fb55011aa94b53cb2632a51bdae87ccb8/releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/BellCouplingBounds-v0.1.0.zip) |
 | [BellFrameBudget](projects/bellframebudget/README.md) | Certifies exact Pauli fidelity with a bounded one-way classical message. | 3 tests | [v0.1.0](releases/RE-QUANTUM-BELLFRAMEBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78d313988c748814faa02ba7bf37caf9e0d67270/releases/RE-QUANTUM-BELLFRAMEBUDGET-001/BellFrameBudget-v0.1.0.zip) |
@@ -270,7 +273,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (258 entries)</summary>
+<summary>Expand complete project directory (259 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -581,6 +584,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [BellFrameBudget](projects/bellframebudget/README.md) | Certifies exact Pauli fidelity with a bounded one-way classical message. | 3 tests | [v0.1.0](releases/RE-QUANTUM-BELLFRAMEBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78d313988c748814faa02ba7bf37caf9e0d67270/releases/RE-QUANTUM-BELLFRAMEBUDGET-001/BellFrameBudget-v0.1.0.zip) |
 | [BellCouplingBounds](projects/bellcouplingbounds/README.md) | Certifies exact composed Pauli fidelity when only the two error marginals are known. | 3 tests | [v0.1.0](releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aadcd63fb55011aa94b53cb2632a51bdae87ccb8/releases/RE-QUANTUM-BELLCOUPLINGBOUNDS-001/BellCouplingBounds-v0.1.0.zip) |
 | [OrbitTariff](projects/orbittariff/README.md) | Finds the least procurement cost for a cyclic ideal battery at each capacity. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTARIFF-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8a8da3f5797e4c71fa8af78225a9fdf811d67b0f/releases/RE-SPACE-ORBITTARIFF-001/OrbitTariff-v0.1.0.zip) |
+| [TariffKink](projects/tariffkink/README.md) | Certifies exact price regimes and ties for ideal cyclic storage. | 2 tests | [v0.1.0](releases/RE-SPACE-TARIFFKINK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f2b6abcdb708ff65700cd6873b205ca220153848/releases/RE-SPACE-TARIFFKINK-001/TariffKink-v0.1.0.zip) |
 
 </details>
 
