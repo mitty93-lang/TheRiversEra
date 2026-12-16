@@ -32,6 +32,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [SwitchJournal](projects/switchjournal/README.md) | Persists assistive draft approval and undo in a local revision-bound journal. Tested 20 concurrent approval races and separate Unicode CLI restart workflows. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHJOURNAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3d31b7cecd5010d430f5886a3845855483b34db3/releases/RE-ACCESS-SWITCHJOURNAL-001/SwitchJournal-v0.1.0.zip) |
 | [ResupplyWindow](projects/resupplywindow/README.md) | Finds the minimum single contingency delivery for each allowed day across all recycler outage placements. Independently verified 90 calendar-day volume comparisons. | 1 tests | [v0.1.0](releases/RE-HABITAT-RESUPPLYWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/789d8e7e587e1c6b860cef4797b4ea0ae65d2fe9/releases/RE-HABITAT-RESUPPLYWINDOW-001/ResupplyWindow-v0.1.0.zip) |
 | [RecoveryBound](projects/recoverybound/README.md) | Finds the exact grid emergency power boundary under a finite orbital energy profile and restoration reserve. Independently verified 3125 forward reachability sets and 64 load grids. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECOVERYBOUND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/96940ced80d9c18123131cccf8e212ec852087f7/releases/RE-ATHOS-RECOVERYBOUND-001/RecoveryBound-v0.1.0.zip) |
 | [SwitchDominance](projects/switchdominance/README.md) | Derives exact worst-prior threshold loss via convex hull edges on synthetic assistive-input scores. Verified 81 independent exhaustive quantized mixtures and exact witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-SWITCHDOMINANCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/490322661a012817893849c0bd33de2923b40fa9/releases/RE-ATHOS-SWITCHDOMINANCE-001/SwitchDominance-v0.1.0.zip) |
@@ -110,7 +111,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (182 entries)</summary>
+<summary>Expand complete project directory (183 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -340,6 +341,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [SwitchDominance](projects/switchdominance/README.md) | Derives exact worst-prior threshold loss via convex hull edges on synthetic assistive-input scores. Verified 81 independent exhaustive quantized mixtures and exact witnesses. | 2 tests | [v0.1.0](releases/RE-ATHOS-SWITCHDOMINANCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/490322661a012817893849c0bd33de2923b40fa9/releases/RE-ATHOS-SWITCHDOMINANCE-001/SwitchDominance-v0.1.0.zip) |
 | [RecoveryBound](projects/recoverybound/README.md) | Finds the exact grid emergency power boundary under a finite orbital energy profile and restoration reserve. Independently verified 3125 forward reachability sets and 64 load grids. | 2 tests | [v0.1.0](releases/RE-ATHOS-RECOVERYBOUND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/96940ced80d9c18123131cccf8e212ec852087f7/releases/RE-ATHOS-RECOVERYBOUND-001/RecoveryBound-v0.1.0.zip) |
 | [ResupplyWindow](projects/resupplywindow/README.md) | Finds the minimum single contingency delivery for each allowed day across all recycler outage placements. Independently verified 90 calendar-day volume comparisons. | 1 tests | [v0.1.0](releases/RE-HABITAT-RESUPPLYWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/789d8e7e587e1c6b860cef4797b4ea0ae65d2fe9/releases/RE-HABITAT-RESUPPLYWINDOW-001/ResupplyWindow-v0.1.0.zip) |
+| [SwitchJournal](projects/switchjournal/README.md) | Persists assistive draft approval and undo in a local revision-bound journal. Tested 20 concurrent approval races and separate Unicode CLI restart workflows. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHJOURNAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3d31b7cecd5010d430f5886a3845855483b34db3/releases/RE-ACCESS-SWITCHJOURNAL-001/SwitchJournal-v0.1.0.zip) |
 
 </details>
 

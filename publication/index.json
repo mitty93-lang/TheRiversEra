@@ -2747,6 +2747,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/789d8e7e587e1c6b860cef4797b4ea0ae65d2fe9/releases/RE-HABITAT-RESUPPLYWINDOW-001/ResupplyWindow-v0.1.0.zip",
       "sha256": "4446c16ac6f0c94de24c80d2895bd40e2e1d67b4c86463dfad6a675a053aed31",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ACCESS-SWITCHJOURNAL-001",
+      "name": "SwitchJournal",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-SWITCHJOURNAL-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-SWITCHJOURNAL-001/SwitchJournal-v0.1.0.zip",
+      "project_page": "projects/switchjournal/README.md",
+      "version_page": "releases/RE-ACCESS-SWITCHJOURNAL-001/v0.1.0/README.md",
+      "evidence": "Persists assistive draft approval and undo in a local revision-bound journal. Tested 20 concurrent approval races and separate Unicode CLI restart workflows.",
+      "tests": 2,
+      "artifact_commit": "3d31b7cecd5010d430f5886a3845855483b34db3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3d31b7cecd5010d430f5886a3845855483b34db3/releases/RE-ACCESS-SWITCHJOURNAL-001/SwitchJournal-v0.1.0.zip",
+      "sha256": "7af86e79f67d6c101d59d8a64125bae7c39fed2d726b82314309e0cc9515b273",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
