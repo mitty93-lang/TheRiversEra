@@ -1,0 +1,1 @@
+{"config":{"days":6,"crew":1,"per_crew":10,"potable_capacity":60,"initial_potable":42,"reserve":8,"waste_capacity":30,"initial_waste":10,"throughput":15},"capture_interval":["0.95","0.7"],"outage_days":2,"grid_divisions":100}

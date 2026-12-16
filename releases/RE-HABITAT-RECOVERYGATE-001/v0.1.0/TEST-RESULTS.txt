@@ -1,0 +1,6 @@
+test_independent_full_grid (test_recoverygate.Reference.test_independent_full_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.029s
+
+OK

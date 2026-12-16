@@ -1,0 +1,100 @@
+{
+  "feasible": true,
+  "minimum_yield": "0.84",
+  "at_low_capture": [
+    {
+      "start_day": 1,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "19.800"
+    },
+    {
+      "start_day": 2,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "19.800"
+    },
+    {
+      "start_day": 3,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "16.280"
+    },
+    {
+      "start_day": 4,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "12.160"
+    },
+    {
+      "start_day": 5,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "8.040"
+    }
+  ],
+  "at_high_capture": [
+    {
+      "start_day": 1,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "22.00"
+    },
+    {
+      "start_day": 2,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "20.40"
+    },
+    {
+      "start_day": 3,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "18.3800"
+    },
+    {
+      "start_day": 4,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "16.3600"
+    },
+    {
+      "start_day": 5,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "14.3400"
+    }
+  ],
+  "previous_grid": [
+    {
+      "start_day": 1,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "19.350"
+    },
+    {
+      "start_day": 2,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "19.350"
+    },
+    {
+      "start_day": 3,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "16.110"
+    },
+    {
+      "start_day": 4,
+      "reserve_breach": null,
+      "unserved": null,
+      "minimum_potable_L": "11.920"
+    },
+    {
+      "start_day": 5,
+      "reserve_breach": 6,
+      "unserved": null,
+      "minimum_potable_L": "7.730"
+    }
+  ]
+}
