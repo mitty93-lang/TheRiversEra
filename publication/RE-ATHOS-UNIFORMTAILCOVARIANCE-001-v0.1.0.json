@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILCOVARIANCE-001",
+  "name": "UniformTailCovariance",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip",
+  "project_page": "projects/uniformtailcovariance/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0/README.md",
+  "evidence": "Computes exact conditional covariance in a uniform-sum tail.",
+  "tests": 2,
+  "artifact_commit": "3ce027af0de84b1f9286df3a0615185efbdc7b77",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ce027af0de84b1f9286df3a0615185efbdc7b77/releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip",
+  "sha256": "f9f10ebd6452f1604125b5dfbd5fc520b250472bff9b941a6275cf99aefbe1fe",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-16T22:10:07Z",
+  "archive_bytes": 6224,
+  "expected_parent": "8e67bb1889186bcd82d68bc6f5cf509ed90c98a2",
+  "scope": "Synthetic conditional covariance under declared independent uniforms",
+  "independent_case_count": 1275,
+  "illustrative_conditioned_covariance": "-1/80",
+  "primary_evidence": "Independent exact piecewise cubic quadrature oracle"
+}

@@ -3995,6 +3995,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bba5fde6287d981a26b46b2c41d66db693c02e1/releases/RE-ACCESS-SWITCHORDER-001/SwitchOrder-v0.1.0.zip",
       "sha256": "652e108ff3c8db42b0f0a71dceb680cc42ee7b83643082145e0e9763daf8dd16",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILCOVARIANCE-001",
+      "name": "UniformTailCovariance",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip",
+      "project_page": "projects/uniformtailcovariance/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0/README.md",
+      "evidence": "Computes exact conditional covariance in a uniform-sum tail.",
+      "tests": 2,
+      "artifact_commit": "3ce027af0de84b1f9286df3a0615185efbdc7b77",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ce027af0de84b1f9286df3a0615185efbdc7b77/releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip",
+      "sha256": "f9f10ebd6452f1604125b5dfbd5fc520b250472bff9b941a6275cf99aefbe1fe",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

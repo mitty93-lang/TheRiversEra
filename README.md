@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [SwitchOrder v0.1.0](releases/RE-ACCESS-SWITCHORDER-001/v0.1.0/README.md) Minimize worst expected first-selection wait across declared profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bba5fde6287d981a26b46b2c41d66db693c02e1/releases/RE-ACCESS-SWITCHORDER-001/SwitchOrder-v0.1.0.zip).
+**Latest release:** [UniformTailCovariance v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0/README.md) Quantify how threshold selection changes synthetic component covariance. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ce027af0de84b1f9286df3a0615185efbdc7b77/releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip).
+
+**Previous release:** [SwitchOrder v0.1.0](releases/RE-ACCESS-SWITCHORDER-001/v0.1.0/README.md) Minimize worst expected first-selection wait across declared profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bba5fde6287d981a26b46b2c41d66db693c02e1/releases/RE-ACCESS-SWITCHORDER-001/SwitchOrder-v0.1.0.zip).
 
 **Previous release:** [OrbitEfficiency v0.1.0](releases/RE-ATHOS-ORBIT-EFFICIENCY-001/v0.1.0/README.md) Size integer storage with distinct charging and discharging efficiencies under generation disruptions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a20e1851a7ba946285fb5a4d438e7abf81e6264/releases/RE-ATHOS-ORBIT-EFFICIENCY-001/OrbitEfficiency-v0.1.0.zip).
 
@@ -142,6 +144,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailCovariance](projects/uniformtailcovariance/README.md) | Computes exact conditional covariance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ce027af0de84b1f9286df3a0615185efbdc7b77/releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip) |
 | [SwitchOrder](projects/switchorder/README.md) | Finds an exact robust keyboard-only scanning order under two declared profiles. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bba5fde6287d981a26b46b2c41d66db693c02e1/releases/RE-ACCESS-SWITCHORDER-001/SwitchOrder-v0.1.0.zip) |
 | [UniformTailContributors](projects/uniformtailcontributors/README.md) | Computes exact component means conditional on uniform-sum overload. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/44612da3d9bf853672d1b698f0fcbcf40ce24e45/releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/UniformTailContributors-v0.1.0.zip) |
 | [BellBinaryGuard](projects/bellbinaryguard/README.md) | Finds exact minimax hidden correction for two binary Pauli links. | 2 tests | [v0.1.0](releases/RE-QUANTUM-BELLBINARYGUARD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d1d4a9a65afa37b8816f120bc7351da685ecbbf0/releases/RE-QUANTUM-BELLBINARYGUARD-001/BellBinaryGuard-v0.1.0.zip) |
@@ -287,7 +290,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (264 entries)</summary>
+<summary>Expand complete project directory (265 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -604,6 +607,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [BellBinaryGuard](projects/bellbinaryguard/README.md) | Finds exact minimax hidden correction for two binary Pauli links. | 2 tests | [v0.1.0](releases/RE-QUANTUM-BELLBINARYGUARD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d1d4a9a65afa37b8816f120bc7351da685ecbbf0/releases/RE-QUANTUM-BELLBINARYGUARD-001/BellBinaryGuard-v0.1.0.zip) |
 | [UniformTailContributors](projects/uniformtailcontributors/README.md) | Computes exact component means conditional on uniform-sum overload. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/44612da3d9bf853672d1b698f0fcbcf40ce24e45/releases/RE-ATHOS-UNIFORMTAILCONTRIBUTORS-001/UniformTailContributors-v0.1.0.zip) |
 | [SwitchOrder](projects/switchorder/README.md) | Finds an exact robust keyboard-only scanning order under two declared profiles. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bba5fde6287d981a26b46b2c41d66db693c02e1/releases/RE-ACCESS-SWITCHORDER-001/SwitchOrder-v0.1.0.zip) |
+| [UniformTailCovariance](projects/uniformtailcovariance/README.md) | Computes exact conditional covariance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ce027af0de84b1f9286df3a0615185efbdc7b77/releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip) |
 
 </details>
 
