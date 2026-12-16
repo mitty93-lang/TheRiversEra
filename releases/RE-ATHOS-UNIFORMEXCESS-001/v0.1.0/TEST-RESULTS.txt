@@ -1,0 +1,7 @@
+test_independent_piecewise_quadrature (test_uniform_excess.T.test_independent_piecewise_quadrature) ... ok
+test_isolated_cli (test_uniform_excess.T.test_isolated_cli) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.188s
+
+OK

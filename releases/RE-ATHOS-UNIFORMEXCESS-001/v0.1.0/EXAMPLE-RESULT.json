@@ -1,0 +1,5 @@
+{
+  "expected_excess": "1/24",
+  "mean_excess_when_above": "1/4",
+  "probability_above": "1/6"
+}
