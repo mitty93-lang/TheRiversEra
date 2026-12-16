@@ -1,0 +1,10 @@
+test_actual_cli_exact (test_orbitmultiband.Qualification.test_actual_cli_exact) ... ok
+test_feasibility_distinctions (test_orbitmultiband.Qualification.test_feasibility_distinctions) ... ok
+test_independent_finite_vertex_cases (test_orbitmultiband.Qualification.test_independent_finite_vertex_cases) ... ok
+test_synthetic_three_bands (test_orbitmultiband.Qualification.test_synthetic_three_bands) ... ok
+test_zero_mass_and_invalid_overlap (test_orbitmultiband.Qualification.test_zero_mass_and_invalid_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.428s
+
+OK
