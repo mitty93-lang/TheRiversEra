@@ -3131,6 +3131,24 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0136bb688112aeee431b9b164b34b5dc25cafbbc/releases/RE-SPACE-ORBITGRAPHRESERVE-001/OrbitGraphReserve-v0.1.0.zip",
       "sha256": "5fa02e7deaa446e5d7bd72737b0384a6ea3c1e9d7e33ef2bb8b50001977cd4b3",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-LOADHEADROOM-001",
+      "name": "LoadHeadroom",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-LOADHEADROOM-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-LOADHEADROOM-001/LoadHeadroom-v0.1.0.zip",
+      "project_page": "projects/loadheadroom/README.md",
+      "version_page": "releases/RE-ATHOS-LOADHEADROOM-001/v0.1.0/README.md",
+      "evidence": "Finds the exact largest shared uncertainty budget under simultaneous mass and force caps; checked using 4,753 independent vertex evaluations.",
+      "tests": 4,
+      "artifact_commit": "b4f8057759a7e2aedf3c51421c1f2badfa91e203",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b4f8057759a7e2aedf3c51421c1f2badfa91e203/releases/RE-ATHOS-LOADHEADROOM-001/LoadHeadroom-v0.1.0.zip",
+      "sha256": "87c6150b808c828993a3cff0015462d5b56b164baea4164ff283adb833543f09",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "athos_scheduled_for": "2026-12-16T08:40:07Z",
+      "archive_bytes": 8437,
+      "expected_parent": "95388143c55588eff555b5db6d382e069e21a2b0"
     }
   ]
 }
