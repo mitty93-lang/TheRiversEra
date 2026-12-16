@@ -15,6 +15,8 @@ The Rivers Era develops and tests ambitious technologies through coherent resear
 
 [PauliShot](../projects/paulishot/README.md) extends the quantum information programme to simultaneous confidence bounds from finite simulated axis shot counts.
 
+[DistillPlan](../projects/distillplan/README.md) jointly evaluates conditional Bell quality and finite independent-batch availability in a modeled purification workflow.
+
 [SwitchHoldout](../projects/switchholdout/README.md) adds independent synthetic validation before a revision-bound assistive text replay.
 
 ## Orbital energy and storage feasibility
