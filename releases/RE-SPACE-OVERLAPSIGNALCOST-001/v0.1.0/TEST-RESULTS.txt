@@ -1,0 +1,10 @@
+test_actual_isolated_cli (test_overlapsignalcost.Qualification.test_actual_isolated_cli) ... ok
+test_independent_ambiguity_and_charges (test_overlapsignalcost.Qualification.test_independent_ambiguity_and_charges) ... ok
+test_invalid_empty_labels (test_overlapsignalcost.Qualification.test_invalid_empty_labels) ... ok
+test_overlap_reduces_guarantee (test_overlapsignalcost.Qualification.test_overlap_reduces_guarantee) ... ok
+test_singleton_preserves_every_nominal_branch (test_overlapsignalcost.Qualification.test_singleton_preserves_every_nominal_branch) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.414s
+
+OK
