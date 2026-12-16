@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [SwitchOrderMix v0.1.0](releases/RE-ACCESS-SWITCHORDERMIX-001/v0.1.0/README.md) Compare fixed and randomized session-level scan orders in a declared model. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61771c89c35c2deffb8acec2ce621b9a4d60e1aa/releases/RE-ACCESS-SWITCHORDERMIX-001/SwitchOrderMix-v0.1.0.zip).
+**Latest release:** [OrbitLeak v0.1.0](releases/RE-ATHOS-ORBIT-LEAK-001/v0.1.0/README.md) Size integer storage with a fixed parasitic drain per step, conversion losses and generation disruptions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/49f5cdcb011c98394afe0fbcdf252c4750cb2c08/releases/RE-ATHOS-ORBIT-LEAK-001/OrbitLeak-v0.1.0.zip).
+
+**Previous release:** [SwitchOrderMix v0.1.0](releases/RE-ACCESS-SWITCHORDERMIX-001/v0.1.0/README.md) Compare fixed and randomized session-level scan orders in a declared model. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61771c89c35c2deffb8acec2ce621b9a4d60e1aa/releases/RE-ACCESS-SWITCHORDERMIX-001/SwitchOrderMix-v0.1.0.zip).
 
 **Previous release:** [UniformTailCovariance v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0/README.md) Quantify how threshold selection changes synthetic component covariance. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ce027af0de84b1f9286df3a0615185efbdc7b77/releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip).
 
@@ -293,10 +295,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (266 entries)</summary>
+<summary>Expand complete project directory (267 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitLeak](projects/orbitleak/README.md) | Size integer storage with a fixed parasitic drain per step, conversion losses and generation disruptions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-LEAK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/49f5cdcb011c98394afe0fbcdf252c4750cb2c08/releases/RE-ATHOS-ORBIT-LEAK-001/OrbitLeak-v0.1.0.zip) |
 | [OrbitEfficiency](projects/orbitefficiency/README.md) | Size integer storage with distinct charging and discharging efficiencies under generation disruptions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-EFFICIENCY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a20e1851a7ba946285fb5a4d438e7abf81e6264/releases/RE-ATHOS-ORBIT-EFFICIENCY-001/OrbitEfficiency-v0.1.0.zip) |
 | [OrbitChargeCap](projects/orbitchargecap/README.md) | Compute minimum storage under step-specific charging limits and disruption recovery times. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip) |
 | [OrbitRest](projects/orbitrest/README.md) | Find storage requirements when each generation disruption has its own recovery time. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-REST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/82977fa0051181c321ab1e2deefedbf7fa75ce95/releases/RE-ATHOS-ORBIT-REST-001/OrbitRest-v0.1.0.zip) |
@@ -681,3 +684,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitChargeCap v0.1.0**. Compute minimum storage under step-specific charging limits and disruption recovery times. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b84b60c40a65c6943ae089412729798bbe1db4ec/releases/RE-ATHOS-ORBIT-CHARGECAP-001/OrbitChargeCap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-CHARGECAP-001-v0.1.0.json).
 
 - **OrbitEfficiency v0.1.0**. Size integer storage with distinct charging and discharging efficiencies under generation disruptions. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/4a20e1851a7ba946285fb5a4d438e7abf81e6264/releases/RE-ATHOS-ORBIT-EFFICIENCY-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a20e1851a7ba946285fb5a4d438e7abf81e6264/releases/RE-ATHOS-ORBIT-EFFICIENCY-001/OrbitEfficiency-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-EFFICIENCY-001-v0.1.0.json).
+
+- **OrbitLeak v0.1.0**. Size integer storage with a fixed parasitic drain per step, conversion losses and generation disruptions. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/49f5cdcb011c98394afe0fbcdf252c4750cb2c08/releases/RE-ATHOS-ORBIT-LEAK-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/49f5cdcb011c98394afe0fbcdf252c4750cb2c08/releases/RE-ATHOS-ORBIT-LEAK-001/OrbitLeak-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-LEAK-001-v0.1.0.json).
