@@ -1,0 +1,13 @@
+# TraceSignalCost v0.1.0
+
+An exact finite civilian scheduling result for two causal observation choices when a fixed profile admits several complete, correlated vectors of possible labels. The operator knows the declared models but sees a coordinate only by buying its corresponding test; the second test may depend on the first reported label. All compatible worlds must meet the chosen menu's hard reserve checkpoints after the actually purchased, profile-specific burdens, within the same maximum observation budget. Reserve, rewards and burdens are exact integers.
+
+The comparator forms the Cartesian product of each profile's marginal labels; it discards only the declared correlations. The trace-aware model keeps the original full vectors. Because the relaxed space includes all declared vectors, any feasible policy under the relaxation also works on the declared space with at least the same guarantee. This is a model inclusion result, not a method to infer real correlations or their probabilities. Counts concern enumerated possibilities, not probabilities. The bounds require a complete declared trace relation, deterministic observations conditional on a world, additive reserve burdens aligned to checkpoints, and no profile switch. There is no telemetry, sensor validation, or operations recommendation.
+
+The algorithm queries one coordinate of each compatible world at a time. The next test, budget, and remaining compatible worlds define all feasible child branches; taking the minimum best branch value gives the exact guarantee for that test. The operator can also stop and use the best menu safe on all compatible profiles. Infeasibility is null, distinct from a feasible zero.
+
+Synthetic example: profile A permits only equal binary readings, B only unequal. Neither test alone identifies a profile. Both tests together let the charged policy guarantee eight optional work points with no prefix deficit. The Cartesian relaxation admits four new spurious worlds, making both profiles compatible with every outcome pair and reducing the guaranteed reward to zero. Independent complete-policy enumeration checked both models over all 225 nonempty two-bit relation pairs and three budgets, 675 cases; an increased one-unit burden can nullify the benefit.
+
+NASA Glenn's [historical ISS battery report](https://ntrs.nasa.gov/citations/20050192330) supplies context for civilian storage checkpoints. Every trace, cost, load and reward here is synthetic. Run `python -B -I tracesignalcost.py EXAMPLE.json` and `python -B -m unittest -v` after extraction.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Original MIT release.

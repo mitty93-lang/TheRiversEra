@@ -1,0 +1,48 @@
+{
+  "cartesian": {
+    "guarantee": 0,
+    "menu": "mandatory"
+  },
+  "declared": {
+    "branches": {
+      "0": {
+        "branches": {
+          "0": {
+            "guarantee": 8,
+            "menu": "work_a"
+          },
+          "1": {
+            "guarantee": 8,
+            "menu": "work_b"
+          }
+        },
+        "guarantee": 8,
+        "test": "late"
+      },
+      "1": {
+        "branches": {
+          "0": {
+            "guarantee": 8,
+            "menu": "work_b"
+          },
+          "1": {
+            "guarantee": 8,
+            "menu": "work_a"
+          }
+        },
+        "guarantee": 8,
+        "test": "late"
+      }
+    },
+    "guarantee": 8,
+    "test": "early"
+  },
+  "no_observation": {
+    "guarantee": 0,
+    "menu": "mandatory"
+  },
+  "world_counts": {
+    "cartesian": 8,
+    "declared": 4
+  }
+}

@@ -1,0 +1,6 @@
+{"profiles":["a","b"],"budget":2,
+ "tests":{"early":{"cost":1,"burden":{"a":[0,0],"b":[0,0]}},"late":{"cost":1,"burden":{"a":[1,0],"b":[1,0]}}},
+ "traces":{"a":[["0","0"],["1","1"]],"b":[["0","1"],["1","0"]]},
+ "menus":{"mandatory":{"reward":0,"reserves":{"a":[2,2],"b":[2,2]}},
+ "work_a":{"reward":8,"reserves":{"a":[1,3],"b":[-1,3]}},
+ "work_b":{"reward":8,"reserves":{"a":[-1,3],"b":[1,3]}}}}

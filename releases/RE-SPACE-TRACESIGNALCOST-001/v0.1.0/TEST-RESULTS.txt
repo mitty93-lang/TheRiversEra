@@ -1,0 +1,10 @@
+test_cost_can_erase_correlation_value (test_tracesignalcost.Qualification.test_cost_can_erase_correlation_value) ... ok
+test_exact_correlation_witness (test_tracesignalcost.Qualification.test_exact_correlation_witness) ... ok
+test_invalid_empty_trace (test_tracesignalcost.Qualification.test_invalid_empty_trace) ... ok
+test_isolated_cli (test_tracesignalcost.Qualification.test_isolated_cli) ... ok
+test_optimizers_agree_with_independent_complete_policies (test_tracesignalcost.Qualification.test_optimizers_agree_with_independent_complete_policies) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.374s
+
+OK
