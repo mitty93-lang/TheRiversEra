@@ -1,0 +1,2 @@
+PASS: four tests from a clean extraction, including the actual isolated CLI and rejection path.
+PASS: 6,996 independent complete quarter-grid policy evaluations across 144 cases.

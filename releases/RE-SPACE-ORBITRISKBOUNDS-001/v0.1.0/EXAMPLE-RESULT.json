@@ -1,0 +1,22 @@
+{
+  "steps": 2,
+  "risk_limit": "1/2",
+  "minimum_robust_capacity_j": 2,
+  "bounds_by_capacity": [
+    [
+      0,
+      "7/16",
+      "15/16"
+    ],
+    [
+      1,
+      "1/16",
+      "9/16"
+    ],
+    [
+      2,
+      "0",
+      "0"
+    ]
+  ]
+}
