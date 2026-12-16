@@ -1,0 +1,17 @@
+# DelayQuota v0.1.0
+
+How much useful work survives a delayed orbital-power signal, when the early decisions cannot be undone? DelayQuota extends ClassQuota, which assumes a coarse profile label is known before the first command. Compare never seeing the label, seeing it before the orbit, and receiving it after a caller-declared number of completed slots.
+
+## Result and limitations
+
+A zero-storage fixture gives exactly **1 / 3 / 7 points** for never / delayed / early, with the label arriving after one slot. An early low-power work action earns a required credit before that reveal; opting for a higher-power action then would fail one admissible orbit. Knowing the class one slot later still permits useful class-specific suffixes. At a reveal of zero slots the delayed result equals early observation; at the end of all slots it equals no observation.
+
+A separate four-window sensitivity case uses the approximate 55-minute sunlight and 35-minute eclipse timing from [NASA's ISS nickel-hydrogen battery life test update](https://ntrs.nasa.gov/citations/20050192330). It gives exactly **18 / 18 / 18 points** with a calibration deadline at the end of sunlight. Only transit timing comes from NASA; generation, storage, loads, lifetime, subintervals, information classes, and rewards are synthetic. No actual ISS forecast, command, or spacecraft adequacy claim is made.
+
+## Model and reproduction
+
+A menu lists one optional action per slot. Filter all menus against hard cumulative credit deadlines, final service quotas, and mandatory electrical capacity and rates. Group by the exact sequence of irrevocable pre-reveal actions. Within a prefix group, a class may choose one compatible complete menu for every member; members may have different physical battery states but the policy is not allowed to use those as an extra observation. At each trial reward and starting stock, choose the prefix whose classes can each find a feasible suffix returning at least that stock under all admitted profiles. This yields a stored-charge threshold renewable over arbitrarily recurring whole profiles. Conversely, in the finite monotone game, the minimum stock in any invariant feasible set admits a prefix and per-class suffixes with all successors belonging to that same set, so it is found by the common-stock criterion. Charge/discharge efficiencies, finite rates, carryover, saturating storage and mandatory load use the earlier validated numerical model. Downward grid rounding gives an achievable lower reward and upward rounding an outer bound. Equal endpoints certify the declared model.
+
+Run `python -I delayquota.py EXAMPLE.json`, `python -I delayquota.py NASA-TIMING.json` and `python -B -m unittest -v` (Python 3.10+, standard library). Input follows ClassQuota with the added integer `reveal_after_slots`, bounded between zero and the number of slots. The maximum is 256 menus with existing inherited bounded grid/portfolio validation. Output includes exact reward bounds and complete witness menus with the common irrevocable prefix. Seven tests verify 2,187 independent explicitly enumerated conditional policy games (6,561 mode comparisons), a separate rational off-grid case, folded reveal limits, a hard deadline and invalid map, no-gain NASA timing, and actual isolated CLI bytes.
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. MIT, including preserved original numerical dependencies.

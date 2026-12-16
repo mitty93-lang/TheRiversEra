@@ -1,0 +1,149 @@
+{
+  "capacity_j": 0,
+  "reserve_j": 0,
+  "charge_w": 1,
+  "discharge_w": 1,
+  "eta_charge": 1,
+  "eta_discharge": 1,
+  "energy_step_j": 1,
+  "quotas": {
+    "survey": 1
+  },
+  "deadline_quotas": {
+    "slot0": {
+      "survey": 1
+    }
+  },
+  "observation_classes": {
+    "early_a": "partial_a",
+    "early_b": "partial_a",
+    "late": "partial_b"
+  },
+  "slots": [
+    {
+      "id": "slot0",
+      "duration_s": 1,
+      "mandatory_w": 0,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "low",
+          "extra_w": 1,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 1
+        },
+        {
+          "id": "high",
+          "extra_w": 2,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 5
+        }
+      ]
+    },
+    {
+      "id": "slot1",
+      "duration_s": 1,
+      "mandatory_w": 0,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "survey",
+          "extra_w": 1,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 2
+        }
+      ]
+    },
+    {
+      "id": "slot2",
+      "duration_s": 1,
+      "mandatory_w": 0,
+      "choices": [
+        {
+          "id": "idle",
+          "extra_w": 0,
+          "credits": {},
+          "reward": 0
+        },
+        {
+          "id": "survey",
+          "extra_w": 1,
+          "credits": {
+            "survey": 1
+          },
+          "reward": 8
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "early_a",
+      "phases": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "early_b",
+      "phases": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "late",
+      "phases": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "reveal_after_slots": 1
+}
