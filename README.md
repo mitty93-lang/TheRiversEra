@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitSecondMoment v0.1.0](releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0/README.md) Find sharp expected shortfall with a known mean and second raw moment. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip).
+**Latest release:** [OrbitBurst v0.1.0](releases/RE-ATHOS-ORBIT-BURST-001/v0.1.0/README.md) Compute minimum storage and starting charge under a configurable maximum run of generation disruptions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df5001051707a2399357e2d87bb77955ccda1b09/releases/RE-ATHOS-ORBIT-BURST-001/OrbitBurst-v0.1.0.zip).
+
+**Previous release:** [OrbitSecondMoment v0.1.0](releases/RE-SPACE-ORBITSECONDMOMENT-001/v0.1.0/README.md) Find sharp expected shortfall with a known mean and second raw moment. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip).
 
 **Previous release:** [ErrorQuota v0.1.0](releases/RE-SPACE-ERRORQUOTA-001/v0.1.0/README.md) Certify how report redundancy and checkpoint burden affect hard-quota guarantees. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c19ae816910169b9fa27b7d2cdf0c71a558f1f3/releases/RE-SPACE-ERRORQUOTA-001/ErrorQuota-v0.1.0.zip).
 
@@ -217,10 +219,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (239 entries)</summary>
+<summary>Expand complete project directory (240 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitBurst](projects/orbitburst/README.md) | Compute minimum storage and starting charge under a configurable maximum run of generation disruptions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-BURST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df5001051707a2399357e2d87bb77955ccda1b09/releases/RE-ATHOS-ORBIT-BURST-001/OrbitBurst-v0.1.0.zip) |
 | [OrbitCooldown](projects/orbitcooldown/README.md) | Size energy storage when any two generation disruptions must have at least one normal step between them. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-COOLDOWN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/08867208e008455640e5566f212bac349a664126/releases/RE-ATHOS-ORBIT-COOLDOWN-001/OrbitCooldown-v0.1.0.zip) |
 | [OrbitModes](projects/orbitmodes/README.md) | Size storage when each step admits several mutually exclusive levels of generation loss. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-MODES-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/831a6b174e0348409bfb86e718f9eb168b80004c/releases/RE-ATHOS-ORBIT-MODES-001/OrbitModes-v0.1.0.zip) |
 | [OrbitDerate](projects/orbitderate/README.md) | Size storage for partial generation losses with unequal event weights and changing reserve targets. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-DERATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e28de4462790d60d88d1b8910b1f6fb129debe/releases/RE-ATHOS-ORBIT-DERATE-001/OrbitDerate-v0.1.0.zip) |
@@ -568,3 +571,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitModes v0.1.0**. Size storage when each step admits several mutually exclusive levels of generation loss. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/831a6b174e0348409bfb86e718f9eb168b80004c/releases/RE-ATHOS-ORBIT-MODES-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/831a6b174e0348409bfb86e718f9eb168b80004c/releases/RE-ATHOS-ORBIT-MODES-001/OrbitModes-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-MODES-001-v0.1.0.json).
 
 - **OrbitCooldown v0.1.0**. Size energy storage when any two generation disruptions must have at least one normal step between them. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/08867208e008455640e5566f212bac349a664126/releases/RE-ATHOS-ORBIT-COOLDOWN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/08867208e008455640e5566f212bac349a664126/releases/RE-ATHOS-ORBIT-COOLDOWN-001/OrbitCooldown-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-COOLDOWN-001-v0.1.0.json).
+
+- **OrbitBurst v0.1.0**. Compute minimum storage and starting charge under a configurable maximum run of generation disruptions. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/df5001051707a2399357e2d87bb77955ccda1b09/releases/RE-ATHOS-ORBIT-BURST-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df5001051707a2399357e2d87bb77955ccda1b09/releases/RE-ATHOS-ORBIT-BURST-001/OrbitBurst-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-BURST-001-v0.1.0.json).

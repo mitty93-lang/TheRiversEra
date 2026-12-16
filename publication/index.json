@@ -3620,6 +3620,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3742661ef0f553eedb83881d6a9d7c97be232309/releases/RE-SPACE-ORBITSECONDMOMENT-001/OrbitSecondMoment-v0.1.0.zip",
       "sha256": "36f24b291c56872455a7addc631509d63f7c1333ea49e53f8e765b64ae39284a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-BURST-001",
+      "version": "0.1.0",
+      "name": "OrbitBurst",
+      "source": "releases/RE-ATHOS-ORBIT-BURST-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-BURST-001/OrbitBurst-v0.1.0.zip",
+      "project_page": "projects/orbitburst/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-BURST-001/v0.1.0/README.md",
+      "evidence": "Compute minimum storage and starting charge under a configurable maximum run of generation disruptions.",
+      "tests": 4,
+      "artifact_commit": "df5001051707a2399357e2d87bb77955ccda1b09",
+      "sha256": "f594a87e024a044f9150654dad60301180c3344bba5f3330dc449413392fe058",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df5001051707a2399357e2d87bb77955ccda1b09/releases/RE-ATHOS-ORBIT-BURST-001/OrbitBurst-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
