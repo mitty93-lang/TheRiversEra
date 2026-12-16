@@ -3260,6 +3260,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4bbcd064ca8ca756f7f15da9199ddfc03ad5679a/releases/RE-SPACE-ORBITFINITEENVELOPE-001/OrbitFiniteEnvelope-v0.1.0.zip",
       "sha256": "874492fb2a90e48299159630d0bb9c6e15111d4f8d2a4ec7204dd2e5e1ba4a62",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-COMMONQUOTA-001",
+      "name": "CommonQuota",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-COMMONQUOTA-001/v0.1.0",
+      "archive": "releases/RE-SPACE-COMMONQUOTA-001/CommonQuota-v0.1.0.zip",
+      "project_page": "projects/commonquota/README.md",
+      "version_page": "releases/RE-SPACE-COMMONQUOTA-001/v0.1.0/README.md",
+      "evidence": "Certifies one optional-work quota plan across changing orbit profiles; checked against 72 independent state oracle cases.",
+      "tests": 6,
+      "artifact_commit": "5bbbd35026066135925f3fb7d23bf7be8dcc091b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bbbd35026066135925f3fb7d23bf7be8dcc091b/releases/RE-SPACE-COMMONQUOTA-001/CommonQuota-v0.1.0.zip",
+      "sha256": "e6a4ab5a7e64b16b0254e167fbd3aa843d94c42f7032cb906efdc52096354499",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

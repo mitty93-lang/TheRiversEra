@@ -45,6 +45,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitFiniteEnvelope](../projects/orbitfiniteenvelope/README.md) gives the exact load-to-storage curve for complete reachable walks within a finite horizon, separate from indefinite fixed-load sizing.
 
+[CommonQuota](../projects/commonquota/README.md) keeps hard quotas under unpredictable profile switching by certifying one common fixed schedule.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
