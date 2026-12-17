@@ -1,0 +1,78 @@
+# SPDX-License-Identifier: MIT
+import json
+import sys
+
+
+def solve(data):
+    if type(data) is not list or len(data) != 4:
+        raise ValueError()
+    budget, charge, discharge, steps = data
+    if any(type(v) is not int or not 1 <= v <= 100 for v in (charge,discharge)):
+        raise ValueError()
+    if type(steps) is not list or not steps or type(budget) is not int or not 0 <= budget <= 10000:
+        raise ValueError()
+    initial = [0]*(budget+1)
+    capacity = [0]*(budget+1)
+    upgrade = {}
+    states = {(0,0): (0,0)}
+    for step in steps:
+        if type(step) is not list or len(step) != 11:
+            raise ValueError()
+        if any(type(x) is not int or x < 0 for x in step[:7]):
+            raise ValueError()
+        supply, load, floor, charge_cap, leak, draw, bank, gain, offline, available, modes = step
+        if type(available) is not int or not 1<=available<=100:
+            raise ValueError()
+        if type(offline) is not int or offline<0:
+            raise ValueError()
+        if type(gain) is not int or gain<1:
+            raise ValueError()
+        if bank not in upgrade:
+            upgrade[bank] = [0]*(budget+1)
+        if type(modes) is not list:
+            raise ValueError()
+        for mode in modes:
+            if type(mode) is not list or len(mode) != 3:
+                raise ValueError()
+            weight, residual, gap = mode
+            if type(gap) is not int or gap < 0:
+                raise ValueError()
+            if type(weight) is not int or weight <= 0 or type(residual) is not int or not 0 <= residual <= supply:
+                raise ValueError()
+        following = {}
+        choices = [(0,supply,0)] + modes
+        for (run,used),(prefix,interval) in states.items():
+            for weight,residual,gap in choices:
+                length = gap if weight else max(0, run-1)
+                b = used+weight
+                if (weight and run) or b > budget:
+                    continue
+                net = residual-load
+                if net >= 0:
+                    deficit = -min(charge_cap, net*charge//100)
+                else:
+                    deficit = (-net*100 + discharge-1)//discharge
+                upgrade[bank][b] = max(upgrade[bank][b],offline+(100*((deficit-draw+gain-1)//gain)+available-1)//available if deficit>draw else 0)
+                deficit += leak
+                p = prefix+deficit
+                q = max(0,interval+deficit)
+                a,c = following.get((length,b),(p,q))
+                following[length,b] = max(a,p),max(c,q)
+                initial[b] = max(initial[b],p+floor)
+                capacity[b] = max(capacity[b],q+floor)
+        states = following
+    for b in range(1,budget+1):
+        for row in upgrade.values():
+            row[b] = max(row[b],row[b-1])
+        initial[b] = max(initial[b],initial[b-1])
+        capacity[b] = max(capacity[b],capacity[b-1])
+    banks = sorted(upgrade)
+    return [[[upgrade[k][b] for k in banks],*pair] for b,pair in enumerate(zip(initial,capacity))]
+
+
+if __name__ == "__main__":
+    print("Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/TheRiversEra", file=sys.stderr)
+    try:
+        print(json.dumps(solve(json.load(sys.stdin))))
+    except (ValueError, TypeError, RecursionError):
+        sys.exit(2)
