@@ -1,0 +1,8 @@
+test_direct_receiver_feasibility (test_drop_source_precision.Groups.test_direct_receiver_feasibility) ... ok
+test_worked (test_drop_source_precision.Groups.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 21.843s
+
+OK
+48 independent mixed source-loss families, 1536 independently enumerated allocations
