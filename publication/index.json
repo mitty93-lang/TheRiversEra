@@ -5285,6 +5285,21 @@
       "sha256": "e56bacfac15f5f2fea183af7f8d0b1bbb4d05f078677d6a9b3d5b54359ee5501",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001",
+      "name": "UniformTailDeletionListWidth",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip",
+      "project_page": "projects/uniformtaildeletionlistwidth/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/v0.1.0/README.md",
+      "evidence": "Certifies exact worst-case status shortlist widths with marked erasures versus unmarked deletions.",
+      "tests": 2,
+      "artifact_commit": "864768029c1a8166c3966736db8de45b3e70bfb7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864768029c1a8166c3966736db8de45b3e70bfb7/releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip",
+      "sha256": "aba786689fdd3c9452190d0c51c310239c6d7d2d81d2d2b7d9f3e4930c6da9b2",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

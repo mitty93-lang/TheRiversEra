@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitScenarioMean v0.1.0](releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0/README.md) Minimize exact weighted mean storage cost across outages under an advance retainer cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip).
+**Latest release:** [UniformTailDeletionListWidth v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/v0.1.0/README.md) Quantify the status ambiguity cost of hiding erased positions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864768029c1a8166c3966736db8de45b3e70bfb7/releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip).
+
+**Previous release:** [OrbitScenarioMean v0.1.0](releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0/README.md) Minimize exact weighted mean storage cost across outages under an advance retainer cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip).
 
 **Previous release:** [OrbitTieNestedMonitoringGap v0.1.0](releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/v0.1.0/README.md) Prove an exact scalable adaptivity gap with equal actual-reading charges. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94086f849e7593b16858029dae7e7a7e58510405/releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/OrbitTieNestedMonitoringGap-v0.1.0.zip).
 
@@ -314,6 +316,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailDeletionListWidth](projects/uniformtaildeletionlistwidth/README.md) | Certifies exact worst-case status shortlist widths with marked erasures versus unmarked deletions. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864768029c1a8166c3966736db8de45b3e70bfb7/releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip) |
 | [OrbitTieNestedMonitoringGap](projects/orbittienestedmonitoringgap/README.md) | Proves a scalable exact gap between fixed and adaptive monitoring on nested outage histories at equal actual-reading prices. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94086f849e7593b16858029dae7e7a7e58510405/releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/OrbitTieNestedMonitoringGap-v0.1.0.zip) |
 | [UniformTailStatusListWidth](projects/uniformtailstatuslistwidth/README.md) | Finds the exact minimum worst-case shortlist size when status bits are erased or flipped. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f9343415542ebb2c7d6de10587f1d8731e6ac49/releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/UniformTailStatusListWidth-v0.1.0.zip) |
 | [OrbitTieAdaptiveMonitoring](projects/orbittieadaptivemonitoring/README.md) | Compares exact adaptive and fixed outage monitoring at identical per-reading prices, preserving full information at decision checkpoints. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/672e0a6aa25ad13acb8bc20a8fa285e745fa0f91/releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/OrbitTieAdaptiveMonitoring-v0.1.0.zip) |
@@ -524,7 +527,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (350 entries)</summary>
+<summary>Expand complete project directory (351 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -935,6 +938,8 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailStatusListWidth](projects/uniformtailstatuslistwidth/README.md) | Finds the exact minimum worst-case shortlist size when status bits are erased or flipped. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f9343415542ebb2c7d6de10587f1d8731e6ac49/releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/UniformTailStatusListWidth-v0.1.0.zip) |
 
 | [OrbitTieNestedMonitoringGap](projects/orbittienestedmonitoringgap/README.md) | Proves a scalable exact gap between fixed and adaptive monitoring on nested outage histories at equal actual-reading prices. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94086f849e7593b16858029dae7e7a7e58510405/releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/OrbitTieNestedMonitoringGap-v0.1.0.zip) |
+
+| [UniformTailDeletionListWidth](projects/uniformtaildeletionlistwidth/README.md) | Certifies exact worst-case status shortlist widths with marked erasures versus unmarked deletions. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864768029c1a8166c3966736db8de45b3e70bfb7/releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip) |
 
 </details>
 
