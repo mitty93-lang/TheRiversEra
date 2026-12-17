@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001",
+  "name": "OrbitTieChronologicalTemplateMenu",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip",
+  "project_page": "projects/orbittiechronologicaltemplatemenu/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0/README.md",
+  "evidence": "Finds the exact cost of requiring outage-monitoring templates to cover contiguous bands of start times.",
+  "tests": 2,
+  "artifact_commit": "6d5d8185c1865323564d8051ec6fffeb4177355a",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d5d8185c1865323564d8051ec6fffeb4177355a/releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip",
+  "sha256": "3c40bfa8f59a1b601b59654cc20c1df34102b272f43f8a1f4829e5945b77b4e3",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T22:50:00Z",
+  "archive_bytes": 5963,
+  "expected_parent": "ed9b745cc16e5d10bd988e5517c19740428563f2",
+  "independent_cut_sets": 490,
+  "independent_policy_replays": 56,
+  "worked_grouped": 6,
+  "worked_interleaved": 5
+}

@@ -5330,6 +5330,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip",
       "sha256": "698a33f656d4f3e746e589fabd1787f07060bf6ee70bccf2549665b35ac1eb2c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001",
+      "name": "OrbitTieChronologicalTemplateMenu",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip",
+      "project_page": "projects/orbittiechronologicaltemplatemenu/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0/README.md",
+      "evidence": "Finds the exact cost of requiring outage-monitoring templates to cover contiguous bands of start times.",
+      "tests": 2,
+      "artifact_commit": "6d5d8185c1865323564d8051ec6fffeb4177355a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d5d8185c1865323564d8051ec6fffeb4177355a/releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip",
+      "sha256": "3c40bfa8f59a1b601b59654cc20c1df34102b272f43f8a1f4829e5945b77b4e3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

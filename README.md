@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailBlockDeletionLists v0.1.0](releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0/README.md) Compare block-labeled and exact-position loss notices. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip).
+**Latest release:** [OrbitTieChronologicalTemplateMenu v0.1.0](releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0/README.md) Quantify the price of chronological monitoring templates. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d5d8185c1865323564d8051ec6fffeb4177355a/releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip).
+
+**Previous release:** [UniformTailBlockDeletionLists v0.1.0](releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0/README.md) Compare block-labeled and exact-position loss notices. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip).
 
 **Previous release:** [OrbitTieMonitoringTemplateMenu v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/v0.1.0/README.md) Quantify the cost benefit of a bounded monitoring-template menu. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9de870d585367d765bce7dca397f535155a3db/releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip).
 
@@ -320,6 +322,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieChronologicalTemplateMenu](projects/orbittiechronologicaltemplatemenu/README.md) | Finds the exact cost of requiring outage-monitoring templates to cover contiguous bands of start times. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d5d8185c1865323564d8051ec6fffeb4177355a/releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip) |
 | [UniformTailBlockDeletionLists](projects/uniformtailblockdeletionlists/README.md) | Computes exact status shortlist widths when the receiver knows the block of a deletion but not its precise coordinate. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip) |
 | [OrbitTieMonitoringTemplateMenu](projects/orbittiemonitoringtemplatemenu/README.md) | Finds the exact minimum worst reading cost when nested outage monitoring can choose from a bounded menu of fixed schedules. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9de870d585367d765bce7dca397f535155a3db/releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip) |
 | [UniformTailDeletionListWidth](projects/uniformtaildeletionlistwidth/README.md) | Certifies exact worst-case status shortlist widths with marked erasures versus unmarked deletions. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864768029c1a8166c3966736db8de45b3e70bfb7/releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip) |
@@ -533,7 +536,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (353 entries)</summary>
+<summary>Expand complete project directory (354 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -950,6 +953,8 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieMonitoringTemplateMenu](projects/orbittiemonitoringtemplatemenu/README.md) | Finds the exact minimum worst reading cost when nested outage monitoring can choose from a bounded menu of fixed schedules. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9de870d585367d765bce7dca397f535155a3db/releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip) |
 
 | [UniformTailBlockDeletionLists](projects/uniformtailblockdeletionlists/README.md) | Computes exact status shortlist widths when the receiver knows the block of a deletion but not its precise coordinate. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip) |
+
+| [OrbitTieChronologicalTemplateMenu](projects/orbittiechronologicaltemplatemenu/README.md) | Finds the exact cost of requiring outage-monitoring templates to cover contiguous bands of start times. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d5d8185c1865323564d8051ec6fffeb4177355a/releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip) |
 
 </details>
 
