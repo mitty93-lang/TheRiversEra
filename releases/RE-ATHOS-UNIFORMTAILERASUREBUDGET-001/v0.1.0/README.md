@@ -1,0 +1,9 @@
+# UniformTailErasureBudget v0.1.0
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. MIT.
+
+The earlier UniformTailErasureLocality model allowed one marked erasure. Here the receiver knows every erased position; at most one surviving ordinary bit flips. Compare separate caps of one erasure per hardware class with a pooled cap of two across either class. The total cap is two in both, but the possible mixtures differ.
+
+Let d_o and d_p be the numbers of differing ordinary and protected positions. A surviving protected difference separates messages. If none survives, the two radius-one ordinary error balls are disjoint exactly when at least three ordinary differences survive. In the separate model, protected differences can all disappear only if d_p <= e_p, leaving up to e_o ordinary erasures. In the pooled model, making all d_p disappear consumes d_p units from the budget, leaving at most e - d_p ordinary erasures. Erasing non-differing positions cannot reduce distance. This yields the implemented necessary-and-sufficient tests. A common XOR sets the first codeword to zero and permutations within each class let the search enumerate column multisets without losing candidates.
+
+For four mutually incompatible statuses at 0, 1, 2, and 3 protected positions, the separate model needs 6, 6, 4, and 0 additional ordinary positions. The pooled model needs 8, 7, 6, and 4. Two nominal erasures therefore do not imply equal encoding costs. The independent check enumerates literal received sets in 1,260 pair cases and a compatibility graph at each minimum and immediately below it (15 boundary geometries). Run `python -B uniformtail_erasure_budget.py`; sample output must match RESULT.json. Run `python -B -m unittest -q` to repeat the independent checks through CI test discovery. This is exact synthetic mathematics on fixed finite code budgets, not physical equipment validation.
