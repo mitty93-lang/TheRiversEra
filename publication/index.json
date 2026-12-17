@@ -4385,6 +4385,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1e1935b6fe57a095ee2380b2d7204579939ab/releases/RE-SPACE-ORBITTIESIGNALPLAN-001/OrbitTieSignalPlan-v0.1.0.zip",
       "sha256": "e4218b25458daaea77736dcebed2196e2e2bd856037cd1ca048a5afe0aac2c63",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMCONDITIONALWINDOW-001",
+      "name": "UniformConditionalWindow",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/UniformConditionalWindow-v0.1.0.zip",
+      "project_page": "projects/uniformconditionalwindow/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/v0.1.0/README.md",
+      "evidence": "Certifies possibly disconnected threshold windows for a calibrated conditional excess cap.",
+      "tests": 2,
+      "artifact_commit": "4ee335d5ebf820f190f05b711410f3aaef5c215a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ee335d5ebf820f190f05b711410f3aaef5c215a/releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/UniformConditionalWindow-v0.1.0.zip",
+      "sha256": "caf9e296c81bc07a58e8ba11349fdf3b97258bbb5a7aca22b52e68b60daed896",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

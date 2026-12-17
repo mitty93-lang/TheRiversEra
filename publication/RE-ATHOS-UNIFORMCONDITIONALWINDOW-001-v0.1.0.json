@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMCONDITIONALWINDOW-001",
+  "name": "UniformConditionalWindow",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/UniformConditionalWindow-v0.1.0.zip",
+  "project_page": "projects/uniformconditionalwindow/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/v0.1.0/README.md",
+  "evidence": "Certifies possibly disconnected threshold windows for a calibrated conditional excess cap.",
+  "tests": 2,
+  "artifact_commit": "4ee335d5ebf820f190f05b711410f3aaef5c215a",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ee335d5ebf820f190f05b711410f3aaef5c215a/releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/UniformConditionalWindow-v0.1.0.zip",
+  "sha256": "caf9e296c81bc07a58e8ba11349fdf3b97258bbb5a7aca22b52e68b60daed896",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T09:40:07Z",
+  "archive_bytes": 9654,
+  "expected_parent": "202a49fec6721eb570b6ead66d99f5f2efb178ca",
+  "scope": "Synthetic cap on conditional excess with two calibrated moments and a finite univariate uniform mixture",
+  "independent_case_count": 3530,
+  "illustrative_conditional_excess_at_threshold_one": "7/2",
+  "primary_evidence": "Independent exact signed-area and calibrated weight-grid oracle"
+}
