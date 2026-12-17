@@ -1,0 +1,8 @@
+test_independent_joint_price_against_complete_receiver_oracle (test_source_layout.Layout.test_independent_joint_price_against_complete_receiver_oracle) ... ok
+test_worked (test_source_layout.Layout.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 8.864s
+
+OK
+12 matched calibration/pricing families, 1536 exact complete layout/precision decisions

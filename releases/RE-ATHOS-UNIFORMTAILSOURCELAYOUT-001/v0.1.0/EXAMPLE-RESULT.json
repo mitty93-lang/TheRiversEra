@@ -1,0 +1,292 @@
+{
+  "frontier": [
+    {
+      "budget": 0,
+      "choices": [
+        {
+          "fine_masks": [
+            []
+          ],
+          "layout": "constant singleton"
+        }
+      ],
+      "width": "5/48"
+    },
+    {
+      "budget": 1,
+      "choices": [
+        {
+          "fine_masks": [
+            []
+          ],
+          "layout": "baseline reassignment"
+        }
+      ],
+      "width": "5/64"
+    },
+    {
+      "budget": 3,
+      "choices": [
+        {
+          "fine_masks": [
+            []
+          ],
+          "layout": "strictest balanced"
+        }
+      ],
+      "width": "25/384"
+    },
+    {
+      "budget": 5,
+      "choices": [
+        {
+          "fine_masks": [
+            [
+              0
+            ]
+          ],
+          "layout": "low-cost balanced"
+        },
+        {
+          "fine_masks": [
+            [
+              1
+            ]
+          ],
+          "layout": "strictest balanced"
+        }
+      ],
+      "width": "1/16"
+    },
+    {
+      "budget": 7,
+      "choices": [
+        {
+          "fine_masks": [
+            [
+              0,
+              4
+            ]
+          ],
+          "layout": "low-cost balanced"
+        }
+      ],
+      "width": "5/128"
+    },
+    {
+      "budget": 14,
+      "choices": [
+        {
+          "fine_masks": [
+            [
+              0,
+              1,
+              3,
+              4
+            ]
+          ],
+          "layout": "strictest balanced"
+        }
+      ],
+      "width": "5/192"
+    }
+  ],
+  "per_layout": [
+    {
+      "activation_price": 0,
+      "frontier": [
+        {
+          "budget": 0,
+          "cheapest_masks": [
+            []
+          ],
+          "width": "5/48"
+        }
+      ],
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2
+        ]
+      ],
+      "layout": "constant singleton"
+    },
+    {
+      "activation_price": 1,
+      "frontier": [
+        {
+          "budget": 0,
+          "cheapest_masks": [
+            []
+          ],
+          "width": "5/64"
+        },
+        {
+          "budget": 4,
+          "cheapest_masks": [
+            [
+              3
+            ]
+          ],
+          "width": "25/384"
+        },
+        {
+          "budget": 6,
+          "cheapest_masks": [
+            [
+              1,
+              3
+            ]
+          ],
+          "width": "1/16"
+        },
+        {
+          "budget": 8,
+          "cheapest_masks": [
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "width": "5/128"
+        }
+      ],
+      "groups": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "layout": "baseline reassignment"
+    },
+    {
+      "activation_price": 2,
+      "frontier": [
+        {
+          "budget": 0,
+          "cheapest_masks": [
+            []
+          ],
+          "width": "5/64"
+        },
+        {
+          "budget": 3,
+          "cheapest_masks": [
+            [
+              0
+            ]
+          ],
+          "width": "1/16"
+        },
+        {
+          "budget": 5,
+          "cheapest_masks": [
+            [
+              0,
+              4
+            ]
+          ],
+          "width": "5/128"
+        }
+      ],
+      "groups": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "layout": "low-cost balanced"
+    },
+    {
+      "activation_price": 3,
+      "frontier": [
+        {
+          "budget": 0,
+          "cheapest_masks": [
+            []
+          ],
+          "width": "25/384"
+        },
+        {
+          "budget": 2,
+          "cheapest_masks": [
+            [
+              1
+            ]
+          ],
+          "width": "1/16"
+        },
+        {
+          "budget": 4,
+          "cheapest_masks": [
+            [
+              1,
+              4
+            ]
+          ],
+          "width": "5/96"
+        },
+        {
+          "budget": 7,
+          "cheapest_masks": [
+            [
+              0,
+              1,
+              4
+            ]
+          ],
+          "width": "5/128"
+        },
+        {
+          "budget": 11,
+          "cheapest_masks": [
+            [
+              0,
+              1,
+              3,
+              4
+            ]
+          ],
+          "width": "5/192"
+        }
+      ],
+      "groups": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "layout": "strictest balanced"
+    }
+  ],
+  "slot_index_base": 0
+}
