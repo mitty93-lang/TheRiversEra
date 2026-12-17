@@ -1,0 +1,6 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.211s
+
+OK
+3530 independent exact certificate point checks
