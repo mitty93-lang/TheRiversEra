@@ -1,0 +1,42 @@
+{
+  "profiles": [
+    {
+      "checkpoints": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "costs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "horizon": 4,
+      "name": "adaptive-versus-fixed",
+      "scenarios": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ]
+    }
+  ]
+}

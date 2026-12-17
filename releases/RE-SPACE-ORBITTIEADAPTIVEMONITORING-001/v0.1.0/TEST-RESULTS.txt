@@ -1,0 +1,9 @@
+test_literal_forward_policies (test_adaptive_tie_monitoring.Tests.test_literal_forward_policies) ... 48 generated supports / 9574 forward policy transitions
+ok
+test_validation_and_zero_cost (test_adaptive_tie_monitoring.Tests.test_validation_and_zero_cost) ... ok
+test_worked (test_adaptive_tie_monitoring.Tests.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests 
+
+OK

@@ -1,0 +1,350 @@
+{
+  "adaptive-versus-fixed": {
+    "adaptive_worst_cost": 1,
+    "calendars": [
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "checkpoints": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "fixed_slots": [
+      0,
+      1
+    ],
+    "fixed_worst_cost": 2,
+    "policy_by_free_observation": [
+      {
+        "branches": [
+          {
+            "calendar_ids": [
+              0,
+              3,
+              4
+            ],
+            "next": [
+              {
+                "branches": [
+                  {
+                    "calendar_ids": [
+                      0
+                    ],
+                    "next": [
+                      {
+                        "branches": [
+                          {
+                            "calendar_ids": [
+                              0
+                            ],
+                            "next": [
+                              {
+                                "branches": [
+                                  {
+                                    "calendar_ids": [
+                                      0
+                                    ],
+                                    "next": [],
+                                    "paid_marker": null
+                                  }
+                                ],
+                                "calendar_ids": [
+                                  0
+                                ],
+                                "down": false,
+                                "monitor": false,
+                                "ordinary_marker": false
+                              }
+                            ],
+                            "paid_marker": null
+                          }
+                        ],
+                        "calendar_ids": [
+                          0
+                        ],
+                        "down": false,
+                        "monitor": false,
+                        "ordinary_marker": false
+                      }
+                    ],
+                    "paid_marker": null
+                  }
+                ],
+                "calendar_ids": [
+                  0
+                ],
+                "down": false,
+                "monitor": false,
+                "ordinary_marker": false
+              },
+              {
+                "branches": [
+                  {
+                    "calendar_ids": [
+                      3
+                    ],
+                    "next": [
+                      {
+                        "branches": [
+                          {
+                            "calendar_ids": [
+                              3
+                            ],
+                            "next": [
+                              {
+                                "branches": [
+                                  {
+                                    "calendar_ids": [
+                                      3
+                                    ],
+                                    "next": [],
+                                    "paid_marker": null
+                                  }
+                                ],
+                                "calendar_ids": [
+                                  3
+                                ],
+                                "down": false,
+                                "monitor": false,
+                                "ordinary_marker": false
+                              }
+                            ],
+                            "paid_marker": null
+                          }
+                        ],
+                        "calendar_ids": [
+                          3
+                        ],
+                        "down": true,
+                        "monitor": false,
+                        "ordinary_marker": null
+                      }
+                    ],
+                    "paid_marker": true
+                  },
+                  {
+                    "calendar_ids": [
+                      4
+                    ],
+                    "next": [
+                      {
+                        "branches": [
+                          {
+                            "calendar_ids": [
+                              4
+                            ],
+                            "next": [
+                              {
+                                "branches": [
+                                  {
+                                    "calendar_ids": [
+                                      4
+                                    ],
+                                    "next": [],
+                                    "paid_marker": null
+                                  }
+                                ],
+                                "calendar_ids": [
+                                  4
+                                ],
+                                "down": false,
+                                "monitor": false,
+                                "ordinary_marker": false
+                              }
+                            ],
+                            "paid_marker": null
+                          }
+                        ],
+                        "calendar_ids": [
+                          4
+                        ],
+                        "down": true,
+                        "monitor": false,
+                        "ordinary_marker": null
+                      }
+                    ],
+                    "paid_marker": false
+                  }
+                ],
+                "calendar_ids": [
+                  3,
+                  4
+                ],
+                "down": true,
+                "monitor": true,
+                "ordinary_marker": null
+              }
+            ],
+            "paid_marker": null
+          }
+        ],
+        "calendar_ids": [
+          0,
+          3,
+          4
+        ],
+        "down": false,
+        "monitor": false,
+        "ordinary_marker": false
+      },
+      {
+        "branches": [
+          {
+            "calendar_ids": [
+              1
+            ],
+            "next": [
+              {
+                "branches": [
+                  {
+                    "calendar_ids": [
+                      1
+                    ],
+                    "next": [
+                      {
+                        "branches": [
+                          {
+                            "calendar_ids": [
+                              1
+                            ],
+                            "next": [
+                              {
+                                "branches": [
+                                  {
+                                    "calendar_ids": [
+                                      1
+                                    ],
+                                    "next": [],
+                                    "paid_marker": null
+                                  }
+                                ],
+                                "calendar_ids": [
+                                  1
+                                ],
+                                "down": false,
+                                "monitor": false,
+                                "ordinary_marker": false
+                              }
+                            ],
+                            "paid_marker": null
+                          }
+                        ],
+                        "calendar_ids": [
+                          1
+                        ],
+                        "down": false,
+                        "monitor": false,
+                        "ordinary_marker": false
+                      }
+                    ],
+                    "paid_marker": null
+                  }
+                ],
+                "calendar_ids": [
+                  1
+                ],
+                "down": true,
+                "monitor": false,
+                "ordinary_marker": null
+              }
+            ],
+            "paid_marker": true
+          },
+          {
+            "calendar_ids": [
+              2
+            ],
+            "next": [
+              {
+                "branches": [
+                  {
+                    "calendar_ids": [
+                      2
+                    ],
+                    "next": [
+                      {
+                        "branches": [
+                          {
+                            "calendar_ids": [
+                              2
+                            ],
+                            "next": [
+                              {
+                                "branches": [
+                                  {
+                                    "calendar_ids": [
+                                      2
+                                    ],
+                                    "next": [],
+                                    "paid_marker": null
+                                  }
+                                ],
+                                "calendar_ids": [
+                                  2
+                                ],
+                                "down": false,
+                                "monitor": false,
+                                "ordinary_marker": false
+                              }
+                            ],
+                            "paid_marker": null
+                          }
+                        ],
+                        "calendar_ids": [
+                          2
+                        ],
+                        "down": false,
+                        "monitor": false,
+                        "ordinary_marker": false
+                      }
+                    ],
+                    "paid_marker": null
+                  }
+                ],
+                "calendar_ids": [
+                  2
+                ],
+                "down": true,
+                "monitor": false,
+                "ordinary_marker": null
+              }
+            ],
+            "paid_marker": false
+          }
+        ],
+        "calendar_ids": [
+          1,
+          2
+        ],
+        "down": true,
+        "monitor": true,
+        "ordinary_marker": null
+      }
+    ]
+  }
+}
