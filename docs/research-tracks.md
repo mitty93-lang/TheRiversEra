@@ -239,6 +239,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [UniformTailProtectedStatusPrecision](../projects/uniformtailprotectedstatusprecision/README.md) extends the orbital storage programme with protected ordinary status-bit tradeoffs under mixed status loss.
 
+[OrbitTieReserveCoupledDelivery](../projects/orbittiereservecoupleddelivery/README.md) extends the orbital storage programme with exact site-specific staggered reserve recovery deadlines.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

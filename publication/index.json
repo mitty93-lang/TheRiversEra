@@ -5105,6 +5105,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db599c90d0881cd28da616028767119b1d6af6fd/releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip",
       "sha256": "a753d427fdb3a434f2cde8176b34d63057e234ae067253c0590b0ba7875ed157",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001",
+      "name": "OrbitTieReserveCoupledDelivery",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/OrbitTieReserveCoupledDelivery-v0.1.0.zip",
+      "project_page": "projects/orbittiereservecoupleddelivery/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/v0.1.0/README.md",
+      "evidence": "Keeps equal marginal loss slots but changes their joint timing with tie outages.",
+      "tests": 2,
+      "artifact_commit": "91e1b3f6bfc9577d43cb5dadc28837b1b503bdb7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91e1b3f6bfc9577d43cb5dadc28837b1b503bdb7/releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/OrbitTieReserveCoupledDelivery-v0.1.0.zip",
+      "sha256": "e7c31908a421f2138a61fbdc6d6fc193d3ad85a35bb2b49222f0d80210f567e5",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

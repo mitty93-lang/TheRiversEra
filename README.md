@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailProtectedStatusPrecision v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0/README.md) Compare how many ordinary and protected status bits a precision guarantee needs. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db599c90d0881cd28da616028767119b1d6af6fd/releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip).
+**Latest release:** [OrbitTieReserveCoupledDelivery v0.1.0](releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/v0.1.0/README.md) Compare the same loss marginals under different joint timing. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91e1b3f6bfc9577d43cb5dadc28837b1b503bdb7/releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/OrbitTieReserveCoupledDelivery-v0.1.0.zip).
+
+**Previous release:** [UniformTailProtectedStatusPrecision v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0/README.md) Compare how many ordinary and protected status bits a precision guarantee needs. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db599c90d0881cd28da616028767119b1d6af6fd/releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrow v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-001/v0.1.0/README.md) Minimize worst-case storage procurement cost with a hard limit on advance retainers. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/OrbitEscrow-v0.1.0.zip).
 
@@ -290,6 +292,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieReserveCoupledDelivery](projects/orbittiereservecoupleddelivery/README.md) | Keeps equal marginal loss slots but changes their joint timing with tie outages. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91e1b3f6bfc9577d43cb5dadc28837b1b503bdb7/releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/OrbitTieReserveCoupledDelivery-v0.1.0.zip) |
 | [UniformTailProtectedStatusPrecision](projects/uniformtailprotectedstatusprecision/README.md) | Finds the exact frontier for protected and ordinary availability bits. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db599c90d0881cd28da616028767119b1d6af6fd/releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip) |
 | [OrbitTieReserveTimedDelivery](projects/orbittiereservetimeddelivery/README.md) | Separates equal-count delivery loss by slot and by uncertainty in its timing. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e1ae6a5ab865a27b4c4190e124c8105ee6ff004/releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/OrbitTieReserveTimedDelivery-v0.1.0.zip) |
 | [UniformTailPuncturedStatusPrecision](projects/uniformtailpuncturedstatusprecision/README.md) | Certifies the status length under one erased digit plus one wrong survivor. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/504873466532e008c058b175404a9342029a5763/releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/UniformTailPuncturedStatusPrecision-v0.1.0.zip) |
@@ -490,7 +493,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (338 entries)</summary>
+<summary>Expand complete project directory (339 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -881,6 +884,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailPuncturedStatusPrecision](projects/uniformtailpuncturedstatusprecision/README.md) | Certifies the status length under one erased digit plus one wrong survivor. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/504873466532e008c058b175404a9342029a5763/releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/UniformTailPuncturedStatusPrecision-v0.1.0.zip) |
 | [OrbitTieReserveTimedDelivery](projects/orbittiereservetimeddelivery/README.md) | Separates equal-count delivery loss by slot and by uncertainty in its timing. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e1ae6a5ab865a27b4c4190e124c8105ee6ff004/releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/OrbitTieReserveTimedDelivery-v0.1.0.zip) |
 | [UniformTailProtectedStatusPrecision](projects/uniformtailprotectedstatusprecision/README.md) | Finds the exact frontier for protected and ordinary availability bits. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db599c90d0881cd28da616028767119b1d6af6fd/releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip) |
+| [OrbitTieReserveCoupledDelivery](projects/orbittiereservecoupleddelivery/README.md) | Keeps equal marginal loss slots but changes their joint timing with tie outages. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91e1b3f6bfc9577d43cb5dadc28837b1b503bdb7/releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/OrbitTieReserveCoupledDelivery-v0.1.0.zip) |
 
 </details>
 
