@@ -261,6 +261,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [UniformTailDeletionListWidth](../projects/uniformtaildeletionlistwidth/README.md) extends UniformTailStatusListWidth by comparing marked and unmarked losses on matched channel budgets.
 
+[OrbitTieMonitoringTemplateMenu](../projects/orbittiemonitoringtemplatemenu/README.md) extends the nested monitoring gap with a finite menu limit and an exact partition formula.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

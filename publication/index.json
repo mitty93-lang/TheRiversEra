@@ -5300,6 +5300,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864768029c1a8166c3966736db8de45b3e70bfb7/releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip",
       "sha256": "aba786689fdd3c9452190d0c51c310239c6d7d2d81d2d2b7d9f3e4930c6da9b2",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001",
+      "name": "OrbitTieMonitoringTemplateMenu",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip",
+      "project_page": "projects/orbittiemonitoringtemplatemenu/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/v0.1.0/README.md",
+      "evidence": "Finds the exact minimum worst reading cost when nested outage monitoring can choose from a bounded menu of fixed schedules.",
+      "tests": 2,
+      "artifact_commit": "cb9de870d585367d765bce7dca397f535155a3db",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9de870d585367d765bce7dca397f535155a3db/releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip",
+      "sha256": "52b14e466334d2bc4c93badd74f84f951416266dca45c016f8eac524c1b909b4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
