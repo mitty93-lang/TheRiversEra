@@ -4295,6 +4295,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d570b55dcde2817c78106e7406007627520c837/releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/UniformEnsembleCaps-v0.1.0.zip",
       "sha256": "f1cd796df0c72908de68cda49f1ffb2cfac84786fc3524f52addfa1824306e22",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEREVEAL-001",
+      "name": "OrbitTieReveal",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEREVEAL-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEREVEAL-001/OrbitTieReveal-v0.1.0.zip",
+      "project_page": "projects/orbittiereveal/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEREVEAL-001/v0.1.0/README.md",
+      "evidence": "Finds the minimum cyclic transfer with one shared pre-disclosure action history.",
+      "tests": 2,
+      "artifact_commit": "8c750661a8a86679abdd94120e2a280372184302",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c750661a8a86679abdd94120e2a280372184302/releases/RE-SPACE-ORBITTIEREVEAL-001/OrbitTieReveal-v0.1.0.zip",
+      "sha256": "732aa88ce508a3b2b53fc3b573da395c8b5576dd52e394ea87dea055f906d49b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

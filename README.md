@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformEnsembleCaps v0.1.0](releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/v0.1.0/README.md) Certify one threshold valid across all declared uncertainty profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d570b55dcde2817c78106e7406007627520c837/releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/UniformEnsembleCaps-v0.1.0.zip).
+**Latest release:** [OrbitTieReveal v0.1.0](releases/RE-SPACE-ORBITTIEREVEAL-001/v0.1.0/README.md) Compare early and delayed profile disclosure under a common initial split. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c750661a8a86679abdd94120e2a280372184302/releases/RE-SPACE-ORBITTIEREVEAL-001/OrbitTieReveal-v0.1.0.zip).
+
+**Previous release:** [UniformEnsembleCaps v0.1.0](releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/v0.1.0/README.md) Certify one threshold valid across all declared uncertainty profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d570b55dcde2817c78106e7406007627520c837/releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/UniformEnsembleCaps-v0.1.0.zip).
 
 **Previous release:** [OrbitTieScenarios v0.1.0](releases/RE-SPACE-ORBITTIESCENARIOS-001/v0.1.0/README.md) Compare scenario-specific and common initial cyclic storage splits. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aa360583ec09accd8f31ca4ed074ce9f72b34da1/releases/RE-SPACE-ORBITTIESCENARIOS-001/OrbitTieScenarios-v0.1.0.zip).
 
@@ -182,6 +184,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieReveal](projects/orbittiereveal/README.md) | Finds the minimum cyclic transfer with one shared pre-disclosure action history. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEREVEAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c750661a8a86679abdd94120e2a280372184302/releases/RE-SPACE-ORBITTIEREVEAL-001/OrbitTieReveal-v0.1.0.zip) |
 | [UniformEnsembleCaps](projects/uniformensemblecaps/README.md) | Certifies probability and mean-excess caps across finite declared uniform profiles. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d570b55dcde2817c78106e7406007627520c837/releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/UniformEnsembleCaps-v0.1.0.zip) |
 | [OrbitTieScenarios](projects/orbittiescenarios/README.md) | Finds least cyclic transfer with one initial stock split across declared profiles. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESCENARIOS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aa360583ec09accd8f31ca4ed074ce9f72b34da1/releases/RE-SPACE-ORBITTIESCENARIOS-001/OrbitTieScenarios-v0.1.0.zip) |
 | [UniformDualCap](projects/uniformdualcap/README.md) | Certifies one threshold meeting probability and expected-excess caps simultaneously. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMDUALCAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/45a0128601ae6bb1b0a341b2d52cb61bb17a98ff/releases/RE-ATHOS-UNIFORMDUALCAP-001/UniformDualCap-v0.1.0.zip) |
@@ -338,7 +341,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (284 entries)</summary>
+<summary>Expand complete project directory (285 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -675,6 +678,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformDualCap](projects/uniformdualcap/README.md) | Certifies one threshold meeting probability and expected-excess caps simultaneously. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMDUALCAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/45a0128601ae6bb1b0a341b2d52cb61bb17a98ff/releases/RE-ATHOS-UNIFORMDUALCAP-001/UniformDualCap-v0.1.0.zip) |
 | [OrbitTieScenarios](projects/orbittiescenarios/README.md) | Finds least cyclic transfer with one initial stock split across declared profiles. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESCENARIOS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aa360583ec09accd8f31ca4ed074ce9f72b34da1/releases/RE-SPACE-ORBITTIESCENARIOS-001/OrbitTieScenarios-v0.1.0.zip) |
 | [UniformEnsembleCaps](projects/uniformensemblecaps/README.md) | Certifies probability and mean-excess caps across finite declared uniform profiles. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d570b55dcde2817c78106e7406007627520c837/releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/UniformEnsembleCaps-v0.1.0.zip) |
+| [OrbitTieReveal](projects/orbittiereveal/README.md) | Finds the minimum cyclic transfer with one shared pre-disclosure action history. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEREVEAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c750661a8a86679abdd94120e2a280372184302/releases/RE-SPACE-ORBITTIEREVEAL-001/OrbitTieReveal-v0.1.0.zip) |
 
 </details>
 

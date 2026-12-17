@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEREVEAL-001",
+  "name": "OrbitTieReveal",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEREVEAL-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEREVEAL-001/OrbitTieReveal-v0.1.0.zip",
+  "project_page": "projects/orbittiereveal/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEREVEAL-001/v0.1.0/README.md",
+  "evidence": "Finds the minimum cyclic transfer with one shared pre-disclosure action history.",
+  "tests": 2,
+  "artifact_commit": "8c750661a8a86679abdd94120e2a280372184302",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c750661a8a86679abdd94120e2a280372184302/releases/RE-SPACE-ORBITTIEREVEAL-001/OrbitTieReveal-v0.1.0.zip",
+  "sha256": "732aa88ce508a3b2b53fc3b573da395c8b5576dd52e394ea87dea055f906d49b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T08:20:00Z",
+  "archive_bytes": 6075,
+  "expected_parent": "0495ea067258aec16144bebdcf02f5b5a1eeaefe",
+  "scope": "Synthetic two-site cyclic storage with an identical pre-disclosure phase history",
+  "independent_case_count": 144,
+  "illustrative_peak_transfer": 1,
+  "primary_evidence": "Independent forward enumeration of actual common action histories"
+}
