@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEOUTAGEBLOCKS-001",
+  "name": "OrbitTieOutageBlocks",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip",
+  "project_page": "projects/orbittieoutageblocks/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0/README.md",
+  "evidence": "Certifies storage placement and tie ratings when equal downtime is split across more blocks.",
+  "tests": 2,
+  "artifact_commit": "42df32af745d92820173e17aa974d6a26d3f3a3d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/42df32af745d92820173e17aa974d6a26d3f3a3d/releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip",
+  "sha256": "314dfa756da404fbff62d297381053043dd485db48b75a50e593c2cd770d8714",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T12:50:00Z",
+  "archive_bytes": 8361,
+  "expected_parent": "8cab415ba19fea27cfe6043a66fc19efa52f51d8",
+  "scope": "Synthetic two-site cyclic storage under bounded unavailable-slot total and separately bounded fragmentation",
+  "independent_case_count": 76,
+  "illustrative_peak_transfer": 0,
+  "primary_evidence": "Independent Boolean run counts and direct physical branching"
+}

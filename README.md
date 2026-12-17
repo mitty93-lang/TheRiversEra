@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitMix v0.1.0](releases/RE-ATHOS-ORBIT-MIX-001/v0.1.0/README.md) Split storage purchases across suppliers while charging each activation fee once per disruption scenario. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b183d568fc1499e5a9f1775db2e041d988ef62/releases/RE-ATHOS-ORBIT-MIX-001/OrbitMix-v0.1.0.zip).
+**Latest release:** [OrbitTieOutageBlocks v0.1.0](releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0/README.md) Compare storage designs at fixed total downtime but different fragmentation. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/42df32af745d92820173e17aa974d6a26d3f3a3d/releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip).
+
+**Previous release:** [OrbitMix v0.1.0](releases/RE-ATHOS-ORBIT-MIX-001/v0.1.0/README.md) Split storage purchases across suppliers while charging each activation fee once per disruption scenario. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b183d568fc1499e5a9f1775db2e041d988ef62/releases/RE-ATHOS-ORBIT-MIX-001/OrbitMix-v0.1.0.zip).
 
 **Previous release:** [UniformTailDroppedProbe v0.1.0](releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/v0.1.0/README.md) Design measurements robust to drift plus one dropped reading. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/773de1451e722c97e9aaad9269d70b2b101c7e0d/releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip).
 
@@ -228,6 +230,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieOutageBlocks](projects/orbittieoutageblocks/README.md) | Certifies storage placement and tie ratings when equal downtime is split across more blocks. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/42df32af745d92820173e17aa974d6a26d3f3a3d/releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip) |
 | [UniformTailDroppedProbe](projects/uniformtaildroppedprobe/README.md) | Certifies exact frequency-probe schedules under bounded drift and one missing reading. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/773de1451e722c97e9aaad9269d70b2b101c7e0d/releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip) |
 | [OrbitTieRepairBound](projects/orbittierepairbound/README.md) | Certifies storage-price and transfer-rating frontiers across bounded repair durations. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEREPAIRBOUND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f68aaab855c20eb906a78df8e9875acbd5e0e278/releases/RE-SPACE-ORBITTIEREPAIRBOUND-001/OrbitTieRepairBound-v0.1.0.zip) |
 | [UniformTailAffineProbe](projects/uniformtailaffineprobe/README.md) | Optimizes exact three-probe order under bounded affine instrument drift. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3fee36807ace75f78890a12bf1fde7dfce3090ca/releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/UniformTailAffineProbe-v0.1.0.zip) |
@@ -402,7 +405,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (307 entries)</summary>
+<summary>Expand complete project directory (308 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -762,6 +765,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailAffineProbe](projects/uniformtailaffineprobe/README.md) | Optimizes exact three-probe order under bounded affine instrument drift. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3fee36807ace75f78890a12bf1fde7dfce3090ca/releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/UniformTailAffineProbe-v0.1.0.zip) |
 | [OrbitTieRepairBound](projects/orbittierepairbound/README.md) | Certifies storage-price and transfer-rating frontiers across bounded repair durations. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEREPAIRBOUND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f68aaab855c20eb906a78df8e9875acbd5e0e278/releases/RE-SPACE-ORBITTIEREPAIRBOUND-001/OrbitTieRepairBound-v0.1.0.zip) |
 | [UniformTailDroppedProbe](projects/uniformtaildroppedprobe/README.md) | Certifies exact frequency-probe schedules under bounded drift and one missing reading. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/773de1451e722c97e9aaad9269d70b2b101c7e0d/releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip) |
+| [OrbitTieOutageBlocks](projects/orbittieoutageblocks/README.md) | Certifies storage placement and tie ratings when equal downtime is split across more blocks. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/42df32af745d92820173e17aa974d6a26d3f3a3d/releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip) |
 
 </details>
 

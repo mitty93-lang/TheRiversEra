@@ -4640,6 +4640,21 @@
       "sha256": "ce99ff4fadd0f0959aabbfe204614ac3dc4d3d1266b545c1daf4896fac9578a7",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b183d568fc1499e5a9f1775db2e041d988ef62/releases/RE-ATHOS-ORBIT-MIX-001/OrbitMix-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEOUTAGEBLOCKS-001",
+      "name": "OrbitTieOutageBlocks",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip",
+      "project_page": "projects/orbittieoutageblocks/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0/README.md",
+      "evidence": "Certifies storage placement and tie ratings when equal downtime is split across more blocks.",
+      "tests": 2,
+      "artifact_commit": "42df32af745d92820173e17aa974d6a26d3f3a3d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/42df32af745d92820173e17aa974d6a26d3f3a3d/releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip",
+      "sha256": "314dfa756da404fbff62d297381053043dd485db48b75a50e593c2cd770d8714",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

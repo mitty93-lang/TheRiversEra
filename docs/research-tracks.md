@@ -187,6 +187,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [UniformTailDroppedProbe](../projects/uniformtaildroppedprobe/README.md) extends the orbital storage programme with exact erasure-resilient probe scheduling under affine drift.
 
+[OrbitTieOutageBlocks](../projects/orbittieoutageblocks/README.md) extends the orbital storage programme with exact storage-versus-transfer response to outage fragmentation.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
