@@ -4880,6 +4880,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6327b45070db8aaa27506d3afd17181258740b5c/releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/UniformTailMixedSourceLoss-v0.1.0.zip",
       "sha256": "5b8a8f958bc3a7dc3effc3ed5c21a6fe78ab4c331fe5bbb1a73d7a7297b56807",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVEREPAIRCLOCKS-001",
+      "name": "OrbitTieReserveRepairClocks",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVEREPAIRCLOCKS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVEREPAIRCLOCKS-001/OrbitTieReserveRepairClocks-v0.1.0.zip",
+      "project_page": "projects/orbittiereserverepairclocks/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVEREPAIRCLOCKS-001/v0.1.0/README.md",
+      "evidence": "Compares a common full-repair trigger with each site’s incoming-direction trigger.",
+      "tests": 2,
+      "artifact_commit": "9eaad3b507ca42ccc6260608a195d62c2af6c253",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9eaad3b507ca42ccc6260608a195d62c2af6c253/releases/RE-SPACE-ORBITTIERESERVEREPAIRCLOCKS-001/OrbitTieReserveRepairClocks-v0.1.0.zip",
+      "sha256": "85441eb1b8a17f91fdfa9d7ed60c3aa984f2e66bd04b21efa68092c6d4038504",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
