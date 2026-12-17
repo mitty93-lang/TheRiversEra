@@ -4565,6 +4565,21 @@
       "sha256": "6cc711a8a0e360dff88c3eb71fd0448c294e66eabbb56ef95384ed830e0eb031",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4acbec3eb01377e788a3e5ee1ad9444b26f996ef/releases/RE-ATHOS-ORBIT-CONTRACT-001/OrbitContract-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEJOINTFAULT-001",
+      "name": "OrbitTieJointFault",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEJOINTFAULT-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEJOINTFAULT-001/OrbitTieJointFault-v0.1.0.zip",
+      "project_page": "projects/orbittiejointfault/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEJOINTFAULT-001/v0.1.0/README.md",
+      "evidence": "Certifies cyclic procurement when a physical tie and an observation source can fail together.",
+      "tests": 2,
+      "artifact_commit": "9ab4477e94d61c1f0593a5ea403a5f4eb895ab98",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ab4477e94d61c1f0593a5ea403a5f4eb895ab98/releases/RE-SPACE-ORBITTIEJOINTFAULT-001/OrbitTieJointFault-v0.1.0.zip",
+      "sha256": "4b7224de82e7e7cd93c72cdece2e76e1905981e92bbe7f38b356a440ad1d0a3a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
