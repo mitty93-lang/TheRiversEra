@@ -1,0 +1,8 @@
+test_independent_receiver_and_uncanonicalized_codes (test_status_code_precision.Status.test_independent_receiver_and_uncanonicalized_codes) ... ok
+test_worked (test_status_code_precision.Status.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 4.588s
+
+OK
+20 exact independent budget/bit decisions and all delivered witnesses
