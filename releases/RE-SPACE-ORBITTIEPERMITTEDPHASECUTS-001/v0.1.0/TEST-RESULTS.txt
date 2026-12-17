@@ -1,0 +1,6 @@
+64 literal schedule replays / 398 independent permitted cut choices
+..
+----------------------------------------------------------------------
+Ran 2 tests 
+
+OK
