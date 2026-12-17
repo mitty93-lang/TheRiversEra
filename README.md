@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitSpares v0.1.0](releases/RE-ATHOS-ORBIT-SPARES-001/v0.1.0/README.md) Size shared discharge controllers for simultaneous module outages and generation disruptions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bac619c480fe8122eb85ebf76d56d2c1d7176fe/releases/RE-ATHOS-ORBIT-SPARES-001/OrbitSpares-v0.1.0.zip).
+**Latest release:** [OrbitFleet v0.1.0](releases/RE-ATHOS-ORBIT-FLEET-001/v0.1.0/README.md) Size modular storage controllers under fixed outages and fractional fleet availability. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip).
+
+**Previous release:** [OrbitSpares v0.1.0](releases/RE-ATHOS-ORBIT-SPARES-001/v0.1.0/README.md) Size shared discharge controllers for simultaneous module outages and generation disruptions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bac619c480fe8122eb85ebf76d56d2c1d7176fe/releases/RE-ATHOS-ORBIT-SPARES-001/OrbitSpares-v0.1.0.zip).
 
 **Previous release:** [OrbitModules v0.1.0](releases/RE-ATHOS-ORBIT-MODULES-001/v0.1.0/README.md) Size whole discharge modules under varying per-step gains and shared controller assignments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91548ab5c9868c6a5f111038414b18e8d9065f7c/releases/RE-ATHOS-ORBIT-MODULES-001/OrbitModules-v0.1.0.zip).
 
@@ -305,10 +307,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (272 entries)</summary>
+<summary>Expand complete project directory (273 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitFleet](projects/orbitfleet/README.md) | Size modular storage controllers under fixed outages and fractional fleet availability. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-FLEET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip) |
 | [OrbitSpares](projects/orbitspares/README.md) | Size shared discharge controllers for simultaneous module outages and generation disruptions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SPARES-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bac619c480fe8122eb85ebf76d56d2c1d7176fe/releases/RE-ATHOS-ORBIT-SPARES-001/OrbitSpares-v0.1.0.zip) |
 | [OrbitModules](projects/orbitmodules/README.md) | Size whole discharge modules under varying per-step gains and shared controller assignments. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-MODULES-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91548ab5c9868c6a5f111038414b18e8d9065f7c/releases/RE-ATHOS-ORBIT-MODULES-001/OrbitModules-v0.1.0.zip) |
 | [OrbitBanks](projects/orbitbanks/README.md) | Size shared discharge controllers independently while preserving a common energy reserve. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-BANKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d46015e86f7298e846e3c977896719c16c313736/releases/RE-ATHOS-ORBIT-BANKS-001/OrbitBanks-v0.1.0.zip) |
@@ -711,3 +714,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitModules v0.1.0**. Size whole discharge modules under varying per-step gains and shared controller assignments. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/91548ab5c9868c6a5f111038414b18e8d9065f7c/releases/RE-ATHOS-ORBIT-MODULES-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91548ab5c9868c6a5f111038414b18e8d9065f7c/releases/RE-ATHOS-ORBIT-MODULES-001/OrbitModules-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-MODULES-001-v0.1.0.json).
 
 - **OrbitSpares v0.1.0**. Size shared discharge controllers for simultaneous module outages and generation disruptions. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/9bac619c480fe8122eb85ebf76d56d2c1d7176fe/releases/RE-ATHOS-ORBIT-SPARES-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bac619c480fe8122eb85ebf76d56d2c1d7176fe/releases/RE-ATHOS-ORBIT-SPARES-001/OrbitSpares-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SPARES-001-v0.1.0.json).
+
+- **OrbitFleet v0.1.0**. Size modular storage controllers under fixed outages and fractional fleet availability. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-FLEET-001-v0.1.0.json).

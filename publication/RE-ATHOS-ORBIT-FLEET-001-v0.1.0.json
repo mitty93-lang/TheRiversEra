@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-FLEET-001",
+  "version": "0.1.0",
+  "name": "OrbitFleet",
+  "source": "releases/RE-ATHOS-ORBIT-FLEET-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip",
+  "project_page": "projects/orbitfleet/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-FLEET-001/v0.1.0/README.md",
+  "evidence": "Size modular storage controllers under fixed outages and fractional fleet availability.",
+  "tests": 4,
+  "artifact_commit": "a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b",
+  "sha256": "90ea728fe90858c4961f8536afbb8cfafb85044d5b78c8c3d1b7eaf0d2a197b4",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 16061
+}
