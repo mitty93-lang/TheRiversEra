@@ -5120,6 +5120,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91e1b3f6bfc9577d43cb5dadc28837b1b503bdb7/releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/OrbitTieReserveCoupledDelivery-v0.1.0.zip",
       "sha256": "e7c31908a421f2138a61fbdc6d6fc193d3ad85a35bb2b49222f0d80210f567e5",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILERASURELOCALITY-001",
+      "name": "UniformTailErasureLocality",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/UniformTailErasureLocality-v0.1.0.zip",
+      "project_page": "projects/uniformtailerasurelocality/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/v0.1.0/README.md",
+      "evidence": "Certifies how the erasure-prone bit class changes the exact four-status bit frontier.",
+      "tests": 2,
+      "artifact_commit": "8283d8e63252c203541cf11e1aecd6a56b22a194",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8283d8e63252c203541cf11e1aecd6a56b22a194/releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/UniformTailErasureLocality-v0.1.0.zip",
+      "sha256": "3315bef3916801958bc225bb05a2b98887fe61cee41aee1b1c81ad83370b6ff1",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
