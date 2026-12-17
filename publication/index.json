@@ -4310,6 +4310,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c750661a8a86679abdd94120e2a280372184302/releases/RE-SPACE-ORBITTIEREVEAL-001/OrbitTieReveal-v0.1.0.zip",
       "sha256": "732aa88ce508a3b2b53fc3b573da395c8b5576dd52e394ea87dea055f906d49b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMMEANBLEND-001",
+      "name": "UniformMeanBlend",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMMEANBLEND-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMMEANBLEND-001/UniformMeanBlend-v0.1.0.zip",
+      "project_page": "projects/uniformmeanblend/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMMEANBLEND-001/v0.1.0/README.md",
+      "evidence": "Certifies sharp tail risks under a prescribed uniform-profile mixture mean.",
+      "tests": 2,
+      "artifact_commit": "685e157787fd1bcbba7c70cf0ed0b41008287e08",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/685e157787fd1bcbba7c70cf0ed0b41008287e08/releases/RE-ATHOS-UNIFORMMEANBLEND-001/UniformMeanBlend-v0.1.0.zip",
+      "sha256": "fe36df335b1dfd1c82888f0abcfb9fcc33e25abf5966718a40bd7124c2e7c2d9",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

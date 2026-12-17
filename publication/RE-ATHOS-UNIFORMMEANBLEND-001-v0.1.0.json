@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMMEANBLEND-001",
+  "name": "UniformMeanBlend",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMMEANBLEND-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMMEANBLEND-001/UniformMeanBlend-v0.1.0.zip",
+  "project_page": "projects/uniformmeanblend/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMMEANBLEND-001/v0.1.0/README.md",
+  "evidence": "Certifies sharp tail risks under a prescribed uniform-profile mixture mean.",
+  "tests": 2,
+  "artifact_commit": "685e157787fd1bcbba7c70cf0ed0b41008287e08",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/685e157787fd1bcbba7c70cf0ed0b41008287e08/releases/RE-ATHOS-UNIFORMMEANBLEND-001/UniformMeanBlend-v0.1.0.zip",
+  "sha256": "fe36df335b1dfd1c82888f0abcfb9fcc33e25abf5966718a40bd7124c2e7c2d9",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T08:40:07Z",
+  "archive_bytes": 7493,
+  "expected_parent": "43a539b30959760ecf32cc57aa4e9d9493da2d5c",
+  "scope": "Synthetic finite-profile mixture calibrated to a prescribed mean",
+  "independent_case_count": 243,
+  "illustrative_worst_probability": "3/8",
+  "primary_evidence": "Independent direct integration and exact feasible weight grid oracle"
+}

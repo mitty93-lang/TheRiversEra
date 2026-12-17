@@ -153,6 +153,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitTieReveal](../projects/orbittiereveal/README.md) extends the orbital storage programme with exact shared-prefix cyclic transfer witnesses after delayed disclosure.
 
+[UniformMeanBlend](../projects/uniformmeanblend/README.md) extends the orbital storage programme with sharp probability and severity bounds for mean-calibrated finite profile mixtures.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
