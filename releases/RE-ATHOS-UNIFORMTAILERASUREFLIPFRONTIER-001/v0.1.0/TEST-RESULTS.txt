@@ -1,0 +1,9 @@
+test_budgets_against_literal_output_sets (test_erasure_flip_frontier.Tests.test_budgets_against_literal_output_sets) ... 72 localized budget profiles / 860 literal received-set pair checks
+ok
+test_ordinary_only_to_pooled (test_erasure_flip_frontier.Tests.test_ordinary_only_to_pooled) ... ok
+test_xor_and_cap_edges (test_erasure_flip_frontier.Tests.test_xor_and_cap_edges) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests 
+
+OK

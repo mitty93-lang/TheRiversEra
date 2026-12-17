@@ -1,0 +1,46 @@
+{
+  "profiles": [
+    {
+      "erasures": [
+        [
+          1,
+          1
+        ]
+      ],
+      "flips": [
+        [
+          1,
+          0
+        ]
+      ],
+      "name": "ordinary-only",
+      "width": [
+        4,
+        3
+      ]
+    },
+    {
+      "erasures": [
+        [
+          1,
+          1
+        ]
+      ],
+      "flips": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "name": "one-flip-either-class",
+      "width": [
+        4,
+        3
+      ]
+    }
+  ]
+}

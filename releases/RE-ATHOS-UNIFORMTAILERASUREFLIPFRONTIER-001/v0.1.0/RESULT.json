@@ -1,0 +1,58 @@
+{
+  "one-flip-either-class": {
+    "max_confusable": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "min_separated": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "width": [
+      4,
+      3
+    ]
+  },
+  "ordinary-only": {
+    "max_confusable": [
+      [
+        3,
+        1
+      ]
+    ],
+    "min_separated": [
+      [
+        0,
+        2
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "width": [
+      4,
+      3
+    ]
+  }
+}
