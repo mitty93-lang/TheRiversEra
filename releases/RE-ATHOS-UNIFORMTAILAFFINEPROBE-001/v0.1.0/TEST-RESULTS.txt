@@ -1,0 +1,6 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 2.671s
+
+OK
+72 independent exact ordered-drift ambiguity and law checks
