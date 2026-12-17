@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001",
+  "name": "UniformTailAvailabilityLabels",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip",
+  "project_page": "projects/uniformtailavailabilitylabels/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0/README.md",
+  "evidence": "Finds which coarse availability labels preserve an exact precision budget.",
+  "tests": 2,
+  "artifact_commit": "dca3d691054ff09846e41fb5e45f2d20587e14b8",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dca3d691054ff09846e41fb5e45f2d20587e14b8/releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip",
+  "sha256": "05c226069d68dfbd7bc3e163f4e2d777267e32dd5e73f4e1780dbd9bca81a87e",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T17:40:07Z",
+  "archive_bytes": 9765,
+  "expected_parent": "4d92c20d41807cfa281a9b5202b0d0d4a6a0a793",
+  "scope": "Synthetic exact joint coarse status encoder and precision procurement under mixed source loss",
+  "independent_case_count": 240,
+  "illustrative_best_noisy_width": "5/128",
+  "primary_evidence": "Independent explicit availability partitions and retained bin constraints across 240 labelled budgets"
+}

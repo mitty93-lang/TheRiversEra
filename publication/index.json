@@ -4970,6 +4970,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c84293be8955dd1a2bbb4513f11e0265e25df9c9/releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/OrbitTieReserveDisclosure-v0.1.0.zip",
       "sha256": "8aae7846170ab5bbfdff089131bda7819c2bc9f8d952940bdaa23ff21fabcfe0",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001",
+      "name": "UniformTailAvailabilityLabels",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip",
+      "project_page": "projects/uniformtailavailabilitylabels/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0/README.md",
+      "evidence": "Finds which coarse availability labels preserve an exact precision budget.",
+      "tests": 2,
+      "artifact_commit": "dca3d691054ff09846e41fb5e45f2d20587e14b8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dca3d691054ff09846e41fb5e45f2d20587e14b8/releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip",
+      "sha256": "05c226069d68dfbd7bc3e163f4e2d777267e32dd5e73f4e1780dbd9bca81a87e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
