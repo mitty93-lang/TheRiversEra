@@ -5390,6 +5390,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5dd0465f09ab2cd9f18410e4ba3f8431dcec2c1/releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/OrbitTieCyclicTemplateMenu-v0.1.0.zip",
       "sha256": "6ff1982b7f449055200abc13a250f04e89de2afaebd6c44eedd45300d6d0bed3",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001",
+      "name": "UniformTailBoundaryFailureBudget",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/UniformTailBoundaryFailureBudget-v0.1.0.zip",
+      "project_page": "projects/uniformtailboundaryfailurebudget/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/v0.1.0/README.md",
+      "evidence": "Designs an exact shared status codebook when one installed block boundary may fail and the surviving layout is reported.",
+      "tests": 2,
+      "artifact_commit": "f46249caf5266bb772a5e9c7c6e09d703c41424b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f46249caf5266bb772a5e9c7c6e09d703c41424b/releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/UniformTailBoundaryFailureBudget-v0.1.0.zip",
+      "sha256": "2056f6e001ba1caaa8bf8c375258157dbe44bb1b57a85990a949a6892faab3f6",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieCyclicTemplateMenu v0.1.0](releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/v0.1.0/README.md) Remove artificial phase seams from monitoring templates. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5dd0465f09ab2cd9f18410e4ba3f8431dcec2c1/releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/OrbitTieCyclicTemplateMenu-v0.1.0.zip).
+**Latest release:** [UniformTailBoundaryFailureBudget v0.1.0](releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/v0.1.0/README.md) Test the shortlist penalty when a positional boundary fails. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f46249caf5266bb772a5e9c7c6e09d703c41424b/releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/UniformTailBoundaryFailureBudget-v0.1.0.zip).
+
+**Previous release:** [OrbitTieCyclicTemplateMenu v0.1.0](releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/v0.1.0/README.md) Remove artificial phase seams from monitoring templates. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5dd0465f09ab2cd9f18410e4ba3f8431dcec2c1/releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/OrbitTieCyclicTemplateMenu-v0.1.0.zip).
 
 **Previous release:** [UniformTailDeletionBoundaryBudget v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/v0.1.0/README.md) Choose the block boundaries with the best exact deletion shortlist. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f43183ddbbeba2900e8912f1e4af9f3e59deae72/releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/UniformTailDeletionBoundaryBudget-v0.1.0.zip).
 
@@ -328,6 +330,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailBoundaryFailureBudget](projects/uniformtailboundaryfailurebudget/README.md) | Designs an exact shared status codebook when one installed block boundary may fail and the surviving layout is reported. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f46249caf5266bb772a5e9c7c6e09d703c41424b/releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/UniformTailBoundaryFailureBudget-v0.1.0.zip) |
 | [OrbitTieCyclicTemplateMenu](projects/orbittiecyclictemplatemenu/README.md) | Finds the exact least worst-case monitoring cost when allowed phase bands can cross a circular label seam. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5dd0465f09ab2cd9f18410e4ba3f8431dcec2c1/releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/OrbitTieCyclicTemplateMenu-v0.1.0.zip) |
 | [UniformTailDeletionBoundaryBudget](projects/uniformtaildeletionboundarybudget/README.md) | Optimizes deletion-label block layout and binary codebooks jointly under an exact boundary budget. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f43183ddbbeba2900e8912f1e4af9f3e59deae72/releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/UniformTailDeletionBoundaryBudget-v0.1.0.zip) |
 | [OrbitTieChronologicalTemplateMenu](projects/orbittiechronologicaltemplatemenu/README.md) | Finds the exact cost of requiring outage-monitoring templates to cover contiguous bands of start times. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d5d8185c1865323564d8051ec6fffeb4177355a/releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip) |
@@ -544,7 +547,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (357 entries)</summary>
+<summary>Expand complete project directory (358 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -968,6 +971,8 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailDeletionBoundaryBudget](projects/uniformtaildeletionboundarybudget/README.md) | Optimizes deletion-label block layout and binary codebooks jointly under an exact boundary budget. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f43183ddbbeba2900e8912f1e4af9f3e59deae72/releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/UniformTailDeletionBoundaryBudget-v0.1.0.zip) |
 
 | [OrbitTieCyclicTemplateMenu](projects/orbittiecyclictemplatemenu/README.md) | Finds the exact least worst-case monitoring cost when allowed phase bands can cross a circular label seam. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5dd0465f09ab2cd9f18410e4ba3f8431dcec2c1/releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/OrbitTieCyclicTemplateMenu-v0.1.0.zip) |
+
+| [UniformTailBoundaryFailureBudget](projects/uniformtailboundaryfailurebudget/README.md) | Designs an exact shared status codebook when one installed block boundary may fail and the surviving layout is reported. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f46249caf5266bb772a5e9c7c6e09d703c41424b/releases/RE-ATHOS-UNIFORMTAILBOUNDARYFAILUREBUDGET-001/UniformTailBoundaryFailureBudget-v0.1.0.zip) |
 
 </details>
 
