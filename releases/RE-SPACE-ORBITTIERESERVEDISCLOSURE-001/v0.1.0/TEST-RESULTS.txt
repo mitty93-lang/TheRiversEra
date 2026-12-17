@@ -1,0 +1,8 @@
+test_independent (test_reserve_disclosure.T.test_independent) ... ok
+test_worked_and_matched_lag_control (test_reserve_disclosure.T.test_worked_and_matched_lag_control) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.431s
+
+OK
+96 independent disclosure-timing frontiers / 1536 capacity-rating choices
