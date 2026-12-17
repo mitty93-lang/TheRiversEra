@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-ALTERNATE-001",
+  "version": "0.1.0",
+  "name": "OrbitAlternate",
+  "source": "releases/RE-ATHOS-ORBIT-ALTERNATE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ALTERNATE-001/OrbitAlternate-v0.1.0.zip",
+  "project_page": "projects/orbitalternate/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ALTERNATE-001/v0.1.0/README.md",
+  "evidence": "Reprice storage plans for multiple supplier outages without renumbering decisions.",
+  "tests": 4,
+  "artifact_commit": "f8007dcb85155379cbe5f5af55caace32eac4295",
+  "sha256": "8125eb8ac7d8d39f94239f80321dfce6d8d2532fa02be595d9e1064203580c9c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8007dcb85155379cbe5f5af55caace32eac4295/releases/RE-ATHOS-ORBIT-ALTERNATE-001/OrbitAlternate-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 30618
+}
