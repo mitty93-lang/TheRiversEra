@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001",
+  "name": "UniformTailPuncturedStatusPrecision",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/UniformTailPuncturedStatusPrecision-v0.1.0.zip",
+  "project_page": "projects/uniformtailpuncturedstatusprecision/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/v0.1.0/README.md",
+  "evidence": "Certifies the status length under one erased digit plus one wrong survivor.",
+  "tests": 2,
+  "artifact_commit": "504873466532e008c058b175404a9342029a5763",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/504873466532e008c058b175404a9342029a5763/releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/UniformTailPuncturedStatusPrecision-v0.1.0.zip",
+  "sha256": "0f1bbd5955af99260b63089babfdb5bed11f7eb51656a1d249f5d2851b0ac179",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T18:40:07Z",
+  "archive_bytes": 11976,
+  "expected_parent": "2ad430914de166bdd7b1a8a2c58aed78ce6d9a6f",
+  "scope": "Synthetic exact binary status messages with one marked erased digit and one wrong surviving digit",
+  "independent_case_count": 160,
+  "illustrative_best_noisy_width": "5/128",
+  "primary_evidence": "Independent independent rational mask-width oracle and exact punctured sphere lower bound"
+}

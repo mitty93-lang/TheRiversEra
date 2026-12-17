@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieReserveDelivery v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/v0.1.0/README.md) Compare reserve cost under equal forward or reverse delivery loss. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4c28aaad3d6487467f975bec3a2cc1d7d8c1cd1/releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/OrbitTieReserveDelivery-v0.1.0.zip).
+**Latest release:** [UniformTailPuncturedStatusPrecision v0.1.0](releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/v0.1.0/README.md) Find how many status digits survive both a visible erasure and a wrong digit. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/504873466532e008c058b175404a9342029a5763/releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/UniformTailPuncturedStatusPrecision-v0.1.0.zip).
+
+**Previous release:** [OrbitTieReserveDelivery v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/v0.1.0/README.md) Compare reserve cost under equal forward or reverse delivery loss. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4c28aaad3d6487467f975bec3a2cc1d7d8c1cd1/releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/OrbitTieReserveDelivery-v0.1.0.zip).
 
 **Previous release:** [UniformTailStatusCodePrecision v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/v0.1.0/README.md) Find how many status digits are needed when one may be wrong. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7a32000a4ca0184f2dd9a6116a6ab722fd8367e7/releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/UniformTailStatusCodePrecision-v0.1.0.zip).
 
@@ -282,6 +284,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailPuncturedStatusPrecision](projects/uniformtailpuncturedstatusprecision/README.md) | Certifies the status length under one erased digit plus one wrong survivor. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/504873466532e008c058b175404a9342029a5763/releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/UniformTailPuncturedStatusPrecision-v0.1.0.zip) |
 | [OrbitTieReserveDelivery](projects/orbittiereservedelivery/README.md) | Separates sent energy and delivered energy in the directional reserve frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4c28aaad3d6487467f975bec3a2cc1d7d8c1cd1/releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/OrbitTieReserveDelivery-v0.1.0.zip) |
 | [UniformTailStatusCodePrecision](projects/uniformtailstatuscodeprecision/README.md) | Finds the exact binary status length needed when one digit may be wrong. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7a32000a4ca0184f2dd9a6116a6ab722fd8367e7/releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/UniformTailStatusCodePrecision-v0.1.0.zip) |
 | [OrbitTieReserveRoutedNotice](projects/orbittiereserveroutednotice/README.md) | Compares reserve notices whose delivery is limited by directional availability. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65c5b03f9886a3ee72179aec053d9cff87de7312/releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip) |
@@ -479,7 +482,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (334 entries)</summary>
+<summary>Expand complete project directory (335 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -866,6 +869,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieReserveRoutedNotice](projects/orbittiereserveroutednotice/README.md) | Compares reserve notices whose delivery is limited by directional availability. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65c5b03f9886a3ee72179aec053d9cff87de7312/releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip) |
 | [UniformTailStatusCodePrecision](projects/uniformtailstatuscodeprecision/README.md) | Finds the exact binary status length needed when one digit may be wrong. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7a32000a4ca0184f2dd9a6116a6ab722fd8367e7/releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/UniformTailStatusCodePrecision-v0.1.0.zip) |
 | [OrbitTieReserveDelivery](projects/orbittiereservedelivery/README.md) | Separates sent energy and delivered energy in the directional reserve frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4c28aaad3d6487467f975bec3a2cc1d7d8c1cd1/releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/OrbitTieReserveDelivery-v0.1.0.zip) |
+| [UniformTailPuncturedStatusPrecision](projects/uniformtailpuncturedstatusprecision/README.md) | Certifies the status length under one erased digit plus one wrong survivor. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/504873466532e008c058b175404a9342029a5763/releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/UniformTailPuncturedStatusPrecision-v0.1.0.zip) |
 
 </details>
 
