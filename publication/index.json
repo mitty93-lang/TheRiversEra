@@ -4415,6 +4415,21 @@
       "sha256": "23f28c14c521b9a9f0ffd94e3475b7c88f6202acb2667e914539e991f87195d9",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2544ec45077b6abb5b75aea73b71efc5d25ce92b/releases/RE-ATHOS-ORBIT-CARTONS-001/OrbitCartons-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIESIGNALLOSS-001",
+      "name": "OrbitTieSignalLoss",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIESIGNALLOSS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip",
+      "project_page": "projects/orbittiesignalloss/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIESIGNALLOSS-001/v0.1.0/README.md",
+      "evidence": "Certifies observation purchase costs and cyclic transfer under one visible report erasure.",
+      "tests": 2,
+      "artifact_commit": "56c0dfe32282ac4171c8cd485c50d822b982e470",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/56c0dfe32282ac4171c8cd485c50d822b982e470/releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip",
+      "sha256": "e567dff944195cd9c328d5a4d3405f0a265b67ba073651e48a92bae21b1c17d3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

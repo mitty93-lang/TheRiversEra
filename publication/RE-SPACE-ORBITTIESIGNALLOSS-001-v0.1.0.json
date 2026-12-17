@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIESIGNALLOSS-001",
+  "name": "OrbitTieSignalLoss",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIESIGNALLOSS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip",
+  "project_page": "projects/orbittiesignalloss/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIESIGNALLOSS-001/v0.1.0/README.md",
+  "evidence": "Certifies observation purchase costs and cyclic transfer under one visible report erasure.",
+  "tests": 2,
+  "artifact_commit": "56c0dfe32282ac4171c8cd485c50d822b982e470",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/56c0dfe32282ac4171c8cd485c50d822b982e470/releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip",
+  "sha256": "e567dff944195cd9c328d5a4d3405f0a265b67ba073651e48a92bae21b1c17d3",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T09:50:00Z",
+  "archive_bytes": 8298,
+  "expected_parent": "3815832a66222f5fd44ea20a70255042d1ce0e8a",
+  "scope": "Synthetic two-site cyclic storage under one visible report erasure and fixed ex-ante purchase",
+  "independent_case_count": 96,
+  "illustrative_peak_transfer": 0,
+  "primary_evidence": "Independent forward physical branching across observed failures"
+}

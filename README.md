@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitCartons v0.1.0](releases/RE-ATHOS-ORBIT-CARTONS-001/v0.1.0/README.md) Optimize storage orders with independent pack sizes, minimum orders and stock per bank. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2544ec45077b6abb5b75aea73b71efc5d25ce92b/releases/RE-ATHOS-ORBIT-CARTONS-001/OrbitCartons-v0.1.0.zip).
+**Latest release:** [OrbitTieSignalLoss v0.1.0](releases/RE-SPACE-ORBITTIESIGNALLOSS-001/v0.1.0/README.md) Certify cyclic storage portfolios that tolerate one missing observation. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/56c0dfe32282ac4171c8cd485c50d822b982e470/releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip).
+
+**Previous release:** [OrbitCartons v0.1.0](releases/RE-ATHOS-ORBIT-CARTONS-001/v0.1.0/README.md) Optimize storage orders with independent pack sizes, minimum orders and stock per bank. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2544ec45077b6abb5b75aea73b71efc5d25ce92b/releases/RE-ATHOS-ORBIT-CARTONS-001/OrbitCartons-v0.1.0.zip).
 
 **Previous release:** [UniformConditionalWindow v0.1.0](releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/v0.1.0/README.md) Certify where a nonmonotone conditional excess cap holds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ee335d5ebf820f190f05b711410f3aaef5c215a/releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/UniformConditionalWindow-v0.1.0.zip).
 
@@ -198,6 +200,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieSignalLoss](projects/orbittiesignalloss/README.md) | Certifies observation purchase costs and cyclic transfer under one visible report erasure. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALLOSS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/56c0dfe32282ac4171c8cd485c50d822b982e470/releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip) |
 | [UniformConditionalWindow](projects/uniformconditionalwindow/README.md) | Certifies possibly disconnected threshold windows for a calibrated conditional excess cap. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ee335d5ebf820f190f05b711410f3aaef5c215a/releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/UniformConditionalWindow-v0.1.0.zip) |
 | [OrbitTieSignalPlan](projects/orbittiesignalplan/README.md) | Certifies the exact purchase-cost versus minimum cyclic transfer frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALPLAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1e1935b6fe57a095ee2380b2d7204579939ab/releases/RE-SPACE-ORBITTIESIGNALPLAN-001/OrbitTieSignalPlan-v0.1.0.zip) |
 | [UniformMomentBlend](projects/uniformmomentblend/README.md) | Certifies sharp tail risks under prescribed first and second raw uniform-profile mixture moments. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2f8a0e64704c28e518b4e99700ec7e1691175c51/releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip) |
@@ -360,7 +363,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (292 entries)</summary>
+<summary>Expand complete project directory (293 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -705,6 +708,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformMomentBlend](projects/uniformmomentblend/README.md) | Certifies sharp tail risks under prescribed first and second raw uniform-profile mixture moments. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2f8a0e64704c28e518b4e99700ec7e1691175c51/releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip) |
 | [OrbitTieSignalPlan](projects/orbittiesignalplan/README.md) | Certifies the exact purchase-cost versus minimum cyclic transfer frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALPLAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1e1935b6fe57a095ee2380b2d7204579939ab/releases/RE-SPACE-ORBITTIESIGNALPLAN-001/OrbitTieSignalPlan-v0.1.0.zip) |
 | [UniformConditionalWindow](projects/uniformconditionalwindow/README.md) | Certifies possibly disconnected threshold windows for a calibrated conditional excess cap. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4ee335d5ebf820f190f05b711410f3aaef5c215a/releases/RE-ATHOS-UNIFORMCONDITIONALWINDOW-001/UniformConditionalWindow-v0.1.0.zip) |
+| [OrbitTieSignalLoss](projects/orbittiesignalloss/README.md) | Certifies observation purchase costs and cyclic transfer under one visible report erasure. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALLOSS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/56c0dfe32282ac4171c8cd485c50d822b982e470/releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip) |
 
 </details>
 
