@@ -4520,6 +4520,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a829cc4166d956505b4938fb8365882273cbf922/releases/RE-ATHOS-UNIFORMTAILNOISE-001/UniformTailNoise-v0.1.0.zip",
       "sha256": "544663b68c19df0caa6841f536dc52e276c687d04fc2be58d5138bc5425e7e1d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIECODESIGN-001",
+      "name": "OrbitTieCoDesign",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip",
+      "project_page": "projects/orbittiecodesign/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0/README.md",
+      "evidence": "Certifies the joint storage and robust observation procurement frontier.",
+      "tests": 2,
+      "artifact_commit": "541f7f363b108ddf795a073c82cd0219d53b131c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/541f7f363b108ddf795a073c82cd0219d53b131c/releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip",
+      "sha256": "81b18c9b543776b776873a083aa422b34f7f63fa00cf2df7826f28c3cada0ba3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIECODESIGN-001",
+  "name": "OrbitTieCoDesign",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip",
+  "project_page": "projects/orbittiecodesign/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0/README.md",
+  "evidence": "Certifies the joint storage and robust observation procurement frontier.",
+  "tests": 2,
+  "artifact_commit": "541f7f363b108ddf795a073c82cd0219d53b131c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/541f7f363b108ddf795a073c82cd0219d53b131c/releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip",
+  "sha256": "81b18c9b543776b776873a083aa422b34f7f63fa00cf2df7826f28c3cada0ba3",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T11:20:00Z",
+  "archive_bytes": 9425,
+  "expected_parent": "75819786aa2e85f6c93dc99cde9363f6658e3867",
+  "scope": "Synthetic two-site cyclic storage with joint capacity and robust observation acquisition",
+  "independent_case_count": 117,
+  "illustrative_peak_transfer": 0,
+  "primary_evidence": "Independent physical action branching across all storage and report portfolios"
+}
