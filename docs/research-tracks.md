@@ -155,6 +155,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [UniformMeanBlend](../projects/uniformmeanblend/README.md) extends the orbital storage programme with sharp probability and severity bounds for mean-calibrated finite profile mixtures.
 
+[OrbitTiePartitions](../projects/orbittiepartitions/README.md) extends the orbital storage programme with exact staged observation and common information action witnesses.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEPARTITIONS-001",
+  "name": "OrbitTiePartitions",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEPARTITIONS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEPARTITIONS-001/OrbitTiePartitions-v0.1.0.zip",
+  "project_page": "projects/orbittiepartitions/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEPARTITIONS-001/v0.1.0/README.md",
+  "evidence": "Finds minimum peak cyclic transfer under refining scenario partitions.",
+  "tests": 2,
+  "artifact_commit": "d154aeff071fd462e6e5e164cfab1c67484b7a49",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d154aeff071fd462e6e5e164cfab1c67484b7a49/releases/RE-SPACE-ORBITTIEPARTITIONS-001/OrbitTiePartitions-v0.1.0.zip",
+  "sha256": "5370e4574b2d2e247a2662581a7f8ba8d8f43a6452e0a54e881416b6505d2524",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T08:50:00Z",
+  "archive_bytes": 6327,
+  "expected_parent": "e890728f99b5e58bce9ccc644bd0ccfbfa58fdc5",
+  "scope": "Synthetic two-site cyclic storage under refining information partitions",
+  "independent_case_count": 90,
+  "illustrative_peak_transfer": 2,
+  "primary_evidence": "Independent enumeration of compatible complete physical paths"
+}

@@ -4340,6 +4340,21 @@
       "sha256": "7d927b09a14f8c366ce827542e583962f70690e0f7913024d3bddf5e497d152c",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEPARTITIONS-001",
+      "name": "OrbitTiePartitions",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEPARTITIONS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEPARTITIONS-001/OrbitTiePartitions-v0.1.0.zip",
+      "project_page": "projects/orbittiepartitions/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEPARTITIONS-001/v0.1.0/README.md",
+      "evidence": "Finds minimum peak cyclic transfer under refining scenario partitions.",
+      "tests": 2,
+      "artifact_commit": "d154aeff071fd462e6e5e164cfab1c67484b7a49",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d154aeff071fd462e6e5e164cfab1c67484b7a49/releases/RE-SPACE-ORBITTIEPARTITIONS-001/OrbitTiePartitions-v0.1.0.zip",
+      "sha256": "5370e4574b2d2e247a2662581a7f8ba8d8f43a6452e0a54e881416b6505d2524",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
