@@ -1,0 +1,124 @@
+{
+  "1-templates": {
+    "templates": [
+      {
+        "armed_slots": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "cost": 26,
+        "starts": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "worst_actual_cost": 26
+  },
+  "2-templates": {
+    "templates": [
+      {
+        "armed_slots": [
+          0,
+          3
+        ],
+        "cost": 13,
+        "starts": [
+          0,
+          3
+        ]
+      },
+      {
+        "armed_slots": [
+          1,
+          2
+        ],
+        "cost": 13,
+        "starts": [
+          1,
+          2
+        ]
+      }
+    ],
+    "worst_actual_cost": 13
+  },
+  "3-templates": {
+    "templates": [
+      {
+        "armed_slots": [
+          0
+        ],
+        "cost": 8,
+        "starts": [
+          0
+        ]
+      },
+      {
+        "armed_slots": [
+          1
+        ],
+        "cost": 7,
+        "starts": [
+          1
+        ]
+      },
+      {
+        "armed_slots": [
+          2,
+          3
+        ],
+        "cost": 11,
+        "starts": [
+          2,
+          3
+        ]
+      }
+    ],
+    "worst_actual_cost": 11
+  },
+  "4-templates": {
+    "templates": [
+      {
+        "armed_slots": [
+          0
+        ],
+        "cost": 8,
+        "starts": [
+          0
+        ]
+      },
+      {
+        "armed_slots": [
+          1
+        ],
+        "cost": 7,
+        "starts": [
+          1
+        ]
+      },
+      {
+        "armed_slots": [
+          2
+        ],
+        "cost": 6,
+        "starts": [
+          2
+        ]
+      },
+      {
+        "armed_slots": [
+          3
+        ],
+        "cost": 5,
+        "starts": [
+          3
+        ]
+      }
+    ],
+    "worst_actual_cost": 8
+  }
+}

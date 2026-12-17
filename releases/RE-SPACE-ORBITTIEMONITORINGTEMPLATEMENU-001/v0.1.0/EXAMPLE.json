@@ -1,0 +1,38 @@
+{
+  "1-templates": {
+    "prices": [
+      8,
+      7,
+      6,
+      5
+    ],
+    "templates": 1
+  },
+  "2-templates": {
+    "prices": [
+      8,
+      7,
+      6,
+      5
+    ],
+    "templates": 2
+  },
+  "3-templates": {
+    "prices": [
+      8,
+      7,
+      6,
+      5
+    ],
+    "templates": 3
+  },
+  "4-templates": {
+    "prices": [
+      8,
+      7,
+      6,
+      5
+    ],
+    "templates": 4
+  }
+}
