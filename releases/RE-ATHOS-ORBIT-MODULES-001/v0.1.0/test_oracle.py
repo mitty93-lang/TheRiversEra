@@ -1,0 +1,45 @@
+import unittest
+from itertools import product
+from main import solve
+
+
+def simulate(budget, charge, discharge, steps):
+    from fractions import Fraction
+    from math import floor, ceil
+    scenarios = product(*[[(0,g,0)]+modes for g,d,f,cap,leak,draw,bank,gain,modes in steps])
+    costs = [(sum(w for w,g,_ in choices),[g for w,g,_ in choices]) for choices in scenarios if all(not any(v for v,_,_ in choices[i+1:i+1+gap]) for i,(w,_,gap) in enumerate(choices) if w)]
+    bound = sum(ceil(Fraction(100*d,discharge))+leak for g,d,f,cap,leak,draw,bank,gain,m in steps)+max(f for g,d,f,cap,leak,draw,bank,gain,m in steps)
+    results=[]
+    for b in range(budget+1):
+        def survives(initial, capacity):
+            for weight, supplies in costs:
+                if weight>b:
+                    continue
+                energy = initial
+                for supply, (_,d,f,cap,leak,draw,bank,gain,_) in zip(supplies,steps):
+                    if supply >= d:
+                        stored = floor(Fraction((supply-d)*charge,100))
+                        energy = min(capacity,energy+cap-leak,energy+stored-leak)
+                    else:
+                        if (d-supply)*100 > discharge*(draw+gain*increment[bank]): return False
+                        energy -= leak + ceil(Fraction(100*(d-supply),discharge))
+                    if energy<f:
+                        return False
+            return True
+        increment=dict.fromkeys(sorted({s[6] for s in steps}),bound)
+        for k in increment:
+            increment[k]=0
+            while not survives(bound,bound):
+                increment[k]+=1
+                assert increment[k]<=bound
+        initial=next(i for i in range(bound+1) if survives(i,bound))
+        capacity=next(c for c in range(initial,bound+1) if survives(initial,c))
+        results.append([list(increment.values()),initial,capacity])
+    return results
+
+
+class TestModes(unittest.TestCase):
+    def test_four_steps(self):
+        for v in product(range(3),repeat=8):
+            steps=[[v[i],v[i+1],i%3,(i//2)%3,(i//2)%2,2,i%4,1+i//4,[[1,v[i]//2,0],[2,0,2]]] for i in range(0,8,2)]
+            self.assertEqual(solve([2,80,75,steps]),simulate(2,80,75,steps))
