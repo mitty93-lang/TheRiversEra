@@ -1,0 +1,28 @@
+{
+  "exact": true,
+  "lower": {
+    "expected_excess_witnesses": [
+      0
+    ],
+    "max_expected_excess": "25/64",
+    "max_probability": "23/32",
+    "probability_witnesses": [
+      1
+    ],
+    "threshold": "3/4",
+    "violations": []
+  },
+  "upper": {
+    "expected_excess_witnesses": [
+      0
+    ],
+    "max_expected_excess": "25/64",
+    "max_probability": "23/32",
+    "probability_witnesses": [
+      1
+    ],
+    "threshold": "3/4",
+    "violations": []
+  },
+  "width": "0"
+}
