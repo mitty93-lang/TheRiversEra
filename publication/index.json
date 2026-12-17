@@ -4475,6 +4475,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77c3d702c5bcd661ba4a462023366e1e7a6fa318/releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip",
       "sha256": "4dd318067697756641fbcea41b166bc69430d75926683075260b1d2f432d3fd8",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-VENDOR-001",
+      "version": "0.1.0",
+      "name": "OrbitVendor",
+      "source": "releases/RE-ATHOS-ORBIT-VENDOR-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-VENDOR-001/OrbitVendor-v0.1.0.zip",
+      "project_page": "projects/orbitvendor/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-VENDOR-001/v0.1.0/README.md",
+      "evidence": "Select minimum-cost single-supplier storage orders independently for each bank and disruption budget.",
+      "tests": 4,
+      "artifact_commit": "987545dcaea07f9be3d485b12a15df269fc21dba",
+      "sha256": "733b4942cce8cbc2e9332734e88217d36ba915fd5b18ddfc5b74b175163accb3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/987545dcaea07f9be3d485b12a15df269fc21dba/releases/RE-ATHOS-ORBIT-VENDOR-001/OrbitVendor-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

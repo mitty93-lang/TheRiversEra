@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailMeasure v0.1.0](releases/RE-ATHOS-UNIFORMTAILMEASURE-001/v0.1.0/README.md) Choose where a frequency report is most informative. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77c3d702c5bcd661ba4a462023366e1e7a6fa318/releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip).
+**Latest release:** [OrbitVendor v0.1.0](releases/RE-ATHOS-ORBIT-VENDOR-001/v0.1.0/README.md) Select minimum-cost single-supplier storage orders independently for each bank and disruption budget. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/987545dcaea07f9be3d485b12a15df269fc21dba/releases/RE-ATHOS-ORBIT-VENDOR-001/OrbitVendor-v0.1.0.zip).
+
+**Previous release:** [UniformTailMeasure v0.1.0](releases/RE-ATHOS-UNIFORMTAILMEASURE-001/v0.1.0/README.md) Choose where a frequency report is most informative. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77c3d702c5bcd661ba4a462023366e1e7a6fa318/releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip).
 
 **Previous release:** [OrbitTieSignalError v0.1.0](releases/RE-SPACE-ORBITTIESIGNALERROR-001/v0.1.0/README.md) Compare cyclic storage portfolios under visible loss and unflagged report error. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d857e0bf758568e5cc448515bebdb6d8c799aeca/releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip).
 
@@ -372,10 +374,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (296 entries)</summary>
+<summary>Expand complete project directory (297 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitVendor](projects/orbitvendor/README.md) | Select minimum-cost single-supplier storage orders independently for each bank and disruption budget. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-VENDOR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/987545dcaea07f9be3d485b12a15df269fc21dba/releases/RE-ATHOS-ORBIT-VENDOR-001/OrbitVendor-v0.1.0.zip) |
 | [OrbitCartons](projects/orbitcartons/README.md) | Optimize storage orders with independent pack sizes, minimum orders and stock per bank. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-CARTONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2544ec45077b6abb5b75aea73b71efc5d25ce92b/releases/RE-ATHOS-ORBIT-CARTONS-001/OrbitCartons-v0.1.0.zip) |
 | [OrbitLot](projects/orbitlot/README.md) | Compute storage purchases with a separate minimum order in packs for each bank. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-LOT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip) |
 | [OrbitStock](projects/orbitstock/README.md) | Calculate additional whole-pack storage purchases after crediting each bank’s installed inventory. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-STOCK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6a3f6c9c8937fd06c0bfd5377793a14b6e6ce83a/releases/RE-ATHOS-ORBIT-STOCK-001/OrbitStock-v0.1.0.zip) |
@@ -812,3 +815,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitLot v0.1.0**. Compute storage purchases with a separate minimum order in packs for each bank. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-LOT-001-v0.1.0.json).
 
 - **OrbitCartons v0.1.0**. Optimize storage orders with independent pack sizes, minimum orders and stock per bank. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/2544ec45077b6abb5b75aea73b71efc5d25ce92b/releases/RE-ATHOS-ORBIT-CARTONS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2544ec45077b6abb5b75aea73b71efc5d25ce92b/releases/RE-ATHOS-ORBIT-CARTONS-001/OrbitCartons-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-CARTONS-001-v0.1.0.json).
+
+- **OrbitVendor v0.1.0**. Select minimum-cost single-supplier storage orders independently for each bank and disruption budget. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/987545dcaea07f9be3d485b12a15df269fc21dba/releases/RE-ATHOS-ORBIT-VENDOR-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/987545dcaea07f9be3d485b12a15df269fc21dba/releases/RE-ATHOS-ORBIT-VENDOR-001/OrbitVendor-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-VENDOR-001-v0.1.0.json).
