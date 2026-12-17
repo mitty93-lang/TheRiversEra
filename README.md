@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [SwitchPhaseOrder v0.1.0](releases/RE-ACCESS-SWITCHPHASEORDER-001/v0.1.0/README.md) Compare phase-aware and restart-based keyboard scan orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24043ec72b866be1c7f8f09cc107c79a518c3ee4/releases/RE-ACCESS-SWITCHPHASEORDER-001/SwitchPhaseOrder-v0.1.0.zip).
+**Latest release:** [UniformTailSpread v0.1.0](releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md) Quantify how much synthetic total threshold overshoot varies. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip).
+
+**Previous release:** [SwitchPhaseOrder v0.1.0](releases/RE-ACCESS-SWITCHPHASEORDER-001/v0.1.0/README.md) Compare phase-aware and restart-based keyboard scan orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24043ec72b866be1c7f8f09cc107c79a518c3ee4/releases/RE-ACCESS-SWITCHPHASEORDER-001/SwitchPhaseOrder-v0.1.0.zip).
 
 **Previous release:** [OrbitFleet v0.1.0](releases/RE-ATHOS-ORBIT-FLEET-001/v0.1.0/README.md) Size modular storage controllers under fixed outages and fractional fleet availability. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip).
 
@@ -162,6 +164,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailSpread](projects/uniformtailspread/README.md) | Computes exact total overshoot variance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip) |
 | [SwitchPhaseOrder](projects/switchphaseorder/README.md) | Optimizes a fixed keyboard-only scan order for a declared arrival phase law. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHPHASEORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24043ec72b866be1c7f8f09cc107c79a518c3ee4/releases/RE-ACCESS-SWITCHPHASEORDER-001/SwitchPhaseOrder-v0.1.0.zip) |
 | [SwitchOrderMix](projects/switchordermix/README.md) | Computes exact minimax mixtures of session-fixed switch scanning orders. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHORDERMIX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61771c89c35c2deffb8acec2ce621b9a4d60e1aa/releases/RE-ACCESS-SWITCHORDERMIX-001/SwitchOrderMix-v0.1.0.zip) |
 | [UniformTailCovariance](projects/uniformtailcovariance/README.md) | Computes exact conditional covariance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ce027af0de84b1f9286df3a0615185efbdc7b77/releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip) |
@@ -310,7 +313,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (274 entries)</summary>
+<summary>Expand complete project directory (275 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -637,6 +640,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailCovariance](projects/uniformtailcovariance/README.md) | Computes exact conditional covariance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ce027af0de84b1f9286df3a0615185efbdc7b77/releases/RE-ATHOS-UNIFORMTAILCOVARIANCE-001/UniformTailCovariance-v0.1.0.zip) |
 | [SwitchOrderMix](projects/switchordermix/README.md) | Computes exact minimax mixtures of session-fixed switch scanning orders. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHORDERMIX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61771c89c35c2deffb8acec2ce621b9a4d60e1aa/releases/RE-ACCESS-SWITCHORDERMIX-001/SwitchOrderMix-v0.1.0.zip) |
 | [SwitchPhaseOrder](projects/switchphaseorder/README.md) | Optimizes a fixed keyboard-only scan order for a declared arrival phase law. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHPHASEORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24043ec72b866be1c7f8f09cc107c79a518c3ee4/releases/RE-ACCESS-SWITCHPHASEORDER-001/SwitchPhaseOrder-v0.1.0.zip) |
+| [UniformTailSpread](projects/uniformtailspread/README.md) | Computes exact total overshoot variance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip) |
 
 </details>
 

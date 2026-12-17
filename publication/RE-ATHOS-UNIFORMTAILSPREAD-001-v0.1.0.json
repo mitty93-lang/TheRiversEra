@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILSPREAD-001",
+  "name": "UniformTailSpread",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip",
+  "project_page": "projects/uniformtailspread/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md",
+  "evidence": "Computes exact total overshoot variance in a uniform-sum tail.",
+  "tests": 2,
+  "artifact_commit": "3c6fb9e66db4af80b5003c69a08b725321807d54",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip",
+  "sha256": "75a2e984a38d6526a1fa1322ab19249ab6a9eec9e0c5473967c796a9fb7cd35f",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T06:10:07Z",
+  "archive_bytes": 6029,
+  "expected_parent": "fcf5d22069bca2032ab7ee8e27c47d01033eb83e",
+  "scope": "Synthetic conditional severity variance under declared independent uniforms",
+  "independent_case_count": 1275,
+  "illustrative_conditioned_variance": "3/80",
+  "primary_evidence": "Independent exact piecewise cubic quadrature oracle"
+}

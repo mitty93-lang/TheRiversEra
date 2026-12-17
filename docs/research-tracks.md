@@ -135,6 +135,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [SwitchPhaseOrder](../projects/switchphaseorder/README.md) extends the accessible keyboard-only programme with exact cyclic scan order under declared mid-cycle arrival phases.
 
+[UniformTailSpread](../projects/uniformtailspread/README.md) extends the orbital storage programme with exact conditional overshoot spread under stipulated uniform contributors.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

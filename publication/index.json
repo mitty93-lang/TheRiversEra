@@ -4145,6 +4145,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24043ec72b866be1c7f8f09cc107c79a518c3ee4/releases/RE-ACCESS-SWITCHPHASEORDER-001/SwitchPhaseOrder-v0.1.0.zip",
       "sha256": "2cf0139af98f2f9fab969ee48288608f78bb6c641e12a6d310168848c2ab1de1",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILSPREAD-001",
+      "name": "UniformTailSpread",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip",
+      "project_page": "projects/uniformtailspread/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md",
+      "evidence": "Computes exact total overshoot variance in a uniform-sum tail.",
+      "tests": 2,
+      "artifact_commit": "3c6fb9e66db4af80b5003c69a08b725321807d54",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip",
+      "sha256": "75a2e984a38d6526a1fa1322ab19249ab6a9eec9e0c5473967c796a9fb7cd35f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
