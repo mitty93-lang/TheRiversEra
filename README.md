@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieReserveTimedDelivery v0.1.0](releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/v0.1.0/README.md) Compare equal count loss at different slots under fixed reserve promises. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e1ae6a5ab865a27b4c4190e124c8105ee6ff004/releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/OrbitTieReserveTimedDelivery-v0.1.0.zip).
+**Latest release:** [OrbitEscrow v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-001/v0.1.0/README.md) Minimize worst-case storage procurement cost with a hard limit on advance retainers. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/OrbitEscrow-v0.1.0.zip).
+
+**Previous release:** [OrbitTieReserveTimedDelivery v0.1.0](releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/v0.1.0/README.md) Compare equal count loss at different slots under fixed reserve promises. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e1ae6a5ab865a27b4c4190e124c8105ee6ff004/releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/OrbitTieReserveTimedDelivery-v0.1.0.zip).
 
 **Previous release:** [UniformTailPuncturedStatusPrecision v0.1.0](releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/v0.1.0/README.md) Find how many status digits survive both a visible erasure and a wrong digit. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/504873466532e008c058b175404a9342029a5763/releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/UniformTailPuncturedStatusPrecision-v0.1.0.zip).
 
@@ -485,10 +487,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (336 entries)</summary>
+<summary>Expand complete project directory (337 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitEscrow](projects/orbitescrow/README.md) | Minimize worst-case storage procurement cost with a hard limit on advance retainers. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/OrbitEscrow-v0.1.0.zip) |
 | [OrbitUnderwrite](projects/orbitunderwrite/README.md) | Minimize up-front supplier retainers subject to a worst-case total storage spending limit. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-UNDERWRITE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd559df503cf1cbfb39bb785caf0e8e106e1458f/releases/RE-ATHOS-ORBIT-UNDERWRITE-001/OrbitUnderwrite-v0.1.0.zip) |
 | [OrbitHedge](projects/orbithedge/README.md) | Choose a supplier roster before outages to minimize retainers plus worst-case storage procurement cost. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-HEDGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b8f85590a461ee18ee7b45244e47d43492f4f30/releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip) |
 | [OrbitAlternate](projects/orbitalternate/README.md) | Reprice storage plans for multiple supplier outages without renumbering decisions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-ALTERNATE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8007dcb85155379cbe5f5af55caace32eac4295/releases/RE-ATHOS-ORBIT-ALTERNATE-001/OrbitAlternate-v0.1.0.zip) |
@@ -979,3 +982,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitHedge v0.1.0**. Choose a supplier roster before outages to minimize retainers plus worst-case storage procurement cost. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/8b8f85590a461ee18ee7b45244e47d43492f4f30/releases/RE-ATHOS-ORBIT-HEDGE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b8f85590a461ee18ee7b45244e47d43492f4f30/releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-HEDGE-001-v0.1.0.json).
 
 - **OrbitUnderwrite v0.1.0**. Minimize up-front supplier retainers subject to a worst-case total storage spending limit. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/dd559df503cf1cbfb39bb785caf0e8e106e1458f/releases/RE-ATHOS-ORBIT-UNDERWRITE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd559df503cf1cbfb39bb785caf0e8e106e1458f/releases/RE-ATHOS-ORBIT-UNDERWRITE-001/OrbitUnderwrite-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-UNDERWRITE-001-v0.1.0.json).
+
+- **OrbitEscrow v0.1.0**. Minimize worst-case storage procurement cost with a hard limit on advance retainers. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/OrbitEscrow-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-001-v0.1.0.json).
