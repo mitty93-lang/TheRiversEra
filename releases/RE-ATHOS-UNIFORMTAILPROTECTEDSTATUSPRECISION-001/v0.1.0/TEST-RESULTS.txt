@@ -1,0 +1,8 @@
+test_independent_receivers_and_bit_tradeoff (test_protected_status_precision.Protected.test_independent_receivers_and_bit_tradeoff) ... ok
+test_worked (test_protected_status_precision.Protected.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.276s
+
+OK
+160 independent retained-bin widths; 4 exact bit bounds and 1164 independently checked received words
