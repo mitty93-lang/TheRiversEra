@@ -4490,6 +4490,21 @@
       "sha256": "733b4942cce8cbc2e9332734e88217d36ba915fd5b18ddfc5b74b175163accb3",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/987545dcaea07f9be3d485b12a15df269fc21dba/releases/RE-ATHOS-ORBIT-VENDOR-001/OrbitVendor-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIESIGNALDOMAINS-001",
+      "name": "OrbitTieSignalDomains",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIESIGNALDOMAINS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIESIGNALDOMAINS-001/OrbitTieSignalDomains-v0.1.0.zip",
+      "project_page": "projects/orbittiesignaldomains/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIESIGNALDOMAINS-001/v0.1.0/README.md",
+      "evidence": "Certifies cyclic storage transfer and acquisition cost under one shared report-source outage.",
+      "tests": 2,
+      "artifact_commit": "1b8379c6705cbd6e691498389832b5044022bfca",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b8379c6705cbd6e691498389832b5044022bfca/releases/RE-SPACE-ORBITTIESIGNALDOMAINS-001/OrbitTieSignalDomains-v0.1.0.zip",
+      "sha256": "77f35454a2ece8d4f3d879bc41a2ff33be986c5673ef8c45ab8670c51f5849fa",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -171,6 +171,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [UniformTailMeasure](../projects/uniformtailmeasure/README.md) extends the orbital storage programme with minimax design of one informative frequency measurement.
 
+[OrbitTieSignalDomains](../projects/orbittiesignaldomains/README.md) extends the orbital storage programme with same-domain correlated acquisition outages versus minimum peak transfer.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
