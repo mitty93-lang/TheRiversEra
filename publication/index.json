@@ -5375,6 +5375,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f43183ddbbeba2900e8912f1e4af9f3e59deae72/releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/UniformTailDeletionBoundaryBudget-v0.1.0.zip",
       "sha256": "147d1f3a44b7df28aa374a7c4437579e8678fc79bbcf458c5f3fc7eb235ff953",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001",
+      "name": "OrbitTieCyclicTemplateMenu",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/OrbitTieCyclicTemplateMenu-v0.1.0.zip",
+      "project_page": "projects/orbittiecyclictemplatemenu/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/v0.1.0/README.md",
+      "evidence": "Finds the exact least worst-case monitoring cost when allowed phase bands can cross a circular label seam.",
+      "tests": 2,
+      "artifact_commit": "e5dd0465f09ab2cd9f18410e4ba3f8431dcec2c1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5dd0465f09ab2cd9f18410e4ba3f8431dcec2c1/releases/RE-SPACE-ORBITTIECYCLICTEMPLATEMENU-001/OrbitTieCyclicTemplateMenu-v0.1.0.zip",
+      "sha256": "6ff1982b7f449055200abc13a250f04e89de2afaebd6c44eedd45300d6d0bed3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
