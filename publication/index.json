@@ -4910,6 +4910,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/818e489ac6feab88c17804b5e00b99a40e6e2fad/releases/RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001/UniformTailAdaptiveSourcePrecision-v0.1.0.zip",
       "sha256": "c4e9de8b5a34114544f46ee9f0636fc7fc0afcbb79fc7cb607a5d43151fc025e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVECONFIRMATION-001",
+      "name": "OrbitTieReserveConfirmation",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/OrbitTieReserveConfirmation-v0.1.0.zip",
+      "project_page": "projects/orbittiereserveconfirmation/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/v0.1.0/README.md",
+      "evidence": "Separates hidden and disclosed reserve-contract lags under identical physical histories.",
+      "tests": 2,
+      "artifact_commit": "74be60737bc8fd1f9a109356d291dd0cc394197e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74be60737bc8fd1f9a109356d291dd0cc394197e/releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/OrbitTieReserveConfirmation-v0.1.0.zip",
+      "sha256": "c5980cd6478511e2f2f1e15d644fbe721b51c2d7f5181ae4c50b2a10472ceaf5",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
