@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001",
+  "name": "OrbitTieReserveDirectional",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip",
+  "project_page": "projects/orbittiereservedirectional/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/v0.1.0/README.md",
+  "evidence": "Separates directional capacity within fixed reserve commitments.",
+  "tests": 2,
+  "artifact_commit": "661fdd8e0bb6e7c8c4ab42291949569403c259fd",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/661fdd8e0bb6e7c8c4ab42291949569403c259fd/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip",
+  "sha256": "18f4961baf5f59e73c18c366425c5eb5efe51960a0938162e36f7dd46cece213",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T15:20:00Z",
+  "archive_bytes": 8725,
+  "expected_parent": "17d32c24952ce2989910dbccfd801ec24aaf52d6",
+  "scope": "Synthetic two-site cyclic storage with fixed-duration reserve windows with separate directional ratings following observed restoration",
+  "independent_case_count": 144,
+  "illustrative_peak_transfer": 1,
+  "primary_evidence": "Independent forward action recursion with an online healthy-slot clock"
+}

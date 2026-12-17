@@ -4820,6 +4820,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/22598fa2a6644873ad22867657488906923708cd/releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/UniformTailGroupResolution-v0.1.0.zip",
       "sha256": "ab1ed7c6c9daf9706189578181233832999f3cf8ce18e3d32d56d7c32ec20e62",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001",
+      "name": "OrbitTieReserveDirectional",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip",
+      "project_page": "projects/orbittiereservedirectional/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/v0.1.0/README.md",
+      "evidence": "Separates directional capacity within fixed reserve commitments.",
+      "tests": 2,
+      "artifact_commit": "661fdd8e0bb6e7c8c4ab42291949569403c259fd",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/661fdd8e0bb6e7c8c4ab42291949569403c259fd/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip",
+      "sha256": "18f4961baf5f59e73c18c366425c5eb5efe51960a0938162e36f7dd46cece213",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

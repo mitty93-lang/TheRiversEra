@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailGroupResolution v0.1.0](releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/v0.1.0/README.md) Price the effect of correlated measurement faults on precision. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/22598fa2a6644873ad22867657488906923708cd/releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/UniformTailGroupResolution-v0.1.0.zip).
+**Latest release:** [OrbitTieReserveDirectional v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/v0.1.0/README.md) Price directional capacity within each fixed reserve schedule. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/661fdd8e0bb6e7c8c4ab42291949569403c259fd/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip).
+
+**Previous release:** [UniformTailGroupResolution v0.1.0](releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/v0.1.0/README.md) Price the effect of correlated measurement faults on precision. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/22598fa2a6644873ad22867657488906923708cd/releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/UniformTailGroupResolution-v0.1.0.zip).
 
 **Previous release:** [OrbitTieReserveStagger v0.1.0](releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/v0.1.0/README.md) Compare timing and direction of equal-overlap reserve schedules. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e68eb2d1348a439fa08abcfce1395dc4331f6a3/releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/OrbitTieReserveStagger-v0.1.0.zip).
 
@@ -252,6 +254,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieReserveDirectional](projects/orbittiereservedirectional/README.md) | Separates directional capacity within fixed reserve commitments. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/661fdd8e0bb6e7c8c4ab42291949569403c259fd/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip) |
 | [UniformTailGroupResolution](projects/uniformtailgroupresolution/README.md) | Prices a sharp precision guarantee when one measurement group fails together. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/22598fa2a6644873ad22867657488906923708cd/releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/UniformTailGroupResolution-v0.1.0.zip) |
 | [OrbitTieReserveStagger](projects/orbittiereservestagger/README.md) | Compares fixed-duration post-repair reserve schedules at equal overlap. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e68eb2d1348a439fa08abcfce1395dc4331f6a3/releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/OrbitTieReserveStagger-v0.1.0.zip) |
 | [UniformTailResolutionBudget](projects/uniformtailresolutionbudget/README.md) | Allocates scarce fine precision across a calibrated probe schedule. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02d7d3abbe4eac7aee66be1aafc5273a54a653c3/releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/UniformTailResolutionBudget-v0.1.0.zip) |
@@ -436,7 +439,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (319 entries)</summary>
+<summary>Expand complete project directory (320 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -808,6 +811,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailResolutionBudget](projects/uniformtailresolutionbudget/README.md) | Allocates scarce fine precision across a calibrated probe schedule. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02d7d3abbe4eac7aee66be1aafc5273a54a653c3/releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/UniformTailResolutionBudget-v0.1.0.zip) |
 | [OrbitTieReserveStagger](projects/orbittiereservestagger/README.md) | Compares fixed-duration post-repair reserve schedules at equal overlap. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e68eb2d1348a439fa08abcfce1395dc4331f6a3/releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/OrbitTieReserveStagger-v0.1.0.zip) |
 | [UniformTailGroupResolution](projects/uniformtailgroupresolution/README.md) | Prices a sharp precision guarantee when one measurement group fails together. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/22598fa2a6644873ad22867657488906923708cd/releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/UniformTailGroupResolution-v0.1.0.zip) |
+| [OrbitTieReserveDirectional](projects/orbittiereservedirectional/README.md) | Separates directional capacity within fixed reserve commitments. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/661fdd8e0bb6e7c8c4ab42291949569403c259fd/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip) |
 
 </details>
 
