@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieMonitoringTemplateMenu v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/v0.1.0/README.md) Quantify the cost benefit of a bounded monitoring-template menu. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9de870d585367d765bce7dca397f535155a3db/releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip).
+**Latest release:** [UniformTailBlockDeletionLists v0.1.0](releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0/README.md) Compare block-labeled and exact-position loss notices. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip).
+
+**Previous release:** [OrbitTieMonitoringTemplateMenu v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/v0.1.0/README.md) Quantify the cost benefit of a bounded monitoring-template menu. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9de870d585367d765bce7dca397f535155a3db/releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip).
 
 **Previous release:** [UniformTailDeletionListWidth v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/v0.1.0/README.md) Quantify the status ambiguity cost of hiding erased positions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864768029c1a8166c3966736db8de45b3e70bfb7/releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip).
 
@@ -318,6 +320,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailBlockDeletionLists](projects/uniformtailblockdeletionlists/README.md) | Computes exact status shortlist widths when the receiver knows the block of a deletion but not its precise coordinate. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip) |
 | [OrbitTieMonitoringTemplateMenu](projects/orbittiemonitoringtemplatemenu/README.md) | Finds the exact minimum worst reading cost when nested outage monitoring can choose from a bounded menu of fixed schedules. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9de870d585367d765bce7dca397f535155a3db/releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip) |
 | [UniformTailDeletionListWidth](projects/uniformtaildeletionlistwidth/README.md) | Certifies exact worst-case status shortlist widths with marked erasures versus unmarked deletions. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864768029c1a8166c3966736db8de45b3e70bfb7/releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip) |
 | [OrbitTieNestedMonitoringGap](projects/orbittienestedmonitoringgap/README.md) | Proves a scalable exact gap between fixed and adaptive monitoring on nested outage histories at equal actual-reading prices. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94086f849e7593b16858029dae7e7a7e58510405/releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/OrbitTieNestedMonitoringGap-v0.1.0.zip) |
@@ -530,7 +533,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (352 entries)</summary>
+<summary>Expand complete project directory (353 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -945,6 +948,8 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailDeletionListWidth](projects/uniformtaildeletionlistwidth/README.md) | Certifies exact worst-case status shortlist widths with marked erasures versus unmarked deletions. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864768029c1a8166c3966736db8de45b3e70bfb7/releases/RE-ATHOS-UNIFORMTAILDELETIONLISTWIDTH-001/UniformTailDeletionListWidth-v0.1.0.zip) |
 
 | [OrbitTieMonitoringTemplateMenu](projects/orbittiemonitoringtemplatemenu/README.md) | Finds the exact minimum worst reading cost when nested outage monitoring can choose from a bounded menu of fixed schedules. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9de870d585367d765bce7dca397f535155a3db/releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip) |
+
+| [UniformTailBlockDeletionLists](projects/uniformtailblockdeletionlists/README.md) | Computes exact status shortlist widths when the receiver knows the block of a deletion but not its precise coordinate. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip) |
 
 </details>
 

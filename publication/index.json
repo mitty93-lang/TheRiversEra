@@ -5315,6 +5315,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9de870d585367d765bce7dca397f535155a3db/releases/RE-SPACE-ORBITTIEMONITORINGTEMPLATEMENU-001/OrbitTieMonitoringTemplateMenu-v0.1.0.zip",
       "sha256": "52b14e466334d2bc4c93badd74f84f951416266dca45c016f8eac524c1b909b4",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001",
+      "name": "UniformTailBlockDeletionLists",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip",
+      "project_page": "projects/uniformtailblockdeletionlists/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0/README.md",
+      "evidence": "Computes exact status shortlist widths when the receiver knows the block of a deletion but not its precise coordinate.",
+      "tests": 2,
+      "artifact_commit": "5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip",
+      "sha256": "698a33f656d4f3e746e589fabd1787f07060bf6ee70bccf2549665b35ac1eb2c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
