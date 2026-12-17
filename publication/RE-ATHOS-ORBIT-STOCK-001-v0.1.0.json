@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-STOCK-001",
+  "version": "0.1.0",
+  "name": "OrbitStock",
+  "source": "releases/RE-ATHOS-ORBIT-STOCK-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-STOCK-001/OrbitStock-v0.1.0.zip",
+  "project_page": "projects/orbitstock/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-STOCK-001/v0.1.0/README.md",
+  "evidence": "Calculate additional whole-pack storage purchases after crediting each bank’s installed inventory.",
+  "tests": 4,
+  "artifact_commit": "6a3f6c9c8937fd06c0bfd5377793a14b6e6ce83a",
+  "sha256": "7b4d9f263f5a00a7392dfc9c32fe46d99b374a35df908984ac38a335f7ba5391",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6a3f6c9c8937fd06c0bfd5377793a14b6e6ce83a/releases/RE-ATHOS-ORBIT-STOCK-001/OrbitStock-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 17371
+}
