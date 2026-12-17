@@ -1,0 +1,8 @@
+# UniformExcessInverse v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC · MIT.
+
+UniformExcess and UniformTailSpread ask how large overruns are at a chosen threshold. This continuation inverts expected positive excess: given an allowable expected excess, bracket the smallest admissible threshold within the sum support. It reports exact rational endpoints and both evaluated risks, not a rounded estimate or a guarantee about measured equipment.
+
+Let S be a sum of declared independent bounded continuous uniform inputs, and let R(t)=E[(S−t)+]. On the support interior, R is continuous and strictly decreasing: moving t upward strictly reduces excess on positive mass beyond the larger threshold. At the top it is zero. If the cap is at least the value at the lower support endpoint, that endpoint is the minimum; a zero cap selects the upper endpoint. Otherwise start with an infeasible lower endpoint and feasible upper endpoint. Each exact rational midpoint preserves those predicates, or proves equality; after the requested steps the bracket width is at most support width over two to the number of steps. The upper endpoint is a conservative threshold under this declared model. This uses the exact prior forward inclusion-exclusion calculation, capped to seven supports and 72 steps.
+
+Two independent unit uniforms and an allowable excess of 1/48 give exact threshold 3/2. The independent oracle integrates the triangular top-tail slice directly rather than importing the forward solver and checks both endpoint risks, strict lower violation, and bracket width on 450 shifted two-input cases. A separate isolated CLI exercises equality and tests check endpoint caps. No claimed operational reserve policy, physical hardware, or measured independence.
