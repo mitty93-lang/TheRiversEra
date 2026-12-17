@@ -4625,6 +4625,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/773de1451e722c97e9aaad9269d70b2b101c7e0d/releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip",
       "sha256": "c696fb7f20c759666d305c129298131b4b98a2a83fd11330846e7e96bae46308",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-MIX-001",
+      "version": "0.1.0",
+      "name": "OrbitMix",
+      "source": "releases/RE-ATHOS-ORBIT-MIX-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-MIX-001/OrbitMix-v0.1.0.zip",
+      "project_page": "projects/orbitmix/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-MIX-001/v0.1.0/README.md",
+      "evidence": "Split storage purchases across suppliers while charging each activation fee once per disruption scenario.",
+      "tests": 4,
+      "artifact_commit": "78b183d568fc1499e5a9f1775db2e041d988ef62",
+      "sha256": "ce99ff4fadd0f0959aabbfe204614ac3dc4d3d1266b545c1daf4896fac9578a7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b183d568fc1499e5a9f1775db2e041d988ef62/releases/RE-ATHOS-ORBIT-MIX-001/OrbitMix-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

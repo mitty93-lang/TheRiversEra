@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-MIX-001",
+  "version": "0.1.0",
+  "name": "OrbitMix",
+  "source": "releases/RE-ATHOS-ORBIT-MIX-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-MIX-001/OrbitMix-v0.1.0.zip",
+  "project_page": "projects/orbitmix/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-MIX-001/v0.1.0/README.md",
+  "evidence": "Split storage purchases across suppliers while charging each activation fee once per disruption scenario.",
+  "tests": 4,
+  "artifact_commit": "78b183d568fc1499e5a9f1775db2e041d988ef62",
+  "sha256": "ce99ff4fadd0f0959aabbfe204614ac3dc4d3d1266b545c1daf4896fac9578a7",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b183d568fc1499e5a9f1775db2e041d988ef62/releases/RE-ATHOS-ORBIT-MIX-001/OrbitMix-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 26767
+}
