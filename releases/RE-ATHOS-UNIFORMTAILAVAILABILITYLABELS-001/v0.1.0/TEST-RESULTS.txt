@@ -1,0 +1,8 @@
+test_independent_partition_minima (test_availability_labels.Labels.test_independent_partition_minima) ... ok
+test_worked (test_availability_labels.Labels.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 5.303s
+
+OK
+12 independent menus, 48 width targets, 240 labelled budget values; explicit set partitions
