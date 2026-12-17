@@ -4265,6 +4265,21 @@
       "sha256": "7b4d9f263f5a00a7392dfc9c32fe46d99b374a35df908984ac38a335f7ba5391",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6a3f6c9c8937fd06c0bfd5377793a14b6e6ce83a/releases/RE-ATHOS-ORBIT-STOCK-001/OrbitStock-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIESCENARIOS-001",
+      "name": "OrbitTieScenarios",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIESCENARIOS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIESCENARIOS-001/OrbitTieScenarios-v0.1.0.zip",
+      "project_page": "projects/orbittiescenarios/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIESCENARIOS-001/v0.1.0/README.md",
+      "evidence": "Finds least cyclic transfer with one initial stock split across declared profiles.",
+      "tests": 2,
+      "artifact_commit": "aa360583ec09accd8f31ca4ed074ce9f72b34da1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aa360583ec09accd8f31ca4ed074ce9f72b34da1/releases/RE-SPACE-ORBITTIESCENARIOS-001/OrbitTieScenarios-v0.1.0.zip",
+      "sha256": "c4d6a114573d22ec923275557c5dce9e7a9649c2e55fad164a4fb43e14a52c16",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
