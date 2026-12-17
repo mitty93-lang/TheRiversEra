@@ -5135,6 +5135,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8283d8e63252c203541cf11e1aecd6a56b22a194/releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/UniformTailErasureLocality-v0.1.0.zip",
       "sha256": "3315bef3916801958bc225bb05a2b98887fe61cee41aee1b1c81ad83370b6ff1",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001",
+      "name": "OrbitTieReserveDownObservation",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip",
+      "project_page": "projects/orbittiereservedownobservation/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0/README.md",
+      "evidence": "Tests whether seeing the efficiency-loss signal during a tie outage changes exact reserve frontiers.",
+      "tests": 2,
+      "artifact_commit": "60d0c3d799af5da610798dcd3e0235299238fcbe",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip",
+      "sha256": "b7814e81e0f580c29e506b37ad799ac96104170aba2652b234efaa6804e6f54d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

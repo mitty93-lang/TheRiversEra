@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailErasureLocality v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/v0.1.0/README.md) Identify when localizing marked erasures saves status bits. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8283d8e63252c203541cf11e1aecd6a56b22a194/releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/UniformTailErasureLocality-v0.1.0.zip).
+**Latest release:** [OrbitTieReserveDownObservation v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0/README.md) Test whether seeing a loss signal during a tie outage changes storage requirements. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip).
+
+**Previous release:** [UniformTailErasureLocality v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/v0.1.0/README.md) Identify when localizing marked erasures saves status bits. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8283d8e63252c203541cf11e1aecd6a56b22a194/releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/UniformTailErasureLocality-v0.1.0.zip).
 
 **Previous release:** [OrbitTieReserveCoupledDelivery v0.1.0](releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/v0.1.0/README.md) Compare the same loss marginals under different joint timing. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91e1b3f6bfc9577d43cb5dadc28837b1b503bdb7/releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/OrbitTieReserveCoupledDelivery-v0.1.0.zip).
 
@@ -294,6 +296,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieReserveDownObservation](projects/orbittiereservedownobservation/README.md) | Tests whether seeing the efficiency-loss signal during a tie outage changes exact reserve frontiers. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip) |
 | [UniformTailErasureLocality](projects/uniformtailerasurelocality/README.md) | Certifies how the erasure-prone bit class changes the exact four-status bit frontier. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8283d8e63252c203541cf11e1aecd6a56b22a194/releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/UniformTailErasureLocality-v0.1.0.zip) |
 | [OrbitTieReserveCoupledDelivery](projects/orbittiereservecoupleddelivery/README.md) | Keeps equal marginal loss slots but changes their joint timing with tie outages. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91e1b3f6bfc9577d43cb5dadc28837b1b503bdb7/releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/OrbitTieReserveCoupledDelivery-v0.1.0.zip) |
 | [UniformTailProtectedStatusPrecision](projects/uniformtailprotectedstatusprecision/README.md) | Finds the exact frontier for protected and ordinary availability bits. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db599c90d0881cd28da616028767119b1d6af6fd/releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip) |
@@ -496,7 +499,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (340 entries)</summary>
+<summary>Expand complete project directory (341 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -889,6 +892,8 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailProtectedStatusPrecision](projects/uniformtailprotectedstatusprecision/README.md) | Finds the exact frontier for protected and ordinary availability bits. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db599c90d0881cd28da616028767119b1d6af6fd/releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip) |
 | [OrbitTieReserveCoupledDelivery](projects/orbittiereservecoupleddelivery/README.md) | Keeps equal marginal loss slots but changes their joint timing with tie outages. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91e1b3f6bfc9577d43cb5dadc28837b1b503bdb7/releases/RE-SPACE-ORBITTIERESERVECOUPLEDDELIVERY-001/OrbitTieReserveCoupledDelivery-v0.1.0.zip) |
 | [UniformTailErasureLocality](projects/uniformtailerasurelocality/README.md) | Certifies how the erasure-prone bit class changes the exact four-status bit frontier. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8283d8e63252c203541cf11e1aecd6a56b22a194/releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/UniformTailErasureLocality-v0.1.0.zip) |
+
+| [OrbitTieReserveDownObservation](projects/orbittiereservedownobservation/README.md) | Tests whether seeing the efficiency-loss signal during a tie outage changes exact reserve frontiers. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip) |
 
 </details>
 

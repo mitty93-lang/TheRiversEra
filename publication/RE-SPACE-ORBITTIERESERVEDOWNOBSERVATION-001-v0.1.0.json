@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001",
+  "name": "OrbitTieReserveDownObservation",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip",
+  "project_page": "projects/orbittiereservedownobservation/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0/README.md",
+  "evidence": "Tests whether seeing the efficiency-loss signal during a tie outage changes exact reserve frontiers.",
+  "tests": 2,
+  "artifact_commit": "60d0c3d799af5da610798dcd3e0235299238fcbe",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip",
+  "sha256": "b7814e81e0f580c29e506b37ad799ac96104170aba2652b234efaa6804e6f54d",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T19:50:00Z",
+  "execution": "delayed recovery; actual publication is the integration commit time",
+  "archive_bytes": 10513,
+  "expected_parent": "add3b2407258b112181e214854a3f84d92e51ef7",
+  "scope": "Synthetic two-site cyclic energy storage under a coupled tie outage and delivery-loss calendar; optional outage-time signal",
+  "independent_frontier_count": 288,
+  "independent_menu_choice_count": 10368
+}
