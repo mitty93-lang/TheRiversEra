@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001",
+  "name": "UniformTailSourceLayout",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/UniformTailSourceLayout-v0.1.0.zip",
+  "project_page": "projects/uniformtailsourcelayout/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/v0.1.0/README.md",
+  "evidence": "Co-designs measurement-source assignment and fine precision within one price budget.",
+  "tests": 2,
+  "artifact_commit": "183a72bc8ee45c4449a885aa245e554ca2abb2a4",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/183a72bc8ee45c4449a885aa245e554ca2abb2a4/releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/UniformTailSourceLayout-v0.1.0.zip",
+  "sha256": "f2585362ab0d5c0b0929c3d19fbcacef4ed0205be60f3a99bbbafceed2bf08c0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T15:40:07Z",
+  "archive_bytes": 10374,
+  "expected_parent": "a461f598a08a8f84edce2d290920ce9b991bff90",
+  "scope": "Synthetic exact joint layout and precision procurement under one unmarked source fault",
+  "independent_case_count": 1536,
+  "illustrative_best_noisy_width": "5/128",
+  "primary_evidence": "Independent common-bin feasibility across 1,536 joint layout/precision choices"
+}

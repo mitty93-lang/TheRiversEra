@@ -4835,6 +4835,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/661fdd8e0bb6e7c8c4ab42291949569403c259fd/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip",
       "sha256": "18f4961baf5f59e73c18c366425c5eb5efe51960a0938162e36f7dd46cece213",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001",
+      "name": "UniformTailSourceLayout",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/UniformTailSourceLayout-v0.1.0.zip",
+      "project_page": "projects/uniformtailsourcelayout/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/v0.1.0/README.md",
+      "evidence": "Co-designs measurement-source assignment and fine precision within one price budget.",
+      "tests": 2,
+      "artifact_commit": "183a72bc8ee45c4449a885aa245e554ca2abb2a4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/183a72bc8ee45c4449a885aa245e554ca2abb2a4/releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/UniformTailSourceLayout-v0.1.0.zip",
+      "sha256": "f2585362ab0d5c0b0929c3d19fbcacef4ed0205be60f3a99bbbafceed2bf08c0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
