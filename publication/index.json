@@ -4865,6 +4865,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92cbd496bc7a2340d088d1060ab2f34662669468/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/OrbitTieReserveDirectionalFault-v0.1.0.zip",
       "sha256": "d36967063206b5c195a13973c6ce6d7dc8167f68516ffd6d904f36a76b9730db",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001",
+      "name": "UniformTailMixedSourceLoss",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/UniformTailMixedSourceLoss-v0.1.0.zip",
+      "project_page": "projects/uniformtailmixedsourceloss/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/v0.1.0/README.md",
+      "evidence": "Prices sharp measurement precision under a missing marked source and one wrong unmarked source.",
+      "tests": 2,
+      "artifact_commit": "6327b45070db8aaa27506d3afd17181258740b5c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6327b45070db8aaa27506d3afd17181258740b5c/releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/UniformTailMixedSourceLoss-v0.1.0.zip",
+      "sha256": "5b8a8f958bc3a7dc3effc3ed5c21a6fe78ab4c331fe5bbb1a73d7a7297b56807",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

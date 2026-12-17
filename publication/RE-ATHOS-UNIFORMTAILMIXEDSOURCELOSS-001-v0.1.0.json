@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001",
+  "name": "UniformTailMixedSourceLoss",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/UniformTailMixedSourceLoss-v0.1.0.zip",
+  "project_page": "projects/uniformtailmixedsourceloss/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/v0.1.0/README.md",
+  "evidence": "Prices sharp measurement precision under a missing marked source and one wrong unmarked source.",
+  "tests": 2,
+  "artifact_commit": "6327b45070db8aaa27506d3afd17181258740b5c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6327b45070db8aaa27506d3afd17181258740b5c/releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/UniformTailMixedSourceLoss-v0.1.0.zip",
+  "sha256": "5b8a8f958bc3a7dc3effc3ed5c21a6fe78ab4c331fe5bbb1a73d7a7297b56807",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T16:10:07Z",
+  "archive_bytes": 8844,
+  "expected_parent": "8cc55c193427e3168734518a302d45687b5c72d4",
+  "scope": "Synthetic exact mixed marked loss and unmarked wrong-source measurements",
+  "independent_case_count": 1536,
+  "illustrative_best_noisy_width": "5/128",
+  "primary_evidence": "Independent explicit shared erasure and paired wrong-source constraints across 1,536 choices"
+}

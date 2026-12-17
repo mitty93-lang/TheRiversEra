@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieReserveDirectionalFault v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/v0.1.0/README.md) Compare equal-duration outages without assuming both directions fail. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92cbd496bc7a2340d088d1060ab2f34662669468/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/OrbitTieReserveDirectionalFault-v0.1.0.zip).
+**Latest release:** [UniformTailMixedSourceLoss v0.1.0](releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/v0.1.0/README.md) Separate the price of visible absence from unmarked error. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6327b45070db8aaa27506d3afd17181258740b5c/releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/UniformTailMixedSourceLoss-v0.1.0.zip).
+
+**Previous release:** [OrbitTieReserveDirectionalFault v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/v0.1.0/README.md) Compare equal-duration outages without assuming both directions fail. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92cbd496bc7a2340d088d1060ab2f34662669468/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/OrbitTieReserveDirectionalFault-v0.1.0.zip).
 
 **Previous release:** [UniformTailSourceLayout v0.1.0](releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/v0.1.0/README.md) Place each measurement source where it can reduce remaining ambiguity. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/183a72bc8ee45c4449a885aa245e554ca2abb2a4/releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/UniformTailSourceLayout-v0.1.0.zip).
 
@@ -258,6 +260,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailMixedSourceLoss](projects/uniformtailmixedsourceloss/README.md) | Prices sharp measurement precision under a missing marked source and one wrong unmarked source. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6327b45070db8aaa27506d3afd17181258740b5c/releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/UniformTailMixedSourceLoss-v0.1.0.zip) |
 | [OrbitTieReserveDirectionalFault](projects/orbittiereservedirectionalfault/README.md) | Matches equal-duration forward and reverse outages under the same reserve promises. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92cbd496bc7a2340d088d1060ab2f34662669468/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/OrbitTieReserveDirectionalFault-v0.1.0.zip) |
 | [UniformTailSourceLayout](projects/uniformtailsourcelayout/README.md) | Co-designs measurement-source assignment and fine precision within one price budget. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/183a72bc8ee45c4449a885aa245e554ca2abb2a4/releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/UniformTailSourceLayout-v0.1.0.zip) |
 | [OrbitTieReserveDirectional](projects/orbittiereservedirectional/README.md) | Separates directional capacity within fixed reserve commitments. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/661fdd8e0bb6e7c8c4ab42291949569403c259fd/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip) |
@@ -445,7 +448,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (322 entries)</summary>
+<summary>Expand complete project directory (323 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -820,6 +823,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieReserveDirectional](projects/orbittiereservedirectional/README.md) | Separates directional capacity within fixed reserve commitments. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/661fdd8e0bb6e7c8c4ab42291949569403c259fd/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONAL-001/OrbitTieReserveDirectional-v0.1.0.zip) |
 | [UniformTailSourceLayout](projects/uniformtailsourcelayout/README.md) | Co-designs measurement-source assignment and fine precision within one price budget. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/183a72bc8ee45c4449a885aa245e554ca2abb2a4/releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/UniformTailSourceLayout-v0.1.0.zip) |
 | [OrbitTieReserveDirectionalFault](projects/orbittiereservedirectionalfault/README.md) | Matches equal-duration forward and reverse outages under the same reserve promises. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92cbd496bc7a2340d088d1060ab2f34662669468/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/OrbitTieReserveDirectionalFault-v0.1.0.zip) |
+| [UniformTailMixedSourceLoss](projects/uniformtailmixedsourceloss/README.md) | Prices sharp measurement precision under a missing marked source and one wrong unmarked source. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6327b45070db8aaa27506d3afd17181258740b5c/releases/RE-ATHOS-UNIFORMTAILMIXEDSOURCELOSS-001/UniformTailMixedSourceLoss-v0.1.0.zip) |
 
 </details>
 
