@@ -267,6 +267,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitTieChronologicalTemplateMenu](../projects/orbittiechronologicaltemplatemenu/README.md) extends the nested outage template menu with chronological bands and an independently checked exact greedy feasibility proof.
 
+[UniformTailDeletionBoundaryBudget](../projects/uniformtaildeletionboundarybudget/README.md) extends UniformTailBlockDeletionLists by optimizing the contiguous cut layout as well as the codebook.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

@@ -5360,6 +5360,21 @@
       "sha256": "de14269f8e77bcfa5070ef5aa51c424bc7147f0d11ca70780662d5b1c2863a96",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d10c8f2486de1ffdad9aa6834e5e7b9d13826cb5/releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/OrbitPeakGuard-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001",
+      "name": "UniformTailDeletionBoundaryBudget",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/UniformTailDeletionBoundaryBudget-v0.1.0.zip",
+      "project_page": "projects/uniformtaildeletionboundarybudget/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/v0.1.0/README.md",
+      "evidence": "Optimizes deletion-label block layout and binary codebooks jointly under an exact boundary budget.",
+      "tests": 2,
+      "artifact_commit": "f43183ddbbeba2900e8912f1e4af9f3e59deae72",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f43183ddbbeba2900e8912f1e4af9f3e59deae72/releases/RE-ATHOS-UNIFORMTAILDELETIONBOUNDARYBUDGET-001/UniformTailDeletionBoundaryBudget-v0.1.0.zip",
+      "sha256": "147d1f3a44b7df28aa374a7c4437579e8678fc79bbcf458c5f3fc7eb235ff953",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
