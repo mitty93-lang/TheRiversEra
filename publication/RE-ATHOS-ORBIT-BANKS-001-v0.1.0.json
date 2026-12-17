@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-BANKS-001",
+  "version": "0.1.0",
+  "name": "OrbitBanks",
+  "source": "releases/RE-ATHOS-ORBIT-BANKS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-BANKS-001/OrbitBanks-v0.1.0.zip",
+  "project_page": "projects/orbitbanks/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-BANKS-001/v0.1.0/README.md",
+  "evidence": "Size shared discharge controllers independently while preserving a common energy reserve.",
+  "tests": 4,
+  "artifact_commit": "d46015e86f7298e846e3c977896719c16c313736",
+  "sha256": "6ca49d51d43f2539d91ff3cc4e62b1e1d01b39df2ad2424656db327516cdde5e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d46015e86f7298e846e3c977896719c16c313736/releases/RE-ATHOS-ORBIT-BANKS-001/OrbitBanks-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 14701
+}

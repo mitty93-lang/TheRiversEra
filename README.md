@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitUpgrade v0.1.0](releases/RE-ATHOS-ORBIT-UPGRADE-001/v0.1.0/README.md) Compute the minimum uniform discharge upgrade and jointly sufficient storage for every disruption budget. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e7fbffff2e48794fef192e42f38f85455de7e207/releases/RE-ATHOS-ORBIT-UPGRADE-001/OrbitUpgrade-v0.1.0.zip).
+**Latest release:** [OrbitBanks v0.1.0](releases/RE-ATHOS-ORBIT-BANKS-001/v0.1.0/README.md) Size shared discharge controllers independently while preserving a common energy reserve. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d46015e86f7298e846e3c977896719c16c313736/releases/RE-ATHOS-ORBIT-BANKS-001/OrbitBanks-v0.1.0.zip).
+
+**Previous release:** [OrbitUpgrade v0.1.0](releases/RE-ATHOS-ORBIT-UPGRADE-001/v0.1.0/README.md) Compute the minimum uniform discharge upgrade and jointly sufficient storage for every disruption budget. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e7fbffff2e48794fef192e42f38f85455de7e207/releases/RE-ATHOS-ORBIT-UPGRADE-001/OrbitUpgrade-v0.1.0.zip).
 
 **Previous release:** [OrbitDraw v0.1.0](releases/RE-ATHOS-ORBIT-DRAW-001/v0.1.0/README.md) Detect discharge bottlenecks that no storage capacity can resolve under generation disruptions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e3caeef9b836dbf9d55081e57dd006d8e4712e7/releases/RE-ATHOS-ORBIT-DRAW-001/OrbitDraw-v0.1.0.zip).
 
@@ -299,10 +301,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (269 entries)</summary>
+<summary>Expand complete project directory (270 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitBanks](projects/orbitbanks/README.md) | Size shared discharge controllers independently while preserving a common energy reserve. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-BANKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d46015e86f7298e846e3c977896719c16c313736/releases/RE-ATHOS-ORBIT-BANKS-001/OrbitBanks-v0.1.0.zip) |
 | [OrbitUpgrade](projects/orbitupgrade/README.md) | Compute the minimum uniform discharge upgrade and jointly sufficient storage for every disruption budget. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-UPGRADE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e7fbffff2e48794fef192e42f38f85455de7e207/releases/RE-ATHOS-ORBIT-UPGRADE-001/OrbitUpgrade-v0.1.0.zip) |
 | [OrbitDraw](projects/orbitdraw/README.md) | Detect discharge bottlenecks that no storage capacity can resolve under generation disruptions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-DRAW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e3caeef9b836dbf9d55081e57dd006d8e4712e7/releases/RE-ATHOS-ORBIT-DRAW-001/OrbitDraw-v0.1.0.zip) |
 | [OrbitLeak](projects/orbitleak/README.md) | Size integer storage with a fixed parasitic drain per step, conversion losses and generation disruptions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-LEAK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/49f5cdcb011c98394afe0fbcdf252c4750cb2c08/releases/RE-ATHOS-ORBIT-LEAK-001/OrbitLeak-v0.1.0.zip) |
@@ -696,3 +699,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitDraw v0.1.0**. Detect discharge bottlenecks that no storage capacity can resolve under generation disruptions. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/0e3caeef9b836dbf9d55081e57dd006d8e4712e7/releases/RE-ATHOS-ORBIT-DRAW-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0e3caeef9b836dbf9d55081e57dd006d8e4712e7/releases/RE-ATHOS-ORBIT-DRAW-001/OrbitDraw-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-DRAW-001-v0.1.0.json).
 
 - **OrbitUpgrade v0.1.0**. Compute the minimum uniform discharge upgrade and jointly sufficient storage for every disruption budget. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/e7fbffff2e48794fef192e42f38f85455de7e207/releases/RE-ATHOS-ORBIT-UPGRADE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e7fbffff2e48794fef192e42f38f85455de7e207/releases/RE-ATHOS-ORBIT-UPGRADE-001/OrbitUpgrade-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-UPGRADE-001-v0.1.0.json).
+
+- **OrbitBanks v0.1.0**. Size shared discharge controllers independently while preserving a common energy reserve. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/d46015e86f7298e846e3c977896719c16c313736/releases/RE-ATHOS-ORBIT-BANKS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d46015e86f7298e846e3c977896719c16c313736/releases/RE-ATHOS-ORBIT-BANKS-001/OrbitBanks-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-BANKS-001-v0.1.0.json).
