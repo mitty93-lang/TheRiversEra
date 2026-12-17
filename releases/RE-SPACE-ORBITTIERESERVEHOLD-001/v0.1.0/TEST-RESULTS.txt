@@ -1,0 +1,8 @@
+test_cli_and_joint_cost (test_tie_reserve_hold.T.test_cli_and_joint_cost) ... ok
+test_independent (test_tie_reserve_hold.T.test_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.450s
+
+OK
+144 independent duration-pair frontiers / 576 capacity-pair choices
