@@ -256,3 +256,7 @@ Chronological publication is independent of programme progress. The entries belo
 ATHOS standalone mathematics remains a distinct research stream. Its publications can be cited as reference methods when they substantiate a named engineering question; release counts do not stand in for research milestones.
 
 See [research and evidence](research-method.md) for the acceptance standard.
+
+### Marked-erasure budget geometry
+
+[UniformTailErasureBudget](../projects/uniformtailerasurebudget/README.md) establishes different exact encoding requirements when the same nominal erasure count has independent class caps or one pooled cap.

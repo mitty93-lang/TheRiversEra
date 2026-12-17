@@ -1,0 +1,21 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILERASUREBUDGET-001",
+  "name": "UniformTailErasureBudget",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/UniformTailErasureBudget-v0.1.0.zip",
+  "project_page": "projects/uniformtailerasurebudget/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/v0.1.0/README.md",
+  "evidence": "Compare pooled and per-class marked-erasure budgets with exact received-set separation and independent distance and clique checks.",
+  "tests": 1,
+  "artifact_commit": "2ba92998e42253d5b97517dcade24fd31addebc7",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ba92998e42253d5b97517dcade24fd31addebc7/releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/UniformTailErasureBudget-v0.1.0.zip",
+  "sha256": "85250b25df030acc837718c178c105e0576e421914872d18b5af3264d038e4fe",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T20:10:07Z",
+  "archive_bytes": 4055,
+  "expected_parent": "3b8bce4ada9aef2d80bca9c39468a2db580eea0e",
+  "draft_sha256": "3728337c70c69e5c46c4f9e4dc0ed1623671632fdbc3af01959a0524ce771fd3",
+  "independent_pair_cases": 1260,
+  "independent_boundary_geometries": 15
+}

@@ -5150,6 +5150,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip",
       "sha256": "b7814e81e0f580c29e506b37ad799ac96104170aba2652b234efaa6804e6f54d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILERASUREBUDGET-001",
+      "name": "UniformTailErasureBudget",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/UniformTailErasureBudget-v0.1.0.zip",
+      "project_page": "projects/uniformtailerasurebudget/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/v0.1.0/README.md",
+      "evidence": "Compare pooled and per-class marked-erasure budgets with exact received-set separation and independent distance and clique checks.",
+      "tests": 1,
+      "artifact_commit": "2ba92998e42253d5b97517dcade24fd31addebc7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ba92998e42253d5b97517dcade24fd31addebc7/releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/UniformTailErasureBudget-v0.1.0.zip",
+      "sha256": "85250b25df030acc837718c178c105e0576e421914872d18b5af3264d038e4fe",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

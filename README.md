@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieReserveDownObservation v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0/README.md) Test whether seeing a loss signal during a tie outage changes storage requirements. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip).
+**Latest release:** [UniformTailErasureBudget v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/v0.1.0/README.md) Separate pooled and per-class marked-erasure budgets. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ba92998e42253d5b97517dcade24fd31addebc7/releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/UniformTailErasureBudget-v0.1.0.zip).
+
+**Previous release:** [OrbitTieReserveDownObservation v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0/README.md) Test whether seeing a loss signal during a tie outage changes storage requirements. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip).
 
 **Previous release:** [UniformTailErasureLocality v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/v0.1.0/README.md) Identify when localizing marked erasures saves status bits. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8283d8e63252c203541cf11e1aecd6a56b22a194/releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/UniformTailErasureLocality-v0.1.0.zip).
 
