@@ -1,0 +1,7 @@
+test_cli (test_tie_reveal.Tests.test_cli) ... ok
+test_exhaustive_pre_reveal_actions (test_tie_reveal.Tests.test_exhaustive_pre_reveal_actions) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.061s
+
+OK
