@@ -1,0 +1,8 @@
+test_independent (test_routed_notice.T.test_independent) ... ok
+test_worked_routes_and_matched_send_delay (test_routed_notice.T.test_worked_routes_and_matched_send_delay) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.855s
+
+OK
+96 independent directional notice-route frontiers / 1536 capacity-rating choices
