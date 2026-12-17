@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001",
+  "name": "UniformTailAdaptiveSourcePrecision",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001/UniformTailAdaptiveSourcePrecision-v0.1.0.zip",
+  "project_page": "projects/uniformtailadaptivesourceprecision/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001/v0.1.0/README.md",
+  "evidence": "Compares buying precision before and after a source is marked missing.",
+  "tests": 2,
+  "artifact_commit": "818e489ac6feab88c17804b5e00b99a40e6e2fad",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/818e489ac6feab88c17804b5e00b99a40e6e2fad/releases/RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001/UniformTailAdaptiveSourcePrecision-v0.1.0.zip",
+  "sha256": "c4e9de8b5a34114544f46ee9f0636fc7fc0afcbb79fc7cb607a5d43151fc025e",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T16:40:07Z",
+  "archive_bytes": 9251,
+  "expected_parent": "ba952fa4013382efa9234be608f5340f7844784b",
+  "scope": "Synthetic exact adaptive declared-cost precision after known erasure, before reading reports",
+  "independent_case_count": 768,
+  "illustrative_best_noisy_width": "5/128",
+  "primary_evidence": "Independent independent retained bins under all erasure labels across 768 fine masks"
+}
