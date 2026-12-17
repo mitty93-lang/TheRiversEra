@@ -1,0 +1,5 @@
+{
+  "probability_above": "1/6",
+  "expected_squared_excess": "1/60",
+  "conditional_variance": "3/80"
+}

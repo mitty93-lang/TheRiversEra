@@ -1,0 +1,8 @@
+# UniformTailSpread v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC · MIT.
+
+UniformExcess returns average overshoot and UniformTailCovariance distinguishes contributing variables. This continuation measures spread of total overshoot among exceeding trials and gives unconditional expected squared overshoot. Two models with comparable mean excess may differ in how widely their overruns vary. All distributions are explicitly declared synthetic assumptions.
+
+Reflect around upper endpoints to map each input to a uniform with lower bound zero. The positive excess is then the positive part of the reflected-simplex intercept minus the reflected sum. Inclusion-exclusion over crossed faces shifts those coordinates by their widths. On a positive simplex intercept q the integral of the residual height to integer power k is k! q^(n+k)/(n+k)!, by repeated integration (zero intercept gives zero); alternating those terms and dividing by box volume gives the positive-part moments. Conditional variance is second moment divided by exceedance probability minus the square of normalized first moment. The conditional quantity is undefined on a null event. Bounds and arithmetic are exact; no field, device, operation or independence inference.
+
+With three independent unit uniforms and threshold two, exceedance probability is 1/6, expected squared excess is 1/60 and conditional variance is 3/80. The independent oracle integrates a clipped slice directly and uses exact Simpson quadrature over cubic segments. It agrees across 1,275 translated two-input cases and the isolated CLI verifies the three-input golden case.
