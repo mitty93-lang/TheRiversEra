@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [SwitchJointPhase v0.1.0](releases/RE-ACCESS-SWITCHJOINTPHASE-001/v0.1.0/README.md) Compare joint-law and factorized phase-aware keyboard scan orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b11aa5f44e6cc5803fd5795c640ac6becdb3d838/releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip).
+**Latest release:** [OrbitPacks v0.1.0](releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0/README.md) Size storage banks when spare modules can be installed only in complete packs. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip).
+
+**Previous release:** [SwitchJointPhase v0.1.0](releases/RE-ACCESS-SWITCHJOINTPHASE-001/v0.1.0/README.md) Compare joint-law and factorized phase-aware keyboard scan orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b11aa5f44e6cc5803fd5795c640ac6becdb3d838/releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip).
 
 **Previous release:** [UniformTailSpread v0.1.0](releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md) Quantify how much synthetic total threshold overshoot varies. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip).
 
@@ -316,10 +318,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (276 entries)</summary>
+<summary>Expand complete project directory (277 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitPacks](projects/orbitpacks/README.md) | Size storage banks when spare modules can be installed only in complete packs. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip) |
 | [OrbitFleet](projects/orbitfleet/README.md) | Size modular storage controllers under fixed outages and fractional fleet availability. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-FLEET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip) |
 | [OrbitSpares](projects/orbitspares/README.md) | Size shared discharge controllers for simultaneous module outages and generation disruptions. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SPARES-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bac619c480fe8122eb85ebf76d56d2c1d7176fe/releases/RE-ATHOS-ORBIT-SPARES-001/OrbitSpares-v0.1.0.zip) |
 | [OrbitModules](projects/orbitmodules/README.md) | Size whole discharge modules under varying per-step gains and shared controller assignments. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-MODULES-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/91548ab5c9868c6a5f111038414b18e8d9065f7c/releases/RE-ATHOS-ORBIT-MODULES-001/OrbitModules-v0.1.0.zip) |
@@ -728,3 +731,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitSpares v0.1.0**. Size shared discharge controllers for simultaneous module outages and generation disruptions. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/9bac619c480fe8122eb85ebf76d56d2c1d7176fe/releases/RE-ATHOS-ORBIT-SPARES-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bac619c480fe8122eb85ebf76d56d2c1d7176fe/releases/RE-ATHOS-ORBIT-SPARES-001/OrbitSpares-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SPARES-001-v0.1.0.json).
 
 - **OrbitFleet v0.1.0**. Size modular storage controllers under fixed outages and fractional fleet availability. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-FLEET-001-v0.1.0.json).
+
+- **OrbitPacks v0.1.0**. Size storage banks when spare modules can be installed only in complete packs. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-PACKS-001-v0.1.0.json).

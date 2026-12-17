@@ -4175,6 +4175,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b11aa5f44e6cc5803fd5795c640ac6becdb3d838/releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip",
       "sha256": "8994a1aa3c5e84ee97319c9497c2d8d64b5afb86ce1ff301fc1326d0a633c07f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-PACKS-001",
+      "version": "0.1.0",
+      "name": "OrbitPacks",
+      "source": "releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip",
+      "project_page": "projects/orbitpacks/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0/README.md",
+      "evidence": "Size storage banks when spare modules can be installed only in complete packs.",
+      "tests": 4,
+      "artifact_commit": "1d20ba3f3da43406d8b8cb25f9055344ede3f9fb",
+      "sha256": "1ba452644a3829a6589b126b99fd807b63bf98e9c39b678ef0a228c8f83d394e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
