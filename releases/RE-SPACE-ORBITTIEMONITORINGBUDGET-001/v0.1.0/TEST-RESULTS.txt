@@ -1,0 +1,1 @@
+Three tests passed from an in-memory source archive, including 100 generated supports and 2,480 independent exhaustive mask comparisons.

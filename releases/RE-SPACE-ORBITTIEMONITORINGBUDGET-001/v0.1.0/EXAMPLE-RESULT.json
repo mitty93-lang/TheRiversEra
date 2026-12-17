@@ -1,0 +1,36 @@
+{
+  "calendar_count": 5,
+  "cardinality": 2,
+  "minimum_slots": [
+    0,
+    2
+  ],
+  "witnesses": [
+    {
+      "calendar_a": [
+        0,
+        1,
+        0
+      ],
+      "calendar_b": [
+        0,
+        1,
+        4
+      ],
+      "slot": 0
+    },
+    {
+      "calendar_a": [
+        2,
+        2,
+        2
+      ],
+      "calendar_b": [
+        2,
+        2,
+        3
+      ],
+      "slot": 2
+    }
+  ]
+}
