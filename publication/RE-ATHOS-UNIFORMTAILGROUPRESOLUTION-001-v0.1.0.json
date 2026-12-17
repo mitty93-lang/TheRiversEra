@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001",
+  "name": "UniformTailGroupResolution",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/UniformTailGroupResolution-v0.1.0.zip",
+  "project_page": "projects/uniformtailgroupresolution/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/v0.1.0/README.md",
+  "evidence": "Prices a sharp precision guarantee when one measurement group fails together.",
+  "tests": 2,
+  "artifact_commit": "22598fa2a6644873ad22867657488906923708cd",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/22598fa2a6644873ad22867657488906923708cd/releases/RE-ATHOS-UNIFORMTAILGROUPRESOLUTION-001/UniformTailGroupResolution-v0.1.0.zip",
+  "sha256": "ab1ed7c6c9daf9706189578181233832999f3cf8ce18e3d32d56d7c32ec20e62",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T15:10:07Z",
+  "archive_bytes": 8761,
+  "expected_parent": "8863d6f01b948a7f605213da69f6ad976e54632e",
+  "scope": "Synthetic exact mixed precision with unequal prices and one unmarked measurement-group failure",
+  "independent_case_count": 1536,
+  "illustrative_best_noisy_width": "5/128",
+  "primary_evidence": "Independent common-bin feasibility under explicit paired failure groups across 1,536 allocations"
+}
