@@ -1,0 +1,1 @@
+Two tests passed from a clean in-memory archive. Independent forward oracle: 288 generated frontiers and 10,368 capacity/rating choices; then both observation modes on the worked fixture.
