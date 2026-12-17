@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-ROSTER-001",
+  "version": "0.1.0",
+  "name": "OrbitRoster",
+  "source": "releases/RE-ATHOS-ORBIT-ROSTER-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ROSTER-001/OrbitRoster-v0.1.0.zip",
+  "project_page": "projects/orbitroster/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ROSTER-001/v0.1.0/README.md",
+  "evidence": "Minimize active storage suppliers under a total procurement price ceiling at each disruption budget.",
+  "tests": 4,
+  "artifact_commit": "5eb5c6930ff4425ca92e20ee0fe78d15992d09f6",
+  "sha256": "8c1fd433bdc13e808a185602b78738fd54d8e78ebc727bb8600678356898e65c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5eb5c6930ff4425ca92e20ee0fe78d15992d09f6/releases/RE-ATHOS-ORBIT-ROSTER-001/OrbitRoster-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 28346
+}

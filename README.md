@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailProbeStability v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/v0.1.0/README.md) Choose the most stable fifth probe under drift, small errors and one outlier. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7214c5d8833dc8ec9b2dfb6391f9b2664199b5c8/releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/UniformTailProbeStability-v0.1.0.zip).
+**Latest release:** [OrbitRoster v0.1.0](releases/RE-ATHOS-ORBIT-ROSTER-001/v0.1.0/README.md) Minimize active storage suppliers under a total procurement price ceiling at each disruption budget. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5eb5c6930ff4425ca92e20ee0fe78d15992d09f6/releases/RE-ATHOS-ORBIT-ROSTER-001/OrbitRoster-v0.1.0.zip).
+
+**Previous release:** [UniformTailProbeStability v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/v0.1.0/README.md) Choose the most stable fifth probe under drift, small errors and one outlier. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7214c5d8833dc8ec9b2dfb6391f9b2664199b5c8/releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/UniformTailProbeStability-v0.1.0.zip).
 
 **Previous release:** [OrbitTieReserveDeadline v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0/README.md) Certify how quickly reserves can be restored after tie repair. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/940c83a1bd556c5e0aa05a4c4511161dba8b8786/releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip).
 
@@ -414,10 +416,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (311 entries)</summary>
+<summary>Expand complete project directory (312 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitRoster](projects/orbitroster/README.md) | Minimize active storage suppliers under a total procurement price ceiling at each disruption budget. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-ROSTER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5eb5c6930ff4425ca92e20ee0fe78d15992d09f6/releases/RE-ATHOS-ORBIT-ROSTER-001/OrbitRoster-v0.1.0.zip) |
 | [OrbitMix](projects/orbitmix/README.md) | Split storage purchases across suppliers while charging each activation fee once per disruption scenario. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-MIX-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b183d568fc1499e5a9f1775db2e041d988ef62/releases/RE-ATHOS-ORBIT-MIX-001/OrbitMix-v0.1.0.zip) |
 | [OrbitContract](projects/orbitcontract/README.md) | Choose a single storage supplier across banks with a shared activation fee at each disruption budget. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-CONTRACT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4acbec3eb01377e788a3e5ee1ad9444b26f996ef/releases/RE-ATHOS-ORBIT-CONTRACT-001/OrbitContract-v0.1.0.zip) |
 | [OrbitVendor](projects/orbitvendor/README.md) | Select minimum-cost single-supplier storage orders independently for each bank and disruption budget. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-VENDOR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/987545dcaea07f9be3d485b12a15df269fc21dba/releases/RE-ATHOS-ORBIT-VENDOR-001/OrbitVendor-v0.1.0.zip) |
@@ -875,3 +878,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitContract v0.1.0**. Choose a single storage supplier across banks with a shared activation fee at each disruption budget. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/4acbec3eb01377e788a3e5ee1ad9444b26f996ef/releases/RE-ATHOS-ORBIT-CONTRACT-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4acbec3eb01377e788a3e5ee1ad9444b26f996ef/releases/RE-ATHOS-ORBIT-CONTRACT-001/OrbitContract-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-CONTRACT-001-v0.1.0.json).
 
 - **OrbitMix v0.1.0**. Split storage purchases across suppliers while charging each activation fee once per disruption scenario. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/78b183d568fc1499e5a9f1775db2e041d988ef62/releases/RE-ATHOS-ORBIT-MIX-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b183d568fc1499e5a9f1775db2e041d988ef62/releases/RE-ATHOS-ORBIT-MIX-001/OrbitMix-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-MIX-001-v0.1.0.json).
+
+- **OrbitRoster v0.1.0**. Minimize active storage suppliers under a total procurement price ceiling at each disruption budget. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/5eb5c6930ff4425ca92e20ee0fe78d15992d09f6/releases/RE-ATHOS-ORBIT-ROSTER-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5eb5c6930ff4425ca92e20ee0fe78d15992d09f6/releases/RE-ATHOS-ORBIT-ROSTER-001/OrbitRoster-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ROSTER-001-v0.1.0.json).
