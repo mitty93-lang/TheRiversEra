@@ -1,0 +1,8 @@
+test_independent (test_repair_clocks.T.test_independent) ... ok
+test_worked_and_generation_control (test_repair_clocks.T.test_worked_and_generation_control) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.470s
+
+OK
+72 independent repair-clock frontiers / 1152 capacity-rating choices

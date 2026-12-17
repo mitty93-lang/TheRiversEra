@@ -1,0 +1,1 @@
+{"rows": [[0, 0, 0, 1, 1], [1, 1, 0, 1, 1], [1, 2, 1, 2, 1], [1, 0, 1, 0, 1], [0, 0, 1, 1, 1], [0, 2, 0, 2, 1]], "storage_options": [[[0, 0], [1, 2], [2, 4]], [[0, 0], [1, 3], [2, 6]]], "calendars": [[0, 1, 2], [0, 2, 1]], "restored_floor": [1, 1], "grace_by_site": [1, 1], "hold_by_site": [2, 2], "rating_options": [[0, 1], [0, 1]], "clock_options": ["common", "incoming"]}
