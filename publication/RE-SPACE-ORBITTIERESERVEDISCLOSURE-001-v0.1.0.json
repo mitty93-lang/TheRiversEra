@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIERESERVEDISCLOSURE-001",
+  "name": "OrbitTieReserveDisclosure",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/OrbitTieReserveDisclosure-v0.1.0.zip",
+  "project_page": "projects/orbittiereservedisclosure/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/v0.1.0/README.md",
+  "evidence": "Certifies the last useful reserve-lag disclosure before directional transfer increases.",
+  "tests": 2,
+  "artifact_commit": "c84293be8955dd1a2bbb4513f11e0265e25df9c9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c84293be8955dd1a2bbb4513f11e0265e25df9c9/releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/OrbitTieReserveDisclosure-v0.1.0.zip",
+  "sha256": "8aae7846170ab5bbfdff089131bda7819c2bc9f8d952940bdaa23ff21fabcfe0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T17:20:00Z",
+  "archive_bytes": 9654,
+  "expected_parent": "e83930ef9164badef68fd26ca9607a4162ae9a40",
+  "scope": "Synthetic two-site cyclic storage with separate contract-lag disclosure times and exact same physical trajectories following observed restoration",
+  "independent_case_count": 96,
+  "illustrative_peak_transfer": 1,
+  "primary_evidence": "Independent forward action recursion with an online healthy-slot clock"
+}

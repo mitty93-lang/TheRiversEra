@@ -4955,6 +4955,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de2109c46a4b00e0e02665b5d8be20b6382786c7/releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip",
       "sha256": "efeb44540445d575ae448d66840b9245bece2d4e0ac019918bb8f7173046df07",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVEDISCLOSURE-001",
+      "name": "OrbitTieReserveDisclosure",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/OrbitTieReserveDisclosure-v0.1.0.zip",
+      "project_page": "projects/orbittiereservedisclosure/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/v0.1.0/README.md",
+      "evidence": "Certifies the last useful reserve-lag disclosure before directional transfer increases.",
+      "tests": 2,
+      "artifact_commit": "c84293be8955dd1a2bbb4513f11e0265e25df9c9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c84293be8955dd1a2bbb4513f11e0265e25df9c9/releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/OrbitTieReserveDisclosure-v0.1.0.zip",
+      "sha256": "8aae7846170ab5bbfdff089131bda7819c2bc9f8d952940bdaa23ff21fabcfe0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
