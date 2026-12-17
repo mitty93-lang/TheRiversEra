@@ -1,0 +1,9 @@
+test_empty_obligation_and_invalid_inputs (test_checkpoint_monitoring.Tests.test_empty_obligation_and_invalid_inputs) ... ok
+test_illustrative_price_vs_count (test_checkpoint_monitoring.Tests.test_illustrative_price_vs_count) ... ok
+test_literal_all_masks (test_checkpoint_monitoring.Tests.test_literal_all_masks) ... 72 generated cases / 3024 literal observation schedules
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests 
+
+OK
