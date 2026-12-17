@@ -1,0 +1,8 @@
+# OrbitTieScenarios v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC · MIT.
+
+OrbitTie chose a cyclic initial state for one synthetic two-site storage profile. This extends the boundary to multiple named-by-order profiles including unavailable-link slots: commit to one common initial stock split before knowing which declared profile will occur. Within a profile its whole path is known, so subsequent actions can differ; this is not a causal policy under unobserved disruptions.
+
+For a stock transition, local balances with optional free-generation spill give two integer intervals for signed transfer. Intersect both, and intersect {0} if the link is unavailable. The closest admissible transfer to zero yields the least bottleneck for the edge. For each fixed starting pair, minimise the maximum magnitude across the path by dynamic programming, requiring return to that same pair. Since lower bottleneck always dominates for a fixed exit pair, this gives the exact per-scenario value as a function of starting pair. Intersect feasible starting pairs across scenarios; minimize the maximum of their values. An empty intersection is infeasible with any peak in this model.
+
+The illustrative pair has only one unit of storage at each site. Every scenario can avoid transfer if allowed to choose its own initial stocks, but no common starting split can do so. A peak of one allows a shared start and separate cyclic schedules. A forward oracle enumerates actual used generation and signed transfer at all small limits, checking 180 frozen multi-scenario cases including outage slots. Separately the isolated packaged CLI verifies the synthetic gap. No device, physical capacity, safety or operational inference.
