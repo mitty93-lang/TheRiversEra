@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIESIGNALERROR-001",
+  "name": "OrbitTieSignalError",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIESIGNALERROR-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip",
+  "project_page": "projects/orbittiesignalerror/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIESIGNALERROR-001/v0.1.0/README.md",
+  "evidence": "Certifies cyclic transfer and acquisition cost under an unflagged report substitution.",
+  "tests": 2,
+  "artifact_commit": "d857e0bf758568e5cc448515bebdb6d8c799aeca",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d857e0bf758568e5cc448515bebdb6d8c799aeca/releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip",
+  "sha256": "73f794670863b0ce0028f74c95b9c7264512b93b4d41bbe01d6f9532c7be044a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T10:20:00Z",
+  "archive_bytes": 8574,
+  "expected_parent": "d35f4b5e10527d49cabe472bfcbd8a1e56e03860",
+  "scope": "Synthetic two-site cyclic storage under one unflagged report substitution and fixed ex-ante purchase",
+  "independent_case_count": 114,
+  "illustrative_peak_transfer": 0,
+  "primary_evidence": "Independent accepted-string mismatch enumeration and forward physical paths"
+}

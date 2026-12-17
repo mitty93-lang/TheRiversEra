@@ -4445,6 +4445,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b2b71106d0220d29520c0230c9754af9d49e86f/releases/RE-ATHOS-UNIFORMTAILMATCH-001/UniformTailMatch-v0.1.0.zip",
       "sha256": "36dd19edbac98163ddfbc9822fb25fd34b54d49ebe4010838945754d660bd6bd",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIESIGNALERROR-001",
+      "name": "OrbitTieSignalError",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIESIGNALERROR-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip",
+      "project_page": "projects/orbittiesignalerror/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIESIGNALERROR-001/v0.1.0/README.md",
+      "evidence": "Certifies cyclic transfer and acquisition cost under an unflagged report substitution.",
+      "tests": 2,
+      "artifact_commit": "d857e0bf758568e5cc448515bebdb6d8c799aeca",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d857e0bf758568e5cc448515bebdb6d8c799aeca/releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip",
+      "sha256": "73f794670863b0ce0028f74c95b9c7264512b93b4d41bbe01d6f9532c7be044a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
