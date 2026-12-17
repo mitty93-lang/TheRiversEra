@@ -1,0 +1,19 @@
+{
+  "one-arc": {
+    "prices": [
+      2,
+      9,
+      1
+    ],
+    "templates": 1
+  },
+  "two-arcs": {
+    "prices": [
+      4,
+      4,
+      1,
+      1
+    ],
+    "templates": 2
+  }
+}

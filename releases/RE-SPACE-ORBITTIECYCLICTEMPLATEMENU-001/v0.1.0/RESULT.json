@@ -1,0 +1,54 @@
+{
+  "one-arc": {
+    "cyclic_worst_cost": 12,
+    "linear_worst_cost": 12,
+    "schedule": [
+      {
+        "armed_slots": [
+          0,
+          1,
+          2
+        ],
+        "cost": 12,
+        "earliest_actual_start": 0,
+        "eligible_starts": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "selected_cut": 0
+  },
+  "two-arcs": {
+    "cyclic_worst_cost": 5,
+    "linear_worst_cost": 6,
+    "schedule": [
+      {
+        "armed_slots": [
+          1,
+          2
+        ],
+        "cost": 5,
+        "earliest_actual_start": 1,
+        "eligible_starts": [
+          1,
+          2
+        ]
+      },
+      {
+        "armed_slots": [
+          3,
+          0
+        ],
+        "cost": 5,
+        "earliest_actual_start": 0,
+        "eligible_starts": [
+          3,
+          0
+        ]
+      }
+    ],
+    "selected_cut": 1
+  }
+}
