@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPROBESTABILITY-001",
+  "name": "UniformTailProbeStability",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/UniformTailProbeStability-v0.1.0.zip",
+  "project_page": "projects/uniformtailprobestability/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/v0.1.0/README.md",
+  "evidence": "Optimizes fifth-probe stability under regular bounded noise and one unflagged wrong reading.",
+  "tests": 2,
+  "artifact_commit": "7214c5d8833dc8ec9b2dfb6391f9b2664199b5c8",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7214c5d8833dc8ec9b2dfb6391f9b2664199b5c8/releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/UniformTailProbeStability-v0.1.0.zip",
+  "sha256": "8b8ffcce12c42e6f69c30703cb29c5ef332bb765795f258cccb6b1dfb2521db5",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T13:40:07Z",
+  "archive_bytes": 12550,
+  "expected_parent": "ca19587645c3de8a62b3fe4eb1768d1a2a0da1e7",
+  "scope": "Synthetic exact stability with affine bias, bounded clean-reading errors, and one unmarked outlier",
+  "independent_case_count": 40,
+  "illustrative_best_noisy_width": "3/50",
+  "primary_evidence": "Independent four-variable active constraints with explicit nuisance terms"
+}
