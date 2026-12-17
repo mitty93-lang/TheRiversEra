@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001",
+  "name": "UniformTailResolutionBudget",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/UniformTailResolutionBudget-v0.1.0.zip",
+  "project_page": "projects/uniformtailresolutionbudget/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/v0.1.0/README.md",
+  "evidence": "Allocates scarce fine precision across a calibrated probe schedule.",
+  "tests": 2,
+  "artifact_commit": "02d7d3abbe4eac7aee66be1aafc5273a54a653c3",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02d7d3abbe4eac7aee66be1aafc5273a54a653c3/releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/UniformTailResolutionBudget-v0.1.0.zip",
+  "sha256": "0307a86a23775b06659b79ab59706c5473f04299df94469934d59480692aa3a9",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T14:40:07Z",
+  "archive_bytes": 8665,
+  "expected_parent": "40d8b870075ef169a6c9bebe444be26ffbdbce6c",
+  "scope": "Synthetic exact budgeted mixed-bin precision with a common fixed origin and one unmarked wrong code",
+  "independent_case_count": 288,
+  "illustrative_best_noisy_width": "5/128",
+  "primary_evidence": "Independent common-bin interval oracle for 1,536 full masks"
+}
