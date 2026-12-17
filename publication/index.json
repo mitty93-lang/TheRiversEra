@@ -4430,6 +4430,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/56c0dfe32282ac4171c8cd485c50d822b982e470/releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip",
       "sha256": "e567dff944195cd9c328d5a4d3405f0a265b67ba073651e48a92bae21b1c17d3",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILMATCH-001",
+      "name": "UniformTailMatch",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILMATCH-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILMATCH-001/UniformTailMatch-v0.1.0.zip",
+      "project_page": "projects/uniformtailmatch/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILMATCH-001/v0.1.0/README.md",
+      "evidence": "Identifies the exact excess range at a calibrated exceedance frequency.",
+      "tests": 2,
+      "artifact_commit": "6b2b71106d0220d29520c0230c9754af9d49e86f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b2b71106d0220d29520c0230c9754af9d49e86f/releases/RE-ATHOS-UNIFORMTAILMATCH-001/UniformTailMatch-v0.1.0.zip",
+      "sha256": "36dd19edbac98163ddfbc9822fb25fd34b54d49ebe4010838945754d660bd6bd",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILMATCH-001",
+  "name": "UniformTailMatch",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILMATCH-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILMATCH-001/UniformTailMatch-v0.1.0.zip",
+  "project_page": "projects/uniformtailmatch/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILMATCH-001/v0.1.0/README.md",
+  "evidence": "Identifies the exact excess range at a calibrated exceedance frequency.",
+  "tests": 2,
+  "artifact_commit": "6b2b71106d0220d29520c0230c9754af9d49e86f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b2b71106d0220d29520c0230c9754af9d49e86f/releases/RE-ATHOS-UNIFORMTAILMATCH-001/UniformTailMatch-v0.1.0.zip",
+  "sha256": "36dd19edbac98163ddfbc9822fb25fd34b54d49ebe4010838945754d660bd6bd",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T10:10:07Z",
+  "archive_bytes": 9562,
+  "expected_parent": "6cc398f92579a74d8ec582343f92fb68e61913f3",
+  "scope": "Synthetic finite mixture conditioned on two moments and one observed strict exceedance frequency",
+  "independent_case_count": 567,
+  "illustrative_conditional_excess_interval": [
+    "43/30",
+    "29/18"
+  ],
+  "primary_evidence": "Independent direct linear weight elimination and exact tail integration"
+}
