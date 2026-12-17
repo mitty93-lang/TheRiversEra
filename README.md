@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailStatusCodePrecision v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/v0.1.0/README.md) Find how many status digits are needed when one may be wrong. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7a32000a4ca0184f2dd9a6116a6ab722fd8367e7/releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/UniformTailStatusCodePrecision-v0.1.0.zip).
+**Latest release:** [OrbitTieReserveDelivery v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/v0.1.0/README.md) Compare reserve cost under equal forward or reverse delivery loss. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4c28aaad3d6487467f975bec3a2cc1d7d8c1cd1/releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/OrbitTieReserveDelivery-v0.1.0.zip).
+
+**Previous release:** [UniformTailStatusCodePrecision v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/v0.1.0/README.md) Find how many status digits are needed when one may be wrong. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7a32000a4ca0184f2dd9a6116a6ab722fd8367e7/releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/UniformTailStatusCodePrecision-v0.1.0.zip).
 
 **Previous release:** [OrbitUnderwrite v0.1.0](releases/RE-ATHOS-ORBIT-UNDERWRITE-001/v0.1.0/README.md) Minimize up-front supplier retainers subject to a worst-case total storage spending limit. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd559df503cf1cbfb39bb785caf0e8e106e1458f/releases/RE-ATHOS-ORBIT-UNDERWRITE-001/OrbitUnderwrite-v0.1.0.zip).
 
@@ -280,6 +282,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieReserveDelivery](projects/orbittiereservedelivery/README.md) | Separates sent energy and delivered energy in the directional reserve frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4c28aaad3d6487467f975bec3a2cc1d7d8c1cd1/releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/OrbitTieReserveDelivery-v0.1.0.zip) |
 | [UniformTailStatusCodePrecision](projects/uniformtailstatuscodeprecision/README.md) | Finds the exact binary status length needed when one digit may be wrong. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7a32000a4ca0184f2dd9a6116a6ab722fd8367e7/releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/UniformTailStatusCodePrecision-v0.1.0.zip) |
 | [OrbitTieReserveRoutedNotice](projects/orbittiereserveroutednotice/README.md) | Compares reserve notices whose delivery is limited by directional availability. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65c5b03f9886a3ee72179aec053d9cff87de7312/releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip) |
 | [UniformTailAvailabilityLabels](projects/uniformtailavailabilitylabels/README.md) | Finds which coarse availability labels preserve an exact precision budget. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dca3d691054ff09846e41fb5e45f2d20587e14b8/releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip) |
@@ -476,7 +479,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (333 entries)</summary>
+<summary>Expand complete project directory (334 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -862,6 +865,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailAvailabilityLabels](projects/uniformtailavailabilitylabels/README.md) | Finds which coarse availability labels preserve an exact precision budget. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dca3d691054ff09846e41fb5e45f2d20587e14b8/releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip) |
 | [OrbitTieReserveRoutedNotice](projects/orbittiereserveroutednotice/README.md) | Compares reserve notices whose delivery is limited by directional availability. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65c5b03f9886a3ee72179aec053d9cff87de7312/releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip) |
 | [UniformTailStatusCodePrecision](projects/uniformtailstatuscodeprecision/README.md) | Finds the exact binary status length needed when one digit may be wrong. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7a32000a4ca0184f2dd9a6116a6ab722fd8367e7/releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/UniformTailStatusCodePrecision-v0.1.0.zip) |
+| [OrbitTieReserveDelivery](projects/orbittiereservedelivery/README.md) | Separates sent energy and delivered energy in the directional reserve frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4c28aaad3d6487467f975bec3a2cc1d7d8c1cd1/releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/OrbitTieReserveDelivery-v0.1.0.zip) |
 
 </details>
 

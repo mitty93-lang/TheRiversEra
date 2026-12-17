@@ -5030,6 +5030,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7a32000a4ca0184f2dd9a6116a6ab722fd8367e7/releases/RE-ATHOS-UNIFORMTAILSTATUSCODEPRECISION-001/UniformTailStatusCodePrecision-v0.1.0.zip",
       "sha256": "b39a893196db0cc79e647dee0a8587586c31cf1ee9d2773c013d97e3fade74c7",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVEDELIVERY-001",
+      "name": "OrbitTieReserveDelivery",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/OrbitTieReserveDelivery-v0.1.0.zip",
+      "project_page": "projects/orbittiereservedelivery/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/v0.1.0/README.md",
+      "evidence": "Separates sent energy and delivered energy in the directional reserve frontier.",
+      "tests": 2,
+      "artifact_commit": "a4c28aaad3d6487467f975bec3a2cc1d7d8c1cd1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4c28aaad3d6487467f975bec3a2cc1d7d8c1cd1/releases/RE-SPACE-ORBITTIERESERVEDELIVERY-001/OrbitTieReserveDelivery-v0.1.0.zip",
+      "sha256": "5df70ef2f92a8ce31b88ae23135c61f9e7769fa7a44ffd39655b1d84949e2945",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
