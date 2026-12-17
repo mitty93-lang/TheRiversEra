@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformMomentBlend v0.1.0](releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0/README.md) Bound risks for a uniform-profile mixture with prescribed first and second moments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2f8a0e64704c28e518b4e99700ec7e1691175c51/releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip).
+**Latest release:** [OrbitTieSignalPlan v0.1.0](releases/RE-SPACE-ORBITTIESIGNALPLAN-001/v0.1.0/README.md) Price the exact value of advance information in cyclic storage. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1e1935b6fe57a095ee2380b2d7204579939ab/releases/RE-SPACE-ORBITTIESIGNALPLAN-001/OrbitTieSignalPlan-v0.1.0.zip).
+
+**Previous release:** [UniformMomentBlend v0.1.0](releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0/README.md) Bound risks for a uniform-profile mixture with prescribed first and second moments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2f8a0e64704c28e518b4e99700ec7e1691175c51/releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip).
 
 **Previous release:** [OrbitTiePartitions v0.1.0](releases/RE-SPACE-ORBITTIEPARTITIONS-001/v0.1.0/README.md) Compare staged and fully disclosed cyclic storage policies. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d154aeff071fd462e6e5e164cfab1c67484b7a49/releases/RE-SPACE-ORBITTIEPARTITIONS-001/OrbitTiePartitions-v0.1.0.zip).
 
@@ -192,6 +194,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieSignalPlan](projects/orbittiesignalplan/README.md) | Certifies the exact purchase-cost versus minimum cyclic transfer frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALPLAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1e1935b6fe57a095ee2380b2d7204579939ab/releases/RE-SPACE-ORBITTIESIGNALPLAN-001/OrbitTieSignalPlan-v0.1.0.zip) |
 | [UniformMomentBlend](projects/uniformmomentblend/README.md) | Certifies sharp tail risks under prescribed first and second raw uniform-profile mixture moments. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2f8a0e64704c28e518b4e99700ec7e1691175c51/releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip) |
 | [OrbitTiePartitions](projects/orbittiepartitions/README.md) | Finds minimum peak cyclic transfer under refining scenario partitions. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEPARTITIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d154aeff071fd462e6e5e164cfab1c67484b7a49/releases/RE-SPACE-ORBITTIEPARTITIONS-001/OrbitTiePartitions-v0.1.0.zip) |
 | [UniformMeanBlend](projects/uniformmeanblend/README.md) | Certifies sharp tail risks under a prescribed uniform-profile mixture mean. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMMEANBLEND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/685e157787fd1bcbba7c70cf0ed0b41008287e08/releases/RE-ATHOS-UNIFORMMEANBLEND-001/UniformMeanBlend-v0.1.0.zip) |
@@ -352,7 +355,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (289 entries)</summary>
+<summary>Expand complete project directory (290 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -694,6 +697,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformMeanBlend](projects/uniformmeanblend/README.md) | Certifies sharp tail risks under a prescribed uniform-profile mixture mean. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMMEANBLEND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/685e157787fd1bcbba7c70cf0ed0b41008287e08/releases/RE-ATHOS-UNIFORMMEANBLEND-001/UniformMeanBlend-v0.1.0.zip) |
 | [OrbitTiePartitions](projects/orbittiepartitions/README.md) | Finds minimum peak cyclic transfer under refining scenario partitions. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEPARTITIONS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d154aeff071fd462e6e5e164cfab1c67484b7a49/releases/RE-SPACE-ORBITTIEPARTITIONS-001/OrbitTiePartitions-v0.1.0.zip) |
 | [UniformMomentBlend](projects/uniformmomentblend/README.md) | Certifies sharp tail risks under prescribed first and second raw uniform-profile mixture moments. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2f8a0e64704c28e518b4e99700ec7e1691175c51/releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip) |
+| [OrbitTieSignalPlan](projects/orbittiesignalplan/README.md) | Certifies the exact purchase-cost versus minimum cyclic transfer frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALPLAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1e1935b6fe57a095ee2380b2d7204579939ab/releases/RE-SPACE-ORBITTIESIGNALPLAN-001/OrbitTieSignalPlan-v0.1.0.zip) |
 
 </details>
 

@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIESIGNALPLAN-001",
+  "name": "OrbitTieSignalPlan",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIESIGNALPLAN-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIESIGNALPLAN-001/OrbitTieSignalPlan-v0.1.0.zip",
+  "project_page": "projects/orbittiesignalplan/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIESIGNALPLAN-001/v0.1.0/README.md",
+  "evidence": "Certifies the exact purchase-cost versus minimum cyclic transfer frontier.",
+  "tests": 2,
+  "artifact_commit": "c3e1e1935b6fe57a095ee2380b2d7204579939ab",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3e1e1935b6fe57a095ee2380b2d7204579939ab/releases/RE-SPACE-ORBITTIESIGNALPLAN-001/OrbitTieSignalPlan-v0.1.0.zip",
+  "sha256": "e4218b25458daaea77736dcebed2196e2e2bd856037cd1ca048a5afe0aac2c63",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T09:20:00Z",
+  "archive_bytes": 8133,
+  "expected_parent": "881bbdac09a30bc1dd3cc0abe5818fd24f94afad",
+  "scope": "Synthetic two-site cyclic storage with predeclared priced observations and ex-ante purchase",
+  "independent_case_count": 72,
+  "illustrative_peak_transfer": 0,
+  "primary_evidence": "Independent enumeration of compatible complete physical paths"
+}
