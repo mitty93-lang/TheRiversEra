@@ -1,0 +1,6 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 5.426s
+
+OK
+100 independent exact ambiguity objectives and raw transcript witnesses
