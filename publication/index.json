@@ -4940,6 +4940,21 @@
       "sha256": "318bf16bb7fa652926b27f90983d1db8d7b572e2ffdf62858b861bbed5fc56de",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b8f85590a461ee18ee7b45244e47d43492f4f30/releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001",
+      "name": "UniformTailHybridPrecision",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip",
+      "project_page": "projects/uniformtailhybridprecision/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/v0.1.0/README.md",
+      "evidence": "Jointly prices prepaid precision and contingent late upgrades.",
+      "tests": 2,
+      "artifact_commit": "de2109c46a4b00e0e02665b5d8be20b6382786c7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de2109c46a4b00e0e02665b5d8be20b6382786c7/releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip",
+      "sha256": "efeb44540445d575ae448d66840b9245bece2d4e0ac019918bb8f7173046df07",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

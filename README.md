@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitHedge v0.1.0](releases/RE-ATHOS-ORBIT-HEDGE-001/v0.1.0/README.md) Choose a supplier roster before outages to minimize retainers plus worst-case storage procurement cost. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b8f85590a461ee18ee7b45244e47d43492f4f30/releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip).
+**Latest release:** [UniformTailHybridPrecision v0.1.0](releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/v0.1.0/README.md) Mix upfront and contingent precision within one hard budget. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de2109c46a4b00e0e02665b5d8be20b6382786c7/releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip).
+
+**Previous release:** [OrbitHedge v0.1.0](releases/RE-ATHOS-ORBIT-HEDGE-001/v0.1.0/README.md) Choose a supplier roster before outages to minimize retainers plus worst-case storage procurement cost. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b8f85590a461ee18ee7b45244e47d43492f4f30/releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip).
 
 **Previous release:** [OrbitTieReserveConfirmation v0.1.0](releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/v0.1.0/README.md) Use exact information timing to compare otherwise identical reserve commitments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74be60737bc8fd1f9a109356d291dd0cc394197e/releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/OrbitTieReserveConfirmation-v0.1.0.zip).
 
@@ -268,6 +270,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailHybridPrecision](projects/uniformtailhybridprecision/README.md) | Jointly prices prepaid precision and contingent late upgrades. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de2109c46a4b00e0e02665b5d8be20b6382786c7/releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip) |
 | [OrbitTieReserveConfirmation](projects/orbittiereserveconfirmation/README.md) | Separates hidden and disclosed reserve-contract lags under identical physical histories. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74be60737bc8fd1f9a109356d291dd0cc394197e/releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/OrbitTieReserveConfirmation-v0.1.0.zip) |
 | [UniformTailAdaptiveSourcePrecision](projects/uniformtailadaptivesourceprecision/README.md) | Compares buying precision before and after a source is marked missing. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/818e489ac6feab88c17804b5e00b99a40e6e2fad/releases/RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001/UniformTailAdaptiveSourcePrecision-v0.1.0.zip) |
 | [OrbitTieReserveRepairClocks](projects/orbittiereserverepairclocks/README.md) | Compares a common full-repair trigger with each site’s incoming-direction trigger. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEREPAIRCLOCKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9eaad3b507ca42ccc6260608a195d62c2af6c253/releases/RE-SPACE-ORBITTIERESERVEREPAIRCLOCKS-001/OrbitTieReserveRepairClocks-v0.1.0.zip) |
@@ -459,7 +462,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (327 entries)</summary>
+<summary>Expand complete project directory (328 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -839,6 +842,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieReserveRepairClocks](projects/orbittiereserverepairclocks/README.md) | Compares a common full-repair trigger with each site’s incoming-direction trigger. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEREPAIRCLOCKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9eaad3b507ca42ccc6260608a195d62c2af6c253/releases/RE-SPACE-ORBITTIERESERVEREPAIRCLOCKS-001/OrbitTieReserveRepairClocks-v0.1.0.zip) |
 | [UniformTailAdaptiveSourcePrecision](projects/uniformtailadaptivesourceprecision/README.md) | Compares buying precision before and after a source is marked missing. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/818e489ac6feab88c17804b5e00b99a40e6e2fad/releases/RE-ATHOS-UNIFORMTAILADAPTIVESOURCEPRECISION-001/UniformTailAdaptiveSourcePrecision-v0.1.0.zip) |
 | [OrbitTieReserveConfirmation](projects/orbittiereserveconfirmation/README.md) | Separates hidden and disclosed reserve-contract lags under identical physical histories. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74be60737bc8fd1f9a109356d291dd0cc394197e/releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/OrbitTieReserveConfirmation-v0.1.0.zip) |
+| [UniformTailHybridPrecision](projects/uniformtailhybridprecision/README.md) | Jointly prices prepaid precision and contingent late upgrades. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de2109c46a4b00e0e02665b5d8be20b6382786c7/releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip) |
 
 </details>
 

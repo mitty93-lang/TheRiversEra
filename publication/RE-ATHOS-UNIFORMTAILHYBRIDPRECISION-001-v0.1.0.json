@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001",
+  "name": "UniformTailHybridPrecision",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip",
+  "project_page": "projects/uniformtailhybridprecision/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/v0.1.0/README.md",
+  "evidence": "Jointly prices prepaid precision and contingent late upgrades.",
+  "tests": 2,
+  "artifact_commit": "de2109c46a4b00e0e02665b5d8be20b6382786c7",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de2109c46a4b00e0e02665b5d8be20b6382786c7/releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip",
+  "sha256": "efeb44540445d575ae448d66840b9245bece2d4e0ac019918bb8f7173046df07",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T17:10:07Z",
+  "archive_bytes": 9734,
+  "expected_parent": "5fed660710d3b5c006b88a7d8fe3ed2c0d0c39e9",
+  "scope": "Synthetic exact hybrid upfront precision plus observed-loss recourse at different declared prices",
+  "independent_case_count": 120,
+  "illustrative_best_noisy_width": "5/128",
+  "primary_evidence": "Independent independent retained-bin terminal sets across 120 threshold comparisons"
+}
