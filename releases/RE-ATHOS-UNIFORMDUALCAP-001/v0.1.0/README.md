@@ -1,0 +1,8 @@
+# UniformDualCap v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC · MIT.
+
+UniformExcessInverse bracketed a threshold from a severity cap. UniformDualCap asks when limiting mean overshoot is not enough: find the smallest threshold meeting both the maximum chance of exceedance and the maximum expected positive excess. These are distinct policy inputs on a synthetic independent bounded-uniform sum, not measured risks or actual operating controls.
+
+Both risks are continuous and strictly decreasing on the interior of the sum support: the sum density is positive there, and moving the threshold upward strictly reduces positive excess on volume above it. Their feasible sets are upper intervals; the joint threshold is the larger of the individual lower endpoints. Bisection tests their conjunction, maintaining a lower endpoint with a named violated cap and an upper endpoint meeting both. If either risk exactly reaches its cap at a feasible interior point, that point is minimal by strict monotonicity. A zero cap selects the top endpoint, and a feasible lower support selects it directly. Endpoints and risk receipts are rational, and the bracket width is bounded by initial width divided by two to the number of steps. No claims beyond declared inputs.
+
+For two unit-uniform contributors, probability cap 1/8 alone gives threshold 3/2, but expected excess cap 1/384 raises it to 7/4. Relaxing the excess cap to 1/12 leaves probability binding at 3/2. Exact independent triangular-tail integration checks both risk receipts and bracket predicates on 480 translated cases. Fresh standalone CLI tests both binding regimes and a zero cap. No hardware or operational claim.

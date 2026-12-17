@@ -1,0 +1,16 @@
+{
+  "exact": true,
+  "lower": {
+    "expected_excess": "1/384",
+    "probability": "1/32",
+    "threshold": "7/4",
+    "violated": []
+  },
+  "upper": {
+    "expected_excess": "1/384",
+    "probability": "1/32",
+    "threshold": "7/4",
+    "violated": []
+  },
+  "width": "0"
+}
