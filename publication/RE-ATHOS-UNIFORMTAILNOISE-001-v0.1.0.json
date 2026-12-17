@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILNOISE-001",
+  "name": "UniformTailNoise",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILNOISE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILNOISE-001/UniformTailNoise-v0.1.0.zip",
+  "project_page": "projects/uniformtailnoise/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILNOISE-001/v0.1.0/README.md",
+  "evidence": "Certifies a minimax frequency measurement under bounded deterministic error.",
+  "tests": 2,
+  "artifact_commit": "a829cc4166d956505b4938fb8365882273cbf922",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a829cc4166d956505b4938fb8365882273cbf922/releases/RE-ATHOS-UNIFORMTAILNOISE-001/UniformTailNoise-v0.1.0.zip",
+  "sha256": "544663b68c19df0caa6841f536dc52e276c687d04fc2be58d5138bc5425e7e1d",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T11:10:07Z",
+  "archive_bytes": 10559,
+  "expected_parent": "b2e02a7fa2f5fc07c2d061b0d5a05580d1c9d185",
+  "scope": "Synthetic bounded-error minimax measurement design under two exact calibrated mixture moments",
+  "independent_case_count": 72,
+  "illustrative_minimax_width_at_radius_one_twentieth": "1/20",
+  "primary_evidence": "Independent two-law bounded-report agreement rational oracle"
+}

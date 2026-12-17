@@ -4505,6 +4505,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b8379c6705cbd6e691498389832b5044022bfca/releases/RE-SPACE-ORBITTIESIGNALDOMAINS-001/OrbitTieSignalDomains-v0.1.0.zip",
       "sha256": "77f35454a2ece8d4f3d879bc41a2ff33be986c5673ef8c45ab8670c51f5849fa",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILNOISE-001",
+      "name": "UniformTailNoise",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILNOISE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILNOISE-001/UniformTailNoise-v0.1.0.zip",
+      "project_page": "projects/uniformtailnoise/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILNOISE-001/v0.1.0/README.md",
+      "evidence": "Certifies a minimax frequency measurement under bounded deterministic error.",
+      "tests": 2,
+      "artifact_commit": "a829cc4166d956505b4938fb8365882273cbf922",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a829cc4166d956505b4938fb8365882273cbf922/releases/RE-ATHOS-UNIFORMTAILNOISE-001/UniformTailNoise-v0.1.0.zip",
+      "sha256": "544663b68c19df0caa6841f536dc52e276c687d04fc2be58d5138bc5425e7e1d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
