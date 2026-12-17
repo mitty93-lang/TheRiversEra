@@ -1,0 +1,225 @@
+{
+  "frontier": [
+    {
+      "adaptive_by_erasure": [
+        {
+          "fine_slots": [],
+          "missing_source": -1,
+          "paid": 0,
+          "width": "25/384"
+        },
+        {
+          "fine_slots": [],
+          "missing_source": 0,
+          "paid": 0,
+          "width": "5/64"
+        },
+        {
+          "fine_slots": [],
+          "missing_source": 1,
+          "paid": 0,
+          "width": "5/64"
+        },
+        {
+          "fine_slots": [],
+          "missing_source": 2,
+          "paid": 0,
+          "width": "5/64"
+        },
+        {
+          "fine_slots": [],
+          "missing_source": 3,
+          "paid": 0,
+          "width": "5/64"
+        }
+      ],
+      "adaptive_width": "5/64",
+      "budget": 0,
+      "prepaid_mask": [],
+      "prepaid_width": "5/64"
+    },
+    {
+      "adaptive_by_erasure": [
+        {
+          "fine_slots": [
+            0,
+            4
+          ],
+          "missing_source": -1,
+          "paid": 5,
+          "width": "5/128"
+        },
+        {
+          "fine_slots": [
+            1,
+            3
+          ],
+          "missing_source": 0,
+          "paid": 6,
+          "width": "1/16"
+        },
+        {
+          "fine_slots": [
+            0,
+            3
+          ],
+          "missing_source": 1,
+          "paid": 7,
+          "width": "1/16"
+        },
+        {
+          "fine_slots": [
+            0,
+            1,
+            4
+          ],
+          "missing_source": 2,
+          "paid": 7,
+          "width": "5/128"
+        },
+        {
+          "fine_slots": [
+            0,
+            3
+          ],
+          "missing_source": 3,
+          "paid": 7,
+          "width": "25/384"
+        }
+      ],
+      "adaptive_width": "25/384",
+      "budget": 7,
+      "prepaid_mask": [
+        0,
+        3
+      ],
+      "prepaid_width": "25/384"
+    },
+    {
+      "adaptive_by_erasure": [
+        {
+          "fine_slots": [
+            0,
+            4
+          ],
+          "missing_source": -1,
+          "paid": 5,
+          "width": "5/128"
+        },
+        {
+          "fine_slots": [
+            1,
+            3,
+            4
+          ],
+          "missing_source": 0,
+          "paid": 8,
+          "width": "5/128"
+        },
+        {
+          "fine_slots": [
+            0,
+            3,
+            4
+          ],
+          "missing_source": 1,
+          "paid": 9,
+          "width": "5/128"
+        },
+        {
+          "fine_slots": [
+            0,
+            1,
+            4
+          ],
+          "missing_source": 2,
+          "paid": 7,
+          "width": "5/128"
+        },
+        {
+          "fine_slots": [
+            0,
+            1,
+            3
+          ],
+          "missing_source": 3,
+          "paid": 9,
+          "width": "5/128"
+        }
+      ],
+      "adaptive_width": "5/128",
+      "budget": 9,
+      "prepaid_mask": [
+        0,
+        1,
+        3
+      ],
+      "prepaid_width": "1/16"
+    },
+    {
+      "adaptive_by_erasure": [
+        {
+          "fine_slots": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "missing_source": -1,
+          "paid": 11,
+          "width": "5/192"
+        },
+        {
+          "fine_slots": [
+            1,
+            3,
+            4
+          ],
+          "missing_source": 0,
+          "paid": 8,
+          "width": "5/128"
+        },
+        {
+          "fine_slots": [
+            0,
+            3,
+            4
+          ],
+          "missing_source": 1,
+          "paid": 9,
+          "width": "5/128"
+        },
+        {
+          "fine_slots": [
+            0,
+            1,
+            4
+          ],
+          "missing_source": 2,
+          "paid": 7,
+          "width": "5/128"
+        },
+        {
+          "fine_slots": [
+            0,
+            1,
+            3
+          ],
+          "missing_source": 3,
+          "paid": 9,
+          "width": "5/128"
+        }
+      ],
+      "adaptive_width": "5/128",
+      "budget": 11,
+      "prepaid_mask": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "prepaid_width": "5/128"
+    }
+  ],
+  "slot_index_base": 0
+}
