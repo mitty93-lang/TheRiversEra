@@ -4355,6 +4355,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d154aeff071fd462e6e5e164cfab1c67484b7a49/releases/RE-SPACE-ORBITTIEPARTITIONS-001/OrbitTiePartitions-v0.1.0.zip",
       "sha256": "5370e4574b2d2e247a2662581a7f8ba8d8f43a6452e0a54e881416b6505d2524",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMMOMENTBLEND-001",
+      "name": "UniformMomentBlend",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip",
+      "project_page": "projects/uniformmomentblend/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0/README.md",
+      "evidence": "Certifies sharp tail risks under prescribed first and second raw uniform-profile mixture moments.",
+      "tests": 2,
+      "artifact_commit": "2f8a0e64704c28e518b4e99700ec7e1691175c51",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2f8a0e64704c28e518b4e99700ec7e1691175c51/releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip",
+      "sha256": "ca15291afd7e5906e6e6dee9dbf73ac02553d7b8a87bf8cd0e57eadfd57853d3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

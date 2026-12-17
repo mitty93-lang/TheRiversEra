@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMMOMENTBLEND-001",
+  "name": "UniformMomentBlend",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip",
+  "project_page": "projects/uniformmomentblend/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/v0.1.0/README.md",
+  "evidence": "Certifies sharp tail risks under prescribed first and second raw uniform-profile mixture moments.",
+  "tests": 2,
+  "artifact_commit": "2f8a0e64704c28e518b4e99700ec7e1691175c51",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2f8a0e64704c28e518b4e99700ec7e1691175c51/releases/RE-ATHOS-UNIFORMMOMENTBLEND-001/UniformMomentBlend-v0.1.0.zip",
+  "sha256": "ca15291afd7e5906e6e6dee9dbf73ac02553d7b8a87bf8cd0e57eadfd57853d3",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T09:10:07Z",
+  "archive_bytes": 8088,
+  "expected_parent": "d77a89b112f1dd2fd3d41216fd349864652282c0",
+  "scope": "Synthetic finite-profile mixture calibrated to prescribed first and second raw moments",
+  "independent_case_count": 296,
+  "illustrative_worst_probability": "1/3",
+  "primary_evidence": "Independent direct integration and certified endpoint weight grid oracle"
+}
