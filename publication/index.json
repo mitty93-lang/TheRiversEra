@@ -4220,6 +4220,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7f79938254e07e7632d7932d3caba5235d3e920/releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip",
       "sha256": "0d8943d75228de5aec776bb43ba2a15aa7581186d51cbcf7189c8ce26eb6d2d1",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIE-001",
+      "name": "OrbitTie",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIE-001/OrbitTie-v0.1.0.zip",
+      "project_page": "projects/orbittie/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIE-001/v0.1.0/README.md",
+      "evidence": "Finds least cyclic peak transfer between two ideal storage sites.",
+      "tests": 2,
+      "artifact_commit": "f8eae105aadc8369bd06d4d130f8c1f72f0edd10",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8eae105aadc8369bd06d4d130f8c1f72f0edd10/releases/RE-SPACE-ORBITTIE-001/OrbitTie-v0.1.0.zip",
+      "sha256": "d301c6685c653debec884477cefd46f316dd92d882f7924ca57977fb9ee2c780",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

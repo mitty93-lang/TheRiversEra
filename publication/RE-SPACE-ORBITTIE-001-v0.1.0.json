@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIE-001",
+  "name": "OrbitTie",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIE-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIE-001/OrbitTie-v0.1.0.zip",
+  "project_page": "projects/orbittie/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIE-001/v0.1.0/README.md",
+  "evidence": "Finds least cyclic peak transfer between two ideal storage sites.",
+  "tests": 2,
+  "artifact_commit": "f8eae105aadc8369bd06d4d130f8c1f72f0edd10",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8eae105aadc8369bd06d4d130f8c1f72f0edd10/releases/RE-SPACE-ORBITTIE-001/OrbitTie-v0.1.0.zip",
+  "sha256": "d301c6685c653debec884477cefd46f316dd92d882f7924ca57977fb9ee2c780",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T07:20:00Z",
+  "archive_bytes": 5609,
+  "expected_parent": "7d2a2c54b92cfba9851c8f9b23a1eb267e5c0388",
+  "scope": "Synthetic civilian two-site cyclic energy and transfer model",
+  "independent_case_count": 1024,
+  "illustrative_peak_transfer": 1,
+  "primary_evidence": "Independent exact forward generation and signed transfer oracle"
+}
