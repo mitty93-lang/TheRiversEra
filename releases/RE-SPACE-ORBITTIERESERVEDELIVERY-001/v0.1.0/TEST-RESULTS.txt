@@ -1,0 +1,8 @@
+test_independent (test_reserve_delivery.T.test_independent) ... ok
+test_worked_and_unit_control (test_reserve_delivery.T.test_worked_and_unit_control) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 4.293s
+
+OK
+144 independent delivered-energy frontiers / 5184 capacity-rating choices
