@@ -4925,6 +4925,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74be60737bc8fd1f9a109356d291dd0cc394197e/releases/RE-SPACE-ORBITTIERESERVECONFIRMATION-001/OrbitTieReserveConfirmation-v0.1.0.zip",
       "sha256": "c5980cd6478511e2f2f1e15d644fbe721b51c2d7f5181ae4c50b2a10472ceaf5",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-HEDGE-001",
+      "version": "0.1.0",
+      "name": "OrbitHedge",
+      "source": "releases/RE-ATHOS-ORBIT-HEDGE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip",
+      "project_page": "projects/orbithedge/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-HEDGE-001/v0.1.0/README.md",
+      "evidence": "Choose a supplier roster before outages to minimize retainers plus worst-case storage procurement cost.",
+      "tests": 4,
+      "artifact_commit": "8b8f85590a461ee18ee7b45244e47d43492f4f30",
+      "sha256": "318bf16bb7fa652926b27f90983d1db8d7b572e2ffdf62858b861bbed5fc56de",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b8f85590a461ee18ee7b45244e47d43492f4f30/releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

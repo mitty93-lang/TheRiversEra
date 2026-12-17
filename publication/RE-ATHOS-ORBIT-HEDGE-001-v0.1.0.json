@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-HEDGE-001",
+  "version": "0.1.0",
+  "name": "OrbitHedge",
+  "source": "releases/RE-ATHOS-ORBIT-HEDGE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip",
+  "project_page": "projects/orbithedge/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-HEDGE-001/v0.1.0/README.md",
+  "evidence": "Choose a supplier roster before outages to minimize retainers plus worst-case storage procurement cost.",
+  "tests": 4,
+  "artifact_commit": "8b8f85590a461ee18ee7b45244e47d43492f4f30",
+  "sha256": "318bf16bb7fa652926b27f90983d1db8d7b572e2ffdf62858b861bbed5fc56de",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b8f85590a461ee18ee7b45244e47d43492f4f30/releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 33160
+}
