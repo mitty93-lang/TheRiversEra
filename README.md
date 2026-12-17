@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieMonitoringBudget v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/v0.1.0/README.md) Keep full decision information while monitoring only the necessary outage slots. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fdb416ac96f7ecc8b2422a616a5a52a8759afda4/releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/OrbitTieMonitoringBudget-v0.1.0.zip).
+**Latest release:** [UniformTailErasureFlipFrontier v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/v0.1.0/README.md) Find which status-pair distinctions survive jointly localized erasures and bit flips. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35c6343fc4a55bb0a2ff62befa06a8ae4e8fbf20/releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/UniformTailErasureFlipFrontier-v0.1.0.zip).
+
+**Previous release:** [OrbitTieMonitoringBudget v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/v0.1.0/README.md) Keep full decision information while monitoring only the necessary outage slots. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fdb416ac96f7ecc8b2422a616a5a52a8759afda4/releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/OrbitTieMonitoringBudget-v0.1.0.zip).
 
 **Previous release:** [UniformTailErasureBudget v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/v0.1.0/README.md) Separate pooled and per-class marked-erasure budgets. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ba92998e42253d5b97517dcade24fd31addebc7/releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/UniformTailErasureBudget-v0.1.0.zip).
 
@@ -300,6 +302,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailErasureFlipFrontier](projects/uniformtailerasureflipfrontier/README.md) | Computes the exact status-pair separation frontier for class-localized joint budgets on marked erasures and surviving flips. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35c6343fc4a55bb0a2ff62befa06a8ae4e8fbf20/releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/UniformTailErasureFlipFrontier-v0.1.0.zip) |
 | [OrbitTieMonitoringBudget](projects/orbittiemonitoringbudget/README.md) | Find the unique smallest outage monitoring schedule that preserves every full-information history partition. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fdb416ac96f7ecc8b2422a616a5a52a8759afda4/releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/OrbitTieMonitoringBudget-v0.1.0.zip) |
 | [OrbitTieReserveDownObservation](projects/orbittiereservedownobservation/README.md) | Tests whether seeing the efficiency-loss signal during a tie outage changes exact reserve frontiers. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip) |
 | [UniformTailErasureLocality](projects/uniformtailerasurelocality/README.md) | Certifies how the erasure-prone bit class changes the exact four-status bit frontier. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8283d8e63252c203541cf11e1aecd6a56b22a194/releases/RE-ATHOS-UNIFORMTAILERASURELOCALITY-001/UniformTailErasureLocality-v0.1.0.zip) |
@@ -504,7 +507,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (343 entries)</summary>
+<summary>Expand complete project directory (344 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -901,6 +904,8 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieReserveDownObservation](projects/orbittiereservedownobservation/README.md) | Tests whether seeing the efficiency-loss signal during a tie outage changes exact reserve frontiers. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/60d0c3d799af5da610798dcd3e0235299238fcbe/releases/RE-SPACE-ORBITTIERESERVEDOWNOBSERVATION-001/OrbitTieReserveDownObservation-v0.1.0.zip) |
 
 | [OrbitTieMonitoringBudget](projects/orbittiemonitoringbudget/README.md) | Find the unique smallest outage monitoring schedule that preserves every full-information history partition. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fdb416ac96f7ecc8b2422a616a5a52a8759afda4/releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/OrbitTieMonitoringBudget-v0.1.0.zip) |
+
+| [UniformTailErasureFlipFrontier](projects/uniformtailerasureflipfrontier/README.md) | Computes the exact status-pair separation frontier for class-localized joint budgets on marked erasures and surviving flips. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35c6343fc4a55bb0a2ff62befa06a8ae4e8fbf20/releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/UniformTailErasureFlipFrontier-v0.1.0.zip) |
 
 </details>
 

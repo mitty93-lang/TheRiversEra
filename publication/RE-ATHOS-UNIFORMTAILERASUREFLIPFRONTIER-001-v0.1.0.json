@@ -1,0 +1,79 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001",
+  "name": "UniformTailErasureFlipFrontier",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/UniformTailErasureFlipFrontier-v0.1.0.zip",
+  "project_page": "projects/uniformtailerasureflipfrontier/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/v0.1.0/README.md",
+  "evidence": "Computes the exact status-pair separation frontier for class-localized joint budgets on marked erasures and surviving flips.",
+  "tests": 3,
+  "artifact_commit": "35c6343fc4a55bb0a2ff62befa06a8ae4e8fbf20",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35c6343fc4a55bb0a2ff62befa06a8ae4e8fbf20/releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/UniformTailErasureFlipFrontier-v0.1.0.zip",
+  "sha256": "1ce9ed985cb8efbc236cb545d308f579f661017f68ae3a0d27dcd33ae937231b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T20:40:00Z",
+  "archive_bytes": 6930,
+  "expected_parent": "805e45c7ce855b174002db71a744bb3be7364eb8",
+  "scope": "Exact synthetic finite status-pair codeword separation under class-localized marked erasures and surviving flips.",
+  "independent_received_pair_checks": 860,
+  "independent_supports": 72,
+  "worked_frontiers": {
+    "ordinary-only": {
+      "width": [
+        4,
+        3
+      ],
+      "max_confusable": [
+        [
+          3,
+          1
+        ]
+      ],
+      "min_separated": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "one-flip-either-class": {
+      "width": [
+        4,
+        3
+      ],
+      "max_confusable": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "min_separated": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  }
+}

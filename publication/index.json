@@ -5180,6 +5180,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fdb416ac96f7ecc8b2422a616a5a52a8759afda4/releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/OrbitTieMonitoringBudget-v0.1.0.zip",
       "sha256": "fee07f49e31673128775350b14ba02c97bf7e22ce5dc331200824ec8c6723e30",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001",
+      "name": "UniformTailErasureFlipFrontier",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/UniformTailErasureFlipFrontier-v0.1.0.zip",
+      "project_page": "projects/uniformtailerasureflipfrontier/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/v0.1.0/README.md",
+      "evidence": "Computes the exact status-pair separation frontier for class-localized joint budgets on marked erasures and surviving flips.",
+      "tests": 3,
+      "artifact_commit": "35c6343fc4a55bb0a2ff62befa06a8ae4e8fbf20",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35c6343fc4a55bb0a2ff62befa06a8ae4e8fbf20/releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/UniformTailErasureFlipFrontier-v0.1.0.zip",
+      "sha256": "1ce9ed985cb8efbc236cb545d308f579f661017f68ae3a0d27dcd33ae937231b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

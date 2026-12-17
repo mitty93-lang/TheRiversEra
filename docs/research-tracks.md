@@ -247,6 +247,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitTieMonitoringBudget](../projects/orbittiemonitoringbudget/README.md) extends the orbital storage programme with a precise minimum outage-signal schedule that preserves the observation histories modeled by OrbitTieReserveDownObservation.
 
+[UniformTailErasureFlipFrontier](../projects/uniformtailerasureflipfrontier/README.md) extends UniformTailErasureBudget from fixed error models to class-localized joint menus, with a proof via one erasure allocation and two flip allocations.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
