@@ -191,6 +191,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [UniformTailUnflaggedProbe](../projects/uniformtailunflaggedprobe/README.md) extends the orbital storage programme with exact unknown-location value error correction under affine drift.
 
+[OrbitTieReserveDeadline](../projects/orbittiereservedeadline/README.md) extends the orbital storage programme with exact procurement and peak under post-repair reserve deadlines.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

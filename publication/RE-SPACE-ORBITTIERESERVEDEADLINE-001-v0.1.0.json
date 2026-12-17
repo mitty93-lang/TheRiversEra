@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIERESERVEDEADLINE-001",
+  "name": "OrbitTieReserveDeadline",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip",
+  "project_page": "projects/orbittiereservedeadline/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0/README.md",
+  "evidence": "Certifies cyclic storage procurement with a mandatory post-repair reserve deadline.",
+  "tests": 2,
+  "artifact_commit": "940c83a1bd556c5e0aa05a4c4511161dba8b8786",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/940c83a1bd556c5e0aa05a4c4511161dba8b8786/releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip",
+  "sha256": "f5ec1f4e8af8470d5ee6fd1fa2e4f98fe2c0e4b8f80eb2c3629fd965c4c0ce68",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T13:20:00Z",
+  "archive_bytes": 8287,
+  "expected_parent": "fc2008d976caa7f985924aa751a94e887fdb4b9d",
+  "scope": "Synthetic two-site cyclic storage with a declared reserve floor due after observed tie restoration",
+  "independent_case_count": 108,
+  "illustrative_peak_transfer": 0,
+  "primary_evidence": "Independent online healthy-slot clock and exact forward physical actions"
+}

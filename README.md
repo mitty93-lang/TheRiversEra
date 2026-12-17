@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailUnflaggedProbe v0.1.0](releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/v0.1.0/README.md) Design measurements robust to drift and an unflagged value error. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/75c8ea7d58c80be3bfa7abc6f0c89136faf58dff/releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/UniformTailUnflaggedProbe-v0.1.0.zip).
+**Latest release:** [OrbitTieReserveDeadline v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0/README.md) Certify how quickly reserves can be restored after tie repair. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/940c83a1bd556c5e0aa05a4c4511161dba8b8786/releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip).
+
+**Previous release:** [UniformTailUnflaggedProbe v0.1.0](releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/v0.1.0/README.md) Design measurements robust to drift and an unflagged value error. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/75c8ea7d58c80be3bfa7abc6f0c89136faf58dff/releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/UniformTailUnflaggedProbe-v0.1.0.zip).
 
 **Previous release:** [OrbitTieOutageBlocks v0.1.0](releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0/README.md) Compare storage designs at fixed total downtime but different fragmentation. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/42df32af745d92820173e17aa974d6a26d3f3a3d/releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip).
 
@@ -232,6 +234,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieReserveDeadline](projects/orbittiereservedeadline/README.md) | Certifies cyclic storage procurement with a mandatory post-repair reserve deadline. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/940c83a1bd556c5e0aa05a4c4511161dba8b8786/releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip) |
 | [UniformTailUnflaggedProbe](projects/uniformtailunflaggedprobe/README.md) | Certifies frequency-probe redundancy under affine drift and one unflagged wrong reading. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/75c8ea7d58c80be3bfa7abc6f0c89136faf58dff/releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/UniformTailUnflaggedProbe-v0.1.0.zip) |
 | [OrbitTieOutageBlocks](projects/orbittieoutageblocks/README.md) | Certifies storage placement and tie ratings when equal downtime is split across more blocks. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/42df32af745d92820173e17aa974d6a26d3f3a3d/releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip) |
 | [UniformTailDroppedProbe](projects/uniformtaildroppedprobe/README.md) | Certifies exact frequency-probe schedules under bounded drift and one missing reading. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/773de1451e722c97e9aaad9269d70b2b101c7e0d/releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip) |
@@ -408,7 +411,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (309 entries)</summary>
+<summary>Expand complete project directory (310 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -770,6 +773,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailDroppedProbe](projects/uniformtaildroppedprobe/README.md) | Certifies exact frequency-probe schedules under bounded drift and one missing reading. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/773de1451e722c97e9aaad9269d70b2b101c7e0d/releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip) |
 | [OrbitTieOutageBlocks](projects/orbittieoutageblocks/README.md) | Certifies storage placement and tie ratings when equal downtime is split across more blocks. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/42df32af745d92820173e17aa974d6a26d3f3a3d/releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip) |
 | [UniformTailUnflaggedProbe](projects/uniformtailunflaggedprobe/README.md) | Certifies frequency-probe redundancy under affine drift and one unflagged wrong reading. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/75c8ea7d58c80be3bfa7abc6f0c89136faf58dff/releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/UniformTailUnflaggedProbe-v0.1.0.zip) |
+| [OrbitTieReserveDeadline](projects/orbittiereservedeadline/README.md) | Certifies cyclic storage procurement with a mandatory post-repair reserve deadline. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/940c83a1bd556c5e0aa05a4c4511161dba8b8786/releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip) |
 
 </details>
 

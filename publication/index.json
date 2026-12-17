@@ -4670,6 +4670,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/75c8ea7d58c80be3bfa7abc6f0c89136faf58dff/releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/UniformTailUnflaggedProbe-v0.1.0.zip",
       "sha256": "09cda1894f031b4e763096a86661cbdca264d8ffb238f724b70c66b0299671fc",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVEDEADLINE-001",
+      "name": "OrbitTieReserveDeadline",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip",
+      "project_page": "projects/orbittiereservedeadline/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0/README.md",
+      "evidence": "Certifies cyclic storage procurement with a mandatory post-repair reserve deadline.",
+      "tests": 2,
+      "artifact_commit": "940c83a1bd556c5e0aa05a4c4511161dba8b8786",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/940c83a1bd556c5e0aa05a4c4511161dba8b8786/releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip",
+      "sha256": "f5ec1f4e8af8470d5ee6fd1fa2e4f98fe2c0e4b8f80eb2c3629fd965c4c0ce68",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
