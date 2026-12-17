@@ -5420,6 +5420,21 @@
       "sha256": "7b5195f608e90e42be4398002512a9095303d58e297d9559d4cc8d303a0bc809",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1f131674527cc54c1c5ddace8ef90301e66cf0db/releases/RE-ATHOS-ORBIT-CASE-CAPS-001/OrbitCaseCaps-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001",
+      "name": "OrbitTiePermittedPhaseCuts",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/OrbitTiePermittedPhaseCuts-v0.1.0.zip",
+      "project_page": "projects/orbittiepermittedphasecuts/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/v0.1.0/README.md",
+      "evidence": "Finds exact outage-monitoring template costs for circular phase labels with explicitly permitted cuts.",
+      "tests": 2,
+      "artifact_commit": "eba01fa986e3cc20b19593b34bbdb1c525c36954",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eba01fa986e3cc20b19593b34bbdb1c525c36954/releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/OrbitTiePermittedPhaseCuts-v0.1.0.zip",
+      "sha256": "13241a8d1b9d1a3e9f43f512f3603f7ce598a628570562b156358c1f3b353c54",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

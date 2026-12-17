@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001",
+  "name": "OrbitTiePermittedPhaseCuts",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/OrbitTiePermittedPhaseCuts-v0.1.0.zip",
+  "project_page": "projects/orbittiepermittedphasecuts/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/v0.1.0/README.md",
+  "evidence": "Finds exact outage-monitoring template costs for circular phase labels with explicitly permitted cuts.",
+  "tests": 2,
+  "artifact_commit": "eba01fa986e3cc20b19593b34bbdb1c525c36954",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eba01fa986e3cc20b19593b34bbdb1c525c36954/releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/OrbitTiePermittedPhaseCuts-v0.1.0.zip",
+  "sha256": "13241a8d1b9d1a3e9f43f512f3603f7ce598a628570562b156358c1f3b353c54",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T23:50:00Z",
+  "archive_bytes": 6007,
+  "expected_parent": "96f034bfdf4fbd90dc098392214c458874cd3c6a",
+  "independent_cut_choices": 398,
+  "independent_policy_replays": 64,
+  "worked_all_cuts": 5,
+  "worked_restricted_cuts": 6
+}
