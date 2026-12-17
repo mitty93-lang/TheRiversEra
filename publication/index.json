@@ -4985,6 +4985,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dca3d691054ff09846e41fb5e45f2d20587e14b8/releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip",
       "sha256": "05c226069d68dfbd7bc3e163f4e2d777267e32dd5e73f4e1780dbd9bca81a87e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001",
+      "name": "OrbitTieReserveRoutedNotice",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip",
+      "project_page": "projects/orbittiereserveroutednotice/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0/README.md",
+      "evidence": "Compares reserve notices whose delivery is limited by directional availability.",
+      "tests": 2,
+      "artifact_commit": "65c5b03f9886a3ee72179aec053d9cff87de7312",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65c5b03f9886a3ee72179aec053d9cff87de7312/releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip",
+      "sha256": "691828f8090b4a83bffd98c058f2a11813cbee8bae2d73881e66f06f88640260",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

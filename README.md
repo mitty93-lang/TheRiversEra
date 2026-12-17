@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailAvailabilityLabels v0.1.0](releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0/README.md) Find the least budget from a limited set of availability labels. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dca3d691054ff09846e41fb5e45f2d20587e14b8/releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip).
+**Latest release:** [OrbitTieReserveRoutedNotice v0.1.0](releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0/README.md) Distinguish reserve notice send time from usable receipt time. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65c5b03f9886a3ee72179aec053d9cff87de7312/releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip).
+
+**Previous release:** [UniformTailAvailabilityLabels v0.1.0](releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0/README.md) Find the least budget from a limited set of availability labels. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dca3d691054ff09846e41fb5e45f2d20587e14b8/releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip).
 
 **Previous release:** [OrbitTieReserveDisclosure v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/v0.1.0/README.md) Find when reserve-lag confirmation arrives too late. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c84293be8955dd1a2bbb4513f11e0265e25df9c9/releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/OrbitTieReserveDisclosure-v0.1.0.zip).
 
@@ -274,6 +276,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieReserveRoutedNotice](projects/orbittiereserveroutednotice/README.md) | Compares reserve notices whose delivery is limited by directional availability. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65c5b03f9886a3ee72179aec053d9cff87de7312/releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip) |
 | [UniformTailAvailabilityLabels](projects/uniformtailavailabilitylabels/README.md) | Finds which coarse availability labels preserve an exact precision budget. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dca3d691054ff09846e41fb5e45f2d20587e14b8/releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip) |
 | [OrbitTieReserveDisclosure](projects/orbittiereservedisclosure/README.md) | Certifies the last useful reserve-lag disclosure before directional transfer increases. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c84293be8955dd1a2bbb4513f11e0265e25df9c9/releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/OrbitTieReserveDisclosure-v0.1.0.zip) |
 | [UniformTailHybridPrecision](projects/uniformtailhybridprecision/README.md) | Jointly prices prepaid precision and contingent late upgrades. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de2109c46a4b00e0e02665b5d8be20b6382786c7/releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip) |
@@ -468,7 +471,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (330 entries)</summary>
+<summary>Expand complete project directory (331 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -851,6 +854,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailHybridPrecision](projects/uniformtailhybridprecision/README.md) | Jointly prices prepaid precision and contingent late upgrades. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de2109c46a4b00e0e02665b5d8be20b6382786c7/releases/RE-ATHOS-UNIFORMTAILHYBRIDPRECISION-001/UniformTailHybridPrecision-v0.1.0.zip) |
 | [OrbitTieReserveDisclosure](projects/orbittiereservedisclosure/README.md) | Certifies the last useful reserve-lag disclosure before directional transfer increases. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c84293be8955dd1a2bbb4513f11e0265e25df9c9/releases/RE-SPACE-ORBITTIERESERVEDISCLOSURE-001/OrbitTieReserveDisclosure-v0.1.0.zip) |
 | [UniformTailAvailabilityLabels](projects/uniformtailavailabilitylabels/README.md) | Finds which coarse availability labels preserve an exact precision budget. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dca3d691054ff09846e41fb5e45f2d20587e14b8/releases/RE-ATHOS-UNIFORMTAILAVAILABILITYLABELS-001/UniformTailAvailabilityLabels-v0.1.0.zip) |
+| [OrbitTieReserveRoutedNotice](projects/orbittiereserveroutednotice/README.md) | Compares reserve notices whose delivery is limited by directional availability. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65c5b03f9886a3ee72179aec053d9cff87de7312/releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip) |
 
 </details>
 

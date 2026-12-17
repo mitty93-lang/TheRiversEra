@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001",
+  "name": "OrbitTieReserveRoutedNotice",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip",
+  "project_page": "projects/orbittiereserveroutednotice/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/v0.1.0/README.md",
+  "evidence": "Compares reserve notices whose delivery is limited by directional availability.",
+  "tests": 2,
+  "artifact_commit": "65c5b03f9886a3ee72179aec053d9cff87de7312",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65c5b03f9886a3ee72179aec053d9cff87de7312/releases/RE-SPACE-ORBITTIERESERVEROUTEDNOTICE-001/OrbitTieReserveRoutedNotice-v0.1.0.zip",
+  "sha256": "691828f8090b4a83bffd98c058f2a11813cbee8bae2d73881e66f06f88640260",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T17:50:00Z",
+  "archive_bytes": 9909,
+  "expected_parent": "ad53448a5373a584a214ee12ccbd63b9f2d5efb5",
+  "scope": "Synthetic two-site cyclic storage with state-dependent delivery of reserve contract notices over declared directional availability following observed restoration",
+  "independent_case_count": 96,
+  "illustrative_peak_transfer": 1,
+  "primary_evidence": "Independent forward action recursion with an online healthy-slot clock"
+}
