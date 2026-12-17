@@ -5210,6 +5210,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5670a0d0bc046d74db657d0b9c972c03f080f5a8/releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/OrbitTieCheckpointMonitoring-v0.1.0.zip",
       "sha256": "47d1108c1a2593e63cf1771c5c5058ed3bfc550275c0d68afbe90ac18d180532",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001",
+      "name": "UniformTailJointFaultCodebook",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/UniformTailJointFaultCodebook-v0.1.0.zip",
+      "project_page": "projects/uniformtailjointfaultcodebook/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/v0.1.0/README.md",
+      "evidence": "Computes exact multi-status codebook feasibility and minimal bit-class compositions under joint erasure and flip menus.",
+      "tests": 3,
+      "artifact_commit": "24ea28d0a935b0150923e84c1e9b5d0083da3451",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24ea28d0a935b0150923e84c1e9b5d0083da3451/releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/UniformTailJointFaultCodebook-v0.1.0.zip",
+      "sha256": "fd008561c4e2fffd02711200bbcefbe0dd4a5b4a329fcc06cdfe5ad57b1562ff",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

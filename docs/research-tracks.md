@@ -251,6 +251,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitTieCheckpointMonitoring](../projects/orbittiecheckpointmonitoring/README.md) extends OrbitTieMonitoringBudget with prices and decision checkpoints, trading possible earlier distinctions for any equivalent information available in time for a decision.
 
+[UniformTailJointFaultCodebook](../projects/uniformtailjointfaultcodebook/README.md) extends UniformTailErasureFlipFrontier from isolated pairs to whole codebooks, with live-width menu comparisons and exact literal validation.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
