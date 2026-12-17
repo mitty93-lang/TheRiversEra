@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-CARTONS-001",
+  "version": "0.1.0",
+  "name": "OrbitCartons",
+  "source": "releases/RE-ATHOS-ORBIT-CARTONS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-CARTONS-001/OrbitCartons-v0.1.0.zip",
+  "project_page": "projects/orbitcartons/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-CARTONS-001/v0.1.0/README.md",
+  "evidence": "Optimize storage orders with independent pack sizes, minimum orders and stock per bank.",
+  "tests": 4,
+  "artifact_commit": "2544ec45077b6abb5b75aea73b71efc5d25ce92b",
+  "sha256": "23f28c14c521b9a9f0ffd94e3475b7c88f6202acb2667e914539e991f87195d9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2544ec45077b6abb5b75aea73b71efc5d25ce92b/releases/RE-ATHOS-ORBIT-CARTONS-001/OrbitCartons-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 19198
+}
