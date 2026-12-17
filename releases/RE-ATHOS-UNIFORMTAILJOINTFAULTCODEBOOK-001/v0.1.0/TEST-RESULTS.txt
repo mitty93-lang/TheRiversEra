@@ -1,0 +1,10 @@
+test_geometry (test_joint_fault_codebook.Test.test_geometry) ... 60 literal received-set compatibility graphs
+ok
+test_validation (test_joint_fault_codebook.Test.test_validation) ... ok
+test_worked (test_joint_fault_codebook.Test.test_worked) ... worked frontiers [[[0, 3], [4, 2]], [[4, 3]]]
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests 
+
+OK
