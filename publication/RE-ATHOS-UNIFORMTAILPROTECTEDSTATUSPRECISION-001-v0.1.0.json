@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001",
+  "name": "UniformTailProtectedStatusPrecision",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip",
+  "project_page": "projects/uniformtailprotectedstatusprecision/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0/README.md",
+  "evidence": "Finds the exact frontier for protected and ordinary availability bits.",
+  "tests": 2,
+  "artifact_commit": "db599c90d0881cd28da616028767119b1d6af6fd",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db599c90d0881cd28da616028767119b1d6af6fd/releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip",
+  "sha256": "a753d427fdb3a434f2cde8176b34d63057e234ae067253c0590b0ba7875ed157",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T19:10:07Z",
+  "archive_bytes": 14242,
+  "expected_parent": "c0d579a4a4fe6b4db2c65eba9f090cf66255eb92",
+  "scope": "Synthetic exact binary status with heterogeneous flip protection and one marked erasure",
+  "independent_case_count": 160,
+  "illustrative_best_noisy_width": "5/128",
+  "primary_evidence": "Independent independent rational mask-width oracle and four exact protected-bit bounds"
+}

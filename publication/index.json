@@ -5090,6 +5090,21 @@
       "sha256": "ceb0c0e456342ae699d325464e1d4935316c822cae357adc6324f62ac1b0bcb1",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/OrbitEscrow-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001",
+      "name": "UniformTailProtectedStatusPrecision",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip",
+      "project_page": "projects/uniformtailprotectedstatusprecision/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/v0.1.0/README.md",
+      "evidence": "Finds the exact frontier for protected and ordinary availability bits.",
+      "tests": 2,
+      "artifact_commit": "db599c90d0881cd28da616028767119b1d6af6fd",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db599c90d0881cd28da616028767119b1d6af6fd/releases/RE-ATHOS-UNIFORMTAILPROTECTEDSTATUSPRECISION-001/UniformTailProtectedStatusPrecision-v0.1.0.zip",
+      "sha256": "a753d427fdb3a434f2cde8176b34d63057e234ae067253c0590b0ba7875ed157",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
