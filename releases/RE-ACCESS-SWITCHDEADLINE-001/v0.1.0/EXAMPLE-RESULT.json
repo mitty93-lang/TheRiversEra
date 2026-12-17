@@ -1,0 +1,1 @@
+{"deadline_first": {"mean_delay": "25/27", "miss_fraction": "14/27", "order": [2, 1, 0]}, "mean_first": {"mean_delay": "2/3", "miss_fraction": "5/9", "order": [0, 1, 2]}}

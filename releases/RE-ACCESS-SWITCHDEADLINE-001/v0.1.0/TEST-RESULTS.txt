@@ -1,0 +1,7 @@
+test_cli (test_scan_deadline.T.test_cli) ... ok
+test_ticked_exhaustive (test_scan_deadline.T.test_ticked_exhaustive) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.490s
+
+OK
