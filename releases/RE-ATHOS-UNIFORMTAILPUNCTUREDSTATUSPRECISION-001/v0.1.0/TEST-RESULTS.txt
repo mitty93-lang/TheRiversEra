@@ -1,0 +1,8 @@
+test_independent_punctured_sphere_certificate (test_punctured_status_precision.Punctured.test_independent_punctured_sphere_certificate) ... ok
+test_worked (test_punctured_status_precision.Punctured.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.515s
+
+OK
+160 independently located mask/status widths, 2 coding bounds and at least 344 explicit received words
