@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-SPARES-001",
+  "version": "0.1.0",
+  "name": "OrbitSpares",
+  "source": "releases/RE-ATHOS-ORBIT-SPARES-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-SPARES-001/OrbitSpares-v0.1.0.zip",
+  "project_page": "projects/orbitspares/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-SPARES-001/v0.1.0/README.md",
+  "evidence": "Size shared discharge controllers for simultaneous module outages and generation disruptions.",
+  "tests": 4,
+  "artifact_commit": "9bac619c480fe8122eb85ebf76d56d2c1d7176fe",
+  "sha256": "025839caba77706554a12b22098b450626cab2c4713e35ba2a5ce36dcf589393",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9bac619c480fe8122eb85ebf76d56d2c1d7176fe/releases/RE-ATHOS-ORBIT-SPARES-001/OrbitSpares-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 15579
+}
