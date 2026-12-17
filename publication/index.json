@@ -5255,6 +5255,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f9343415542ebb2c7d6de10587f1d8731e6ac49/releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/UniformTailStatusListWidth-v0.1.0.zip",
       "sha256": "bf9516fa0f6d40519247bd6f075d6894a216518c7b6390572c3168d121f98bd7",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001",
+      "name": "OrbitTieNestedMonitoringGap",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/OrbitTieNestedMonitoringGap-v0.1.0.zip",
+      "project_page": "projects/orbittienestedmonitoringgap/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/v0.1.0/README.md",
+      "evidence": "Proves a scalable exact gap between fixed and adaptive monitoring on nested outage histories at equal actual-reading prices.",
+      "tests": 2,
+      "artifact_commit": "94086f849e7593b16858029dae7e7a7e58510405",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94086f849e7593b16858029dae7e7a7e58510405/releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/OrbitTieNestedMonitoringGap-v0.1.0.zip",
+      "sha256": "d76a88b029015374727df6c0d2cf92ee6049ee9e0c14661f010567024bb32a96",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

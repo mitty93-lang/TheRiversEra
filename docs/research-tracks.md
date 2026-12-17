@@ -257,6 +257,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [UniformTailStatusListWidth](../projects/uniformtailstatuslistwidth/README.md) continues UniformTailJointFaultCodebook by optimizing list width instead of requiring unique decoding.
 
+[OrbitTieNestedMonitoringGap](../projects/orbittienestedmonitoringgap/README.md) gives a scalable weighted separation for OrbitTieAdaptiveMonitoring at matched actual-reading prices.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
