@@ -1,0 +1,38 @@
+{
+  "3-bits-0-flips": {
+    "flips": 0,
+    "loss": 1,
+    "n": 3,
+    "statuses": 4
+  },
+  "3-bits-1-flips": {
+    "flips": 1,
+    "loss": 1,
+    "n": 3,
+    "statuses": 4
+  },
+  "4-bits-0-flips": {
+    "flips": 0,
+    "loss": 1,
+    "n": 4,
+    "statuses": 4
+  },
+  "4-bits-1-flips": {
+    "flips": 1,
+    "loss": 1,
+    "n": 4,
+    "statuses": 4
+  },
+  "5-bits-0-flips": {
+    "flips": 0,
+    "loss": 1,
+    "n": 5,
+    "statuses": 4
+  },
+  "5-bits-1-flips": {
+    "flips": 1,
+    "loss": 1,
+    "n": 5,
+    "statuses": 4
+  }
+}

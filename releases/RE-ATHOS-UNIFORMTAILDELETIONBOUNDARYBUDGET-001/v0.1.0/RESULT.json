@@ -1,0 +1,1705 @@
+{
+  "3-bits-0-flips": {
+    "outcomes": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              3
+            ],
+            "codebook": [
+              "000",
+              "001",
+              "011",
+              "110"
+            ],
+            "compatible": [
+              "000",
+              "001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "00"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 1,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              2
+            ],
+            "codebook": [
+              "000",
+              "001",
+              "011",
+              "100"
+            ],
+            "compatible": [
+              "000",
+              "100"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              1
+            ],
+            "codebook": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "compatible": [
+              "000",
+              "010"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 2,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "000",
+              "011",
+              "101",
+              "110"
+            ],
+            "compatible": [
+              "000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    ],
+    "sent_bits": 3,
+    "strict_improvements": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              3
+            ],
+            "codebook": [
+              "000",
+              "001",
+              "011",
+              "110"
+            ],
+            "compatible": [
+              "000",
+              "001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "00"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 2,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "000",
+              "011",
+              "101",
+              "110"
+            ],
+            "compatible": [
+              "000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "3-bits-1-flips": {
+    "outcomes": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 4,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              3
+            ],
+            "codebook": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "compatible": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "minimum_worst_list": 4,
+            "worst_receipt": [
+              "00"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 1,
+        "minimum_worst_list": 4,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              2
+            ],
+            "codebook": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "compatible": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "minimum_worst_list": 4,
+            "worst_receipt": [
+              "0",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              1
+            ],
+            "codebook": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "compatible": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "minimum_worst_list": 4,
+            "worst_receipt": [
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 2,
+        "minimum_worst_list": 3,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "000",
+              "011",
+              "101",
+              "110"
+            ],
+            "compatible": [
+              "000",
+              "101",
+              "110"
+            ],
+            "minimum_worst_list": 3,
+            "worst_receipt": [
+              "",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    ],
+    "sent_bits": 3,
+    "strict_improvements": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 4,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              3
+            ],
+            "codebook": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "compatible": [
+              "000",
+              "001",
+              "010",
+              "011"
+            ],
+            "minimum_worst_list": 4,
+            "worst_receipt": [
+              "00"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 2,
+        "minimum_worst_list": 3,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "000",
+              "011",
+              "101",
+              "110"
+            ],
+            "compatible": [
+              "000",
+              "101",
+              "110"
+            ],
+            "minimum_worst_list": 3,
+            "worst_receipt": [
+              "",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "4-bits-0-flips": {
+    "outcomes": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              4
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "1010",
+              "1111"
+            ],
+            "compatible": [
+              "0000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "000"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 1,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              3
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "1001",
+              "1110"
+            ],
+            "compatible": [
+              "0000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "000"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              2
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "0101",
+              "1010"
+            ],
+            "compatible": [
+              "0000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "0",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              3,
+              1
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "0110",
+              "1101"
+            ],
+            "compatible": [
+              "0000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "00",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 2,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              2
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "0101",
+              "1001"
+            ],
+            "compatible": [
+              "0000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "0",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              2,
+              1
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "0110",
+              "1001"
+            ],
+            "compatible": [
+              "0000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "00",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              1,
+              1
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "0101",
+              "0110"
+            ],
+            "compatible": [
+              "0000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 3,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "0101",
+              "0110"
+            ],
+            "compatible": [
+              "0000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    ],
+    "sent_bits": 4,
+    "strict_improvements": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              4
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "1010",
+              "1111"
+            ],
+            "compatible": [
+              "0000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "000"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "4-bits-1-flips": {
+    "outcomes": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 3,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              4
+            ],
+            "codebook": [
+              "0000",
+              "0001",
+              "0010",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "0001",
+              "0010"
+            ],
+            "minimum_worst_list": 3,
+            "worst_receipt": [
+              "000"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 1,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              3
+            ],
+            "codebook": [
+              "0000",
+              "0111",
+              "1000",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "1000"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "000"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              2
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "1100",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "1100"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              3,
+              1
+            ],
+            "codebook": [
+              "0000",
+              "0001",
+              "1110",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "0001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "00",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 2,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              2
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "1100",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "1100"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "0",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              2,
+              1
+            ],
+            "codebook": [
+              "0000",
+              "0001",
+              "1110",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "0001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "00",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              1,
+              1
+            ],
+            "codebook": [
+              "0000",
+              "0001",
+              "1110",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "0001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 3,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "0000",
+              "0001",
+              "1110",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "0001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    ],
+    "sent_bits": 4,
+    "strict_improvements": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 3,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              4
+            ],
+            "codebook": [
+              "0000",
+              "0001",
+              "0010",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "0001",
+              "0010"
+            ],
+            "minimum_worst_list": 3,
+            "worst_receipt": [
+              "000"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 1,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              3
+            ],
+            "codebook": [
+              "0000",
+              "0111",
+              "1000",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "1000"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "000"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              2
+            ],
+            "codebook": [
+              "0000",
+              "0011",
+              "1100",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "1100"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              3,
+              1
+            ],
+            "codebook": [
+              "0000",
+              "0001",
+              "1110",
+              "1111"
+            ],
+            "compatible": [
+              "0000",
+              "0001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "00",
+              "0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "5-bits-0-flips": {
+    "outcomes": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              5
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "01010",
+              "01111"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "0000"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 1,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              4
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "01010",
+              "01111"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "0000"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              3
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "01001",
+              "01110"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "0",
+              "000"
+            ]
+          },
+          {
+            "block_widths": [
+              3,
+              2
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00101",
+              "01010"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "00",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              4,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00110",
+              "01101"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "000",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 2,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              3
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "01001",
+              "01110"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "0",
+              "000"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              2,
+              2
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00101",
+              "01010"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "00",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              3,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00110",
+              "01101"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "000",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              1,
+              2
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00101",
+              "01001"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "0",
+              "0",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              2,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00110",
+              "01001"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "0",
+              "00",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              3,
+              1,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00101",
+              "00110"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "00",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 3,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00101",
+              "01001"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "0",
+              "0",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              1,
+              2,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00110",
+              "01001"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "0",
+              "00",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              2,
+              1,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00101",
+              "00110"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "00",
+              "0",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00101",
+              "00110"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 4,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "00101",
+              "00110"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    ],
+    "sent_bits": 5,
+    "strict_improvements": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 1,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              5
+            ],
+            "codebook": [
+              "00000",
+              "00011",
+              "01010",
+              "01111"
+            ],
+            "compatible": [
+              "00000"
+            ],
+            "minimum_worst_list": 1,
+            "worst_receipt": [
+              "0000"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "5-bits-1-flips": {
+    "outcomes": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              5
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01111",
+              "11110"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0000"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 1,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              4
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01111",
+              "11110"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "0000"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              3
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01111",
+              "11110"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0",
+              "000"
+            ]
+          },
+          {
+            "block_widths": [
+              3,
+              2
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01111",
+              "11100"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "00",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              4,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01110",
+              "01111"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "000",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 2,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              3
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01111",
+              "11110"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "0",
+              "000"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              2,
+              2
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01111",
+              "11100"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "00",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              3,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01110",
+              "01111"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "000",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              1,
+              2
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01111",
+              "11100"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0",
+              "0",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              2,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01110",
+              "01111"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0",
+              "00",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              3,
+              1,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01110",
+              "01111"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "00",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 3,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01111",
+              "11100"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "0",
+              "0",
+              "00"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              1,
+              2,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01110",
+              "01111"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "0",
+              "00",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              1,
+              2,
+              1,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01110",
+              "01111"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "00",
+              "0",
+              "0"
+            ]
+          },
+          {
+            "block_widths": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01110",
+              "01111"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "boundaries": 4,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01110",
+              "01111"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      }
+    ],
+    "sent_bits": 5,
+    "strict_improvements": [
+      {
+        "boundaries": 0,
+        "minimum_worst_list": 2,
+        "optimal_layouts": [
+          {
+            "block_widths": [
+              5
+            ],
+            "codebook": [
+              "00000",
+              "00001",
+              "01111",
+              "11110"
+            ],
+            "compatible": [
+              "00000",
+              "00001"
+            ],
+            "minimum_worst_list": 2,
+            "worst_receipt": [
+              "0000"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

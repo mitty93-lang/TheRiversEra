@@ -1,0 +1,1 @@
+Two tests passed; 112 literal inverse-layout cases checking exact minima and ties.
