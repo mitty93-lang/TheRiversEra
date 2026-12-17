@@ -4610,6 +4610,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f68aaab855c20eb906a78df8e9875acbd5e0e278/releases/RE-SPACE-ORBITTIEREPAIRBOUND-001/OrbitTieRepairBound-v0.1.0.zip",
       "sha256": "ab5a97ab7237dd12a39dbf30e6f2ad6f090a539e023949d757ba76e9e59a02c3",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001",
+      "name": "UniformTailDroppedProbe",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip",
+      "project_page": "projects/uniformtaildroppedprobe/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/v0.1.0/README.md",
+      "evidence": "Certifies exact frequency-probe schedules under bounded drift and one missing reading.",
+      "tests": 2,
+      "artifact_commit": "773de1451e722c97e9aaad9269d70b2b101c7e0d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/773de1451e722c97e9aaad9269d70b2b101c7e0d/releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip",
+      "sha256": "c696fb7f20c759666d305c129298131b4b98a2a83fd11330846e7e96bae46308",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

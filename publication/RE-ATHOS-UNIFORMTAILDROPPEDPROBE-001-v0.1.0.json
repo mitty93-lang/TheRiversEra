@@ -1,0 +1,23 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001",
+  "name": "UniformTailDroppedProbe",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip",
+  "project_page": "projects/uniformtaildroppedprobe/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/v0.1.0/README.md",
+  "evidence": "Certifies exact frequency-probe schedules under bounded drift and one missing reading.",
+  "tests": 2,
+  "artifact_commit": "773de1451e722c97e9aaad9269d70b2b101c7e0d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/773de1451e722c97e9aaad9269d70b2b101c7e0d/releases/RE-ATHOS-UNIFORMTAILDROPPEDPROBE-001/UniformTailDroppedProbe-v0.1.0.zip",
+  "sha256": "c696fb7f20c759666d305c129298131b4b98a2a83fd11330846e7e96bae46308",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T12:40:07Z",
+  "archive_bytes": 11851,
+  "expected_parent": "6f61a24da8e0dac108f783e393916e76f9354bbf",
+  "scope": "Synthetic minimax scheduled frequency inference under affine drift and one visible erasure",
+  "independent_case_count": 112,
+  "illustrative_three_probe_erasure_width": "13/90",
+  "illustrative_four_probe_erasure_width": "0",
+  "primary_evidence": "Independent exact law-difference polygon clipping with original timestamps"
+}
