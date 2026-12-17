@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieAdaptiveMonitoring v0.1.0](releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/v0.1.0/README.md) Compare adaptive and fixed readings at the same active-outage prices. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/672e0a6aa25ad13acb8bc20a8fa285e745fa0f91/releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/OrbitTieAdaptiveMonitoring-v0.1.0.zip).
+**Latest release:** [UniformTailStatusListWidth v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/v0.1.0/README.md) Optimize the worst-case status shortlist. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f9343415542ebb2c7d6de10587f1d8731e6ac49/releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/UniformTailStatusListWidth-v0.1.0.zip).
+
+**Previous release:** [OrbitTieAdaptiveMonitoring v0.1.0](releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/v0.1.0/README.md) Compare adaptive and fixed readings at the same active-outage prices. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/672e0a6aa25ad13acb8bc20a8fa285e745fa0f91/releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/OrbitTieAdaptiveMonitoring-v0.1.0.zip).
 
 **Previous release:** [UniformTailJointFaultCodebook v0.1.0](releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/v0.1.0/README.md) Certify whole status codebooks under joint localized erasures and flips. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24ea28d0a935b0150923e84c1e9b5d0083da3451/releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/UniformTailJointFaultCodebook-v0.1.0.zip).
 
@@ -308,6 +310,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailStatusListWidth](projects/uniformtailstatuslistwidth/README.md) | Finds the exact minimum worst-case shortlist size when status bits are erased or flipped. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f9343415542ebb2c7d6de10587f1d8731e6ac49/releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/UniformTailStatusListWidth-v0.1.0.zip) |
 | [OrbitTieAdaptiveMonitoring](projects/orbittieadaptivemonitoring/README.md) | Compares exact adaptive and fixed outage monitoring at identical per-reading prices, preserving full information at decision checkpoints. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/672e0a6aa25ad13acb8bc20a8fa285e745fa0f91/releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/OrbitTieAdaptiveMonitoring-v0.1.0.zip) |
 | [UniformTailJointFaultCodebook](projects/uniformtailjointfaultcodebook/README.md) | Computes exact multi-status codebook feasibility and minimal bit-class compositions under joint erasure and flip menus. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24ea28d0a935b0150923e84c1e9b5d0083da3451/releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/UniformTailJointFaultCodebook-v0.1.0.zip) |
 | [OrbitTieCheckpointMonitoring](projects/orbittiecheckpointmonitoring/README.md) | Finds the least-cost outage-monitoring schedule that preserves full information at selected decision checkpoints. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5670a0d0bc046d74db657d0b9c972c03f080f5a8/releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/OrbitTieCheckpointMonitoring-v0.1.0.zip) |
@@ -516,7 +519,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (347 entries)</summary>
+<summary>Expand complete project directory (348 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -921,6 +924,8 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailJointFaultCodebook](projects/uniformtailjointfaultcodebook/README.md) | Computes exact multi-status codebook feasibility and minimal bit-class compositions under joint erasure and flip menus. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24ea28d0a935b0150923e84c1e9b5d0083da3451/releases/RE-ATHOS-UNIFORMTAILJOINTFAULTCODEBOOK-001/UniformTailJointFaultCodebook-v0.1.0.zip) |
 
 | [OrbitTieAdaptiveMonitoring](projects/orbittieadaptivemonitoring/README.md) | Compares exact adaptive and fixed outage monitoring at identical per-reading prices, preserving full information at decision checkpoints. | 3 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/672e0a6aa25ad13acb8bc20a8fa285e745fa0f91/releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/OrbitTieAdaptiveMonitoring-v0.1.0.zip) |
+
+| [UniformTailStatusListWidth](projects/uniformtailstatuslistwidth/README.md) | Finds the exact minimum worst-case shortlist size when status bits are erased or flipped. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f9343415542ebb2c7d6de10587f1d8731e6ac49/releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/UniformTailStatusListWidth-v0.1.0.zip) |
 
 </details>
 

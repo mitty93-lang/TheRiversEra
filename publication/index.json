@@ -5240,6 +5240,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/672e0a6aa25ad13acb8bc20a8fa285e745fa0f91/releases/RE-SPACE-ORBITTIEADAPTIVEMONITORING-001/OrbitTieAdaptiveMonitoring-v0.1.0.zip",
       "sha256": "1a3b12224e2b4b1fb486664cee66e12892505668f755f4e077a5dee65b52f203",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001",
+      "name": "UniformTailStatusListWidth",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/UniformTailStatusListWidth-v0.1.0.zip",
+      "project_page": "projects/uniformtailstatuslistwidth/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/v0.1.0/README.md",
+      "evidence": "Finds the exact minimum worst-case shortlist size when status bits are erased or flipped.",
+      "tests": 3,
+      "artifact_commit": "7f9343415542ebb2c7d6de10587f1d8731e6ac49",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f9343415542ebb2c7d6de10587f1d8731e6ac49/releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/UniformTailStatusListWidth-v0.1.0.zip",
+      "sha256": "bf9516fa0f6d40519247bd6f075d6894a216518c7b6390572c3168d121f98bd7",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
