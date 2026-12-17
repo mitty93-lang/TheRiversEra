@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEPRIORITYRECOVERY-001",
+  "name": "OrbitTiePriorityRecovery",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/OrbitTiePriorityRecovery-v0.1.0.zip",
+  "project_page": "projects/orbittiepriorityrecovery/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/v0.1.0/README.md",
+  "evidence": "Certifies which site-specific reserve recovery commitments can coexist.",
+  "tests": 2,
+  "artifact_commit": "dbcd0268a45e6f3ed4a9a416377032559f4adbc6",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbcd0268a45e6f3ed4a9a416377032559f4adbc6/releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/OrbitTiePriorityRecovery-v0.1.0.zip",
+  "sha256": "f4a056b30529aed125200e7a61a3f2bba7633076b9d413e62c1011d052426ebd",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T13:50:00Z",
+  "archive_bytes": 8340,
+  "expected_parent": "541ddaa75da7b4517913992ff5bef1d58559e90d",
+  "scope": "Synthetic two-site cyclic storage with staggered site-specific reserve deadlines following observed restoration",
+  "independent_case_count": 144,
+  "illustrative_peak_transfer": 0,
+  "primary_evidence": "Independent forward action recursion with separate site recovery clocks"
+}
