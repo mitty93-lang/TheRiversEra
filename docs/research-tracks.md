@@ -177,6 +177,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitTieCoDesign](../projects/orbittiecodesign/README.md) extends the orbital storage programme with joint exact storage and robust observation procurement versus peak transfer.
 
+[UniformTailCommonBias](../projects/uniformtailcommonbias/README.md) extends the orbital storage programme with two-rate identification under shared bounded measurement bias.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

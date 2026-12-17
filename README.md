@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieCoDesign v0.1.0](releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0/README.md) Price complementary storage and observation purchases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/541f7f363b108ddf795a073c82cd0219d53b131c/releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip).
+**Latest release:** [UniformTailCommonBias v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/v0.1.0/README.md) Certify when a shared report offset cancels. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ab190d5af0e28bd8b5d92aecae4f9dcdefc87f11/releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/UniformTailCommonBias-v0.1.0.zip).
+
+**Previous release:** [OrbitTieCoDesign v0.1.0](releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0/README.md) Price complementary storage and observation purchases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/541f7f363b108ddf795a073c82cd0219d53b131c/releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip).
 
 **Previous release:** [UniformTailNoise v0.1.0](releases/RE-ATHOS-UNIFORMTAILNOISE-001/v0.1.0/README.md) Bound the information loss of noisy frequency measurements. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a829cc4166d956505b4938fb8365882273cbf922/releases/RE-ATHOS-UNIFORMTAILNOISE-001/UniformTailNoise-v0.1.0.zip).
 
@@ -214,6 +216,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailCommonBias](projects/uniformtailcommonbias/README.md) | Certifies exact remaining uncertainty from two frequency readings with a shared offset. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ab190d5af0e28bd8b5d92aecae4f9dcdefc87f11/releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/UniformTailCommonBias-v0.1.0.zip) |
 | [OrbitTieCoDesign](projects/orbittiecodesign/README.md) | Certifies the joint storage and robust observation procurement frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/541f7f363b108ddf795a073c82cd0219d53b131c/releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip) |
 | [UniformTailNoise](projects/uniformtailnoise/README.md) | Certifies a minimax frequency measurement under bounded deterministic error. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILNOISE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a829cc4166d956505b4938fb8365882273cbf922/releases/RE-ATHOS-UNIFORMTAILNOISE-001/UniformTailNoise-v0.1.0.zip) |
 | [OrbitTieSignalDomains](projects/orbittiesignaldomains/README.md) | Certifies cyclic storage transfer and acquisition cost under one shared report-source outage. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALDOMAINS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b8379c6705cbd6e691498389832b5044022bfca/releases/RE-SPACE-ORBITTIESIGNALDOMAINS-001/OrbitTieSignalDomains-v0.1.0.zip) |
@@ -383,7 +386,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (300 entries)</summary>
+<summary>Expand complete project directory (301 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -736,6 +739,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieSignalDomains](projects/orbittiesignaldomains/README.md) | Certifies cyclic storage transfer and acquisition cost under one shared report-source outage. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALDOMAINS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b8379c6705cbd6e691498389832b5044022bfca/releases/RE-SPACE-ORBITTIESIGNALDOMAINS-001/OrbitTieSignalDomains-v0.1.0.zip) |
 | [UniformTailNoise](projects/uniformtailnoise/README.md) | Certifies a minimax frequency measurement under bounded deterministic error. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILNOISE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a829cc4166d956505b4938fb8365882273cbf922/releases/RE-ATHOS-UNIFORMTAILNOISE-001/UniformTailNoise-v0.1.0.zip) |
 | [OrbitTieCoDesign](projects/orbittiecodesign/README.md) | Certifies the joint storage and robust observation procurement frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/541f7f363b108ddf795a073c82cd0219d53b131c/releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip) |
+| [UniformTailCommonBias](projects/uniformtailcommonbias/README.md) | Certifies exact remaining uncertainty from two frequency readings with a shared offset. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ab190d5af0e28bd8b5d92aecae4f9dcdefc87f11/releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/UniformTailCommonBias-v0.1.0.zip) |
 
 </details>
 

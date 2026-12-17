@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILCOMMONBIAS-001",
+  "name": "UniformTailCommonBias",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/UniformTailCommonBias-v0.1.0.zip",
+  "project_page": "projects/uniformtailcommonbias/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/v0.1.0/README.md",
+  "evidence": "Certifies exact remaining uncertainty from two frequency readings with a shared offset.",
+  "tests": 2,
+  "artifact_commit": "ab190d5af0e28bd8b5d92aecae4f9dcdefc87f11",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ab190d5af0e28bd8b5d92aecae4f9dcdefc87f11/releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/UniformTailCommonBias-v0.1.0.zip",
+  "sha256": "8123ff4bf4f0a6f64904f979bec1c027b4c27b0053e89e318c2c74ae5c6f49fa",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T11:40:07Z",
+  "archive_bytes": 12217,
+  "expected_parent": "0220bc32ee8d585561602652dee121e05412c9fd",
+  "scope": "Synthetic exact rate-pair inference under a shared bounded raw measurement offset",
+  "independent_case_count": 72,
+  "illustrative_common_bias_width_at_radius_one_twentieth": "0",
+  "primary_evidence": "Independent exact two-law equal-offset constraints and raw report witnesses"
+}
