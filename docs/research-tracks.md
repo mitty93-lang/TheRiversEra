@@ -133,6 +133,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [SwitchOrderMix](../projects/switchordermix/README.md) extends the accessible keyboard-only programme with exact two-profile session-level scan-order mixtures.
 
+[SwitchPhaseOrder](../projects/switchphaseorder/README.md) extends the accessible keyboard-only programme with exact cyclic scan order under declared mid-cycle arrival phases.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

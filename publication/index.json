@@ -4130,6 +4130,21 @@
       "sha256": "90ea728fe90858c4961f8536afbb8cfafb85044d5b78c8c3d1b7eaf0d2a197b4",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ACCESS-SWITCHPHASEORDER-001",
+      "name": "SwitchPhaseOrder",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-SWITCHPHASEORDER-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-SWITCHPHASEORDER-001/SwitchPhaseOrder-v0.1.0.zip",
+      "project_page": "projects/switchphaseorder/README.md",
+      "version_page": "releases/RE-ACCESS-SWITCHPHASEORDER-001/v0.1.0/README.md",
+      "evidence": "Optimizes a fixed keyboard-only scan order for a declared arrival phase law.",
+      "tests": 2,
+      "artifact_commit": "24043ec72b866be1c7f8f09cc107c79a518c3ee4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24043ec72b866be1c7f8f09cc107c79a518c3ee4/releases/RE-ACCESS-SWITCHPHASEORDER-001/SwitchPhaseOrder-v0.1.0.zip",
+      "sha256": "2cf0139af98f2f9fab969ee48288608f78bb6c641e12a6d310168848c2ab1de1",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
