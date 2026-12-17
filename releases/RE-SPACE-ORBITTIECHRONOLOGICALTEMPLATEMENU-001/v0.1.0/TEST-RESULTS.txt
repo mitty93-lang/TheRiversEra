@@ -1,0 +1,6 @@
+56 price profiles / 490 enumerated cut sets / 56 literal returned policy replays
+..
+----------------------------------------------------------------------
+Ran 2 tests 
+
+OK

@@ -1,0 +1,56 @@
+{
+  "grouped": {
+    "schedule": [
+      {
+        "armed_slots": [
+          0
+        ],
+        "earliest_bill": 4,
+        "eligible_starts": [
+          0
+        ]
+      },
+      {
+        "armed_slots": [
+          1,
+          2,
+          3
+        ],
+        "earliest_bill": 6,
+        "eligible_starts": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "worst_cost": 6
+  },
+  "interleaved": {
+    "schedule": [
+      {
+        "armed_slots": [
+          0,
+          1
+        ],
+        "earliest_bill": 5,
+        "eligible_starts": [
+          0,
+          1
+        ]
+      },
+      {
+        "armed_slots": [
+          2,
+          3
+        ],
+        "earliest_bill": 5,
+        "eligible_starts": [
+          2,
+          3
+        ]
+      }
+    ],
+    "worst_cost": 5
+  }
+}
