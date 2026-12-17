@@ -4205,6 +4205,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip",
       "sha256": "f05fbf19e096bb9f574f84bb85f00a8f4da1d837a12e6ee87b8dbb44dc8c1e56",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMEXCESSINVERSE-001",
+      "name": "UniformExcessInverse",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip",
+      "project_page": "projects/uniformexcessinverse/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0/README.md",
+      "evidence": "Certifies rational threshold brackets for a declared expected-excess cap.",
+      "tests": 2,
+      "artifact_commit": "c7f79938254e07e7632d7932d3caba5235d3e920",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7f79938254e07e7632d7932d3caba5235d3e920/releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip",
+      "sha256": "0d8943d75228de5aec776bb43ba2a15aa7581186d51cbcf7189c8ce26eb6d2d1",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

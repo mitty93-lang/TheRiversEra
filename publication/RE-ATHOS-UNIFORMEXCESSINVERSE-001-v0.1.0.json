@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMEXCESSINVERSE-001",
+  "name": "UniformExcessInverse",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip",
+  "project_page": "projects/uniformexcessinverse/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0/README.md",
+  "evidence": "Certifies rational threshold brackets for a declared expected-excess cap.",
+  "tests": 2,
+  "artifact_commit": "c7f79938254e07e7632d7932d3caba5235d3e920",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7f79938254e07e7632d7932d3caba5235d3e920/releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip",
+  "sha256": "0d8943d75228de5aec776bb43ba2a15aa7581186d51cbcf7189c8ce26eb6d2d1",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T07:10:07Z",
+  "archive_bytes": 6942,
+  "expected_parent": "7b68bd4e63a008cad0be012abcc8bc116bbb4db7",
+  "scope": "Exact inverse exceedance-risk threshold brackets under declared independent uniforms",
+  "independent_case_count": 450,
+  "illustrative_exact_threshold": "3/2",
+  "primary_evidence": "Independent integrated triangle tail oracle"
+}

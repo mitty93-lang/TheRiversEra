@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [SwitchDeadline v0.1.0](releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md) Measure the exact cost of prioritizing scan deadlines over average waits. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip).
+**Latest release:** [UniformExcessInverse v0.1.0](releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0/README.md) Bracket the smallest threshold meeting a stated expected-excess cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7f79938254e07e7632d7932d3caba5235d3e920/releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip).
+
+**Previous release:** [SwitchDeadline v0.1.0](releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md) Measure the exact cost of prioritizing scan deadlines over average waits. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip).
 
 **Previous release:** [OrbitPacks v0.1.0](releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0/README.md) Size storage banks when spare modules can be installed only in complete packs. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip).
 
@@ -170,6 +172,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformExcessInverse](projects/uniformexcessinverse/README.md) | Certifies rational threshold brackets for a declared expected-excess cap. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7f79938254e07e7632d7932d3caba5235d3e920/releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip) |
 | [SwitchDeadline](projects/switchdeadline/README.md) | Compares exact deadline-first and mean-first keyboard scan timing. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip) |
 | [SwitchJointPhase](projects/switchjointphase/README.md) | Optimizes a fixed keyboard-only scan order for dependent requests and arrival phases. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHJOINTPHASE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b11aa5f44e6cc5803fd5795c640ac6becdb3d838/releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip) |
 | [UniformTailSpread](projects/uniformtailspread/README.md) | Computes exact total overshoot variance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip) |
@@ -321,7 +324,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (278 entries)</summary>
+<summary>Expand complete project directory (279 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -652,6 +655,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailSpread](projects/uniformtailspread/README.md) | Computes exact total overshoot variance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip) |
 | [SwitchJointPhase](projects/switchjointphase/README.md) | Optimizes a fixed keyboard-only scan order for dependent requests and arrival phases. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHJOINTPHASE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b11aa5f44e6cc5803fd5795c640ac6becdb3d838/releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip) |
 | [SwitchDeadline](projects/switchdeadline/README.md) | Compares exact deadline-first and mean-first keyboard scan timing. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip) |
+| [UniformExcessInverse](projects/uniformexcessinverse/README.md) | Certifies rational threshold brackets for a declared expected-excess cap. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7f79938254e07e7632d7932d3caba5235d3e920/releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip) |
 
 </details>
 
