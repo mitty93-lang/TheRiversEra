@@ -1,0 +1,47 @@
+{
+  "best_excess_width": "5/96",
+  "best_phases": [
+    "1/48",
+    "1/24",
+    "1/16"
+  ],
+  "candidates": [
+    {
+      "excess_width": "5/48",
+      "limiting_parameter_endpoints": [
+        "-1",
+        "1"
+      ],
+      "parameter_width": "2",
+      "phase": "0"
+    },
+    {
+      "excess_width": "5/96",
+      "limiting_parameter_endpoints": [
+        "-1/4",
+        "3/4"
+      ],
+      "parameter_width": "1",
+      "phase": "1/48"
+    },
+    {
+      "excess_width": "5/96",
+      "limiting_parameter_endpoints": [
+        "0",
+        "1"
+      ],
+      "parameter_width": "1",
+      "phase": "1/24"
+    },
+    {
+      "excess_width": "5/96",
+      "limiting_parameter_endpoints": [
+        "-1/2",
+        "1/2"
+      ],
+      "parameter_width": "1",
+      "phase": "1/16"
+    }
+  ],
+  "target_slope_magnitude": "5/96"
+}

@@ -1,0 +1,8 @@
+test_invalid (test_quantized_probe.Quantized.test_invalid) ... ok
+test_sweep (test_quantized_probe.Quantized.test_sweep) ... ok
+test_worked (test_quantized_probe.Quantized.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.985s
+
+OK
