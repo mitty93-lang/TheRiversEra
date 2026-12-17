@@ -4280,6 +4280,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aa360583ec09accd8f31ca4ed074ce9f72b34da1/releases/RE-SPACE-ORBITTIESCENARIOS-001/OrbitTieScenarios-v0.1.0.zip",
       "sha256": "c4d6a114573d22ec923275557c5dce9e7a9649c2e55fad164a4fb43e14a52c16",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMENSEMBLECAPS-001",
+      "name": "UniformEnsembleCaps",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/UniformEnsembleCaps-v0.1.0.zip",
+      "project_page": "projects/uniformensemblecaps/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/v0.1.0/README.md",
+      "evidence": "Certifies probability and mean-excess caps across finite declared uniform profiles.",
+      "tests": 2,
+      "artifact_commit": "8d570b55dcde2817c78106e7406007627520c837",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d570b55dcde2817c78106e7406007627520c837/releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/UniformEnsembleCaps-v0.1.0.zip",
+      "sha256": "f1cd796df0c72908de68cda49f1ffb2cfac84786fc3524f52addfa1824306e22",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

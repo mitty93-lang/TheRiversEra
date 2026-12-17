@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMENSEMBLECAPS-001",
+  "name": "UniformEnsembleCaps",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/UniformEnsembleCaps-v0.1.0.zip",
+  "project_page": "projects/uniformensemblecaps/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/v0.1.0/README.md",
+  "evidence": "Certifies probability and mean-excess caps across finite declared uniform profiles.",
+  "tests": 2,
+  "artifact_commit": "8d570b55dcde2817c78106e7406007627520c837",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d570b55dcde2817c78106e7406007627520c837/releases/RE-ATHOS-UNIFORMENSEMBLECAPS-001/UniformEnsembleCaps-v0.1.0.zip",
+  "sha256": "f1cd796df0c72908de68cda49f1ffb2cfac84786fc3524f52addfa1824306e22",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T08:10:07Z",
+  "archive_bytes": 7510,
+  "expected_parent": "aa5cd8fcae811f0c65adfd20f656b1c07073991e",
+  "scope": "Synthetic finite-declared profile and mixture uncertainty",
+  "independent_case_count": 729,
+  "illustrative_exact_threshold": "3/4",
+  "primary_evidence": "Independent one-dimensional direct integration oracle"
+}
