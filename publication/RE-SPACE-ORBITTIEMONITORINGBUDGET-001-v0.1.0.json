@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEMONITORINGBUDGET-001",
+  "name": "OrbitTieMonitoringBudget",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/OrbitTieMonitoringBudget-v0.1.0.zip",
+  "project_page": "projects/orbittiemonitoringbudget/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/v0.1.0/README.md",
+  "evidence": "Find the unique smallest outage monitoring schedule that preserves every full-information history partition.",
+  "tests": 3,
+  "artifact_commit": "fdb416ac96f7ecc8b2422a616a5a52a8759afda4",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fdb416ac96f7ecc8b2422a616a5a52a8759afda4/releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/OrbitTieMonitoringBudget-v0.1.0.zip",
+  "sha256": "fee07f49e31673128775350b14ba02c97bf7e22ce5dc331200824ec8c6723e30",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T20:20:00Z",
+  "archive_bytes": 6384,
+  "expected_parent": "36ecf75c64ab9d8b0f5c3c58e7324a72410c4a03",
+  "scope": "Minimal fixed outage-signal schedule preserving the full time-indexed history partitions on a declared finite contingency support.",
+  "independent_mask_comparisons": 2480,
+  "independent_supports": 100,
+  "worked_minimum_slots": [
+    0,
+    2
+  ]
+}

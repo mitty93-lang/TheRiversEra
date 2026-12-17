@@ -5165,6 +5165,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ba92998e42253d5b97517dcade24fd31addebc7/releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/UniformTailErasureBudget-v0.1.0.zip",
       "sha256": "85250b25df030acc837718c178c105e0576e421914872d18b5af3264d038e4fe",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEMONITORINGBUDGET-001",
+      "name": "OrbitTieMonitoringBudget",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/OrbitTieMonitoringBudget-v0.1.0.zip",
+      "project_page": "projects/orbittiemonitoringbudget/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/v0.1.0/README.md",
+      "evidence": "Find the unique smallest outage monitoring schedule that preserves every full-information history partition.",
+      "tests": 3,
+      "artifact_commit": "fdb416ac96f7ecc8b2422a616a5a52a8759afda4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fdb416ac96f7ecc8b2422a616a5a52a8759afda4/releases/RE-SPACE-ORBITTIEMONITORINGBUDGET-001/OrbitTieMonitoringBudget-v0.1.0.zip",
+      "sha256": "fee07f49e31673128775350b14ba02c97bf7e22ce5dc331200824ec8c6723e30",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

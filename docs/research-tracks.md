@@ -245,6 +245,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitTieReserveDownObservation](../projects/orbittiereservedownobservation/README.md) extends the orbital storage programme by separating the value of an outage-time signal from the direct effect of energy loss on an unavailable tie.
 
+[OrbitTieMonitoringBudget](../projects/orbittiemonitoringbudget/README.md) extends the orbital storage programme with a precise minimum outage-signal schedule that preserves the observation histories modeled by OrbitTieReserveDownObservation.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
