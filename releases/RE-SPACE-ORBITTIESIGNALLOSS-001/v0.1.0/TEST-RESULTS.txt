@@ -1,0 +1,6 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.441s
+
+OK
+96 independent physical-policy frontiers / 768 portfolio checks
