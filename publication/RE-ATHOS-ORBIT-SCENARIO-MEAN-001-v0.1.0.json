@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-SCENARIO-MEAN-001",
+  "version": "0.1.0",
+  "name": "OrbitScenarioMean",
+  "source": "releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip",
+  "project_page": "projects/orbitscenariomean/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0/README.md",
+  "evidence": "Minimize exact weighted mean storage cost across outages under an advance retainer cap.",
+  "tests": 4,
+  "artifact_commit": "569d0df6120dd6ed2ea7b0d595c08b46d189b587",
+  "sha256": "e56bacfac15f5f2fea183af7f8d0b1bbb4d05f078677d6a9b3d5b54359ee5501",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 36976
+}

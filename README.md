@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieNestedMonitoringGap v0.1.0](releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/v0.1.0/README.md) Prove an exact scalable adaptivity gap with equal actual-reading charges. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94086f849e7593b16858029dae7e7a7e58510405/releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/OrbitTieNestedMonitoringGap-v0.1.0.zip).
+**Latest release:** [OrbitScenarioMean v0.1.0](releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0/README.md) Minimize exact weighted mean storage cost across outages under an advance retainer cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip).
+
+**Previous release:** [OrbitTieNestedMonitoringGap v0.1.0](releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/v0.1.0/README.md) Prove an exact scalable adaptivity gap with equal actual-reading charges. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/94086f849e7593b16858029dae7e7a7e58510405/releases/RE-SPACE-ORBITTIENESTEDMONITORINGGAP-001/OrbitTieNestedMonitoringGap-v0.1.0.zip).
 
 **Previous release:** [UniformTailStatusListWidth v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/v0.1.0/README.md) Optimize the worst-case status shortlist. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f9343415542ebb2c7d6de10587f1d8731e6ac49/releases/RE-ATHOS-UNIFORMTAILSTATUSLISTWIDTH-001/UniformTailStatusListWidth-v0.1.0.zip).
 
@@ -522,10 +524,12 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (349 entries)</summary>
+<summary>Expand complete project directory (350 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitScenarioMean](projects/orbitscenariomean/README.md) | Minimize exact weighted mean storage cost across outages under an advance retainer cap. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip) |
+| [UniformTailErasureBudget](projects/uniformtailerasurebudget/README.md) | Compare pooled and per-class marked-erasure budgets with exact received-set separation and independent distance and clique checks. | [Release record](publication/index.json) | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ba92998e42253d5b97517dcade24fd31addebc7/releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/UniformTailErasureBudget-v0.1.0.zip) |
 | [OrbitEscrow](projects/orbitescrow/README.md) | Minimize worst-case storage procurement cost with a hard limit on advance retainers. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/OrbitEscrow-v0.1.0.zip) |
 | [OrbitUnderwrite](projects/orbitunderwrite/README.md) | Minimize up-front supplier retainers subject to a worst-case total storage spending limit. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-UNDERWRITE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd559df503cf1cbfb39bb785caf0e8e106e1458f/releases/RE-ATHOS-ORBIT-UNDERWRITE-001/OrbitUnderwrite-v0.1.0.zip) |
 | [OrbitHedge](projects/orbithedge/README.md) | Choose a supplier roster before outages to minimize retainers plus worst-case storage procurement cost. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-HEDGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b8f85590a461ee18ee7b45244e47d43492f4f30/releases/RE-ATHOS-ORBIT-HEDGE-001/OrbitHedge-v0.1.0.zip) |
@@ -1038,3 +1042,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitUnderwrite v0.1.0**. Minimize up-front supplier retainers subject to a worst-case total storage spending limit. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/dd559df503cf1cbfb39bb785caf0e8e106e1458f/releases/RE-ATHOS-ORBIT-UNDERWRITE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd559df503cf1cbfb39bb785caf0e8e106e1458f/releases/RE-ATHOS-ORBIT-UNDERWRITE-001/OrbitUnderwrite-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-UNDERWRITE-001-v0.1.0.json).
 
 - **OrbitEscrow v0.1.0**. Minimize worst-case storage procurement cost with a hard limit on advance retainers. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/OrbitEscrow-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-001-v0.1.0.json).
+
+- **OrbitScenarioMean v0.1.0**. Minimize exact weighted mean storage cost across outages under an advance retainer cap. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SCENARIO-MEAN-001-v0.1.0.json).
