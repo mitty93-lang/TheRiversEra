@@ -1,0 +1,8 @@
+test_direct_retained_bins (test_resolution_budget.Budget.test_direct_retained_bins) ... ok
+test_worked_and_validation (test_resolution_budget.Budget.test_worked_and_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 9.909s
+
+OK
+48 source families; 288 independent budget frontiers; 1536 full mask oracles

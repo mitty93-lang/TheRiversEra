@@ -1,0 +1,147 @@
+{
+  "frontier": [
+    {
+      "best_width": "5/96",
+      "fine_budget": 0,
+      "optimal_slots": [
+        []
+      ],
+      "slope_greedy_width": "5/96"
+    },
+    {
+      "best_width": "5/96",
+      "fine_budget": 1,
+      "optimal_slots": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "slope_greedy_width": "5/96"
+    },
+    {
+      "best_width": "5/128",
+      "fine_budget": 2,
+      "optimal_slots": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "slope_greedy_width": "5/96"
+    },
+    {
+      "best_width": "5/128",
+      "fine_budget": 3,
+      "optimal_slots": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "slope_greedy_width": "5/128"
+    },
+    {
+      "best_width": "5/128",
+      "fine_budget": 4,
+      "optimal_slots": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "slope_greedy_width": "5/128"
+    },
+    {
+      "best_width": "5/128",
+      "fine_budget": 5,
+      "optimal_slots": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "slope_greedy_width": "5/128"
+    }
+  ],
+  "slot_index_base": 0
+}
