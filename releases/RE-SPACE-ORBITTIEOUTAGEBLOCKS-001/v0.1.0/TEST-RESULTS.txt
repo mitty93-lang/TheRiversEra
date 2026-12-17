@@ -1,0 +1,6 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.407s
+
+OK
+76 independent fragmentation frontiers / 304 capacity-budget combinations
