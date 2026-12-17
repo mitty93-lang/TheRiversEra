@@ -1,0 +1,8 @@
+test_independent_emitted_threshold_costs (test_hybrid_precision.Hybrid.test_independent_emitted_threshold_costs) ... ok
+test_worked (test_hybrid_precision.Hybrid.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 11.075s
+
+OK
+12 independently verified geometry/price menus; 120 threshold comparisons

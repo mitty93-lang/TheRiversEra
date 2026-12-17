@@ -1,0 +1,428 @@
+{
+  "slot_index_base": 0,
+  "targets": [
+    {
+      "best_policy": null,
+      "prepaid_budget": null,
+      "pure_recourse_budget": null,
+      "target_width": "5/192"
+    },
+    {
+      "best_policy": null,
+      "prepaid_budget": null,
+      "pure_recourse_budget": null,
+      "target_width": "1/32"
+    },
+    {
+      "best_policy": {
+        "early_paid": 14,
+        "early_slots": [
+          1,
+          2
+        ],
+        "guaranteed_budget": 19,
+        "recourse": [
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": -1,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 5,
+            "additional_slots": [
+              3
+            ],
+            "missing_source": 0,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 5,
+            "additional_slots": [
+              3
+            ],
+            "missing_source": 1,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 5,
+            "additional_slots": [
+              3
+            ],
+            "missing_source": 2,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 3,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 4,
+            "width": "5/128"
+          }
+        ]
+      },
+      "prepaid_budget": 20,
+      "pure_recourse_budget": 21,
+      "target_width": "5/128"
+    },
+    {
+      "best_policy": {
+        "early_paid": 14,
+        "early_slots": [
+          1,
+          2
+        ],
+        "guaranteed_budget": 19,
+        "recourse": [
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": -1,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 5,
+            "additional_slots": [
+              3
+            ],
+            "missing_source": 0,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 5,
+            "additional_slots": [
+              3
+            ],
+            "missing_source": 1,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 5,
+            "additional_slots": [
+              3
+            ],
+            "missing_source": 2,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 3,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 4,
+            "width": "5/128"
+          }
+        ]
+      },
+      "prepaid_budget": 20,
+      "pure_recourse_budget": 21,
+      "target_width": "1/24"
+    },
+    {
+      "best_policy": {
+        "early_paid": 14,
+        "early_slots": [
+          1,
+          2
+        ],
+        "guaranteed_budget": 19,
+        "recourse": [
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": -1,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 5,
+            "additional_slots": [
+              3
+            ],
+            "missing_source": 0,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 5,
+            "additional_slots": [
+              3
+            ],
+            "missing_source": 1,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 5,
+            "additional_slots": [
+              3
+            ],
+            "missing_source": 2,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 3,
+            "width": "5/128"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 4,
+            "width": "5/128"
+          }
+        ]
+      },
+      "prepaid_budget": 20,
+      "pure_recourse_budget": 21,
+      "target_width": "3/64"
+    },
+    {
+      "best_policy": {
+        "early_paid": 0,
+        "early_slots": [],
+        "guaranteed_budget": 0,
+        "recourse": [
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": -1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 0,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 2,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 3,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 4,
+            "width": "5/96"
+          }
+        ]
+      },
+      "prepaid_budget": 0,
+      "pure_recourse_budget": 0,
+      "target_width": "5/96"
+    },
+    {
+      "best_policy": {
+        "early_paid": 0,
+        "early_slots": [],
+        "guaranteed_budget": 0,
+        "recourse": [
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": -1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 0,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 2,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 3,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 4,
+            "width": "5/96"
+          }
+        ]
+      },
+      "prepaid_budget": 0,
+      "pure_recourse_budget": 0,
+      "target_width": "7/128"
+    },
+    {
+      "best_policy": {
+        "early_paid": 0,
+        "early_slots": [],
+        "guaranteed_budget": 0,
+        "recourse": [
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": -1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 0,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 2,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 3,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 4,
+            "width": "5/96"
+          }
+        ]
+      },
+      "prepaid_budget": 0,
+      "pure_recourse_budget": 0,
+      "target_width": "1/16"
+    },
+    {
+      "best_policy": {
+        "early_paid": 0,
+        "early_slots": [],
+        "guaranteed_budget": 0,
+        "recourse": [
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": -1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 0,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 2,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 3,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 4,
+            "width": "5/96"
+          }
+        ]
+      },
+      "prepaid_budget": 0,
+      "pure_recourse_budget": 0,
+      "target_width": "5/64"
+    },
+    {
+      "best_policy": {
+        "early_paid": 0,
+        "early_slots": [],
+        "guaranteed_budget": 0,
+        "recourse": [
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": -1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 0,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 1,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 2,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 3,
+            "width": "5/96"
+          },
+          {
+            "additional_cost": 0,
+            "additional_slots": [],
+            "missing_source": 4,
+            "width": "5/96"
+          }
+        ]
+      },
+      "prepaid_budget": 0,
+      "pure_recourse_budget": 0,
+      "target_width": "3/32"
+    }
+  ]
+}
