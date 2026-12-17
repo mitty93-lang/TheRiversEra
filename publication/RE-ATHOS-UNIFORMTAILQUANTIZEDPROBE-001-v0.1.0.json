@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001",
+  "name": "UniformTailQuantizedProbe",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/UniformTailQuantizedProbe-v0.1.0.zip",
+  "project_page": "projects/uniformtailquantizedprobe/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/v0.1.0/README.md",
+  "evidence": "Compares fixed bin-grid origins under one unflagged wrong code.",
+  "tests": 3,
+  "artifact_commit": "a32ac6388c63c9cdffa0c180b94598078b8ed0bf",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a32ac6388c63c9cdffa0c180b94598078b8ed0bf/releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/UniformTailQuantizedProbe-v0.1.0.zip",
+  "sha256": "7776a9605d0613c54578c658e9c5e04370cfecccbfe0d102e4d8259b51643963",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T14:10:07Z",
+  "archive_bytes": 6995,
+  "expected_parent": "41ff3e7799ed46d1264232ca09d49de4e18e3a6b",
+  "scope": "Synthetic exact fixed-bin quantization and one unmarked code substitution",
+  "independent_case_count": 288,
+  "illustrative_best_noisy_width": "5/96",
+  "primary_evidence": "Independent enumeration of common bin codes and exact interval inequalities"
+}

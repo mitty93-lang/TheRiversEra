@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTiePriorityRecovery v0.1.0](releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/v0.1.0/README.md) Compare distinct site recovery commitments before fixing both deadlines. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbcd0268a45e6f3ed4a9a416377032559f4adbc6/releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/OrbitTiePriorityRecovery-v0.1.0.zip).
+**Latest release:** [UniformTailQuantizedProbe v0.1.0](releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/v0.1.0/README.md) Reduce exact ambiguity by changing a fixed bin origin without changing resolution. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a32ac6388c63c9cdffa0c180b94598078b8ed0bf/releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/UniformTailQuantizedProbe-v0.1.0.zip).
+
+**Previous release:** [OrbitTiePriorityRecovery v0.1.0](releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/v0.1.0/README.md) Compare distinct site recovery commitments before fixing both deadlines. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbcd0268a45e6f3ed4a9a416377032559f4adbc6/releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/OrbitTiePriorityRecovery-v0.1.0.zip).
 
 **Previous release:** [OrbitRoster v0.1.0](releases/RE-ATHOS-ORBIT-ROSTER-001/v0.1.0/README.md) Minimize active storage suppliers under a total procurement price ceiling at each disruption budget. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5eb5c6930ff4425ca92e20ee0fe78d15992d09f6/releases/RE-ATHOS-ORBIT-ROSTER-001/OrbitRoster-v0.1.0.zip).
 
@@ -240,6 +242,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailQuantizedProbe](projects/uniformtailquantizedprobe/README.md) | Compares fixed bin-grid origins under one unflagged wrong code. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a32ac6388c63c9cdffa0c180b94598078b8ed0bf/releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/UniformTailQuantizedProbe-v0.1.0.zip) |
 | [OrbitTiePriorityRecovery](projects/orbittiepriorityrecovery/README.md) | Certifies which site-specific reserve recovery commitments can coexist. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbcd0268a45e6f3ed4a9a416377032559f4adbc6/releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/OrbitTiePriorityRecovery-v0.1.0.zip) |
 | [UniformTailProbeStability](projects/uniformtailprobestability/README.md) | Optimizes fifth-probe stability under regular bounded noise and one unflagged wrong reading. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7214c5d8833dc8ec9b2dfb6391f9b2664199b5c8/releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/UniformTailProbeStability-v0.1.0.zip) |
 | [OrbitTieReserveDeadline](projects/orbittiereservedeadline/README.md) | Certifies cyclic storage procurement with a mandatory post-repair reserve deadline. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/940c83a1bd556c5e0aa05a4c4511161dba8b8786/releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip) |
@@ -419,7 +422,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (313 entries)</summary>
+<summary>Expand complete project directory (314 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -785,6 +788,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieReserveDeadline](projects/orbittiereservedeadline/README.md) | Certifies cyclic storage procurement with a mandatory post-repair reserve deadline. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/940c83a1bd556c5e0aa05a4c4511161dba8b8786/releases/RE-SPACE-ORBITTIERESERVEDEADLINE-001/OrbitTieReserveDeadline-v0.1.0.zip) |
 | [UniformTailProbeStability](projects/uniformtailprobestability/README.md) | Optimizes fifth-probe stability under regular bounded noise and one unflagged wrong reading. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7214c5d8833dc8ec9b2dfb6391f9b2664199b5c8/releases/RE-ATHOS-UNIFORMTAILPROBESTABILITY-001/UniformTailProbeStability-v0.1.0.zip) |
 | [OrbitTiePriorityRecovery](projects/orbittiepriorityrecovery/README.md) | Certifies which site-specific reserve recovery commitments can coexist. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbcd0268a45e6f3ed4a9a416377032559f4adbc6/releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/OrbitTiePriorityRecovery-v0.1.0.zip) |
+| [UniformTailQuantizedProbe](projects/uniformtailquantizedprobe/README.md) | Compares fixed bin-grid origins under one unflagged wrong code. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a32ac6388c63c9cdffa0c180b94598078b8ed0bf/releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/UniformTailQuantizedProbe-v0.1.0.zip) |
 
 </details>
 

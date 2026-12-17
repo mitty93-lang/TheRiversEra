@@ -4730,6 +4730,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbcd0268a45e6f3ed4a9a416377032559f4adbc6/releases/RE-SPACE-ORBITTIEPRIORITYRECOVERY-001/OrbitTiePriorityRecovery-v0.1.0.zip",
       "sha256": "f4a056b30529aed125200e7a61a3f2bba7633076b9d413e62c1011d052426ebd",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001",
+      "name": "UniformTailQuantizedProbe",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/UniformTailQuantizedProbe-v0.1.0.zip",
+      "project_page": "projects/uniformtailquantizedprobe/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/v0.1.0/README.md",
+      "evidence": "Compares fixed bin-grid origins under one unflagged wrong code.",
+      "tests": 3,
+      "artifact_commit": "a32ac6388c63c9cdffa0c180b94598078b8ed0bf",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a32ac6388c63c9cdffa0c180b94598078b8ed0bf/releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/UniformTailQuantizedProbe-v0.1.0.zip",
+      "sha256": "7776a9605d0613c54578c658e9c5e04370cfecccbfe0d102e4d8259b51643963",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
