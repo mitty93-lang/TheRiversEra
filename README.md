@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformMeanBlend v0.1.0](releases/RE-ATHOS-UNIFORMMEANBLEND-001/v0.1.0/README.md) Bound risks for a uniform-profile mixture with a prescribed mean. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/685e157787fd1bcbba7c70cf0ed0b41008287e08/releases/RE-ATHOS-UNIFORMMEANBLEND-001/UniformMeanBlend-v0.1.0.zip).
+**Latest release:** [OrbitLot v0.1.0](releases/RE-ATHOS-ORBIT-LOT-001/v0.1.0/README.md) Compute storage purchases with a separate minimum order in packs for each bank. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip).
+
+**Previous release:** [UniformMeanBlend v0.1.0](releases/RE-ATHOS-UNIFORMMEANBLEND-001/v0.1.0/README.md) Bound risks for a uniform-profile mixture with a prescribed mean. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/685e157787fd1bcbba7c70cf0ed0b41008287e08/releases/RE-ATHOS-UNIFORMMEANBLEND-001/UniformMeanBlend-v0.1.0.zip).
 
 **Previous release:** [OrbitTieReveal v0.1.0](releases/RE-SPACE-ORBITTIEREVEAL-001/v0.1.0/README.md) Compare early and delayed profile disclosure under a common initial split. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8c750661a8a86679abdd94120e2a280372184302/releases/RE-SPACE-ORBITTIEREVEAL-001/OrbitTieReveal-v0.1.0.zip).
 
@@ -344,10 +346,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (286 entries)</summary>
+<summary>Expand complete project directory (287 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitLot](projects/orbitlot/README.md) | Compute storage purchases with a separate minimum order in packs for each bank. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-LOT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip) |
 | [OrbitStock](projects/orbitstock/README.md) | Calculate additional whole-pack storage purchases after crediting each bank’s installed inventory. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-STOCK-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6a3f6c9c8937fd06c0bfd5377793a14b6e6ce83a/releases/RE-ATHOS-ORBIT-STOCK-001/OrbitStock-v0.1.0.zip) |
 | [OrbitPacks](projects/orbitpacks/README.md) | Size storage banks when spare modules can be installed only in complete packs. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip) |
 | [OrbitFleet](projects/orbitfleet/README.md) | Size modular storage controllers under fixed outages and fractional fleet availability. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-FLEET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a4f3e6b9e73650f6c360cb8bf4ba3ba9cbff669b/releases/RE-ATHOS-ORBIT-FLEET-001/OrbitFleet-v0.1.0.zip) |
@@ -770,3 +773,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitPacks v0.1.0**. Size storage banks when spare modules can be installed only in complete packs. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-PACKS-001-v0.1.0.json).
 
 - **OrbitStock v0.1.0**. Calculate additional whole-pack storage purchases after crediting each bank’s installed inventory. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/6a3f6c9c8937fd06c0bfd5377793a14b6e6ce83a/releases/RE-ATHOS-ORBIT-STOCK-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6a3f6c9c8937fd06c0bfd5377793a14b6e6ce83a/releases/RE-ATHOS-ORBIT-STOCK-001/OrbitStock-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-STOCK-001-v0.1.0.json).
+
+- **OrbitLot v0.1.0**. Compute storage purchases with a separate minimum order in packs for each bank. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-LOT-001-v0.1.0.json).

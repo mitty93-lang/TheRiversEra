@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-LOT-001",
+  "version": "0.1.0",
+  "name": "OrbitLot",
+  "source": "releases/RE-ATHOS-ORBIT-LOT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip",
+  "project_page": "projects/orbitlot/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-LOT-001/v0.1.0/README.md",
+  "evidence": "Compute storage purchases with a separate minimum order in packs for each bank.",
+  "tests": 4,
+  "artifact_commit": "3585e241360845e576885e8dfdc5f6604c8573c3",
+  "sha256": "7d927b09a14f8c366ce827542e583962f70690e0f7913024d3bddf5e497d152c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 18443
+}

@@ -4325,6 +4325,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/685e157787fd1bcbba7c70cf0ed0b41008287e08/releases/RE-ATHOS-UNIFORMMEANBLEND-001/UniformMeanBlend-v0.1.0.zip",
       "sha256": "fe36df335b1dfd1c82888f0abcfb9fcc33e25abf5966718a40bd7124c2e7c2d9",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-LOT-001",
+      "version": "0.1.0",
+      "name": "OrbitLot",
+      "source": "releases/RE-ATHOS-ORBIT-LOT-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip",
+      "project_page": "projects/orbitlot/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-LOT-001/v0.1.0/README.md",
+      "evidence": "Compute storage purchases with a separate minimum order in packs for each bank.",
+      "tests": 4,
+      "artifact_commit": "3585e241360845e576885e8dfdc5f6604c8573c3",
+      "sha256": "7d927b09a14f8c366ce827542e583962f70690e0f7913024d3bddf5e497d152c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3585e241360845e576885e8dfdc5f6604c8573c3/releases/RE-ATHOS-ORBIT-LOT-001/OrbitLot-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
