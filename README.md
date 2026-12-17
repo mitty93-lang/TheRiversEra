@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieChronologicalTemplateMenu v0.1.0](releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0/README.md) Quantify the price of chronological monitoring templates. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d5d8185c1865323564d8051ec6fffeb4177355a/releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip).
+**Latest release:** [OrbitPeakGuard v0.1.0](releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/v0.1.0/README.md) Minimize weighted storage cost subject to simultaneous advance and worst-case spending ceilings. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d10c8f2486de1ffdad9aa6834e5e7b9d13826cb5/releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/OrbitPeakGuard-v0.1.0.zip).
+
+**Previous release:** [OrbitTieChronologicalTemplateMenu v0.1.0](releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/v0.1.0/README.md) Quantify the price of chronological monitoring templates. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d5d8185c1865323564d8051ec6fffeb4177355a/releases/RE-SPACE-ORBITTIECHRONOLOGICALTEMPLATEMENU-001/OrbitTieChronologicalTemplateMenu-v0.1.0.zip).
 
 **Previous release:** [UniformTailBlockDeletionLists v0.1.0](releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/v0.1.0/README.md) Compare block-labeled and exact-position loss notices. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5c7de7e3a133fbd1046b5df8b0ee5f18b47f05c2/releases/RE-ATHOS-UNIFORMTAILBLOCKDELETIONLISTS-001/UniformTailBlockDeletionLists-v0.1.0.zip).
 
@@ -536,10 +538,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (354 entries)</summary>
+<summary>Expand complete project directory (355 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitPeakGuard](projects/orbitpeakguard/README.md) | Minimize weighted storage cost subject to simultaneous advance and worst-case spending ceilings. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d10c8f2486de1ffdad9aa6834e5e7b9d13826cb5/releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/OrbitPeakGuard-v0.1.0.zip) |
 | [OrbitScenarioMean](projects/orbitscenariomean/README.md) | Minimize exact weighted mean storage cost across outages under an advance retainer cap. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip) |
 | [UniformTailErasureBudget](projects/uniformtailerasurebudget/README.md) | Compare pooled and per-class marked-erasure budgets with exact received-set separation and independent distance and clique checks. | [Release record](publication/index.json) | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ba92998e42253d5b97517dcade24fd31addebc7/releases/RE-ATHOS-UNIFORMTAILERASUREBUDGET-001/UniformTailErasureBudget-v0.1.0.zip) |
 | [OrbitEscrow](projects/orbitescrow/README.md) | Minimize worst-case storage procurement cost with a hard limit on advance retainers. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/OrbitEscrow-v0.1.0.zip) |
@@ -1064,3 +1067,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitEscrow v0.1.0**. Minimize worst-case storage procurement cost with a hard limit on advance retainers. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f0803c7fdc83b6addbbadb3a7986307a27d626a7/releases/RE-ATHOS-ORBIT-ESCROW-001/OrbitEscrow-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-001-v0.1.0.json).
 
 - **OrbitScenarioMean v0.1.0**. Minimize exact weighted mean storage cost across outages under an advance retainer cap. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-SCENARIO-MEAN-001-v0.1.0.json).
+
+- **OrbitPeakGuard v0.1.0**. Minimize weighted storage cost subject to simultaneous advance and worst-case spending ceilings. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/d10c8f2486de1ffdad9aa6834e5e7b9d13826cb5/releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d10c8f2486de1ffdad9aa6834e5e7b9d13826cb5/releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/OrbitPeakGuard-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-PEAK-GUARD-001-v0.1.0.json).
