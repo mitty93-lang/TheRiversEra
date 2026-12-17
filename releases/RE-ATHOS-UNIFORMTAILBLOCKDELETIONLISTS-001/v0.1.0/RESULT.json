@@ -1,0 +1,383 @@
+{
+  "1-1-1-0": {
+    "codebook": [
+      "000",
+      "011",
+      "101",
+      "110"
+    ],
+    "compatible": [
+      "000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": [
+      "",
+      "0",
+      "0"
+    ]
+  },
+  "1-1-1-1": {
+    "codebook": [
+      "000",
+      "011",
+      "101",
+      "110"
+    ],
+    "compatible": [
+      "000",
+      "101",
+      "110"
+    ],
+    "minimum_worst_list": 3,
+    "worst_receipt": [
+      "",
+      "0",
+      "0"
+    ]
+  },
+  "1-1-1-1-0": {
+    "codebook": [
+      "0000",
+      "0011",
+      "0101",
+      "0110"
+    ],
+    "compatible": [
+      "0000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": [
+      "",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "1-1-1-1-1": {
+    "codebook": [
+      "0000",
+      "0001",
+      "1110",
+      "1111"
+    ],
+    "compatible": [
+      "0000",
+      "0001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": [
+      "",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "1-1-1-1-1-0": {
+    "codebook": [
+      "00000",
+      "00011",
+      "00101",
+      "00110"
+    ],
+    "compatible": [
+      "00000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": [
+      "",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "1-1-1-1-1-1": {
+    "codebook": [
+      "00000",
+      "00001",
+      "01110",
+      "01111"
+    ],
+    "compatible": [
+      "00000",
+      "00001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": [
+      "",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "1-1-2-0": {
+    "codebook": [
+      "0000",
+      "0011",
+      "0101",
+      "1001"
+    ],
+    "compatible": [
+      "0000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": [
+      "",
+      "0",
+      "00"
+    ]
+  },
+  "1-1-2-1": {
+    "codebook": [
+      "0000",
+      "0011",
+      "1100",
+      "1111"
+    ],
+    "compatible": [
+      "0000",
+      "1100"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": [
+      "",
+      "0",
+      "00"
+    ]
+  },
+  "1-2-0": {
+    "codebook": [
+      "000",
+      "001",
+      "011",
+      "100"
+    ],
+    "compatible": [
+      "000",
+      "100"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": [
+      "",
+      "00"
+    ]
+  },
+  "1-2-1": {
+    "codebook": [
+      "000",
+      "001",
+      "010",
+      "011"
+    ],
+    "compatible": [
+      "000",
+      "001",
+      "010",
+      "011"
+    ],
+    "minimum_worst_list": 4,
+    "worst_receipt": [
+      "0",
+      "0"
+    ]
+  },
+  "1-2-2-0": {
+    "codebook": [
+      "00000",
+      "00011",
+      "00101",
+      "01010"
+    ],
+    "compatible": [
+      "00000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": [
+      "",
+      "00",
+      "00"
+    ]
+  },
+  "1-2-2-1": {
+    "codebook": [
+      "00000",
+      "00001",
+      "01111",
+      "11100"
+    ],
+    "compatible": [
+      "00000",
+      "00001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": [
+      "",
+      "00",
+      "00"
+    ]
+  },
+  "2-2-0": {
+    "codebook": [
+      "0000",
+      "0011",
+      "0101",
+      "1010"
+    ],
+    "compatible": [
+      "0000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": [
+      "0",
+      "00"
+    ]
+  },
+  "2-2-1": {
+    "codebook": [
+      "0000",
+      "0011",
+      "1100",
+      "1111"
+    ],
+    "compatible": [
+      "0000",
+      "1100"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": [
+      "0",
+      "00"
+    ]
+  },
+  "2-3-0": {
+    "codebook": [
+      "00000",
+      "00011",
+      "01001",
+      "01110"
+    ],
+    "compatible": [
+      "00000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": [
+      "0",
+      "000"
+    ]
+  },
+  "2-3-1": {
+    "codebook": [
+      "00000",
+      "00001",
+      "01111",
+      "11110"
+    ],
+    "compatible": [
+      "00000",
+      "00001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": [
+      "0",
+      "000"
+    ]
+  },
+  "3-0": {
+    "codebook": [
+      "000",
+      "001",
+      "011",
+      "110"
+    ],
+    "compatible": [
+      "000",
+      "001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": [
+      "00"
+    ]
+  },
+  "3-1": {
+    "codebook": [
+      "000",
+      "001",
+      "010",
+      "011"
+    ],
+    "compatible": [
+      "000",
+      "001",
+      "010",
+      "011"
+    ],
+    "minimum_worst_list": 4,
+    "worst_receipt": [
+      "00"
+    ]
+  },
+  "4-0": {
+    "codebook": [
+      "0000",
+      "0011",
+      "1010",
+      "1111"
+    ],
+    "compatible": [
+      "0000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": [
+      "000"
+    ]
+  },
+  "4-1": {
+    "codebook": [
+      "0000",
+      "0001",
+      "0010",
+      "1111"
+    ],
+    "compatible": [
+      "0000",
+      "0001",
+      "0010"
+    ],
+    "minimum_worst_list": 3,
+    "worst_receipt": [
+      "000"
+    ]
+  },
+  "5-0": {
+    "codebook": [
+      "00000",
+      "00011",
+      "01010",
+      "01111"
+    ],
+    "compatible": [
+      "00000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": [
+      "0000"
+    ]
+  },
+  "5-1": {
+    "codebook": [
+      "00000",
+      "00001",
+      "01111",
+      "11110"
+    ],
+    "compatible": [
+      "00000",
+      "00001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": [
+      "0000"
+    ]
+  }
+}

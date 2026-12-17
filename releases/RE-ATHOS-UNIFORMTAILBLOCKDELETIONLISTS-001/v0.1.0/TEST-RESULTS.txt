@@ -1,0 +1,1 @@
+Two tests passed; 72 exact independent inverse block-receipt geometries, per-codeword witness checks and refinement validation.
