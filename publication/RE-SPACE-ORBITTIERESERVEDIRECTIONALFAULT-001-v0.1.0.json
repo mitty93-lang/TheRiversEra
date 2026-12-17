@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001",
+  "name": "OrbitTieReserveDirectionalFault",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/OrbitTieReserveDirectionalFault-v0.1.0.zip",
+  "project_page": "projects/orbittiereservedirectionalfault/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/v0.1.0/README.md",
+  "evidence": "Matches equal-duration forward and reverse outages under the same reserve promises.",
+  "tests": 2,
+  "artifact_commit": "92cbd496bc7a2340d088d1060ab2f34662669468",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92cbd496bc7a2340d088d1060ab2f34662669468/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/OrbitTieReserveDirectionalFault-v0.1.0.zip",
+  "sha256": "d36967063206b5c195a13973c6ce6d7dc8167f68516ffd6d904f36a76b9730db",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T15:50:00Z",
+  "archive_bytes": 8893,
+  "expected_parent": "e63d79143f59bf40632bd7a1a9fc79b1caafcdab",
+  "scope": "Synthetic two-site cyclic storage with fixed-duration reserve windows under observed directional loss blocks following observed restoration",
+  "independent_case_count": 144,
+  "illustrative_peak_transfer": 1,
+  "primary_evidence": "Independent forward action recursion with an online healthy-slot clock"
+}

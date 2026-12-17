@@ -4850,6 +4850,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/183a72bc8ee45c4449a885aa245e554ca2abb2a4/releases/RE-ATHOS-UNIFORMTAILSOURCELAYOUT-001/UniformTailSourceLayout-v0.1.0.zip",
       "sha256": "f2585362ab0d5c0b0929c3d19fbcacef4ed0205be60f3a99bbbafceed2bf08c0",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001",
+      "name": "OrbitTieReserveDirectionalFault",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/OrbitTieReserveDirectionalFault-v0.1.0.zip",
+      "project_page": "projects/orbittiereservedirectionalfault/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/v0.1.0/README.md",
+      "evidence": "Matches equal-duration forward and reverse outages under the same reserve promises.",
+      "tests": 2,
+      "artifact_commit": "92cbd496bc7a2340d088d1060ab2f34662669468",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92cbd496bc7a2340d088d1060ab2f34662669468/releases/RE-SPACE-ORBITTIERESERVEDIRECTIONALFAULT-001/OrbitTieReserveDirectionalFault-v0.1.0.zip",
+      "sha256": "d36967063206b5c195a13973c6ce6d7dc8167f68516ffd6d904f36a76b9730db",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
