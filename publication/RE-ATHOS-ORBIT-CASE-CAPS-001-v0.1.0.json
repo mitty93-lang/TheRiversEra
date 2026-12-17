@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-CASE-CAPS-001",
+  "version": "0.1.0",
+  "name": "OrbitCaseCaps",
+  "source": "releases/RE-ATHOS-ORBIT-CASE-CAPS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-CASE-CAPS-001/OrbitCaseCaps-v0.1.0.zip",
+  "project_page": "projects/orbitcasecaps/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-CASE-CAPS-001/v0.1.0/README.md",
+  "evidence": "Select a shared storage supplier roster under distinct spending limits for each outage.",
+  "tests": 4,
+  "artifact_commit": "1f131674527cc54c1c5ddace8ef90301e66cf0db",
+  "sha256": "7b5195f608e90e42be4398002512a9095303d58e297d9559d4cc8d303a0bc809",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1f131674527cc54c1c5ddace8ef90301e66cf0db/releases/RE-ATHOS-ORBIT-CASE-CAPS-001/OrbitCaseCaps-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 39300
+}
