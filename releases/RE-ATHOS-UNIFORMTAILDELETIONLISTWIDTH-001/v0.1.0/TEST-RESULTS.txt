@@ -1,0 +1,1 @@
+Two tests passed; 48 independent full-codebook checks via literal receive-origin compatibility and exact worst-list witness verification.

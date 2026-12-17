@@ -1,0 +1,230 @@
+{
+  "2bits-0flips-marked": {
+    "codebook": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "compatible": [
+      "00",
+      "10"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": "*0"
+  },
+  "2bits-0flips-unmarked": {
+    "codebook": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "compatible": [
+      "00",
+      "01",
+      "10"
+    ],
+    "minimum_worst_list": 3,
+    "worst_receipt": "0"
+  },
+  "2bits-1flips-marked": {
+    "codebook": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "compatible": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "minimum_worst_list": 4,
+    "worst_receipt": "*0"
+  },
+  "2bits-1flips-unmarked": {
+    "codebook": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "compatible": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "minimum_worst_list": 4,
+    "worst_receipt": "0"
+  },
+  "3bits-0flips-marked": {
+    "codebook": [
+      "000",
+      "011",
+      "101",
+      "110"
+    ],
+    "compatible": [
+      "000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": "*00"
+  },
+  "3bits-0flips-unmarked": {
+    "codebook": [
+      "000",
+      "001",
+      "011",
+      "110"
+    ],
+    "compatible": [
+      "000",
+      "001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": "00"
+  },
+  "3bits-1flips-marked": {
+    "codebook": [
+      "000",
+      "011",
+      "101",
+      "110"
+    ],
+    "compatible": [
+      "000",
+      "101",
+      "110"
+    ],
+    "minimum_worst_list": 3,
+    "worst_receipt": "*00"
+  },
+  "3bits-1flips-unmarked": {
+    "codebook": [
+      "000",
+      "001",
+      "010",
+      "011"
+    ],
+    "compatible": [
+      "000",
+      "001",
+      "010",
+      "011"
+    ],
+    "minimum_worst_list": 4,
+    "worst_receipt": "00"
+  },
+  "4bits-0flips-marked": {
+    "codebook": [
+      "0000",
+      "0011",
+      "0101",
+      "0110"
+    ],
+    "compatible": [
+      "0000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": "*000"
+  },
+  "4bits-0flips-unmarked": {
+    "codebook": [
+      "0000",
+      "0011",
+      "1010",
+      "1111"
+    ],
+    "compatible": [
+      "0000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": "000"
+  },
+  "4bits-1flips-marked": {
+    "codebook": [
+      "0000",
+      "0001",
+      "1110",
+      "1111"
+    ],
+    "compatible": [
+      "0000",
+      "0001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": "*000"
+  },
+  "4bits-1flips-unmarked": {
+    "codebook": [
+      "0000",
+      "0001",
+      "0010",
+      "1111"
+    ],
+    "compatible": [
+      "0000",
+      "0001",
+      "0010"
+    ],
+    "minimum_worst_list": 3,
+    "worst_receipt": "000"
+  },
+  "5bits-0flips-marked": {
+    "codebook": [
+      "00000",
+      "00011",
+      "00101",
+      "00110"
+    ],
+    "compatible": [
+      "00000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": "*0000"
+  },
+  "5bits-0flips-unmarked": {
+    "codebook": [
+      "00000",
+      "00011",
+      "01010",
+      "01111"
+    ],
+    "compatible": [
+      "00000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": "0000"
+  },
+  "5bits-1flips-marked": {
+    "codebook": [
+      "00000",
+      "00001",
+      "01110",
+      "01111"
+    ],
+    "compatible": [
+      "00000",
+      "00001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": "*0000"
+  },
+  "5bits-1flips-unmarked": {
+    "codebook": [
+      "00000",
+      "00001",
+      "01111",
+      "11110"
+    ],
+    "compatible": [
+      "00000",
+      "00001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": "0000"
+  }
+}

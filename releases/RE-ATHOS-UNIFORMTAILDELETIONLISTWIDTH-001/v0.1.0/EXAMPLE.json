@@ -1,0 +1,114 @@
+{
+  "2bits-0flips-marked": {
+    "flips": 0,
+    "loss": 1,
+    "marked": true,
+    "n": 2,
+    "statuses": 4
+  },
+  "2bits-0flips-unmarked": {
+    "flips": 0,
+    "loss": 1,
+    "marked": false,
+    "n": 2,
+    "statuses": 4
+  },
+  "2bits-1flips-marked": {
+    "flips": 1,
+    "loss": 1,
+    "marked": true,
+    "n": 2,
+    "statuses": 4
+  },
+  "2bits-1flips-unmarked": {
+    "flips": 1,
+    "loss": 1,
+    "marked": false,
+    "n": 2,
+    "statuses": 4
+  },
+  "3bits-0flips-marked": {
+    "flips": 0,
+    "loss": 1,
+    "marked": true,
+    "n": 3,
+    "statuses": 4
+  },
+  "3bits-0flips-unmarked": {
+    "flips": 0,
+    "loss": 1,
+    "marked": false,
+    "n": 3,
+    "statuses": 4
+  },
+  "3bits-1flips-marked": {
+    "flips": 1,
+    "loss": 1,
+    "marked": true,
+    "n": 3,
+    "statuses": 4
+  },
+  "3bits-1flips-unmarked": {
+    "flips": 1,
+    "loss": 1,
+    "marked": false,
+    "n": 3,
+    "statuses": 4
+  },
+  "4bits-0flips-marked": {
+    "flips": 0,
+    "loss": 1,
+    "marked": true,
+    "n": 4,
+    "statuses": 4
+  },
+  "4bits-0flips-unmarked": {
+    "flips": 0,
+    "loss": 1,
+    "marked": false,
+    "n": 4,
+    "statuses": 4
+  },
+  "4bits-1flips-marked": {
+    "flips": 1,
+    "loss": 1,
+    "marked": true,
+    "n": 4,
+    "statuses": 4
+  },
+  "4bits-1flips-unmarked": {
+    "flips": 1,
+    "loss": 1,
+    "marked": false,
+    "n": 4,
+    "statuses": 4
+  },
+  "5bits-0flips-marked": {
+    "flips": 0,
+    "loss": 1,
+    "marked": true,
+    "n": 5,
+    "statuses": 4
+  },
+  "5bits-0flips-unmarked": {
+    "flips": 0,
+    "loss": 1,
+    "marked": false,
+    "n": 5,
+    "statuses": 4
+  },
+  "5bits-1flips-marked": {
+    "flips": 1,
+    "loss": 1,
+    "marked": true,
+    "n": 5,
+    "statuses": 4
+  },
+  "5bits-1flips-unmarked": {
+    "flips": 1,
+    "loss": 1,
+    "marked": false,
+    "n": 5,
+    "statuses": 4
+  }
+}
