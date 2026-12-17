@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieJointFault v0.1.0](releases/RE-SPACE-ORBITTIEJOINTFAULT-001/v0.1.0/README.md) Check simultaneous source and tie outages before certifying the procurement cost. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ab4477e94d61c1f0593a5ea403a5f4eb895ab98/releases/RE-SPACE-ORBITTIEJOINTFAULT-001/OrbitTieJointFault-v0.1.0.zip).
+**Latest release:** [UniformTailAffineProbe v0.1.0](releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/v0.1.0/README.md) Choose probe order to cancel bounded offset and affine drift. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3fee36807ace75f78890a12bf1fde7dfce3090ca/releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/UniformTailAffineProbe-v0.1.0.zip).
+
+**Previous release:** [OrbitTieJointFault v0.1.0](releases/RE-SPACE-ORBITTIEJOINTFAULT-001/v0.1.0/README.md) Check simultaneous source and tie outages before certifying the procurement cost. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ab4477e94d61c1f0593a5ea403a5f4eb895ab98/releases/RE-SPACE-ORBITTIEJOINTFAULT-001/OrbitTieJointFault-v0.1.0.zip).
 
 **Previous release:** [OrbitContract v0.1.0](releases/RE-ATHOS-ORBIT-CONTRACT-001/v0.1.0/README.md) Choose a single storage supplier across banks with a shared activation fee at each disruption budget. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4acbec3eb01377e788a3e5ee1ad9444b26f996ef/releases/RE-ATHOS-ORBIT-CONTRACT-001/OrbitContract-v0.1.0.zip).
 
@@ -220,6 +222,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailAffineProbe](projects/uniformtailaffineprobe/README.md) | Optimizes exact three-probe order under bounded affine instrument drift. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3fee36807ace75f78890a12bf1fde7dfce3090ca/releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/UniformTailAffineProbe-v0.1.0.zip) |
 | [OrbitTieJointFault](projects/orbittiejointfault/README.md) | Certifies cyclic procurement when a physical tie and an observation source can fail together. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEJOINTFAULT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ab4477e94d61c1f0593a5ea403a5f4eb895ab98/releases/RE-SPACE-ORBITTIEJOINTFAULT-001/OrbitTieJointFault-v0.1.0.zip) |
 | [UniformTailCommonBias](projects/uniformtailcommonbias/README.md) | Certifies exact remaining uncertainty from two frequency readings with a shared offset. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ab190d5af0e28bd8b5d92aecae4f9dcdefc87f11/releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/UniformTailCommonBias-v0.1.0.zip) |
 | [OrbitTieCoDesign](projects/orbittiecodesign/README.md) | Certifies the joint storage and robust observation procurement frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/541f7f363b108ddf795a073c82cd0219d53b131c/releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip) |
@@ -391,7 +394,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (303 entries)</summary>
+<summary>Expand complete project directory (304 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -747,6 +750,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieCoDesign](projects/orbittiecodesign/README.md) | Certifies the joint storage and robust observation procurement frontier. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIECODESIGN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/541f7f363b108ddf795a073c82cd0219d53b131c/releases/RE-SPACE-ORBITTIECODESIGN-001/OrbitTieCoDesign-v0.1.0.zip) |
 | [UniformTailCommonBias](projects/uniformtailcommonbias/README.md) | Certifies exact remaining uncertainty from two frequency readings with a shared offset. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ab190d5af0e28bd8b5d92aecae4f9dcdefc87f11/releases/RE-ATHOS-UNIFORMTAILCOMMONBIAS-001/UniformTailCommonBias-v0.1.0.zip) |
 | [OrbitTieJointFault](projects/orbittiejointfault/README.md) | Certifies cyclic procurement when a physical tie and an observation source can fail together. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEJOINTFAULT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ab4477e94d61c1f0593a5ea403a5f4eb895ab98/releases/RE-SPACE-ORBITTIEJOINTFAULT-001/OrbitTieJointFault-v0.1.0.zip) |
+| [UniformTailAffineProbe](projects/uniformtailaffineprobe/README.md) | Optimizes exact three-probe order under bounded affine instrument drift. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3fee36807ace75f78890a12bf1fde7dfce3090ca/releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/UniformTailAffineProbe-v0.1.0.zip) |
 
 </details>
 

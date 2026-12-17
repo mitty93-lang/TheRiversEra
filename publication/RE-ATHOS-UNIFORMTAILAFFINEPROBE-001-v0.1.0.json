@@ -1,0 +1,23 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILAFFINEPROBE-001",
+  "name": "UniformTailAffineProbe",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/UniformTailAffineProbe-v0.1.0.zip",
+  "project_page": "projects/uniformtailaffineprobe/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/v0.1.0/README.md",
+  "evidence": "Optimizes exact three-probe order under bounded affine instrument drift.",
+  "tests": 2,
+  "artifact_commit": "3fee36807ace75f78890a12bf1fde7dfce3090ca",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3fee36807ace75f78890a12bf1fde7dfce3090ca/releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/UniformTailAffineProbe-v0.1.0.zip",
+  "sha256": "7dc1be0d551f9f74f0d31abe5b1033da0cc3f9637da6f67b74d8169dd1e3ccf1",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T12:10:07Z",
+  "archive_bytes": 9522,
+  "expected_parent": "c1f4ab1cab800424908ad0a93c2d4faf1383886f",
+  "scope": "Synthetic exact probe scheduling under a bounded offset and linear drift",
+  "independent_case_count": 72,
+  "illustrative_ascending_probe_width": "1/12",
+  "illustrative_optimal_probe_width": "0",
+  "primary_evidence": "Independent two-dimensional calibrated mixture difference geometry and matched drift witnesses"
+}

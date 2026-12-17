@@ -4580,6 +4580,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ab4477e94d61c1f0593a5ea403a5f4eb895ab98/releases/RE-SPACE-ORBITTIEJOINTFAULT-001/OrbitTieJointFault-v0.1.0.zip",
       "sha256": "4b7224de82e7e7cd93c72cdece2e76e1905981e92bbe7f38b356a440ad1d0a3a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILAFFINEPROBE-001",
+      "name": "UniformTailAffineProbe",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/UniformTailAffineProbe-v0.1.0.zip",
+      "project_page": "projects/uniformtailaffineprobe/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/v0.1.0/README.md",
+      "evidence": "Optimizes exact three-probe order under bounded affine instrument drift.",
+      "tests": 2,
+      "artifact_commit": "3fee36807ace75f78890a12bf1fde7dfce3090ca",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3fee36807ace75f78890a12bf1fde7dfce3090ca/releases/RE-ATHOS-UNIFORMTAILAFFINEPROBE-001/UniformTailAffineProbe-v0.1.0.zip",
+      "sha256": "7dc1be0d551f9f74f0d31abe5b1033da0cc3f9637da6f67b74d8169dd1e3ccf1",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
