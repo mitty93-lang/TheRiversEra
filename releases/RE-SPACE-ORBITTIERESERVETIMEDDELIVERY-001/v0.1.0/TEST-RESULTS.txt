@@ -1,0 +1,8 @@
+test_independent (test_reserve_timed_delivery.T.test_independent) ... ok
+test_worked_equal_count_and_uncertainty (test_reserve_timed_delivery.T.test_worked_equal_count_and_uncertainty) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 6.880s
+
+OK
+120 independent time-of-loss frontiers / 4320 capacity-rating choices
