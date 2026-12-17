@@ -1,0 +1,8 @@
+test_independent (test_reserve_coupled_delivery.T.test_independent) ... ok
+test_worked_couplings_same_marginals (test_reserve_coupled_delivery.T.test_worked_couplings_same_marginals) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 4.100s
+
+OK
+144 independent coupled-delivery frontiers / 5184 capacity-rating choices
