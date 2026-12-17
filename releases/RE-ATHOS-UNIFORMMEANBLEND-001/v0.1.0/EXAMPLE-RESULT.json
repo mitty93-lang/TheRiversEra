@@ -1,0 +1,45 @@
+{
+  "conditional_excess": {
+    "mixture": [
+      {
+        "profile": 0,
+        "weight": "1/2"
+      },
+      {
+        "profile": 2,
+        "weight": "1/2"
+      }
+    ],
+    "value": "3/4"
+  },
+  "expected_excess": {
+    "mixture": [
+      {
+        "profile": 0,
+        "weight": "1/2"
+      },
+      {
+        "profile": 2,
+        "weight": "1/2"
+      }
+    ],
+    "value": "9/32"
+  },
+  "feasible": true,
+  "probability": {
+    "mixture": [
+      {
+        "profile": 0,
+        "weight": "1/2"
+      },
+      {
+        "profile": 2,
+        "weight": "1/2"
+      }
+    ],
+    "value": "3/8"
+  },
+  "unconstrained_expected_excess": "9/16",
+  "unconstrained_probability": "3/4",
+  "vertex_count": 2
+}
