@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitPacks v0.1.0](releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0/README.md) Size storage banks when spare modules can be installed only in complete packs. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip).
+**Latest release:** [SwitchDeadline v0.1.0](releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md) Measure the exact cost of prioritizing scan deadlines over average waits. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip).
+
+**Previous release:** [OrbitPacks v0.1.0](releases/RE-ATHOS-ORBIT-PACKS-001/v0.1.0/README.md) Size storage banks when spare modules can be installed only in complete packs. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip).
 
 **Previous release:** [SwitchJointPhase v0.1.0](releases/RE-ACCESS-SWITCHJOINTPHASE-001/v0.1.0/README.md) Compare joint-law and factorized phase-aware keyboard scan orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b11aa5f44e6cc5803fd5795c640ac6becdb3d838/releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip).
 
@@ -168,6 +170,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [SwitchDeadline](projects/switchdeadline/README.md) | Compares exact deadline-first and mean-first keyboard scan timing. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip) |
 | [SwitchJointPhase](projects/switchjointphase/README.md) | Optimizes a fixed keyboard-only scan order for dependent requests and arrival phases. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHJOINTPHASE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b11aa5f44e6cc5803fd5795c640ac6becdb3d838/releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip) |
 | [UniformTailSpread](projects/uniformtailspread/README.md) | Computes exact total overshoot variance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip) |
 | [SwitchPhaseOrder](projects/switchphaseorder/README.md) | Optimizes a fixed keyboard-only scan order for a declared arrival phase law. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHPHASEORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24043ec72b866be1c7f8f09cc107c79a518c3ee4/releases/RE-ACCESS-SWITCHPHASEORDER-001/SwitchPhaseOrder-v0.1.0.zip) |
@@ -318,7 +321,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (277 entries)</summary>
+<summary>Expand complete project directory (278 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -648,6 +651,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [SwitchPhaseOrder](projects/switchphaseorder/README.md) | Optimizes a fixed keyboard-only scan order for a declared arrival phase law. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHPHASEORDER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24043ec72b866be1c7f8f09cc107c79a518c3ee4/releases/RE-ACCESS-SWITCHPHASEORDER-001/SwitchPhaseOrder-v0.1.0.zip) |
 | [UniformTailSpread](projects/uniformtailspread/README.md) | Computes exact total overshoot variance in a uniform-sum tail. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILSPREAD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip) |
 | [SwitchJointPhase](projects/switchjointphase/README.md) | Optimizes a fixed keyboard-only scan order for dependent requests and arrival phases. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHJOINTPHASE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b11aa5f44e6cc5803fd5795c640ac6becdb3d838/releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip) |
+| [SwitchDeadline](projects/switchdeadline/README.md) | Compares exact deadline-first and mean-first keyboard scan timing. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip) |
 
 </details>
 

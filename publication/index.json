@@ -4190,6 +4190,21 @@
       "sha256": "1ba452644a3829a6589b126b99fd807b63bf98e9c39b678ef0a228c8f83d394e",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1d20ba3f3da43406d8b8cb25f9055344ede3f9fb/releases/RE-ATHOS-ORBIT-PACKS-001/OrbitPacks-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ACCESS-SWITCHDEADLINE-001",
+      "name": "SwitchDeadline",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip",
+      "project_page": "projects/switchdeadline/README.md",
+      "version_page": "releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md",
+      "evidence": "Compares exact deadline-first and mean-first keyboard scan timing.",
+      "tests": 2,
+      "artifact_commit": "fc6d2eed66ef68462c019b149d0d8222d66dc422",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip",
+      "sha256": "f05fbf19e096bb9f574f84bb85f00a8f4da1d837a12e6ee87b8dbb44dc8c1e56",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -139,6 +139,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [SwitchJointPhase](../projects/switchjointphase/README.md) extends the accessible keyboard-only programme with exact cyclic scan order under a declared joint arrival and request law.
 
+[SwitchDeadline](../projects/switchdeadline/README.md) extends the accessible keyboard-only programme with exact deadline-first and mean-first cyclic timing witnesses.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ACCESS-SWITCHDEADLINE-001",
+  "name": "SwitchDeadline",
+  "version": "0.1.0",
+  "source": "releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0",
+  "archive": "releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip",
+  "project_page": "projects/switchdeadline/README.md",
+  "version_page": "releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md",
+  "evidence": "Compares exact deadline-first and mean-first keyboard scan timing.",
+  "tests": 2,
+  "artifact_commit": "fc6d2eed66ef68462c019b149d0d8222d66dc422",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip",
+  "sha256": "f05fbf19e096bb9f574f84bb85f00a8f4da1d837a12e6ee87b8dbb44dc8c1e56",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T06:50:00Z",
+  "archive_bytes": 5578,
+  "expected_parent": "c9b9f9b117c02769d246d470d2de750885a57d9a",
+  "scope": "Synthetic keyboard-only scan timing with delay deadlines",
+  "independent_case_count": 90,
+  "illustrative_miss_fraction": "14/27",
+  "primary_evidence": "Independent exhaustive tick-by-tick permutation oracle"
+}
