@@ -1,0 +1,50 @@
+{
+  "2bits-0marked": {
+    "erasures": 0,
+    "flips": 1,
+    "n": 2,
+    "statuses": 4
+  },
+  "2bits-1marked": {
+    "erasures": 1,
+    "flips": 1,
+    "n": 2,
+    "statuses": 4
+  },
+  "3bits-0marked": {
+    "erasures": 0,
+    "flips": 1,
+    "n": 3,
+    "statuses": 4
+  },
+  "3bits-1marked": {
+    "erasures": 1,
+    "flips": 1,
+    "n": 3,
+    "statuses": 4
+  },
+  "4bits-0marked": {
+    "erasures": 0,
+    "flips": 1,
+    "n": 4,
+    "statuses": 4
+  },
+  "4bits-1marked": {
+    "erasures": 1,
+    "flips": 1,
+    "n": 4,
+    "statuses": 4
+  },
+  "5bits-0marked": {
+    "erasures": 0,
+    "flips": 1,
+    "n": 5,
+    "statuses": 4
+  },
+  "5bits-1marked": {
+    "erasures": 1,
+    "flips": 1,
+    "n": 5,
+    "statuses": 4
+  }
+}

@@ -1,0 +1,1 @@
+Three tests passed; independent literal checks on 36 codebook geometries and worked worst-receipt certificates.

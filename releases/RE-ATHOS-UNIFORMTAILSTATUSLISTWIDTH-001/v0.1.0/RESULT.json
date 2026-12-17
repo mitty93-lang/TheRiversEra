@@ -1,0 +1,117 @@
+{
+  "2bits-0marked": {
+    "code": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "compatible_codewords": [
+      "00",
+      "01",
+      "10"
+    ],
+    "minimum_worst_list": 3,
+    "worst_receipt": "00"
+  },
+  "2bits-1marked": {
+    "code": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "compatible_codewords": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "minimum_worst_list": 4,
+    "worst_receipt": "0*"
+  },
+  "3bits-0marked": {
+    "code": [
+      "000",
+      "001",
+      "110",
+      "111"
+    ],
+    "compatible_codewords": [
+      "000",
+      "001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": "000"
+  },
+  "3bits-1marked": {
+    "code": [
+      "000",
+      "011",
+      "101",
+      "110"
+    ],
+    "compatible_codewords": [
+      "000",
+      "011",
+      "101"
+    ],
+    "minimum_worst_list": 3,
+    "worst_receipt": "001"
+  },
+  "4bits-0marked": {
+    "code": [
+      "0000",
+      "0001",
+      "0110",
+      "0111"
+    ],
+    "compatible_codewords": [
+      "0000",
+      "0001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": "0000"
+  },
+  "4bits-1marked": {
+    "code": [
+      "0000",
+      "0001",
+      "1110",
+      "1111"
+    ],
+    "compatible_codewords": [
+      "0000",
+      "0001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": "0000"
+  },
+  "5bits-0marked": {
+    "code": [
+      "00000",
+      "00111",
+      "11001",
+      "11110"
+    ],
+    "compatible_codewords": [
+      "00000"
+    ],
+    "minimum_worst_list": 1,
+    "worst_receipt": "00000"
+  },
+  "5bits-1marked": {
+    "code": [
+      "00000",
+      "00001",
+      "01110",
+      "01111"
+    ],
+    "compatible_codewords": [
+      "00000",
+      "00001"
+    ],
+    "minimum_worst_list": 2,
+    "worst_receipt": "00000"
+  }
+}
