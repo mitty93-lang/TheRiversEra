@@ -1,0 +1,6 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.732s
+
+OK
+117 independent exact co-design frontiers / 1872 capacity-portfolio combinations
