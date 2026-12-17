@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-CONTRACT-001",
+  "version": "0.1.0",
+  "name": "OrbitContract",
+  "source": "releases/RE-ATHOS-ORBIT-CONTRACT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-CONTRACT-001/OrbitContract-v0.1.0.zip",
+  "project_page": "projects/orbitcontract/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-CONTRACT-001/v0.1.0/README.md",
+  "evidence": "Choose a single storage supplier across banks with a shared activation fee at each disruption budget.",
+  "tests": 4,
+  "artifact_commit": "4acbec3eb01377e788a3e5ee1ad9444b26f996ef",
+  "sha256": "6cc711a8a0e360dff88c3eb71fd0448c294e66eabbb56ef95384ed830e0eb031",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4acbec3eb01377e788a3e5ee1ad9444b26f996ef/releases/RE-ATHOS-ORBIT-CONTRACT-001/OrbitContract-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 24342
+}
