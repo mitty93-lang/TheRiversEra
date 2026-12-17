@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILMEASURE-001",
+  "name": "UniformTailMeasure",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILMEASURE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip",
+  "project_page": "projects/uniformtailmeasure/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILMEASURE-001/v0.1.0/README.md",
+  "evidence": "Chooses a tail-frequency measurement that minimizes worst remaining target-excess uncertainty.",
+  "tests": 2,
+  "artifact_commit": "77c3d702c5bcd661ba4a462023366e1e7a6fa318",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77c3d702c5bcd661ba4a462023366e1e7a6fa318/releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip",
+  "sha256": "4dd318067697756641fbcea41b166bc69430d75926683075260b1d2f432d3fd8",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T10:40:07Z",
+  "archive_bytes": 10017,
+  "expected_parent": "517a3470b6113eaa7adc1c1eb98c227eb8704c5d",
+  "scope": "Synthetic deterministic minimax measurement design under two calibrated mixture moments",
+  "independent_case_count": 72,
+  "illustrative_minimax_measurement_width": "0",
+  "primary_evidence": "Independent two-law equality and active constraint rational oracle"
+}

@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieSignalError v0.1.0](releases/RE-SPACE-ORBITTIESIGNALERROR-001/v0.1.0/README.md) Compare cyclic storage portfolios under visible loss and unflagged report error. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d857e0bf758568e5cc448515bebdb6d8c799aeca/releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip).
+**Latest release:** [UniformTailMeasure v0.1.0](releases/RE-ATHOS-UNIFORMTAILMEASURE-001/v0.1.0/README.md) Choose where a frequency report is most informative. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77c3d702c5bcd661ba4a462023366e1e7a6fa318/releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip).
+
+**Previous release:** [OrbitTieSignalError v0.1.0](releases/RE-SPACE-ORBITTIESIGNALERROR-001/v0.1.0/README.md) Compare cyclic storage portfolios under visible loss and unflagged report error. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d857e0bf758568e5cc448515bebdb6d8c799aeca/releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip).
 
 **Previous release:** [UniformTailMatch v0.1.0](releases/RE-ATHOS-UNIFORMTAILMATCH-001/v0.1.0/README.md) Bound severity even when tail frequency is known. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b2b71106d0220d29520c0230c9754af9d49e86f/releases/RE-ATHOS-UNIFORMTAILMATCH-001/UniformTailMatch-v0.1.0.zip).
 
@@ -204,6 +206,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailMeasure](projects/uniformtailmeasure/README.md) | Chooses a tail-frequency measurement that minimizes worst remaining target-excess uncertainty. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILMEASURE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77c3d702c5bcd661ba4a462023366e1e7a6fa318/releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip) |
 | [OrbitTieSignalError](projects/orbittiesignalerror/README.md) | Certifies cyclic transfer and acquisition cost under an unflagged report substitution. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALERROR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d857e0bf758568e5cc448515bebdb6d8c799aeca/releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip) |
 | [UniformTailMatch](projects/uniformtailmatch/README.md) | Identifies the exact excess range at a calibrated exceedance frequency. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILMATCH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b2b71106d0220d29520c0230c9754af9d49e86f/releases/RE-ATHOS-UNIFORMTAILMATCH-001/UniformTailMatch-v0.1.0.zip) |
 | [OrbitTieSignalLoss](projects/orbittiesignalloss/README.md) | Certifies observation purchase costs and cyclic transfer under one visible report erasure. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALLOSS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/56c0dfe32282ac4171c8cd485c50d822b982e470/releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip) |
@@ -369,7 +372,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (295 entries)</summary>
+<summary>Expand complete project directory (296 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -717,6 +720,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieSignalLoss](projects/orbittiesignalloss/README.md) | Certifies observation purchase costs and cyclic transfer under one visible report erasure. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALLOSS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/56c0dfe32282ac4171c8cd485c50d822b982e470/releases/RE-SPACE-ORBITTIESIGNALLOSS-001/OrbitTieSignalLoss-v0.1.0.zip) |
 | [UniformTailMatch](projects/uniformtailmatch/README.md) | Identifies the exact excess range at a calibrated exceedance frequency. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILMATCH-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b2b71106d0220d29520c0230c9754af9d49e86f/releases/RE-ATHOS-UNIFORMTAILMATCH-001/UniformTailMatch-v0.1.0.zip) |
 | [OrbitTieSignalError](projects/orbittiesignalerror/README.md) | Certifies cyclic transfer and acquisition cost under an unflagged report substitution. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIESIGNALERROR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d857e0bf758568e5cc448515bebdb6d8c799aeca/releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip) |
+| [UniformTailMeasure](projects/uniformtailmeasure/README.md) | Chooses a tail-frequency measurement that minimizes worst remaining target-excess uncertainty. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILMEASURE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77c3d702c5bcd661ba4a462023366e1e7a6fa318/releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip) |
 
 </details>
 

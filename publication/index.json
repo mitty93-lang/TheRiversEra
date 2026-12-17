@@ -4460,6 +4460,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d857e0bf758568e5cc448515bebdb6d8c799aeca/releases/RE-SPACE-ORBITTIESIGNALERROR-001/OrbitTieSignalError-v0.1.0.zip",
       "sha256": "73f794670863b0ce0028f74c95b9c7264512b93b4d41bbe01d6f9532c7be044a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILMEASURE-001",
+      "name": "UniformTailMeasure",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILMEASURE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip",
+      "project_page": "projects/uniformtailmeasure/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILMEASURE-001/v0.1.0/README.md",
+      "evidence": "Chooses a tail-frequency measurement that minimizes worst remaining target-excess uncertainty.",
+      "tests": 2,
+      "artifact_commit": "77c3d702c5bcd661ba4a462023366e1e7a6fa318",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77c3d702c5bcd661ba4a462023366e1e7a6fa318/releases/RE-ATHOS-UNIFORMTAILMEASURE-001/UniformTailMeasure-v0.1.0.zip",
+      "sha256": "4dd318067697756641fbcea41b166bc69430d75926683075260b1d2f432d3fd8",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
