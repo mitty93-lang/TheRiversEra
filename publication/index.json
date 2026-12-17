@@ -4160,6 +4160,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3c6fb9e66db4af80b5003c69a08b725321807d54/releases/RE-ATHOS-UNIFORMTAILSPREAD-001/UniformTailSpread-v0.1.0.zip",
       "sha256": "75a2e984a38d6526a1fa1322ab19249ab6a9eec9e0c5473967c796a9fb7cd35f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ACCESS-SWITCHJOINTPHASE-001",
+      "name": "SwitchJointPhase",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-SWITCHJOINTPHASE-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip",
+      "project_page": "projects/switchjointphase/README.md",
+      "version_page": "releases/RE-ACCESS-SWITCHJOINTPHASE-001/v0.1.0/README.md",
+      "evidence": "Optimizes a fixed keyboard-only scan order for dependent requests and arrival phases.",
+      "tests": 2,
+      "artifact_commit": "b11aa5f44e6cc5803fd5795c640ac6becdb3d838",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b11aa5f44e6cc5803fd5795c640ac6becdb3d838/releases/RE-ACCESS-SWITCHJOINTPHASE-001/SwitchJointPhase-v0.1.0.zip",
+      "sha256": "8994a1aa3c5e84ee97319c9497c2d8d64b5afb86ce1ff301fc1326d0a633c07f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
