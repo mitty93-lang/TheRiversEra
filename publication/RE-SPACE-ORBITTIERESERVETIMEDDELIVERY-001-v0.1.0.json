@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001",
+  "name": "OrbitTieReserveTimedDelivery",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/OrbitTieReserveTimedDelivery-v0.1.0.zip",
+  "project_page": "projects/orbittiereservetimeddelivery/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/v0.1.0/README.md",
+  "evidence": "Separates equal-count delivery loss by slot and by uncertainty in its timing.",
+  "tests": 2,
+  "artifact_commit": "5e1ae6a5ab865a27b4c4190e124c8105ee6ff004",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e1ae6a5ab865a27b4c4190e124c8105ee6ff004/releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/OrbitTieReserveTimedDelivery-v0.1.0.zip",
+  "sha256": "8a022f56c027eb6d8dd250492fa4c101805576b72b222b72f4c97b3afee9ccc5",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T18:50:00Z",
+  "archive_bytes": 9451,
+  "expected_parent": "d9f5620c4ccfe1b1dded53d9a002c8d6ab08bc4b",
+  "scope": "Synthetic two-site cyclic storage with one uncertain directional efficiency-loss slot under fixed recovery promises following observed restoration",
+  "independent_case_count": 120,
+  "illustrative_peak_transfer": 1,
+  "primary_evidence": "Independent forward action recursion with an online healthy-slot clock"
+}

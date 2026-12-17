@@ -5060,6 +5060,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/504873466532e008c058b175404a9342029a5763/releases/RE-ATHOS-UNIFORMTAILPUNCTUREDSTATUSPRECISION-001/UniformTailPuncturedStatusPrecision-v0.1.0.zip",
       "sha256": "0f1bbd5955af99260b63089babfdb5bed11f7eb51656a1d249f5d2851b0ac179",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001",
+      "name": "OrbitTieReserveTimedDelivery",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/OrbitTieReserveTimedDelivery-v0.1.0.zip",
+      "project_page": "projects/orbittiereservetimeddelivery/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/v0.1.0/README.md",
+      "evidence": "Separates equal-count delivery loss by slot and by uncertainty in its timing.",
+      "tests": 2,
+      "artifact_commit": "5e1ae6a5ab865a27b4c4190e124c8105ee6ff004",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e1ae6a5ab865a27b4c4190e124c8105ee6ff004/releases/RE-SPACE-ORBITTIERESERVETIMEDDELIVERY-001/OrbitTieReserveTimedDelivery-v0.1.0.zip",
+      "sha256": "8a022f56c027eb6d8dd250492fa4c101805576b72b222b72f4c97b3afee9ccc5",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
