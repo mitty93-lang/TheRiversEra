@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-UPGRADE-001",
+  "version": "0.1.0",
+  "name": "OrbitUpgrade",
+  "source": "releases/RE-ATHOS-ORBIT-UPGRADE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-UPGRADE-001/OrbitUpgrade-v0.1.0.zip",
+  "project_page": "projects/orbitupgrade/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-UPGRADE-001/v0.1.0/README.md",
+  "evidence": "Compute the minimum uniform discharge upgrade and jointly sufficient storage for every disruption budget.",
+  "tests": 4,
+  "artifact_commit": "e7fbffff2e48794fef192e42f38f85455de7e207",
+  "sha256": "b6d19c6098e98d8e03c4e459d3677a20550c62cfd77b39c6380790232be9b08a",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e7fbffff2e48794fef192e42f38f85455de7e207/releases/RE-ATHOS-ORBIT-UPGRADE-001/OrbitUpgrade-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 13766
+}
