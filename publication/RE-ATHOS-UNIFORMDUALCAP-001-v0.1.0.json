@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMDUALCAP-001",
+  "name": "UniformDualCap",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMDUALCAP-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMDUALCAP-001/UniformDualCap-v0.1.0.zip",
+  "project_page": "projects/uniformdualcap/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMDUALCAP-001/v0.1.0/README.md",
+  "evidence": "Certifies one threshold meeting probability and expected-excess caps simultaneously.",
+  "tests": 2,
+  "artifact_commit": "45a0128601ae6bb1b0a341b2d52cb61bb17a98ff",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/45a0128601ae6bb1b0a341b2d52cb61bb17a98ff/releases/RE-ATHOS-UNIFORMDUALCAP-001/UniformDualCap-v0.1.0.zip",
+  "sha256": "29174c29a5c84079c53809d193d1da3d055cfbc3f2cfe253b855d0b3b55f0a54",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T07:40:07Z",
+  "archive_bytes": 7121,
+  "expected_parent": "1ea311837c2133532fb7bddceb13c5e8c8e6ffda",
+  "scope": "Synthetic joint cap feasibility for probability and average overshoot",
+  "independent_case_count": 480,
+  "illustrative_exact_threshold": "7/4",
+  "primary_evidence": "Independent integrated triangle tail oracle"
+}

@@ -4235,6 +4235,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8eae105aadc8369bd06d4d130f8c1f72f0edd10/releases/RE-SPACE-ORBITTIE-001/OrbitTie-v0.1.0.zip",
       "sha256": "d301c6685c653debec884477cefd46f316dd92d882f7924ca57977fb9ee2c780",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMDUALCAP-001",
+      "name": "UniformDualCap",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMDUALCAP-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMDUALCAP-001/UniformDualCap-v0.1.0.zip",
+      "project_page": "projects/uniformdualcap/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMDUALCAP-001/v0.1.0/README.md",
+      "evidence": "Certifies one threshold meeting probability and expected-excess caps simultaneously.",
+      "tests": 2,
+      "artifact_commit": "45a0128601ae6bb1b0a341b2d52cb61bb17a98ff",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/45a0128601ae6bb1b0a341b2d52cb61bb17a98ff/releases/RE-ATHOS-UNIFORMDUALCAP-001/UniformDualCap-v0.1.0.zip",
+      "sha256": "29174c29a5c84079c53809d193d1da3d055cfbc3f2cfe253b855d0b3b55f0a54",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

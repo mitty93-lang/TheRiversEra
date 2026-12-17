@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTie v0.1.0](releases/RE-SPACE-ORBITTIE-001/v0.1.0/README.md) Compare the peak transfer needed for differently located cyclic storage. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8eae105aadc8369bd06d4d130f8c1f72f0edd10/releases/RE-SPACE-ORBITTIE-001/OrbitTie-v0.1.0.zip).
+**Latest release:** [UniformDualCap v0.1.0](releases/RE-ATHOS-UNIFORMDUALCAP-001/v0.1.0/README.md) Find the smallest threshold meeting both exceedance probability and severity caps. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/45a0128601ae6bb1b0a341b2d52cb61bb17a98ff/releases/RE-ATHOS-UNIFORMDUALCAP-001/UniformDualCap-v0.1.0.zip).
+
+**Previous release:** [OrbitTie v0.1.0](releases/RE-SPACE-ORBITTIE-001/v0.1.0/README.md) Compare the peak transfer needed for differently located cyclic storage. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8eae105aadc8369bd06d4d130f8c1f72f0edd10/releases/RE-SPACE-ORBITTIE-001/OrbitTie-v0.1.0.zip).
 
 **Previous release:** [UniformExcessInverse v0.1.0](releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0/README.md) Bracket the smallest threshold meeting a stated expected-excess cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7f79938254e07e7632d7932d3caba5235d3e920/releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip).
 
@@ -174,6 +176,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformDualCap](projects/uniformdualcap/README.md) | Certifies one threshold meeting probability and expected-excess caps simultaneously. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMDUALCAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/45a0128601ae6bb1b0a341b2d52cb61bb17a98ff/releases/RE-ATHOS-UNIFORMDUALCAP-001/UniformDualCap-v0.1.0.zip) |
 | [OrbitTie](projects/orbittie/README.md) | Finds least cyclic peak transfer between two ideal storage sites. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8eae105aadc8369bd06d4d130f8c1f72f0edd10/releases/RE-SPACE-ORBITTIE-001/OrbitTie-v0.1.0.zip) |
 | [UniformExcessInverse](projects/uniformexcessinverse/README.md) | Certifies rational threshold brackets for a declared expected-excess cap. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7f79938254e07e7632d7932d3caba5235d3e920/releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip) |
 | [SwitchDeadline](projects/switchdeadline/README.md) | Compares exact deadline-first and mean-first keyboard scan timing. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip) |
@@ -327,7 +330,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (280 entries)</summary>
+<summary>Expand complete project directory (281 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -660,6 +663,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [SwitchDeadline](projects/switchdeadline/README.md) | Compares exact deadline-first and mean-first keyboard scan timing. | 2 tests | [v0.1.0](releases/RE-ACCESS-SWITCHDEADLINE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc6d2eed66ef68462c019b149d0d8222d66dc422/releases/RE-ACCESS-SWITCHDEADLINE-001/SwitchDeadline-v0.1.0.zip) |
 | [UniformExcessInverse](projects/uniformexcessinverse/README.md) | Certifies rational threshold brackets for a declared expected-excess cap. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7f79938254e07e7632d7932d3caba5235d3e920/releases/RE-ATHOS-UNIFORMEXCESSINVERSE-001/UniformExcessInverse-v0.1.0.zip) |
 | [OrbitTie](projects/orbittie/README.md) | Finds least cyclic peak transfer between two ideal storage sites. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8eae105aadc8369bd06d4d130f8c1f72f0edd10/releases/RE-SPACE-ORBITTIE-001/OrbitTie-v0.1.0.zip) |
+| [UniformDualCap](projects/uniformdualcap/README.md) | Certifies one threshold meeting probability and expected-excess caps simultaneously. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMDUALCAP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/45a0128601ae6bb1b0a341b2d52cb61bb17a98ff/releases/RE-ATHOS-UNIFORMDUALCAP-001/UniformDualCap-v0.1.0.zip) |
 
 </details>
 
