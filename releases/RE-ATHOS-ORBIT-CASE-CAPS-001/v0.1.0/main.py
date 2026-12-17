@@ -1,0 +1,309 @@
+# SPDX-License-Identifier: MIT
+import json
+import sys
+
+
+def solve(data):
+    if type(data) is not dict or 'suppliers' not in data:
+        return contract(data)
+    outages=None
+    if 'unavailable' in data:
+        outages=data['unavailable']
+        if type(outages) is not list or not outages:
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='unavailable'}
+    caps=None
+    if 'case_caps' in data:
+        caps=data['case_caps']
+        if ('peak_limit' not in data or type(caps) is not list or type(outages) is not list
+                or len(caps)!=len(outages) or any(type(v) is not int or v<0 for v in caps)):
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='case_caps'}
+    peak=None
+    if 'peak_limit' in data:
+        peak=data['peak_limit']
+        if type(peak) is not int or peak<0 or 'scenario_weights' not in data:
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='peak_limit'}
+    weights=None
+    if 'scenario_weights' in data:
+        weights=data['scenario_weights']
+        if ('escrow' not in data or type(outages) is not list or type(weights) is not list
+                or len(weights)!=len(outages) or any(type(v) is not int or v<1 for v in weights)):
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='scenario_weights'}
+    escrow=None
+    if 'escrow' in data:
+        escrow=data['escrow']
+        if 'retainers' not in data or 'exposure' in data or type(escrow) is not int or escrow<0:
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='escrow'}
+    exposure=None
+    if 'exposure' in data:
+        exposure=data['exposure']
+        if 'retainers' not in data or type(exposure) is not int or exposure<0:
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='exposure'}
+    fees=None
+    if 'retainers' in data:
+        fees=data['retainers']
+        if outages is None or 'ceiling' in data or type(fees) is not list or any(type(v) is not int or v<0 for v in fees):
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='retainers'}
+    ceiling=None
+    if 'ceiling' in data:
+        ceiling=data['ceiling']
+        if type(ceiling) is not int or ceiling<0:
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='ceiling'}
+    if set(data)!={'schedule','stock','suppliers'}:
+        raise ValueError()
+    suppliers=data['suppliers']
+    if type(suppliers) is not list or not suppliers:
+        raise ValueError()
+    if outages is not None:
+        masks=[]
+        for group in outages:
+            if type(group) is not list or any(type(i) is not int or not 0<=i<len(suppliers) for i in group):
+                raise ValueError()
+            masks.append(sum(1<<i for i in set(group)))
+    if fees is not None and len(fees)!=len(suppliers):
+        raise ValueError()
+    quotes=[]
+    for entry in suppliers:
+        if type(entry) is not list or len(entry)!=2 or type(entry[0]) is not int or entry[0]<0:
+            raise ValueError()
+        quotes.append(independent(dict(schedule=data['schedule'],stock=data['stock'],offers=entry[1])))
+    results=[]
+    for budget,(_,orders,initial,capacity) in enumerate(quotes[0]):
+        states={0:(0,0,[])}
+        for bank,order in enumerate(orders):
+            if not order[1]:
+                states={mask:(p,m,path+[[None,order]]) for mask,(p,m,path) in states.items()}
+                continue
+            after={}
+            for mask,(price,count,path) in states.items():
+                for i,table in enumerate(quotes):
+                    bit=1<<i
+                    fee=0 if mask&bit else suppliers[i][0]
+                    row=table[budget][1][bank]
+                    candidate=(price+fee+row[0],count+row[1],path+[[i,row]])
+                    key=mask|bit
+                    if key not in after or candidate<after[key]:
+                        after[key]=candidate
+            states=after
+        if fees is not None:
+            best=None
+            for roster in range(1<<len(fees)):
+                ids=[i for i in range(len(fees)) if roster&(1<<i)]
+                fixed=sum(fees[i] for i in ids)
+                if escrow is not None and fixed>escrow:
+                    continue
+                plans=[]
+                for blocked in masks:
+                    usable=roster & ~blocked
+                    choice=min((row for mask,row in states.items() if mask&usable==mask),default=None)
+                    if choice is None:
+                        break
+                    plans.append(list(choice))
+                if len(plans)==len(masks):
+                    total=fixed+max(row[0] for row in plans)
+                    if caps is not None and any(fixed+p[0]>limit for p,limit in zip(plans,caps)):
+                        continue
+                    if peak is not None and total>peak:
+                        continue
+                    if exposure is not None and total>exposure:
+                        continue
+                    key=(total,len(ids),ids) if exposure is None else (fixed,total,len(ids),ids)
+                    result=[total,ids,fixed,plans,initial,capacity]
+                    if weights is not None:
+                        mass=sum(weights)
+                        numerator=mass*fixed+sum(w*p[0] for w,p in zip(weights,plans))
+                        key=(numerator,total,len(ids),ids)
+                        result=[numerator,mass,result]
+                    if best is None or key<best[0]:
+                        best=(key,result)
+            results.append(best[1] if best else None)
+        elif outages is not None:
+            answers=[]
+            for blocked in masks:
+                eligible=[(mask,row) for mask,row in states.items() if not mask&blocked]
+                if ceiling is None:
+                    options=[row for mask,row in eligible]
+                else:
+                    options=[(mask.bit_count(),*row) for mask,row in eligible if row[0]<=ceiling]
+                answers.append([*min(options),initial,capacity] if options else None)
+            results.append(answers)
+        elif ceiling is None:
+            results.append([*min(states.values()),initial,capacity])
+        else:
+            feasible=[(mask.bit_count(),*row) for mask,row in states.items() if row[0]<=ceiling]
+            results.append([*min(feasible),initial,capacity] if feasible else None)
+    return results
+
+
+def contract(data):
+    if type(data) is not dict or 'contracts' not in data:
+        return independent(data)
+    if set(data)!={'schedule','stock','contracts'}:
+        raise ValueError()
+    contracts=data['contracts']
+    if type(contracts) is not list or not contracts:
+        raise ValueError()
+    result=None
+    for index,entry in enumerate(contracts):
+        if type(entry) is not list or len(entry)!=2 or type(entry[0]) is not int or entry[0]<0:
+            raise ValueError()
+        fee,offers=entry
+        quotes=independent(dict(schedule=data['schedule'],stock=data['stock'],offers=offers))
+        if result is None:
+            result=[None]*len(quotes)
+        for b,(price,orders,initial,capacity) in enumerate(quotes):
+            modules=sum(row[1] for row in orders)
+            proposal=[price+(fee if modules else 0),modules,index if modules else None,orders,initial,capacity]
+            if result[b] is None or proposal[:3]<result[b][:3]:
+                result[b]=proposal
+    return result
+
+
+def independent(data):
+    if type(data) is not dict:
+        return sizing(data)
+    if set(data)!={'schedule','stock','offers'}:
+        raise ValueError()
+    schedule,stock,offers=data['schedule'],data['stock'],data['offers']
+    if type(schedule) is not list or len(schedule)!=4:
+        raise ValueError()
+    needs=sizing(schedule)
+    n=len(needs[0][0])
+    if type(stock) is not list or len(stock)!=n or any(type(x) is not int or x<0 for x in stock):
+        raise ValueError()
+    if type(offers) is not list or len(offers)!=n:
+        raise ValueError()
+    for menu in offers:
+        if type(menu) is not list or not menu:
+            raise ValueError()
+        for offer in menu:
+            if type(offer) is not list or len(offer)!=4 or any(type(x) is not int or x<0 for x in offer) or min(offer[:2])<1:
+                raise ValueError()
+    def order(required,menu):
+        if required<=0:
+            return [0,0,None,0]
+        choices=[]
+        for i,(size,lot,fixed,unit) in enumerate(menu):
+            packs=max(lot,(required+size-1)//size)
+            choices.append([fixed+packs*unit,packs*size,i,packs])
+        return min(choices)
+    result=[]
+    for counts,initial,capacity in needs:
+        orders=[order(m-s,menu) for m,s,menu in zip(counts,stock,offers)]
+        result.append([sum(x[0] for x in orders),orders,initial,capacity])
+    return result
+
+
+def sizing(data):
+    lots = None
+    if type(data) is list and len(data)==7:
+        data,lots=data[:6],data[6]
+        if type(lots) is not list or any(type(v) is not int or v<1 for v in lots):
+            raise ValueError()
+    stock = None
+    if type(data) is list and len(data)==6:
+        data,stock=data[:5],data[5]
+        if type(stock) is not list or any(type(x) is not int or x<0 for x in stock):
+            raise ValueError()
+    pack = 1
+    if type(data) is list and len(data)==5:
+        data, pack = data[:4], data[4]
+        if type(pack) is list:
+            if any(type(x) is not int or x<1 for x in pack):
+                raise ValueError()
+        elif type(pack) is not int or pack<1:
+            raise ValueError()
+    if type(data) is not list or len(data) != 4:
+        raise ValueError()
+    budget, charge, discharge, steps = data
+    if any(type(v) is not int or not 1 <= v <= 100 for v in (charge,discharge)):
+        raise ValueError()
+    if type(steps) is not list or not steps or type(budget) is not int or not 0 <= budget <= 10000:
+        raise ValueError()
+    initial = [0]*(budget+1)
+    capacity = [0]*(budget+1)
+    upgrade = {}
+    states = {(0,0): (0,0)}
+    for step in steps:
+        if type(step) is not list or len(step) != 11:
+            raise ValueError()
+        if any(type(x) is not int or x < 0 for x in step[:7]):
+            raise ValueError()
+        supply, load, floor, charge_cap, leak, draw, bank, gain, offline, available, modes = step
+        if type(available) is not int or not 1<=available<=100:
+            raise ValueError()
+        if type(offline) is not int or offline<0:
+            raise ValueError()
+        if type(gain) is not int or gain<1:
+            raise ValueError()
+        if bank not in upgrade:
+            upgrade[bank] = [0]*(budget+1)
+        if type(modes) is not list:
+            raise ValueError()
+        for mode in modes:
+            if type(mode) is not list or len(mode) != 3:
+                raise ValueError()
+            weight, residual, gap = mode
+            if type(gap) is not int or gap < 0:
+                raise ValueError()
+            if type(weight) is not int or weight <= 0 or type(residual) is not int or not 0 <= residual <= supply:
+                raise ValueError()
+        following = {}
+        choices = [(0,supply,0)] + modes
+        for (run,used),(prefix,interval) in states.items():
+            for weight,residual,gap in choices:
+                length = gap if weight else max(0, run-1)
+                b = used+weight
+                if (weight and run) or b > budget:
+                    continue
+                net = residual-load
+                if net >= 0:
+                    deficit = -min(charge_cap, net*charge//100)
+                else:
+                    deficit = (-net*100 + discharge-1)//discharge
+                upgrade[bank][b] = max(upgrade[bank][b],offline+(100*((deficit-draw+gain-1)//gain)+available-1)//available if deficit>draw else 0)
+                deficit += leak
+                p = prefix+deficit
+                q = max(0,interval+deficit)
+                a,c = following.get((length,b),(p,q))
+                following[length,b] = max(a,p),max(c,q)
+                initial[b] = max(initial[b],p+floor)
+                capacity[b] = max(capacity[b],q+floor)
+        states = following
+    for b in range(1,budget+1):
+        for row in upgrade.values():
+            row[b] = max(row[b],row[b-1])
+        initial[b] = max(initial[b],initial[b-1])
+        capacity[b] = max(capacity[b],capacity[b-1])
+    banks = sorted(upgrade)
+    if stock is None:
+        stock = [0]*len(banks)
+    if len(stock)!=len(banks):
+        raise ValueError()
+    if lots is None:
+        lots=[1]*len(banks)
+    if len(lots)!=len(banks):
+        raise ValueError()
+    sizes=pack if type(pack) is list else [pack]*len(banks)
+    if len(sizes)!=len(banks):
+        raise ValueError()
+    def purchase(shortfall,minimum,pack):
+        if shortfall<=0:
+            return 0
+        return pack*max(minimum,(shortfall+pack-1)//pack)
+    return [[[purchase(upgrade[k][b]-s,m,p) for k,s,m,p in zip(banks,stock,lots,sizes)],*pair] for b,pair in enumerate(zip(initial,capacity))]
+
+
+if __name__ == "__main__":
+    print("Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/TheRiversEra", file=sys.stderr)
+    try:
+        print(json.dumps(solve(json.load(sys.stdin))))
+    except (ValueError, TypeError, RecursionError):
+        sys.exit(2)
