@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001",
+  "name": "UniformTailUnflaggedProbe",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/UniformTailUnflaggedProbe-v0.1.0.zip",
+  "project_page": "projects/uniformtailunflaggedprobe/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/v0.1.0/README.md",
+  "evidence": "Certifies frequency-probe redundancy under affine drift and one unflagged wrong reading.",
+  "tests": 2,
+  "artifact_commit": "75c8ea7d58c80be3bfa7abc6f0c89136faf58dff",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/75c8ea7d58c80be3bfa7abc6f0c89136faf58dff/releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/UniformTailUnflaggedProbe-v0.1.0.zip",
+  "sha256": "09cda1894f031b4e763096a86661cbdca264d8ffb238f724b70c66b0299671fc",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T13:10:07Z",
+  "archive_bytes": 12395,
+  "expected_parent": "bcd992a4d29dbdf28e097da6e9e7f715342cc753",
+  "scope": "Synthetic worst ambiguity under affine drift and one unknown-location faulty raw reading",
+  "independent_case_count": 100,
+  "illustrative_five_probe_fault_width": "0",
+  "primary_evidence": "Independent difference-polygon clipping and same-transcript one-replacement witnesses"
+}

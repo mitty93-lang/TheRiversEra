@@ -4655,6 +4655,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/42df32af745d92820173e17aa974d6a26d3f3a3d/releases/RE-SPACE-ORBITTIEOUTAGEBLOCKS-001/OrbitTieOutageBlocks-v0.1.0.zip",
       "sha256": "314dfa756da404fbff62d297381053043dd485db48b75a50e593c2cd770d8714",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001",
+      "name": "UniformTailUnflaggedProbe",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/UniformTailUnflaggedProbe-v0.1.0.zip",
+      "project_page": "projects/uniformtailunflaggedprobe/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/v0.1.0/README.md",
+      "evidence": "Certifies frequency-probe redundancy under affine drift and one unflagged wrong reading.",
+      "tests": 2,
+      "artifact_commit": "75c8ea7d58c80be3bfa7abc6f0c89136faf58dff",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/75c8ea7d58c80be3bfa7abc6f0c89136faf58dff/releases/RE-ATHOS-UNIFORMTAILUNFLAGGEDPROBE-001/UniformTailUnflaggedProbe-v0.1.0.zip",
+      "sha256": "09cda1894f031b4e763096a86661cbdca264d8ffb238f724b70c66b0299671fc",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
