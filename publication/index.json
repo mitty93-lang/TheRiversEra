@@ -4790,6 +4790,21 @@
       "sha256": "8125eb8ac7d8d39f94239f80321dfce6d8d2532fa02be595d9e1064203580c9c",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8007dcb85155379cbe5f5af55caace32eac4295/releases/RE-ATHOS-ORBIT-ALTERNATE-001/OrbitAlternate-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIERESERVESTAGGER-001",
+      "name": "OrbitTieReserveStagger",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/OrbitTieReserveStagger-v0.1.0.zip",
+      "project_page": "projects/orbittiereservestagger/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/v0.1.0/README.md",
+      "evidence": "Compares fixed-duration post-repair reserve schedules at equal overlap.",
+      "tests": 2,
+      "artifact_commit": "5e68eb2d1348a439fa08abcfce1395dc4331f6a3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e68eb2d1348a439fa08abcfce1395dc4331f6a3/releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/OrbitTieReserveStagger-v0.1.0.zip",
+      "sha256": "f6bfc442014170b623a5dd7e30cccc610b7d0c644525e3159b4719bf800bb183",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

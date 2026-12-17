@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitAlternate v0.1.0](releases/RE-ATHOS-ORBIT-ALTERNATE-001/v0.1.0/README.md) Reprice storage plans for multiple supplier outages without renumbering decisions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8007dcb85155379cbe5f5af55caace32eac4295/releases/RE-ATHOS-ORBIT-ALTERNATE-001/OrbitAlternate-v0.1.0.zip).
+**Latest release:** [OrbitTieReserveStagger v0.1.0](releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/v0.1.0/README.md) Compare timing and direction of equal-overlap reserve schedules. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e68eb2d1348a439fa08abcfce1395dc4331f6a3/releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/OrbitTieReserveStagger-v0.1.0.zip).
+
+**Previous release:** [OrbitAlternate v0.1.0](releases/RE-ATHOS-ORBIT-ALTERNATE-001/v0.1.0/README.md) Reprice storage plans for multiple supplier outages without renumbering decisions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8007dcb85155379cbe5f5af55caace32eac4295/releases/RE-ATHOS-ORBIT-ALTERNATE-001/OrbitAlternate-v0.1.0.zip).
 
 **Previous release:** [UniformTailResolutionBudget v0.1.0](releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/v0.1.0/README.md) Put scarce precision where it can distinguish ambiguous mixtures. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02d7d3abbe4eac7aee66be1aafc5273a54a653c3/releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/UniformTailResolutionBudget-v0.1.0.zip).
 
@@ -248,6 +250,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieReserveStagger](projects/orbittiereservestagger/README.md) | Compares fixed-duration post-repair reserve schedules at equal overlap. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e68eb2d1348a439fa08abcfce1395dc4331f6a3/releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/OrbitTieReserveStagger-v0.1.0.zip) |
 | [UniformTailResolutionBudget](projects/uniformtailresolutionbudget/README.md) | Allocates scarce fine precision across a calibrated probe schedule. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02d7d3abbe4eac7aee66be1aafc5273a54a653c3/releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/UniformTailResolutionBudget-v0.1.0.zip) |
 | [OrbitTieReserveHold](projects/orbittiereservehold/README.md) | Measures the storage cost of sustaining reserves across consecutive post-repair slots. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEHOLD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/22264c1bc27df304963122b3f42849d76dbd80ac/releases/RE-SPACE-ORBITTIERESERVEHOLD-001/OrbitTieReserveHold-v0.1.0.zip) |
 | [UniformTailQuantizedProbe](projects/uniformtailquantizedprobe/README.md) | Compares fixed bin-grid origins under one unflagged wrong code. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a32ac6388c63c9cdffa0c180b94598078b8ed0bf/releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/UniformTailQuantizedProbe-v0.1.0.zip) |
@@ -430,7 +433,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (317 entries)</summary>
+<summary>Expand complete project directory (318 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -800,6 +803,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailQuantizedProbe](projects/uniformtailquantizedprobe/README.md) | Compares fixed bin-grid origins under one unflagged wrong code. | 3 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a32ac6388c63c9cdffa0c180b94598078b8ed0bf/releases/RE-ATHOS-UNIFORMTAILQUANTIZEDPROBE-001/UniformTailQuantizedProbe-v0.1.0.zip) |
 | [OrbitTieReserveHold](projects/orbittiereservehold/README.md) | Measures the storage cost of sustaining reserves across consecutive post-repair slots. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVEHOLD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/22264c1bc27df304963122b3f42849d76dbd80ac/releases/RE-SPACE-ORBITTIERESERVEHOLD-001/OrbitTieReserveHold-v0.1.0.zip) |
 | [UniformTailResolutionBudget](projects/uniformtailresolutionbudget/README.md) | Allocates scarce fine precision across a calibrated probe schedule. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/02d7d3abbe4eac7aee66be1aafc5273a54a653c3/releases/RE-ATHOS-UNIFORMTAILRESOLUTIONBUDGET-001/UniformTailResolutionBudget-v0.1.0.zip) |
+| [OrbitTieReserveStagger](projects/orbittiereservestagger/README.md) | Compares fixed-duration post-repair reserve schedules at equal overlap. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e68eb2d1348a439fa08abcfce1395dc4331f6a3/releases/RE-SPACE-ORBITTIERESERVESTAGGER-001/OrbitTieReserveStagger-v0.1.0.zip) |
 
 </details>
 
