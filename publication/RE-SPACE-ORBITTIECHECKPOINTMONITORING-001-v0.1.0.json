@@ -1,0 +1,176 @@
+{
+  "project_id": "RE-SPACE-ORBITTIECHECKPOINTMONITORING-001",
+  "name": "OrbitTieCheckpointMonitoring",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/OrbitTieCheckpointMonitoring-v0.1.0.zip",
+  "project_page": "projects/orbittiecheckpointmonitoring/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/v0.1.0/README.md",
+  "evidence": "Finds the least-cost outage-monitoring schedule that preserves full information at selected decision checkpoints.",
+  "tests": 3,
+  "artifact_commit": "5670a0d0bc046d74db657d0b9c972c03f080f5a8",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5670a0d0bc046d74db657d0b9c972c03f080f5a8/releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/OrbitTieCheckpointMonitoring-v0.1.0.zip",
+  "sha256": "47d1108c1a2593e63cf1771c5c5058ed3bfc550275c0d68afbe90ac18d180532",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-17T20:50:00Z",
+  "archive_bytes": 7589,
+  "expected_parent": "a4d89ee712143946e12286039f53d6d5fc6174e8",
+  "scope": "Exact least-cost precommitted outage-monitoring schedule preserving full observation partitions at declared checkpoints on finite synthetic calendars.",
+  "independent_literal_schedules": 3024,
+  "independent_supports": 72,
+  "worked_comparison": {
+    "wait-unit-price": {
+      "selected_slots": [
+        1
+      ],
+      "cost": 1,
+      "checkpoints": [
+        3
+      ],
+      "calendar_count": 5,
+      "essential_obligations": [
+        {
+          "eligible_slots": [
+            0,
+            1
+          ],
+          "pair": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "first_checkpoint": 3
+        },
+        {
+          "eligible_slots": [
+            1,
+            2
+          ],
+          "pair": [
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "first_checkpoint": 3
+        }
+      ]
+    },
+    "wait-weighted": {
+      "selected_slots": [
+        0,
+        2
+      ],
+      "cost": 2,
+      "checkpoints": [
+        3
+      ],
+      "calendar_count": 5,
+      "essential_obligations": [
+        {
+          "eligible_slots": [
+            0,
+            1
+          ],
+          "pair": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "first_checkpoint": 3
+        },
+        {
+          "eligible_slots": [
+            1,
+            2
+          ],
+          "pair": [
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "first_checkpoint": 3
+        }
+      ]
+    },
+    "every-slot-unit-price": {
+      "selected_slots": [
+        0,
+        1
+      ],
+      "cost": 2,
+      "checkpoints": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "calendar_count": 5,
+      "essential_obligations": [
+        {
+          "eligible_slots": [
+            0
+          ],
+          "pair": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "first_checkpoint": 0
+        },
+        {
+          "eligible_slots": [
+            1
+          ],
+          "pair": [
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "first_checkpoint": 1
+        }
+      ]
+    }
+  }
+}

@@ -5195,6 +5195,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35c6343fc4a55bb0a2ff62befa06a8ae4e8fbf20/releases/RE-ATHOS-UNIFORMTAILERASUREFLIPFRONTIER-001/UniformTailErasureFlipFrontier-v0.1.0.zip",
       "sha256": "1ce9ed985cb8efbc236cb545d308f579f661017f68ae3a0d27dcd33ae937231b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIECHECKPOINTMONITORING-001",
+      "name": "OrbitTieCheckpointMonitoring",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/OrbitTieCheckpointMonitoring-v0.1.0.zip",
+      "project_page": "projects/orbittiecheckpointmonitoring/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/v0.1.0/README.md",
+      "evidence": "Finds the least-cost outage-monitoring schedule that preserves full information at selected decision checkpoints.",
+      "tests": 3,
+      "artifact_commit": "5670a0d0bc046d74db657d0b9c972c03f080f5a8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5670a0d0bc046d74db657d0b9c972c03f080f5a8/releases/RE-SPACE-ORBITTIECHECKPOINTMONITORING-001/OrbitTieCheckpointMonitoring-v0.1.0.zip",
+      "sha256": "47d1108c1a2593e63cf1771c5c5058ed3bfc550275c0d68afbe90ac18d180532",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
