@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-QUANTILES-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowQuantiles",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/OrbitEscrowQuantiles-v0.1.0.zip",
+  "project_page": "projects/orbitescrowquantiles/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/v0.1.0/README.md",
+  "evidence": "Compute exact earliest reserve round quantiles both across all weighted outcomes and among feasible plans.",
+  "tests": 4,
+  "artifact_commit": "966115d45a0ecf90802e76d5a2a7814ac4fbad1d",
+  "sha256": "eba043eab4497e800bbaedf590339918eb18586273c310065bf1311c95b657dc",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/966115d45a0ecf90802e76d5a2a7814ac4fbad1d/releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/OrbitEscrowQuantiles-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 49371
+}

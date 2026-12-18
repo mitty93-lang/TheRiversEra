@@ -6170,6 +6170,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/558ef6a34fe80240aa7ce40fd0ca3a2c12a063d0/releases/RE-SPACE-ORBITTIEDIAGNOSTICRETENTIONCAPACITY-001/OrbitTieDiagnosticRetentionCapacity-v0.1.0.zip",
       "sha256": "0526013c92798ccc6d92173c9a61aa48bd65e22bb3c6e3b4ddd1f24b4fe7f1f7",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-QUANTILES-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowQuantiles",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/OrbitEscrowQuantiles-v0.1.0.zip",
+      "project_page": "projects/orbitescrowquantiles/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/v0.1.0/README.md",
+      "evidence": "Compute exact earliest reserve round quantiles both across all weighted outcomes and among feasible plans.",
+      "tests": 4,
+      "artifact_commit": "966115d45a0ecf90802e76d5a2a7814ac4fbad1d",
+      "sha256": "eba043eab4497e800bbaedf590339918eb18586273c310065bf1311c95b657dc",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/966115d45a0ecf90802e76d5a2a7814ac4fbad1d/releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/OrbitEscrowQuantiles-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
