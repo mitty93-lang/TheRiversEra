@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPreferenceTicketBand v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001/v0.1.0/README.md) For three necessary quotes, endpoints 13 and 16 pass 30% but interior budget 14 fails at 2/7; the certified safe cover size is two. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ed4301e2e49f59b7331aec5fcff6b0c64baa10a8/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001/UniformTailPreferenceTicketBand-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticForwardShortening v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDSHORTENING-001/v0.1.0/README.md) Shortening phase 3 leads ideal recall 76 versus 70, but shortening phase 4 leads the attainable robust policy 66 versus 60. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ee8cf5f93b5ed7fb41c14084b95e701ac41f3ae2/releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDSHORTENING-001/OrbitTieDiagnosticForwardShortening-v0.1.0.zip).
+
+**Previous release:** [UniformTailPreferenceTicketBand v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001/v0.1.0/README.md) For three necessary quotes, endpoints 13 and 16 pass 30% but interior budget 14 fails at 2/7; the certified safe cover size is two. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ed4301e2e49f59b7331aec5fcff6b0c64baa10a8/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001/UniformTailPreferenceTicketBand-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticExpirySubstitution v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001/v0.1.0/README.md) Two grace changes and the mixed grace/speed change retain the identical 66 orders at expiry six; at expiry five the blind mixed strategy strictly contains the grace-only set, 30 versus 24. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a9ece2709abbb3bdfdb6a713996d13448167ab34/releases/RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001/OrbitTieDiagnosticExpirySubstitution-v0.1.0.zip).
 

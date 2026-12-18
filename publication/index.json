@@ -6695,6 +6695,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ed4301e2e49f59b7331aec5fcff6b0c64baa10a8/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001/UniformTailPreferenceTicketBand-v0.1.0.zip",
       "sha256": "b47aa111ce79d80f57d42219494e76355cd0d1d0c289a1d89fe426e08bd51d45",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICFORWARDSHORTENING-001",
+      "name": "OrbitTieDiagnosticForwardShortening",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDSHORTENING-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDSHORTENING-001/OrbitTieDiagnosticForwardShortening-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticforwardshortening/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDSHORTENING-001/v0.1.0/README.md",
+      "evidence": "Shortening phase 3 leads ideal recall 76 versus 70, but shortening phase 4 leads the attainable robust policy 66 versus 60.",
+      "tests": 3,
+      "artifact_commit": "ee8cf5f93b5ed7fb41c14084b95e701ac41f3ae2",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ee8cf5f93b5ed7fb41c14084b95e701ac41f3ae2/releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDSHORTENING-001/OrbitTieDiagnosticForwardShortening-v0.1.0.zip",
+      "sha256": "af57d499282052c80e2882a316285bb5ddf7f071a612f1660d159a25f1aa29ef",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
