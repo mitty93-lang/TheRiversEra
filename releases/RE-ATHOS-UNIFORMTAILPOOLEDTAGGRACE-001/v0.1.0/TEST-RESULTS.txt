@@ -1,0 +1,8 @@
+test_invalid (test_pooled_grace.Exact.test_invalid) ... ok
+test_oracle (test_pooled_grace.Exact.test_oracle) ... 72 profiles, 207 literal labeled trees each.
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests
+
+OK
