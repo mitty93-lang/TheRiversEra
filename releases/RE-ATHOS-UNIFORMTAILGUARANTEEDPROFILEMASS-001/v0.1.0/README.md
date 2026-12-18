@@ -1,0 +1,8 @@
+# UniformTailGuaranteedProfileMass v0.1.0
+GraceCoverage counted covered deadline profiles equally. Now a user may supply lower and upper probability bounds for each profile, without fixing its exact probability. The objective is to maximize the guaranteed total mass of profiles covered by one fixed reserve, while keeping expected tag price low. Probability bounds are user-supplied assumptions, not estimates from the code.
+
+For a fixed covered set, the smallest possible mass in it is the greater of two quantities: the sum of its lower bounds, or one minus the sum of upper bounds outside it. Both are lower bounds. This maximum is attainable because, on each side of the partition, the possible masses form exactly the interval between the sums of lower and upper bounds, and the overall bounds are feasible. This reduces the inner adversarial distribution problem to exact rational arithmetic at the tree root. The complete grace vector stays available until that step; coordinatewise lower grace can only enlarge the covered set.
+
+The worked reserve-one menu has two covered profiles whose lower probabilities total 1/5, but whose complement has upper mass only 3/5. The true guarantee is therefore 2/5, at expected tag price 36/11. Covering just one gives guarantee 1/10 at 30/11; zero coverage costs 26/11. These are model guarantees under the specified ambiguity set.
+
+Run python -B -m unittest -v test_guaranteed_mass.py. The independent oracle enumerates 207 labeled trees in each of 96 cases, reconstructs actual deletion receipts, and evaluates the minimum over literal probability vertices. At a vertex, at most one coordinate can lie strictly within its bounds. MIT. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
