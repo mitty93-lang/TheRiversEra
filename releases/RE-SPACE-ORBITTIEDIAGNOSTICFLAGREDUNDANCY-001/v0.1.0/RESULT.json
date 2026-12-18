@@ -1,0 +1,24 @@
+{
+  "orders": 720,
+  "informed": 76,
+  "blind": 72,
+  "max_flipped_reports": 1,
+  "threshold": 3,
+  "all_layouts_up_to_three": 42,
+  "unique_full_layout_zero_based": [
+    0,
+    2,
+    4
+  ],
+  "all_other_layouts_count": 72,
+  "independent_informed_cases": 720,
+  "independent_shared_cases": 3192,
+  "witness": [
+    0,
+    2,
+    5,
+    4,
+    1,
+    3
+  ]
+}
