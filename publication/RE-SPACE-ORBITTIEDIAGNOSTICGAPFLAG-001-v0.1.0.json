@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICGAPFLAG-001",
+  "name": "OrbitTieDiagnosticGapFlag",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICGAPFLAG-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICGAPFLAG-001/OrbitTieDiagnosticGapFlag-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticgapflag/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICGAPFLAG-001/v0.1.0/README.md",
+  "evidence": "One bit on the first elapsed gap recovers all 76 timing-qualified orders; exact timings at two later positions recover none of the four lost orders.",
+  "tests": 4,
+  "artifact_commit": "fb983b1ac5f64d9859614202be923856e164422b",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb983b1ac5f64d9859614202be923856e164422b/releases/RE-SPACE-ORBITTIEDIAGNOSTICGAPFLAG-001/OrbitTieDiagnosticGapFlag-v0.1.0.zip",
+  "sha256": "b439dfc7ebcac10118425d8ff57ed804af868e0ee18fc43d46707cbadd244043",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
