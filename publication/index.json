@@ -5810,6 +5810,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b94cd8d4a4eec07902e8fa173784c6db697fec3e/releases/RE-ATHOS-UNIFORMTAILGUARANTEEDPROFILEMASS-001/UniformTailGuaranteedProfileMass-v0.1.0.zip",
       "sha256": "dbeee0884fc87f0be4a6a05d6cb37039c6340f05e7be382eec06c469aa611d0a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIECALENDARCOMMITMENT-001",
+      "name": "OrbitTieCalendarCommitment",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/OrbitTieCalendarCommitment-v0.1.0.zip",
+      "project_page": "projects/orbittiecalendarcommitment/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/v0.1.0/README.md",
+      "evidence": "Measure the value of calendar information after upfront purchase of shared permissions.",
+      "tests": 1,
+      "artifact_commit": "ab94b2f7410740407b07760aee2b714322101ca1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ab94b2f7410740407b07760aee2b714322101ca1/releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/OrbitTieCalendarCommitment-v0.1.0.zip",
+      "sha256": "626112a522e022a8fa94bfcde6af64b9d6d5102be31096b3482e57641c752360",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

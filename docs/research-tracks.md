@@ -336,3 +336,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieSharedWindowPermits](../projects/orbittiesharedwindowpermits/README.md): Compute upfront spend versus worst reading cost when window permits are shared across calendars.
 
 - [UniformTailGuaranteedProfileMass](../projects/uniformtailguaranteedprofilemass/README.md): Compute minimum covered probability over all distributions satisfying supplied deadline-profile bounds.
+
+- [OrbitTieCalendarCommitment](../projects/orbittiecalendarcommitment/README.md): Measure the value of calendar information after upfront purchase of shared permissions.

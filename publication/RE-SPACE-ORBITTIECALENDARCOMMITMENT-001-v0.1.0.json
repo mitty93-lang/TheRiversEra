@@ -1,0 +1,41 @@
+{
+  "project_id": "RE-SPACE-ORBITTIECALENDARCOMMITMENT-001",
+  "name": "OrbitTieCalendarCommitment",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/OrbitTieCalendarCommitment-v0.1.0.zip",
+  "project_page": "projects/orbittiecalendarcommitment/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/v0.1.0/README.md",
+  "evidence": "Measure the value of calendar information after upfront purchase of shared permissions.",
+  "tests": 1,
+  "artifact_commit": "ab94b2f7410740407b07760aee2b714322101ca1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ab94b2f7410740407b07760aee2b714322101ca1/releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/OrbitTieCalendarCommitment-v0.1.0.zip",
+  "sha256": "626112a522e022a8fa94bfcde6af64b9d6d5102be31096b3482e57641c752360",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 5920,
+  "scheduled_for": "2026-12-18T05:50:00Z",
+  "qualification_cases": 56,
+  "permit_sequence_checks": 4200,
+  "worked": {
+    "commit_before": [
+      [
+        0,
+        9
+      ],
+      [
+        2,
+        7
+      ]
+    ],
+    "choose_after": [
+      [
+        0,
+        9
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}
