@@ -1,0 +1,196 @@
+{
+  "fast_duration": 0,
+  "slow_duration": 2,
+  "ttl": 4,
+  "measurement_cap": 3,
+  "recall_cap": 2,
+  "schedules_long_gap_after": [
+    1,
+    3,
+    6
+  ],
+  "allocations": [
+    {
+      "fast": [
+        0,
+        1
+      ],
+      "counts": [
+        118,
+        18,
+        116
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        0,
+        2
+      ],
+      "counts": [
+        65,
+        12,
+        62
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        0,
+        3
+      ],
+      "counts": [
+        118,
+        18,
+        116
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        0,
+        4
+      ],
+      "counts": [
+        65,
+        12,
+        62
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        0,
+        5
+      ],
+      "counts": [
+        90,
+        24,
+        68
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        1,
+        2
+      ],
+      "counts": [
+        130,
+        18,
+        124
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        1,
+        3
+      ],
+      "counts": [
+        216,
+        24,
+        244
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        1,
+        4
+      ],
+      "counts": [
+        133,
+        18,
+        124
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        1,
+        5
+      ],
+      "counts": [
+        165,
+        30,
+        132
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        2,
+        3
+      ],
+      "counts": [
+        133,
+        18,
+        124
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        2,
+        4
+      ],
+      "counts": [
+        84,
+        12,
+        68
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        2,
+        5
+      ],
+      "counts": [
+        98,
+        24,
+        70
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        3,
+        4
+      ],
+      "counts": [
+        130,
+        18,
+        124
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        3,
+        5
+      ],
+      "counts": [
+        165,
+        30,
+        132
+      ],
+      "intersection": 12
+    },
+    {
+      "fast": [
+        4,
+        5
+      ],
+      "counts": [
+        98,
+        24,
+        70
+      ],
+      "intersection": 12
+    }
+  ],
+  "full_independent_cases": 32400,
+  "standard_independent_cases": 7776
+}
