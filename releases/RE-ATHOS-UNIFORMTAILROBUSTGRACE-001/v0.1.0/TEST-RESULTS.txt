@@ -1,0 +1,6 @@
+48 207 literal profiles and trees per profile
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.177s
+
+OK
