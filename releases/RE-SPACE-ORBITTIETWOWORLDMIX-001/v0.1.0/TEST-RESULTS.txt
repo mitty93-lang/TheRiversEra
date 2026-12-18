@@ -1,0 +1,8 @@
+test_invalid (test_world_mix.Oracle.test_invalid) ... ok
+test_literal (test_world_mix.Oracle.test_literal) ... 279 fixed menus; 4158 literal cut selections.
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests
+
+OK
