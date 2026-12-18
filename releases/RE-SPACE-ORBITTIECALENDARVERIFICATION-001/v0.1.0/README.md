@@ -1,0 +1,8 @@
+# OrbitTieCalendarVerification v0.1.0
+OrbitTieAmbiguousCalendarSignals assumed an ambiguous report had to be accepted as-is. This successor compares committing to one cycle under that report against paying to reveal the actual calendar before the cycle is dispatched. The input is a fixed menu of complete cyclic schedules with their total synthetic bills in each calendar; absent bills indicate that the schedule is infeasible under that calendar. Upfront permit purchase, where relevant, is outside this subproblem and remains fixed.
+
+For each report, an unverified policy picks a single cycle feasible in all compatible calendars and minimizes its largest bill. A verified policy pays the report-specific fee and picks a cheapest feasible cycle separately for the actual calendar. The report branches occur separately, so the worst of their individually minimized outcomes is optimal across all compatible reports and calendars. No probabilities of reports or calendar states are assumed.
+
+Using the predecessor's three-calendar bill table, the ambiguous pair A/B has a robust fixed bill of 5, so paying 2 is unnecessary. The pair B/C has a robust fixed bill of 8, but exact calendar revelation costs 1 and yields worst combined bill 6. The resulting optimal policy verifies only the second report and reduces the global worst bill from 8 to 6. Free perfect information would reach 5. These are distinct counterfactuals for supplied costs, not field savings.
+
+Run python -B -m unittest -v test_verification.py. The independent literal oracle enumerates every per-calendar schedule assignment, every verification choice and the Cartesian product of report policies in 350 cases. MIT. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
