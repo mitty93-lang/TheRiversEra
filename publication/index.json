@@ -6920,6 +6920,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f48047c9d58e96bfbecdc0f54b71a63490288a6e/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSERVICE-001/OrbitTieDiagnosticPhasePairService-v0.1.0.zip",
       "sha256": "42de7cedb0a6a4469f719b5ba6a7e9117e698790e01cd02c0c7394713157e09d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTPLACEMENT-001",
+      "name": "UniformTailPreferenceTicketRestPlacement",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTPLACEMENT-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTPLACEMENT-001/UniformTailPreferenceTicketRestPlacement-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceticketrestplacement/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTPLACEMENT-001/v0.1.0/README.md",
+      "evidence": "The same four-unit safeguard permits a 12-unit starting budget when placed before the second exception, but requires 18 if placed before the third.",
+      "tests": "2 tests; 192 independent literal residue maps and 1,152 inverse comparisons.",
+      "artifact_commit": "3ece3b45011aad97ef302df507bea0a6e7be6006",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ece3b45011aad97ef302df507bea0a6e7be6006/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTPLACEMENT-001/UniformTailPreferenceTicketRestPlacement-v0.1.0.zip",
+      "sha256": "bac026baf5a233c6ac1c5f793130b951620925703f39db7f27ff6c04770ed7a3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
