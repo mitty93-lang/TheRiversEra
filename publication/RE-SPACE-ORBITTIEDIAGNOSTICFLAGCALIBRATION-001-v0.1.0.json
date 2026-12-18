@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICFLAGCALIBRATION-001",
+  "name": "OrbitTieDiagnosticFlagCalibration",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFLAGCALIBRATION-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFLAGCALIBRATION-001/OrbitTieDiagnosticFlagCalibration-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticflagcalibration/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFLAGCALIBRATION-001/v0.1.0/README.md",
+  "evidence": "Exactly one of 135 four-reporter calibrations preserved all 76 informed orders under joint faults, matching the two qualifying six-reporter uniform configurations.",
+  "tests": 4,
+  "artifact_commit": "093014f7f28beec8015c7eea37066501966a022e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/093014f7f28beec8015c7eea37066501966a022e/releases/RE-SPACE-ORBITTIEDIAGNOSTICFLAGCALIBRATION-001/OrbitTieDiagnosticFlagCalibration-v0.1.0.zip",
+  "sha256": "790956edfea1cc947b31657ec615bfb73501163725401f0fe529ba5290b6b8b4",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
