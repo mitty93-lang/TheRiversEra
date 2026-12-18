@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001",
+  "name": "OrbitTieDiagnosticExpirySubstitution",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001/OrbitTieDiagnosticExpirySubstitution-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticexpirysubstitution/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001/v0.1.0/README.md",
+  "evidence": "Two grace changes and the mixed grace/speed change retain the identical 66 orders at expiry six; at expiry five the blind mixed strategy strictly contains the grace-only set, 30 versus 24.",
+  "tests": 3,
+  "artifact_commit": "a9ece2709abbb3bdfdb6a713996d13448167ab34",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a9ece2709abbb3bdfdb6a713996d13448167ab34/releases/RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001/OrbitTieDiagnosticExpirySubstitution-v0.1.0.zip",
+  "sha256": "bd0561000c0b394c4f97d728a7016b4043fcdaca0c0e95f18e257438ae3249ba",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}

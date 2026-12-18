@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPreferenceStableTickets v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCESTABLETICKETS-001/v0.1.0/README.md) With three necessary quotes, 17 tickets miss 30% confidence, but every size from 18 onward passes; at confidence 1/3 only multiples of three qualify. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b498a8df281dc6666892e65b350df207174e5e89/releases/RE-ATHOS-UNIFORMTAILPREFERENCESTABLETICKETS-001/UniformTailPreferenceStableTickets-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticExpirySubstitution v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001/v0.1.0/README.md) Two grace changes and the mixed grace/speed change retain the identical 66 orders at expiry six; at expiry five the blind mixed strategy strictly contains the grace-only set, 30 versus 24. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a9ece2709abbb3bdfdb6a713996d13448167ab34/releases/RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001/OrbitTieDiagnosticExpirySubstitution-v0.1.0.zip).
+
+**Previous release:** [UniformTailPreferenceStableTickets v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCESTABLETICKETS-001/v0.1.0/README.md) With three necessary quotes, 17 tickets miss 30% confidence, but every size from 18 onward passes; at confidence 1/3 only multiples of three qualify. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b498a8df281dc6666892e65b350df207174e5e89/releases/RE-ATHOS-UNIFORMTAILPREFERENCESTABLETICKETS-001/UniformTailPreferenceStableTickets-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticCombinedGrace v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICCOMBINEDGRACE-001/v0.1.0/README.md) Joint selective grace and service upgrade retains 66 of 76 reference orders, versus 58 or 48 with either alone. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/113fbdd3bcb6fb3cdcdebaf02a99b5e3aeef4f55/releases/RE-SPACE-ORBITTIEDIAGNOSTICCOMBINEDGRACE-001/OrbitTieDiagnosticCombinedGrace-v0.1.0.zip).
 
