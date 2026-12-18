@@ -1,0 +1,7 @@
+test_literal (test_tail_grace.Oracle.test_literal) ... 48 207 literal cases and trees per case; grid tail samples independently sorted
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 13.528s
+
+OK
