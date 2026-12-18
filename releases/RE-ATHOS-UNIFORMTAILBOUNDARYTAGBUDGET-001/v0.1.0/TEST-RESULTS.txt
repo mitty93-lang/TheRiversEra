@@ -1,0 +1,1 @@
+Two tests passed: 60 budgets checked via literal inverse receipt and all labeled assignments, plus fixed-codebook witness.

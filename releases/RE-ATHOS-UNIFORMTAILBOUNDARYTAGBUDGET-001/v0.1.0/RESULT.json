@@ -1,0 +1,198 @@
+{
+  "worked": [
+    {
+      "optimal_worst_list": 4,
+      "tag_groups": [
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011",
+            "1110"
+          ],
+          "receipt": [
+            "0",
+            "1",
+            "0"
+          ],
+          "states": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "worst_list": 4
+        }
+      ],
+      "tags": 1
+    },
+    {
+      "optimal_worst_list": 3,
+      "tag_groups": [
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011"
+          ],
+          "receipt": [
+            "",
+            "0",
+            "0",
+            "1"
+          ],
+          "states": [
+            0,
+            1,
+            2
+          ],
+          "worst_list": 3
+        },
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011"
+          ],
+          "receipt": [
+            "",
+            "0",
+            "01"
+          ],
+          "states": [
+            3
+          ],
+          "worst_list": 3
+        }
+      ],
+      "tags": 2
+    },
+    {
+      "optimal_worst_list": 3,
+      "tag_groups": [
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011"
+          ],
+          "receipt": [
+            "",
+            "0",
+            "0",
+            "1"
+          ],
+          "states": [
+            0
+          ],
+          "worst_list": 3
+        },
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011"
+          ],
+          "receipt": [
+            "",
+            "00",
+            "1"
+          ],
+          "states": [
+            1,
+            2
+          ],
+          "worst_list": 3
+        },
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011"
+          ],
+          "receipt": [
+            "",
+            "0",
+            "01"
+          ],
+          "states": [
+            3
+          ],
+          "worst_list": 3
+        }
+      ],
+      "tags": 3
+    },
+    {
+      "optimal_worst_list": 3,
+      "tag_groups": [
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011"
+          ],
+          "receipt": [
+            "",
+            "0",
+            "0",
+            "1"
+          ],
+          "states": [
+            0
+          ],
+          "worst_list": 3
+        },
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011"
+          ],
+          "receipt": [
+            "0",
+            "0",
+            "1"
+          ],
+          "states": [
+            1
+          ],
+          "worst_list": 3
+        },
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011"
+          ],
+          "receipt": [
+            "",
+            "00",
+            "1"
+          ],
+          "states": [
+            2
+          ],
+          "worst_list": 3
+        },
+        {
+          "compatible": [
+            "0000",
+            "0001",
+            "0011"
+          ],
+          "receipt": [
+            "",
+            "0",
+            "01"
+          ],
+          "states": [
+            3
+          ],
+          "worst_list": 3
+        }
+      ],
+      "tags": 4
+    }
+  ]
+}
