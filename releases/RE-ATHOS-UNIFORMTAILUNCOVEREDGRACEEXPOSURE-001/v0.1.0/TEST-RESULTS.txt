@@ -1,0 +1,7 @@
+test_literal (test_grace_exposure.Oracle.test_literal) ... 48 207 literal fixtures and trees each
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.357s
+
+OK
