@@ -1,0 +1,83 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001",
+  "name": "UniformTailNestedStratumMass",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/UniformTailNestedStratumMass-v0.1.0.zip",
+  "project_page": "projects/uniformtailnestedstratummass/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/v0.1.0/README.md",
+  "evidence": "Compute exact guaranteed covered probability under a hierarchy of nested stratum bounds.",
+  "tests": 1,
+  "artifact_commit": "1c8078f841c058759146266ddfb7612f7ae88018",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1c8078f841c058759146266ddfb7612f7ae88018/releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/UniformTailNestedStratumMass-v0.1.0.zip",
+  "sha256": "d8d089ec6b41bb0d9011061636dcacab412816ce4afa9d8a8b4dcb60229e1a23",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 6785,
+  "scheduled_for": "2026-12-18T07:10:07Z",
+  "qualification_cases": 48,
+  "trees_per_case": 207,
+  "worked": [
+    [
+      "1/2",
+      "36/11",
+      [
+        [
+          15,
+          3,
+          0,
+          1
+        ],
+        [
+          "000",
+          "1",
+          "01",
+          "001"
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    [
+      "1/10",
+      "30/11",
+      [
+        [
+          16,
+          4,
+          1,
+          2
+        ],
+        [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    [
+      "0",
+      "26/11",
+      [
+        [
+          19,
+          5,
+          5,
+          5
+        ],
+        [
+          "0",
+          "101",
+          "100",
+          "11"
+        ],
+        []
+      ]
+    ]
+  ]
+}

@@ -346,3 +346,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailIntervalStratumMass](../projects/uniformtailintervalstratummass/README.md): Guarantee covered profile probability with interval constraints on disjoint stratum masses.
 
 - [OrbitTieAmbiguousCalendarSignals](../projects/orbittieambiguouscalendarsignals/README.md): Compute cyclic permit frontiers when different calendar reports have overlapping candidate sets.
+
+- [UniformTailNestedStratumMass](../projects/uniformtailnestedstratummass/README.md): Compute exact guaranteed covered probability under a hierarchy of nested stratum bounds.

@@ -5900,6 +5900,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/764a87f3e7dd0d2750937afbdfddfef85d369271/releases/RE-SPACE-ORBITTIEAMBIGUOUSCALENDARSIGNALS-001/OrbitTieAmbiguousCalendarSignals-v0.1.0.zip",
       "sha256": "89de6919720446b84b7754cce306a5cfa6d46d503b559b3d22ac866fca49802d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001",
+      "name": "UniformTailNestedStratumMass",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/UniformTailNestedStratumMass-v0.1.0.zip",
+      "project_page": "projects/uniformtailnestedstratummass/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/v0.1.0/README.md",
+      "evidence": "Compute exact guaranteed covered probability under a hierarchy of nested stratum bounds.",
+      "tests": 1,
+      "artifact_commit": "1c8078f841c058759146266ddfb7612f7ae88018",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1c8078f841c058759146266ddfb7612f7ae88018/releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/UniformTailNestedStratumMass-v0.1.0.zip",
+      "sha256": "d8d089ec6b41bb0d9011061636dcacab412816ce4afa9d8a8b4dcb60229e1a23",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
