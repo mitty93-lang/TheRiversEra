@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitEscrowOverrun v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-OVERRUN-001/v0.1.0/README.md) Measure threshold failures and weighted excess for earliest reserve round, separating infeasible scenarios. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ee3b3f4a09f3b7f8c890def6d2e3263bcae0bb50/releases/RE-ATHOS-ORBIT-ESCROW-OVERRUN-001/OrbitEscrowOverrun-v0.1.0.zip).
+**Latest release:** [UniformTailPreferencePortfolio v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEPORTFOLIO-001/v0.1.0/README.md) At fixed question credit three, increasing prepared plans from one to two to three gives clean-answer regret 1, 1/5, then 0. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/46d63424c452b1b29eba7c4ca48b54f205af5523/releases/RE-ATHOS-UNIFORMTAILPREFERENCEPORTFOLIO-001/UniformTailPreferencePortfolio-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowOverrun v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-OVERRUN-001/v0.1.0/README.md) Measure threshold failures and weighted excess for earliest reserve round, separating infeasible scenarios. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ee3b3f4a09f3b7f8c890def6d2e3263bcae0bb50/releases/RE-ATHOS-ORBIT-ESCROW-OVERRUN-001/OrbitEscrowOverrun-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticGapFlag v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICGAPFLAG-001/v0.1.0/README.md) One bit on the first elapsed gap recovers all 76 timing-qualified orders; exact timings at two later positions recover none of the four lost orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb983b1ac5f64d9859614202be923856e164422b/releases/RE-SPACE-ORBITTIEDIAGNOSTICGAPFLAG-001/OrbitTieDiagnosticGapFlag-v0.1.0.zip).
 

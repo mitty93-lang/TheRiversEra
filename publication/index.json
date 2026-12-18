@@ -6395,6 +6395,21 @@
       "sha256": "a6e48ad8214a39133ff7ba6e9680a22e4752558754298444193f157ae6ac661a",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ee3b3f4a09f3b7f8c890def6d2e3263bcae0bb50/releases/RE-ATHOS-ORBIT-ESCROW-OVERRUN-001/OrbitEscrowOverrun-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEPORTFOLIO-001",
+      "name": "UniformTailPreferencePortfolio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEPORTFOLIO-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEPORTFOLIO-001/UniformTailPreferencePortfolio-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceportfolio/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEPORTFOLIO-001/v0.1.0/README.md",
+      "evidence": "At fixed question credit three, increasing prepared plans from one to two to three gives clean-answer regret 1, 1/5, then 0.",
+      "tests": 2,
+      "artifact_commit": "46d63424c452b1b29eba7c4ca48b54f205af5523",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/46d63424c452b1b29eba7c4ca48b54f205af5523/releases/RE-ATHOS-UNIFORMTAILPREFERENCEPORTFOLIO-001/UniformTailPreferencePortfolio-v0.1.0.zip",
+      "sha256": "29a07052dfda87eb2102037ddb194f088bb35ee3d42274a7674092971b483f2b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
