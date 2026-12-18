@@ -1,0 +1,7 @@
+test_literal (test_multifrontier.Oracle.test_literal) ... 144 profiles with 207 labeled trees each
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.550s
+
+OK
