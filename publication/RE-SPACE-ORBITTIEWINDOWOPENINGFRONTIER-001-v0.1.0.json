@@ -1,0 +1,29 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001",
+  "name": "OrbitTieWindowOpeningFrontier",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/OrbitTieWindowOpeningFrontier-v0.1.0.zip",
+  "project_page": "projects/orbittiewindowopeningfrontier/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/v0.1.0/README.md",
+  "evidence": "Find the nondominated cost of opening maintenance windows and the worst average reading bill.",
+  "tests": 1,
+  "artifact_commit": "cc19af8ab96bd9520b85111d2c3e0ad995974bce",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc19af8ab96bd9520b85111d2c3e0ad995974bce/releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/OrbitTieWindowOpeningFrontier-v0.1.0.zip",
+  "sha256": "e88efb28ce4edf0a8f5697830fc99c8f57e30438214ad0fb29353a8e88566dd3",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 4772,
+  "scheduled_for": "2026-12-18T04:50:00Z",
+  "qualification_cases": 90,
+  "literal_sequences": 3825,
+  "worked": [
+    [
+      0,
+      8
+    ],
+    [
+      3,
+      7
+    ]
+  ]
+}

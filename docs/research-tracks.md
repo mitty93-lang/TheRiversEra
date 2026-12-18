@@ -328,3 +328,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieMaintenanceWindows](../projects/orbittiemaintenancewindows/README.md): Find the exact cyclic campaign with boundary-specific permitted transitions.
 
 - [UniformTailMultiProfileGraceFrontier](../projects/uniformtailmultiprofilegracefrontier/README.md): Find the exact reserve, regret and tag-price frontier across multiple deadline profiles.
+
+- [OrbitTieWindowOpeningFrontier](../projects/orbittiewindowopeningfrontier/README.md): Find the nondominated cost of opening maintenance windows and the worst average reading bill.

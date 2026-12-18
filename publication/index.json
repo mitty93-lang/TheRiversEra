@@ -5735,6 +5735,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6ce35a2b2b02f88c8239f7439a16497a5331a816/releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/UniformTailMultiProfileGraceFrontier-v0.1.0.zip",
       "sha256": "bf7bdd36cad2017fd7bb03a9f02fffec4c7378cd74ae2c6689b08b8f94c4238b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001",
+      "name": "OrbitTieWindowOpeningFrontier",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/OrbitTieWindowOpeningFrontier-v0.1.0.zip",
+      "project_page": "projects/orbittiewindowopeningfrontier/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/v0.1.0/README.md",
+      "evidence": "Find the nondominated cost of opening maintenance windows and the worst average reading bill.",
+      "tests": 1,
+      "artifact_commit": "cc19af8ab96bd9520b85111d2c3e0ad995974bce",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc19af8ab96bd9520b85111d2c3e0ad995974bce/releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/OrbitTieWindowOpeningFrontier-v0.1.0.zip",
+      "sha256": "e88efb28ce4edf0a8f5697830fc99c8f57e30438214ad0fb29353a8e88566dd3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
