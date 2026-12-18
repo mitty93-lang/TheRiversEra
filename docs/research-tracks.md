@@ -332,3 +332,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieWindowOpeningFrontier](../projects/orbittiewindowopeningfrontier/README.md): Find the nondominated cost of opening maintenance windows and the worst average reading bill.
 
 - [UniformTailGraceCoverage](../projects/uniformtailgracecoverage/README.md): Optimize the number of complete deadline profiles covered by a fixed reserve versus expected tag price.
+
+- [OrbitTieSharedWindowPermits](../projects/orbittiesharedwindowpermits/README.md): Compute upfront spend versus worst reading cost when window permits are shared across calendars.

@@ -5780,6 +5780,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cc500e0aa0dbc714f540c1a7f7beec8dc0eabcb/releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/UniformTailGraceCoverage-v0.1.0.zip",
       "sha256": "601cb545afdc457faced638369e682b4881472ffb61fa11986c0266cb66e2b52",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001",
+      "name": "OrbitTieSharedWindowPermits",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/OrbitTieSharedWindowPermits-v0.1.0.zip",
+      "project_page": "projects/orbittiesharedwindowpermits/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/v0.1.0/README.md",
+      "evidence": "Compute upfront spend versus worst reading cost when window permits are shared across calendars.",
+      "tests": 1,
+      "artifact_commit": "a213ae82619f05956f3bf30f8051e22dc1700a8b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a213ae82619f05956f3bf30f8051e22dc1700a8b/releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/OrbitTieSharedWindowPermits-v0.1.0.zip",
+      "sha256": "4495d4b48f5cd8f4aa139c777db60255610803ac820ee999ef9931682294c4f9",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

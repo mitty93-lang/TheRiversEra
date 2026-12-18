@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailGraceCoverage v0.1.0](releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/v0.1.0/README.md) Optimize the number of complete deadline profiles covered by a fixed reserve versus expected tag price. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cc500e0aa0dbc714f540c1a7f7beec8dc0eabcb/releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/UniformTailGraceCoverage-v0.1.0.zip).
+**Latest release:** [OrbitTieSharedWindowPermits v0.1.0](releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/v0.1.0/README.md) Compute upfront spend versus worst reading cost when window permits are shared across calendars. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a213ae82619f05956f3bf30f8051e22dc1700a8b/releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/OrbitTieSharedWindowPermits-v0.1.0.zip).
+
+**Previous release:** [UniformTailGraceCoverage v0.1.0](releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/v0.1.0/README.md) Optimize the number of complete deadline profiles covered by a fixed reserve versus expected tag price. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cc500e0aa0dbc714f540c1a7f7beec8dc0eabcb/releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/UniformTailGraceCoverage-v0.1.0.zip).
 
 **Previous release:** [OrbitCaseRates v0.1.0](releases/RE-ATHOS-ORBIT-CASE-RATES-001/v0.1.0/README.md) Find the minimum number of reserve rounds for outage budgets with unequal or frozen increases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6927602f090496999a62a5e296d236a21ae416ba/releases/RE-ATHOS-ORBIT-CASE-RATES-001/OrbitCaseRates-v0.1.0.zip).
 
