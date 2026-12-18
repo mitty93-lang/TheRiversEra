@@ -1,0 +1,7 @@
+test_literal (test_imperfect_verification.Exact.test_literal) ... 160 complete literal policy cases
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.009s
+
+OK

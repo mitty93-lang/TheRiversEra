@@ -1,0 +1,39 @@
+{
+  "no_check": [
+    8,
+    [
+      [
+        8,
+        false,
+        [
+          1
+        ]
+      ]
+    ]
+  ],
+  "disjoint_secondary": [
+    "6",
+    [
+      [
+        "6",
+        true,
+        [
+          0,
+          2
+        ]
+      ]
+    ]
+  ],
+  "overlapping_secondary": [
+    8,
+    [
+      [
+        8,
+        false,
+        [
+          1
+        ]
+      ]
+    ]
+  ]
+}
