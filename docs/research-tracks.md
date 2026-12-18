@@ -322,3 +322,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailRobustGrace](../projects/uniformtailrobustgrace/README.md): Measure exact pooled tag grace across whole joint deadline profiles.
 
 - [OrbitTieDirectedSwitchPrice](../projects/orbittiedirectedswitchprice/README.md): Price directed schedule changes including the closing seam.
+
+- [UniformTailGraceRegret](../projects/uniformtailgraceregret/README.md): Distinguish worst absolute grace from excess grace relative to each deadline profile's optimum.

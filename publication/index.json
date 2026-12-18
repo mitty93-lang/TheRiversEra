@@ -5690,6 +5690,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/03575f5c265b48e74cb31754c059af3d3d5482e6/releases/RE-SPACE-ORBITTIEDIRECTEDSWITCHPRICE-001/OrbitTieDirectedSwitchPrice-v0.1.0.zip",
       "sha256": "ec3d15b1f59175241f345d47a54a11be5944d83e2ffb2bfff254555ef43defe0",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILGRACEREGRET-001",
+      "name": "UniformTailGraceRegret",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILGRACEREGRET-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILGRACEREGRET-001/UniformTailGraceRegret-v0.1.0.zip",
+      "project_page": "projects/uniformtailgraceregret/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILGRACEREGRET-001/v0.1.0/README.md",
+      "evidence": "Distinguish worst absolute grace from excess grace relative to each deadline profile's optimum.",
+      "tests": 1,
+      "artifact_commit": "f94d7df74609a4f89cc9f35a4cf390f03713a191",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f94d7df74609a4f89cc9f35a4cf390f03713a191/releases/RE-ATHOS-UNIFORMTAILGRACEREGRET-001/UniformTailGraceRegret-v0.1.0.zip",
+      "sha256": "99aa38a7d21b16e3cfa47513002d97a7b550dae7cb554ba72196afdb1e6b9b88",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
