@@ -6380,6 +6380,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb983b1ac5f64d9859614202be923856e164422b/releases/RE-SPACE-ORBITTIEDIAGNOSTICGAPFLAG-001/OrbitTieDiagnosticGapFlag-v0.1.0.zip",
       "sha256": "b439dfc7ebcac10118425d8ff57ed804af868e0ee18fc43d46707cbadd244043",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-OVERRUN-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowOverrun",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-OVERRUN-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-OVERRUN-001/OrbitEscrowOverrun-v0.1.0.zip",
+      "project_page": "projects/orbitescrowoverrun/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-OVERRUN-001/v0.1.0/README.md",
+      "evidence": "Measure threshold failures and weighted excess for earliest reserve round, separating infeasible scenarios.",
+      "tests": 4,
+      "artifact_commit": "ee3b3f4a09f3b7f8c890def6d2e3263bcae0bb50",
+      "sha256": "a6e48ad8214a39133ff7ba6e9680a22e4752558754298444193f157ae6ac661a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ee3b3f4a09f3b7f8c890def6d2e3263bcae0bb50/releases/RE-ATHOS-ORBIT-ESCROW-OVERRUN-001/OrbitEscrowOverrun-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
