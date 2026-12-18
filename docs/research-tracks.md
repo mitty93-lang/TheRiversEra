@@ -350,3 +350,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailNestedStratumMass](../projects/uniformtailnestedstratummass/README.md): Compute exact guaranteed covered probability under a hierarchy of nested stratum bounds.
 
 - [OrbitTieCalendarVerification](../projects/orbittiecalendarverification/README.md): Measure when paying for exact calendar verification beats dispatch under an ambiguous report.
+
+- [UniformTailCrossingProfileBounds](../projects/uniformtailcrossingprofilebounds/README.md): Compute guaranteed covered mass with crossing deadline-profile probability bounds.

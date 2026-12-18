@@ -1,0 +1,105 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILCROSSINGPROFILEBOUNDS-001",
+  "name": "UniformTailCrossingProfileBounds",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILCROSSINGPROFILEBOUNDS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILCROSSINGPROFILEBOUNDS-001/UniformTailCrossingProfileBounds-v0.1.0.zip",
+  "project_page": "projects/uniformtailcrossingprofilebounds/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILCROSSINGPROFILEBOUNDS-001/v0.1.0/README.md",
+  "evidence": "Compute guaranteed covered mass with crossing deadline-profile probability bounds.",
+  "tests": 1,
+  "artifact_commit": "27c30cd6c47cfa67c5d7597ce9e1f7bf17a17d64",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27c30cd6c47cfa67c5d7597ce9e1f7bf17a17d64/releases/RE-ATHOS-UNIFORMTAILCROSSINGPROFILEBOUNDS-001/UniformTailCrossingProfileBounds-v0.1.0.zip",
+  "sha256": "cbd3204f32ddfd8a9889a8697b72dad81281dd27a27bb7e9ce2bde6d75ff886f",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 6811,
+  "scheduled_for": "2026-12-18T07:40:07Z",
+  "qualification_cases": 48,
+  "literal_trees_per_case": 207,
+  "worked": [
+    [
+      "7/10",
+      "50/11",
+      [
+        [
+          15,
+          1,
+          1,
+          4
+        ],
+        [
+          "001",
+          "01",
+          "000",
+          "1"
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    ],
+    [
+      "3/5",
+      "36/11",
+      [
+        [
+          15,
+          3,
+          0,
+          1
+        ],
+        [
+          "000",
+          "1",
+          "01",
+          "001"
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    [
+      "1/2",
+      "30/11",
+      [
+        [
+          16,
+          4,
+          1,
+          2
+        ],
+        [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    [
+      0,
+      "26/11",
+      [
+        [
+          19,
+          5,
+          5,
+          5
+        ],
+        [
+          "0",
+          "101",
+          "100",
+          "11"
+        ],
+        []
+      ]
+    ]
+  ]
+}
