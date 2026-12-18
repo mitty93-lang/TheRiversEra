@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPreferenceQuestion v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001/v0.1.0/README.md) One optimized yes/no preference threshold at rare-tail weight 13/33 cuts exact worst robust regret from 2 to 6/11 in the worked example. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ef9d15f22eefd80452e20dd5f3d5d389c548fc6/releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001/UniformTailPreferenceQuestion-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticRecallService v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLSERVICE-001/v0.1.0/README.md) Timed recall must finish before expiry: a two-tick service duration lowers first-gap feasibility from 348 to 56 of 720 fixed orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/535cafb0a43a294cd52cfc246a42e1a35ebb9772/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLSERVICE-001/OrbitTieDiagnosticRecallService-v0.1.0.zip).
+
+**Previous release:** [UniformTailPreferenceQuestion v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001/v0.1.0/README.md) One optimized yes/no preference threshold at rare-tail weight 13/33 cuts exact worst robust regret from 2 to 6/11 in the worked example. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ef9d15f22eefd80452e20dd5f3d5d389c548fc6/releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001/UniformTailPreferenceQuestion-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticCalendarGaps v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICCALENDARGAPS-001/v0.1.0/README.md) Equal total elapsed time is not enough: moving one long observation gap changes the number of viable fixed orders from 36 to 348 of 720. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7c07599f06468f052dabddae85d0b094f9652d36/releases/RE-SPACE-ORBITTIEDIAGNOSTICCALENDARGAPS-001/OrbitTieDiagnosticCalendarGaps-v0.1.0.zip).
 

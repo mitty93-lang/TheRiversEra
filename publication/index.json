@@ -6275,6 +6275,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ef9d15f22eefd80452e20dd5f3d5d389c548fc6/releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001/UniformTailPreferenceQuestion-v0.1.0.zip",
       "sha256": "b6fab5e1ffd488e0f8a5b9d5c2d8e79da80051b69f8e6dcea62977c196381980",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICRECALLSERVICE-001",
+      "name": "OrbitTieDiagnosticRecallService",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLSERVICE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLSERVICE-001/OrbitTieDiagnosticRecallService-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticrecallservice/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLSERVICE-001/v0.1.0/README.md",
+      "evidence": "Timed recall must finish before expiry: a two-tick service duration lowers first-gap feasibility from 348 to 56 of 720 fixed orders.",
+      "tests": 4,
+      "artifact_commit": "535cafb0a43a294cd52cfc246a42e1a35ebb9772",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/535cafb0a43a294cd52cfc246a42e1a35ebb9772/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLSERVICE-001/OrbitTieDiagnosticRecallService-v0.1.0.zip",
+      "sha256": "79a37ba469c6114d851beb45e34aea8527678d36d7d0f92423d9085181542c0d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
