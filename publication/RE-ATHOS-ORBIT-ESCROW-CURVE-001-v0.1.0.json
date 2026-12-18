@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-CURVE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowCurve",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-CURVE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-CURVE-001/OrbitEscrowCurve-v0.1.0.zip",
+  "project_page": "projects/orbitescrowcurve/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-CURVE-001/v0.1.0/README.md",
+  "evidence": "Find every advance funding threshold that changes the optimal delayed outage reserve plans.",
+  "tests": 4,
+  "artifact_commit": "486e959cc899b46808cc2eddd9a4753b13fab2d3",
+  "sha256": "1a5d74ab8328a582f63dd36de1d85d6b6d4d1dd0233cfb673c7ae6dc401fd1ae",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486e959cc899b46808cc2eddd9a4753b13fab2d3/releases/RE-ATHOS-ORBIT-ESCROW-CURVE-001/OrbitEscrowCurve-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 45674
+}
