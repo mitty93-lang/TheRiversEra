@@ -5675,6 +5675,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61c3012a9dcd65fb35f8478b515cdac978c6792b/releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/UniformTailRobustGrace-v0.1.0.zip",
       "sha256": "20d977443c267f18da0d15574be0b0dd822014121b43283ff5af19019c74c9ba",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIRECTEDSWITCHPRICE-001",
+      "name": "OrbitTieDirectedSwitchPrice",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIRECTEDSWITCHPRICE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIRECTEDSWITCHPRICE-001/OrbitTieDirectedSwitchPrice-v0.1.0.zip",
+      "project_page": "projects/orbittiedirectedswitchprice/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIRECTEDSWITCHPRICE-001/v0.1.0/README.md",
+      "evidence": "Price directed schedule changes including the closing seam.",
+      "tests": 1,
+      "artifact_commit": "03575f5c265b48e74cb31754c059af3d3d5482e6",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/03575f5c265b48e74cb31754c059af3d3d5482e6/releases/RE-SPACE-ORBITTIEDIRECTEDSWITCHPRICE-001/OrbitTieDirectedSwitchPrice-v0.1.0.zip",
+      "sha256": "ec3d15b1f59175241f345d47a54a11be5944d83e2ffb2bfff254555ef43defe0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailRobustGrace v0.1.0](releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/v0.1.0/README.md) Measure exact pooled tag grace across whole joint deadline profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61c3012a9dcd65fb35f8478b515cdac978c6792b/releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/UniformTailRobustGrace-v0.1.0.zip).
+**Latest release:** [OrbitTieDirectedSwitchPrice v0.1.0](releases/RE-SPACE-ORBITTIEDIRECTEDSWITCHPRICE-001/v0.1.0/README.md) Price directed schedule changes including the closing seam. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/03575f5c265b48e74cb31754c059af3d3d5482e6/releases/RE-SPACE-ORBITTIEDIRECTEDSWITCHPRICE-001/OrbitTieDirectedSwitchPrice-v0.1.0.zip).
+
+**Previous release:** [UniformTailRobustGrace v0.1.0](releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/v0.1.0/README.md) Measure exact pooled tag grace across whole joint deadline profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61c3012a9dcd65fb35f8478b515cdac978c6792b/releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/UniformTailRobustGrace-v0.1.0.zip).
 
 **Previous release:** [OrbitTieCyclicChangeBudget v0.1.0](releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/v0.1.0/README.md) Optimize fixed two-world repeated monitoring with an explicit closing schedule change. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73a7808e1974a0e8a4ba3d66b2429d167690be9f/releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/OrbitTieCyclicChangeBudget-v0.1.0.zip).
 
