@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticRecallBudget v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/v0.1.0/README.md) With a three-check cap, recalling one passed diagnostic makes 408 of 720 fixed orders succeed; a second makes all 720 succeed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afef437d3b109fd64270210f527f1c9c55c98af9/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/OrbitTieDiagnosticRecallBudget-v0.1.0.zip).
+**Latest release:** [UniformTailWeightSwitch v0.1.0](releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/v0.1.0/README.md) Exact tail-weight sensitivity map: the steady plan overtakes the spiky plan when weight on the worst fifth exceeds 1/6. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/228c4956517f16cb3696da92b1a47dab6dc8dac1/releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/UniformTailWeightSwitch-v0.1.0.zip).
+
+**Previous release:** [OrbitTieDiagnosticRecallBudget v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/v0.1.0/README.md) With a three-check cap, recalling one passed diagnostic makes 408 of 720 fixed orders succeed; a second makes all 720 succeed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afef437d3b109fd64270210f527f1c9c55c98af9/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/OrbitTieDiagnosticRecallBudget-v0.1.0.zip).
 
 **Previous release:** [UniformTailPreferenceEnvelope v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEENVELOPE-001/v0.1.0/README.md) Exact benchmark-relative tail risk for uncertain severity weights: at price 36/11 the shared-law score rises from 24/5 to 123/25. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b42bf3f010e03c9b5217f018b369488c87abc87/releases/RE-ATHOS-UNIFORMTAILPREFERENCEENVELOPE-001/UniformTailPreferenceEnvelope-v0.1.0.zip).
 

@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001",
+  "name": "UniformTailWeightSwitch",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/UniformTailWeightSwitch-v0.1.0.zip",
+  "project_page": "projects/uniformtailweightswitch/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/v0.1.0/README.md",
+  "evidence": "Exact tail-weight sensitivity map: the steady plan overtakes the spiky plan when weight on the worst fifth exceeds 1/6.",
+  "tests": 2,
+  "artifact_commit": "228c4956517f16cb3696da92b1a47dab6dc8dac1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/228c4956517f16cb3696da92b1a47dab6dc8dac1/releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/UniformTailWeightSwitch-v0.1.0.zip",
+  "sha256": "97bcb7c59b4a819edfba831b552882329cd60294073956aa503f65d9ac09b1b8",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
