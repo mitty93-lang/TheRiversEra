@@ -1,0 +1,7 @@
+test_grid (test_nested_mass.Oracle.test_grid) ... 48 207 literal model profiles and trees each
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.368s
+
+OK
