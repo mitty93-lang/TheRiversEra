@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-MASS-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowMass",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/OrbitEscrowMass-v0.1.0.zip",
+  "project_page": "projects/orbitescrowmass/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/v0.1.0/README.md",
+  "evidence": "Calculate reserve round distributions for each disruption budget under uncertain advance funding.",
+  "tests": 4,
+  "artifact_commit": "5b896a1c3957b99941be7fca5d20cbf508ea3bff",
+  "sha256": "fe54656a5910b129becf0ef9e7966a78175f313846b3f9e57601abe1d77e22d7",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b896a1c3957b99941be7fca5d20cbf508ea3bff/releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/OrbitEscrowMass-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 47723
+}

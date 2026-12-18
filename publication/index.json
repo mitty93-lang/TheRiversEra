@@ -6080,6 +6080,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73a880eb896ed6971288bb0d8657bf0f550b56a3/releases/RE-ATHOS-UNIFORMTAILSHAREDTAILSPECTRUM-001/UniformTailSharedTailSpectrum-v0.1.0.zip",
       "sha256": "3d909f4c8e7225d62311740990bb640689d874b64c458204fe8629a06aff0907",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-MASS-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowMass",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/OrbitEscrowMass-v0.1.0.zip",
+      "project_page": "projects/orbitescrowmass/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/v0.1.0/README.md",
+      "evidence": "Calculate reserve round distributions for each disruption budget under uncertain advance funding.",
+      "tests": 4,
+      "artifact_commit": "5b896a1c3957b99941be7fca5d20cbf508ea3bff",
+      "sha256": "fe54656a5910b129becf0ef9e7966a78175f313846b3f9e57601abe1d77e22d7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b896a1c3957b99941be7fca5d20cbf508ea3bff/releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/OrbitEscrowMass-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
