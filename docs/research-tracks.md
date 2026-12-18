@@ -338,3 +338,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailGuaranteedProfileMass](../projects/uniformtailguaranteedprofilemass/README.md): Compute minimum covered probability over all distributions satisfying supplied deadline-profile bounds.
 
 - [OrbitTieCalendarCommitment](../projects/orbittiecalendarcommitment/README.md): Measure the value of calendar information after upfront purchase of shared permissions.
+
+- [UniformTailStratifiedProfileMass](../projects/uniformtailstratifiedprofilemass/README.md): Compute exact guaranteed covered probability when disjoint deadline-profile strata have specified total masses.

@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitCaseDelay v0.1.0](releases/RE-ATHOS-ORBIT-CASE-DELAY-001/v0.1.0/README.md) Compute the earliest feasible reserve round when funding starts at different times across outage scenarios. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98ed86e3ed6e4047a13a2f4e2f39eb5c6aeec96c/releases/RE-ATHOS-ORBIT-CASE-DELAY-001/OrbitCaseDelay-v0.1.0.zip).
+**Latest release:** [UniformTailStratifiedProfileMass v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTRATIFIEDPROFILEMASS-001/v0.1.0/README.md) Compute exact guaranteed covered probability when disjoint deadline-profile strata have specified total masses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6f4ca71e04c4c6be19c3fa97de131802e660407e/releases/RE-ATHOS-UNIFORMTAILSTRATIFIEDPROFILEMASS-001/UniformTailStratifiedProfileMass-v0.1.0.zip).
+
+**Previous release:** [OrbitCaseDelay v0.1.0](releases/RE-ATHOS-ORBIT-CASE-DELAY-001/v0.1.0/README.md) Compute the earliest feasible reserve round when funding starts at different times across outage scenarios. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98ed86e3ed6e4047a13a2f4e2f39eb5c6aeec96c/releases/RE-ATHOS-ORBIT-CASE-DELAY-001/OrbitCaseDelay-v0.1.0.zip).
 
 **Previous release:** [OrbitTieCalendarCommitment v0.1.0](releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/v0.1.0/README.md) Measure the value of calendar information after upfront purchase of shared permissions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ab94b2f7410740407b07760aee2b714322101ca1/releases/RE-SPACE-ORBITTIECALENDARCOMMITMENT-001/OrbitTieCalendarCommitment-v0.1.0.zip).
 
