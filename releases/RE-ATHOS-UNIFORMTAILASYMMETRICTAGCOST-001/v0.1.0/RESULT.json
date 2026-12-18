@@ -1,0 +1,42 @@
+{
+  "worked": {
+    "feasible": true,
+    "expected_symbol_cost": [
+      13,
+      11
+    ],
+    "full_reporting_cost": [
+      26,
+      11
+    ],
+    "tags": [
+      {
+        "prefix": "0",
+        "states": [
+          0,
+          1,
+          2
+        ],
+        "max_list": 3,
+        "worst_receipt": [
+          "",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "prefix": "1",
+        "states": [
+          3
+        ],
+        "max_list": 3,
+        "worst_receipt": [
+          "",
+          "0",
+          "01"
+        ]
+      }
+    ]
+  }
+}
