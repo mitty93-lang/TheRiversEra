@@ -6500,6 +6500,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b7edcb4811d6786efea6b2b700ae5f4c51300bca/releases/RE-ATHOS-UNIFORMTAILPREFERENCEEXCHANGE-001/UniformTailPreferenceExchange-v0.1.0.zip",
       "sha256": "2f9c11ab4f28768444a45016dcea6cb87435cf4c6b27142ef2e7431054ff2ed4",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICUNIFORMFLAGMINIMUM-001",
+      "name": "OrbitTieDiagnosticUniformFlagMinimum",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICUNIFORMFLAGMINIMUM-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICUNIFORMFLAGMINIMUM-001/OrbitTieDiagnosticUniformFlagMinimum-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticuniformflagminimum/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICUNIFORMFLAGMINIMUM-001/v0.1.0/README.md",
+      "evidence": "For joint timing faults, shared threshold 2 needs exactly four flags; threshold 3 needs five; the remaining positive integer threshold classes cannot recover all 76 informed orders.",
+      "tests": 4,
+      "artifact_commit": "d90b695ddec6179cfd91d540a2c8da7641bae5ec",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d90b695ddec6179cfd91d540a2c8da7641bae5ec/releases/RE-SPACE-ORBITTIEDIAGNOSTICUNIFORMFLAGMINIMUM-001/OrbitTieDiagnosticUniformFlagMinimum-v0.1.0.zip",
+      "sha256": "d1e34b2bdd01b18d2cc1531b8e80c7d8eb1f1f29b6b5926b443df28be8faae65",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
