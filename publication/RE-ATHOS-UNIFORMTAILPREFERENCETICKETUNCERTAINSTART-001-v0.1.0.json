@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001",
+  "name": "UniformTailPreferenceTicketUncertainStart",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001/UniformTailPreferenceTicketUncertainStart-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferenceticketuncertainstart/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001/v0.1.0/README.md",
+  "evidence": "At 30% with three quote regions, one extra launch ticket allows nominal start 15 but uncertainty of up to two extra requires 18.",
+  "tests": 2,
+  "artifact_commit": "33fc7b6c69ea2445e34e474f87b5b079bc21cb1c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/33fc7b6c69ea2445e34e474f87b5b079bc21cb1c/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001/UniformTailPreferenceTicketUncertainStart-v0.1.0.zip",
+  "sha256": "7cec94dfedb761a80835225b7d2f4dc9bb91bff26292662ad83a8a6f764d830f",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
