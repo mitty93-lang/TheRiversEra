@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001",
+  "name": "UniformTailFailureTagDeadlines",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/UniformTailFailureTagDeadlines-v0.1.0.zip",
+  "project_page": "projects/uniformtailfailuretagdeadlines/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/v0.1.0/README.md",
+  "evidence": "Optimize unequal-price failure tags under state-specific deadlines and exact receipt shortlists.",
+  "tests": 2,
+  "artifact_commit": "98ed7bb0161bbb858eb3dd2bb01229a360a891ef",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98ed7bb0161bbb858eb3dd2bb01229a360a891ef/releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/UniformTailFailureTagDeadlines-v0.1.0.zip",
+  "sha256": "dcc60e4b71e347497238705e47c2888ad6b1d8b858e9b00ec1070c510c1fc3eb",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-18T02:40:07Z",
+  "archive_bytes": 6754,
+  "expected_parent": "38ecd03a40b93060be3804d78fa3a53168b61944",
+  "literal_model_profiles": 108,
+  "tree_profile_pairs": 22356,
+  "worked_at_shortlist_two": [
+    "26/11",
+    "36/11",
+    null
+  ],
+  "predecessor": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ebb45ac43323ff3088a66775988335978e49b3f0/releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/UniformTailTagPriceCeiling-v0.1.0.zip"
+}

@@ -5600,6 +5600,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc756079d19ea8794c5c3774b38864904f48caef/releases/RE-SPACE-ORBITTIETWOWORLDMIX-001/OrbitTieTwoWorldMix-v0.1.0.zip",
       "sha256": "3fdd797879ceed5d4d89120b142da5c57ebb576a275623b080e81b743f576bf5",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001",
+      "name": "UniformTailFailureTagDeadlines",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/UniformTailFailureTagDeadlines-v0.1.0.zip",
+      "project_page": "projects/uniformtailfailuretagdeadlines/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/v0.1.0/README.md",
+      "evidence": "Optimize unequal-price failure tags under state-specific deadlines and exact receipt shortlists.",
+      "tests": 2,
+      "artifact_commit": "98ed7bb0161bbb858eb3dd2bb01229a360a891ef",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98ed7bb0161bbb858eb3dd2bb01229a360a891ef/releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/UniformTailFailureTagDeadlines-v0.1.0.zip",
+      "sha256": "dcc60e4b71e347497238705e47c2888ad6b1d8b858e9b00ec1070c510c1fc3eb",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
