@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICRECALLTELEMETRY-001",
+  "name": "OrbitTieDiagnosticRecallTelemetry",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLTELEMETRY-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLTELEMETRY-001/OrbitTieDiagnosticRecallTelemetry-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticrecalltelemetry/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLTELEMETRY-001/v0.1.0/README.md",
+  "evidence": "In the frozen stress workload, speeding diagnostic 4 raises viable orders from 40 to 48 at expiry six, while robust timing flags matter at expiry seven but not six.",
+  "tests": 4,
+  "artifact_commit": "0cedf50bc33d2dcd5e504aabac9e64f6c11a25cd",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0cedf50bc33d2dcd5e504aabac9e64f6c11a25cd/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLTELEMETRY-001/OrbitTieDiagnosticRecallTelemetry-v0.1.0.zip",
+  "sha256": "6535bc2579ad3be9fb785759f93c2b69770d84f52ade9b145b68c3e0b8d373c6",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
