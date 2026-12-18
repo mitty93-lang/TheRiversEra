@@ -5540,6 +5540,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/53091fb3f17675d2c4a4a560d3b22d7cd40afad4/releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/OrbitTieJointPriceRegret-v0.1.0.zip",
       "sha256": "4b1f77a8e16a23c40260fd19713ea73e785c338612fff6b5f5bdc5cb128210b3",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILASYMMETRICTAGCOST-001",
+      "name": "UniformTailAsymmetricTagCost",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILASYMMETRICTAGCOST-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILASYMMETRICTAGCOST-001/UniformTailAsymmetricTagCost-v0.1.0.zip",
+      "project_page": "projects/uniformtailasymmetrictagcost/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILASYMMETRICTAGCOST-001/v0.1.0/README.md",
+      "evidence": "Optimizes failure-state prefix tags when 0 and 1 have unequal costs, under a hard shortlist cap.",
+      "tests": 2,
+      "artifact_commit": "0bb876ddca6603da568f28bd7d79dbb99cd43774",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0bb876ddca6603da568f28bd7d79dbb99cd43774/releases/RE-ATHOS-UNIFORMTAILASYMMETRICTAGCOST-001/UniformTailAsymmetricTagCost-v0.1.0.zip",
+      "sha256": "d33030e1dd7830f27a6ac79bb0fcd4572591ad7865aa35b25ff92a5e17096cd6",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

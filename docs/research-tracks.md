@@ -287,6 +287,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitTieJointPriceRegret](../projects/orbittiejointpriceregret/README.md) extends joint-price monitoring to a separate exact regret objective with certified scenario-specific floors.
 
+[UniformTailAsymmetricTagCost](../projects/uniformtailasymmetrictagcost/README.md) extends the prefix-tag budget with ordered tree optimization for unequal symbol costs.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
