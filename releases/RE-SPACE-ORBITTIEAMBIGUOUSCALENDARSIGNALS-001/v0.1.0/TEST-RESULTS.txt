@@ -1,0 +1,7 @@
+test_oracle (test_ambiguous_signals.Exact.test_oracle) ... 6240 literal sequences under permit selections; 72 cases
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.032s
+
+OK

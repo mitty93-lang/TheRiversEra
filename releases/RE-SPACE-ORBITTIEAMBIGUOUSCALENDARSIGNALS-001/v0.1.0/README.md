@@ -1,0 +1,8 @@
+# OrbitTieAmbiguousCalendarSignals v0.1.0
+CalendarSignals assumed the possible observed calendar reports formed a partition. Real diagnostic reports may be ambiguous in overlapping ways: calendar B could yield either report, each of which is also compatible with a different neighbor. This release buys permits before any report and requires a valid cyclic response for every compatible calendar-report pair. No probability of misclassification is assumed.
+
+For each fixed permit purchase, retain only the permitted edges. For each report's candidate set, find the robust common schedule for that report, including the closing edge. Reports may share calendars, but their responses are distinct and are coupled only by the common permit purchase. Hence the worst of the separately minimized response costs is both a lower bound and attainable. Compare all permit subsets to obtain the exact nondominated spend/bill frontier.
+
+Worked one-run example: calendars A, B and C bill the paid modes X/Y/Z at (3,8,9), (5,5,9), (9,8,3). A free mode costs 10, and all other modes share one permit costing 2. Exact reports give worst bill 5. Overlapping reports {A,B} and {B,C} give 8: the first allows X at 5, but the second needs Y at 8. This equals the no-report optimum here, despite the diagnostic reports ruling out one calendar each. Do not use disjoint-set reasoning to claim value from overlap.
+
+Run python -B -m unittest -v test_ambiguous_signals.py. The separate literal oracle checks 72 cases by enumerating allowed permit subsets and every whole cyclic sequence for each reported candidate set. MIT; unchanged earlier core scheduling modules included. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
