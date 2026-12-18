@@ -6710,6 +6710,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ee8cf5f93b5ed7fb41c14084b95e701ac41f3ae2/releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDSHORTENING-001/OrbitTieDiagnosticForwardShortening-v0.1.0.zip",
       "sha256": "af57d499282052c80e2882a316285bb5ddf7f071a612f1660d159a25f1aa29ef",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETSTRIDE-001",
+      "name": "UniformTailPreferenceTicketStride",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETSTRIDE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETSTRIDE-001/UniformTailPreferenceTicketStride-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceticketstride/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETSTRIDE-001/v0.1.0/README.md",
+      "evidence": "From budget 13, batches of three guarantee 4/13 confidence across all aligned sizes, whereas unrestricted 13–16 falls to 2/7.",
+      "tests": 2,
+      "artifact_commit": "d8444294596be1c4e9b6e4706152db4922aad75d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d8444294596be1c4e9b6e4706152db4922aad75d/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETSTRIDE-001/UniformTailPreferenceTicketStride-v0.1.0.zip",
+      "sha256": "acf6820bc94298cbd54e1101885806dbfbd4f8bba193c494226e2f471676bd05",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
