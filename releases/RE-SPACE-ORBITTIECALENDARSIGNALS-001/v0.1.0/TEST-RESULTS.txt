@@ -1,0 +1,6 @@
+7488 literal sequences under permit selections; 72 cases
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.032s
+
+OK

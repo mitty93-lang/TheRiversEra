@@ -1,0 +1,8 @@
+# OrbitTieCalendarSignals v0.1.0
+CalendarCommitment contrasted no calendar information with perfect information before monitoring is scheduled. This follow-up models a partial signal: the operator learns which class of calendars will apply, not the exact calendar. Buy one set of durable permits before the signal and then commit to one cyclic schedule per observed class.
+
+For any fixed purchase, remove every transition whose permits were not purchased. Within each class retain only transitions legal for every member, including the closing edge. The commitment solver finds the best class worst bill. As classes have separate schedules and share a fixed permit set, the largest of these minimized class values is the exact robust bill for that purchase. Enumerating permit subsets and pruning dominated spend/bill pairs gives the full frontier. Refining a partition cannot make the optimum worse: reuse a coarse policy on each of its children.
+
+Worked example: three calendars, with paid modes A/B/C and one free mode. The paid mode bills are (3,7,9), (7,3,9), and (9,9,3). The free mode bills 10. Spend 2 once on their shared permit: no signal gives worst bill 9, a signal separating the third calendar gives 7, and exact calendar information gives 3. This is a synthetic value-of-information example, not an outage forecast.
+
+Run python -B -m unittest -v test_calendar_signals.py. The independent oracle enumerates permit subsets and literal cyclic sequences for 72 fixtures and compares all frontiers. MIT; inherited solver modules are preserved byte-for-byte. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
