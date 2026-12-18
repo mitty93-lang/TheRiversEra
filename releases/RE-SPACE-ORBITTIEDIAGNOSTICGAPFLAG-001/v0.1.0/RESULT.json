@@ -1,0 +1,58 @@
+{
+  "orders": 720,
+  "report_columns": [
+    "exact",
+    "gap>=2",
+    "gap>=3",
+    "gap>=4"
+  ],
+  "informed": 76,
+  "blind": 72,
+  "by_position": [
+    [
+      76,
+      76,
+      76,
+      76
+    ],
+    [
+      76,
+      76,
+      72,
+      72
+    ],
+    [
+      76,
+      76,
+      76,
+      76
+    ],
+    [
+      72,
+      72,
+      72,
+      72
+    ],
+    [
+      76,
+      76,
+      76,
+      72
+    ],
+    [
+      72,
+      72,
+      72,
+      72
+    ]
+  ],
+  "independent_control_and_matrix_comparisons": 2620,
+  "first_gap_threshold4_witness": [
+    0,
+    2,
+    5,
+    4,
+    1,
+    3
+  ]
+}
