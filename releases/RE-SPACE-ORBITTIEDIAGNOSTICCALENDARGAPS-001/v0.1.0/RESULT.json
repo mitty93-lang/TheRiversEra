@@ -1,0 +1,19 @@
+{
+  "fixed_orders": 720,
+  "measurements": 3,
+  "recalls": 2,
+  "total_elapsed_ticks": 9,
+  "age_limit_ticks": 4,
+  "short_gap_ticks": 1,
+  "long_gap_ticks": 4,
+  "qualifying_orders": [
+    348,
+    192,
+    36,
+    36,
+    144,
+    288
+  ],
+  "independent_timetable_order_comparisons": 4320,
+  "witness_world_traces": 60
+}
