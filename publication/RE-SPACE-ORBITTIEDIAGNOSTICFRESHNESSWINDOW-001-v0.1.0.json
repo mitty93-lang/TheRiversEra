@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICFRESHNESSWINDOW-001",
+  "name": "OrbitTieDiagnosticFreshnessWindow",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFRESHNESSWINDOW-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFRESHNESSWINDOW-001/OrbitTieDiagnosticFreshnessWindow-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticfreshnesswindow/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFRESHNESSWINDOW-001/v0.1.0/README.md",
+  "evidence": "Three-check exact fixture: with two recalls, extending shelf life from two to six checklist advances grows feasible orders from 56 to all 720.",
+  "tests": 4,
+  "artifact_commit": "7618c6fc1bde342691e34e641325358f35727862",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7618c6fc1bde342691e34e641325358f35727862/releases/RE-SPACE-ORBITTIEDIAGNOSTICFRESHNESSWINDOW-001/OrbitTieDiagnosticFreshnessWindow-v0.1.0.zip",
+  "sha256": "89be7930cdaa46ed8b9f23df7ccdfb86ea5fadc3f9497bcd60794429cc6df8a7",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
