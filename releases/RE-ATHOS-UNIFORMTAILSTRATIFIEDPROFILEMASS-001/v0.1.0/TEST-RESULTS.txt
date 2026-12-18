@@ -1,0 +1,7 @@
+test_literal (test_stratified_mass.Exact.test_literal) ... 96 207 profiles and trees per profile; box-simplex vertices checked independently
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.482s
+
+OK

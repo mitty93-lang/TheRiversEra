@@ -1,0 +1,8 @@
+# UniformTailStratifiedProfileMass v0.1.0
+GuaranteedProfileMass used individual probability intervals only. This release additionally accepts exact totals for a partition of deadline profiles into disjoint strata, such as two operating seasons. It computes the lowest possible total probability of the profiles covered by a given reserve and the exact tradeoff with average tag price. Group totals are model inputs, not empirical estimates.
+
+For any stratum with fixed mass M, the least mass on its covered members is the larger of their lower bounds summed and M minus the upper bounds of its uncovered members summed. Both values are lower bounds and the larger is feasible because sums over bounded coordinates fill their entire intervals. The strata are disjoint, so their individual minima add. Apply this at the completed tag tree; keep the full profile excess vector until then so no local probability decision loses a feasible global codebook. Model validation rejects intersecting or incomplete partitions and impossible totals.
+
+In the prior four-profile reserve-one example, the first two profiles and the last two profiles now each have mass 1/2. The same codebook covers both members of the second stratum, so its guaranteed mass rises from 2/5 to 1/2 at expected tag price 36/11. Other points include 1/10 at 30/11 and zero at 26/11. This improvement comes from stronger supplied information, not a stronger physical channel.
+
+Run python -B -m unittest -v test_stratified_mass.py. Independent literal oracle: 96 cases, 207 labeled trees per case, literal inverse receipts, and Cartesian products of the exact per-stratum vertices. MIT and original notices. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
