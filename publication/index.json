@@ -6440,6 +6440,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ad145ca5b88108bc56c1e6cccb07c916879d735d/releases/RE-ATHOS-UNIFORMTAILPREFERENCETARIFFS-001/UniformTailPreferenceTariffs-v0.1.0.zip",
       "sha256": "2366f37565604ad113e713f1d7f55afe9d3b6a377cb126111c9bed85954cde23",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICHYBRIDFLAGS-001",
+      "name": "OrbitTieDiagnosticHybridFlags",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICHYBRIDFLAGS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICHYBRIDFLAGS-001/OrbitTieDiagnosticHybridFlags-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnostichybridflags/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICHYBRIDFLAGS-001/v0.1.0/README.md",
+      "evidence": "Under one wrong and one missing report, lowering only the second threshold from three to two restores all 76 stress orders instead of 72.",
+      "tests": 4,
+      "artifact_commit": "6417e253b0851a7e03067263aaca29a5d4486078",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6417e253b0851a7e03067263aaca29a5d4486078/releases/RE-SPACE-ORBITTIEDIAGNOSTICHYBRIDFLAGS-001/OrbitTieDiagnosticHybridFlags-v0.1.0.zip",
+      "sha256": "85b569bc1d89a6a3139d283181cbd1232954d01377751415da2a9427fa77cde4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
