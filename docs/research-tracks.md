@@ -368,3 +368,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieDiagnosticSkipValue](../projects/orbittiediagnosticskipvalue/README.md): Measure the value of irreversible free skips in a fixed diagnostic order.
 
 - [UniformTailSharedTailSpectrum](../projects/uniformtailsharedtailspectrum/README.md): Compute a weighted upper-tail risk spectrum under one shared worst-case probability distribution.
+
+- [OrbitTieDiagnosticAdaptivityGap v0.1.0](../releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/v0.1.0/README.md) Exact 10-calendar example: three adaptive diagnostics suffice, while every fixed order with irreversible free skips needs four. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b24799bb4fdbacc6f8bb8a351de59a5bb640fae/releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/OrbitTieDiagnosticAdaptivityGap-v0.1.0.zip).

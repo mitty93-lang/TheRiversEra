@@ -6095,6 +6095,21 @@
       "sha256": "fe54656a5910b129becf0ef9e7966a78175f313846b3f9e57601abe1d77e22d7",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b896a1c3957b99941be7fca5d20cbf508ea3bff/releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/OrbitEscrowMass-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001",
+      "name": "OrbitTieDiagnosticAdaptivityGap",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/OrbitTieDiagnosticAdaptivityGap-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticadaptivitygap/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/v0.1.0/README.md",
+      "evidence": "Exact 10-calendar example: three adaptive diagnostics suffice, while every fixed order with irreversible free skips needs four.",
+      "tests": 2,
+      "artifact_commit": "4b24799bb4fdbacc6f8bb8a351de59a5bb640fae",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b24799bb4fdbacc6f8bb8a351de59a5bb640fae/releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/OrbitTieDiagnosticAdaptivityGap-v0.1.0.zip",
+      "sha256": "fd7b37ec226b022570867b1fd83fd716a087bd7081c9406d646a79445c5a8de7",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
