@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETVARIABLESTRIDE-001",
+  "name": "UniformTailPreferenceTicketVariableStride",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETVARIABLESTRIDE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETVARIABLESTRIDE-001/UniformTailPreferenceTicketVariableStride-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferenceticketvariablestride/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETVARIABLESTRIDE-001/v0.1.0/README.md",
+  "evidence": "At confidence 30% with three quote regions, allowed batches 3 or 4 can start at 15; batches 2 or 3 require 16.",
+  "tests": 2,
+  "artifact_commit": "a916e52e0c74b7bc6a1207a7894730371a9c2384",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a916e52e0c74b7bc6a1207a7894730371a9c2384/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETVARIABLESTRIDE-001/UniformTailPreferenceTicketVariableStride-v0.1.0.zip",
+  "sha256": "995a83029e30b75de8171e142cd25533f0d75a0b8a64caf14d52726c6799b181",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
