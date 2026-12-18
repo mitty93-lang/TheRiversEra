@@ -1,0 +1,11 @@
+{
+  "worlds": 10,
+  "diagnostics": 6,
+  "actions": 3,
+  "fully_adaptive_zero_loss_cap": 3,
+  "fixed_irreversible_free_skip_cap": 4,
+  "fixed_orders": 720,
+  "qualifying_fixed_orders_at_3": 0,
+  "qualifying_fixed_orders_at_4": 720,
+  "independent_cap_order_cases": 3600
+}
