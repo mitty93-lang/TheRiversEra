@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-CASE-DELAY-001",
+  "version": "0.1.0",
+  "name": "OrbitCaseDelay",
+  "source": "releases/RE-ATHOS-ORBIT-CASE-DELAY-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-CASE-DELAY-001/OrbitCaseDelay-v0.1.0.zip",
+  "project_page": "projects/orbitcasedelay/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-CASE-DELAY-001/v0.1.0/README.md",
+  "evidence": "Compute the earliest feasible reserve round when funding starts at different times across outage scenarios.",
+  "tests": 4,
+  "artifact_commit": "98ed86e3ed6e4047a13a2f4e2f39eb5c6aeec96c",
+  "sha256": "1721870eebd6e6837b2c9153bd8b12e8babdfcaa0debb7da77edc595a2aef626",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98ed86e3ed6e4047a13a2f4e2f39eb5c6aeec96c/releases/RE-ATHOS-ORBIT-CASE-DELAY-001/OrbitCaseDelay-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 43357
+}
