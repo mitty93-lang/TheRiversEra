@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticAdaptivityGap v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/v0.1.0/README.md) Exact 10-calendar example: three adaptive diagnostics suffice, while every fixed order with irreversible free skips needs four. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b24799bb4fdbacc6f8bb8a351de59a5bb640fae/releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/OrbitTieDiagnosticAdaptivityGap-v0.1.0.zip).
+**Latest release:** [UniformTailPreferenceEnvelope v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEENVELOPE-001/v0.1.0/README.md) Exact benchmark-relative tail risk for uncertain severity weights: at price 36/11 the shared-law score rises from 24/5 to 123/25. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8b42bf3f010e03c9b5217f018b369488c87abc87/releases/RE-ATHOS-UNIFORMTAILPREFERENCEENVELOPE-001/UniformTailPreferenceEnvelope-v0.1.0.zip).
+
+**Previous release:** [OrbitTieDiagnosticAdaptivityGap v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/v0.1.0/README.md) Exact 10-calendar example: three adaptive diagnostics suffice, while every fixed order with irreversible free skips needs four. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b24799bb4fdbacc6f8bb8a351de59a5bb640fae/releases/RE-SPACE-ORBITTIEDIAGNOSTICADAPTIVITYGAP-001/OrbitTieDiagnosticAdaptivityGap-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowMass v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/v0.1.0/README.md) Calculate reserve round distributions for each disruption budget under uncertain advance funding. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5b896a1c3957b99941be7fca5d20cbf508ea3bff/releases/RE-ATHOS-ORBIT-ESCROW-MASS-001/OrbitEscrowMass-v0.1.0.zip).
 
