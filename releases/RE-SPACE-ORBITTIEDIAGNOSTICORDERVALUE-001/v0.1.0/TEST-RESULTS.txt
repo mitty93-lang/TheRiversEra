@@ -1,0 +1,7 @@
+test_literal (test_diagnostic_order.Exact.test_literal) ... 80 independent literal full ordering and policy-tree cases
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.053s
+
+OK
