@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
+**Latest release:** [UniformTailPreferenceTicketRestBudget v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTBUDGET-001/v0.1.0/README.md) With four total units of inter-exception safeguard, placing all four between the first two exceptions uniquely reaches a 12-unit start; budgets one through three only reach 15. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347856f9e8e8f5f053f10a3c29e38189ade7db71/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTBUDGET-001/UniformTailPreferenceTicketRestBudget-v0.1.0.zip).
+
+**Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 
 **Previous release:** [UniformTailPreferenceTicketRestPlacement v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTPLACEMENT-001/v0.1.0/README.md) The same four-unit safeguard permits a 12-unit starting budget when placed before the second exception, but requires 18 if placed before the third. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ece3b45011aad97ef302df507bea0a6e7be6006/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTPLACEMENT-001/UniformTailPreferenceTicketRestPlacement-v0.1.0.zip).
 
