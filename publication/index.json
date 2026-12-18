@@ -5615,6 +5615,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98ed7bb0161bbb858eb3dd2bb01229a360a891ef/releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/UniformTailFailureTagDeadlines-v0.1.0.zip",
       "sha256": "dcc60e4b71e347497238705e47c2888ad6b1d8b858e9b00ec1070c510c1fc3eb",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEFINITEREPEATMIX-001",
+      "name": "OrbitTieFiniteRepeatMix",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEFINITEREPEATMIX-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEFINITEREPEATMIX-001/OrbitTieFiniteRepeatMix-v0.1.0.zip",
+      "project_page": "projects/orbittiefiniterepeatmix/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEFINITEREPEATMIX-001/v0.1.0/README.md",
+      "evidence": "Compute the exact deterministic optimum for a fixed integer number of repeated schedule assignments.",
+      "tests": 2,
+      "artifact_commit": "c4c8364c52aad63fdbf117b885a078768073aa1b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c4c8364c52aad63fdbf117b885a078768073aa1b/releases/RE-SPACE-ORBITTIEFINITEREPEATMIX-001/OrbitTieFiniteRepeatMix-v0.1.0.zip",
+      "sha256": "b87ff302e773d89ed2a2f4e07f24c1876855571977e1ced82c48a8b117476bbb",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

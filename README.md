@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailFailureTagDeadlines v0.1.0](releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/v0.1.0/README.md) Optimize unequal-price failure tags under state-specific deadlines and exact receipt shortlists. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98ed7bb0161bbb858eb3dd2bb01229a360a891ef/releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/UniformTailFailureTagDeadlines-v0.1.0.zip).
+**Latest release:** [OrbitTieFiniteRepeatMix v0.1.0](releases/RE-SPACE-ORBITTIEFINITEREPEATMIX-001/v0.1.0/README.md) Compute the exact deterministic optimum for a fixed integer number of repeated schedule assignments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c4c8364c52aad63fdbf117b885a078768073aa1b/releases/RE-SPACE-ORBITTIEFINITEREPEATMIX-001/OrbitTieFiniteRepeatMix-v0.1.0.zip).
+
+**Previous release:** [UniformTailFailureTagDeadlines v0.1.0](releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/v0.1.0/README.md) Optimize unequal-price failure tags under state-specific deadlines and exact receipt shortlists. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/98ed7bb0161bbb858eb3dd2bb01229a360a891ef/releases/RE-ATHOS-UNIFORMTAILFAILURETAGDEADLINES-001/UniformTailFailureTagDeadlines-v0.1.0.zip).
 
 **Previous release:** [OrbitTieTwoWorldMix v0.1.0](releases/RE-SPACE-ORBITTIETWOWORLDMIX-001/v0.1.0/README.md) Find the exact best repeated schedule mix across two fixed price profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc756079d19ea8794c5c3774b38864904f48caef/releases/RE-SPACE-ORBITTIETWOWORLDMIX-001/OrbitTieTwoWorldMix-v0.1.0.zip).
 
