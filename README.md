@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieJointPriceProfiles v0.1.0](releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/v0.1.0/README.md) Quantify the cost of treating phase-price extremes as if they could occur together. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c05f56e0e9dc7773477121bfa69ef701ce9c653e/releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/OrbitTieJointPriceProfiles-v0.1.0.zip).
+**Latest release:** [OrbitCapDeficit v0.1.0](releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/v0.1.0/README.md) Compute the smallest uniform scenario budget increase that preserves the hard peak and advance ceilings. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2accb0ea7685248b629b9976c852a5f3788f88b4/releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/OrbitCapDeficit-v0.1.0.zip).
+
+**Previous release:** [OrbitTieJointPriceProfiles v0.1.0](releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/v0.1.0/README.md) Quantify the cost of treating phase-price extremes as if they could occur together. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c05f56e0e9dc7773477121bfa69ef701ce9c653e/releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/OrbitTieJointPriceProfiles-v0.1.0.zip).
 
 **Previous release:** [UniformTailBoundaryTagBudget v0.1.0](releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/v0.1.0/README.md) Find the smallest side-information menu that recovers short status lists. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2806cc54ac7d8e7880f51c22d6c07def223b98d3/releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/UniformTailBoundaryTagBudget-v0.1.0.zip).
 
@@ -564,10 +566,11 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (364 entries)</summary>
+<summary>Expand complete project directory (365 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitCapDeficit](projects/orbitcapdeficit/README.md) | Compute the smallest uniform scenario budget increase that preserves the hard peak and advance ceilings. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2accb0ea7685248b629b9976c852a5f3788f88b4/releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/OrbitCapDeficit-v0.1.0.zip) |
 | [OrbitCaseCaps](projects/orbitcasecaps/README.md) | Select a shared storage supplier roster under distinct spending limits for each outage. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-CASE-CAPS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1f131674527cc54c1c5ddace8ef90301e66cf0db/releases/RE-ATHOS-ORBIT-CASE-CAPS-001/OrbitCaseCaps-v0.1.0.zip) |
 | [OrbitPeakGuard](projects/orbitpeakguard/README.md) | Minimize weighted storage cost subject to simultaneous advance and worst-case spending ceilings. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d10c8f2486de1ffdad9aa6834e5e7b9d13826cb5/releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/OrbitPeakGuard-v0.1.0.zip) |
 | [OrbitScenarioMean](projects/orbitscenariomean/README.md) | Minimize exact weighted mean storage cost across outages under an advance retainer cap. | 6,561 storage schedules | [v0.1.0](releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/569d0df6120dd6ed2ea7b0d595c08b46d189b587/releases/RE-ATHOS-ORBIT-SCENARIO-MEAN-001/OrbitScenarioMean-v0.1.0.zip) |
@@ -1114,3 +1117,5 @@ Created by **Adam Joseph Rivers**, CEO & Founder, [Synthicsoft Labs LLC](https:/
 - **OrbitPeakGuard v0.1.0**. Minimize weighted storage cost subject to simultaneous advance and worst-case spending ceilings. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/d10c8f2486de1ffdad9aa6834e5e7b9d13826cb5/releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d10c8f2486de1ffdad9aa6834e5e7b9d13826cb5/releases/RE-ATHOS-ORBIT-PEAK-GUARD-001/OrbitPeakGuard-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-PEAK-GUARD-001-v0.1.0.json).
 
 - **OrbitCaseCaps v0.1.0**. Select a shared storage supplier roster under distinct spending limits for each outage. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/1f131674527cc54c1c5ddace8ef90301e66cf0db/releases/RE-ATHOS-ORBIT-CASE-CAPS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1f131674527cc54c1c5ddace8ef90301e66cf0db/releases/RE-ATHOS-ORBIT-CASE-CAPS-001/OrbitCaseCaps-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-CASE-CAPS-001-v0.1.0.json).
+
+- **OrbitCapDeficit v0.1.0**. Compute the smallest uniform scenario budget increase that preserves the hard peak and advance ceilings. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/2accb0ea7685248b629b9976c852a5f3788f88b4/releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2accb0ea7685248b629b9976c852a5f3788f88b4/releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/OrbitCapDeficit-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-CAP-DEFICIT-001-v0.1.0.json).

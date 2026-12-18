@@ -5495,6 +5495,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c05f56e0e9dc7773477121bfa69ef701ce9c653e/releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/OrbitTieJointPriceProfiles-v0.1.0.zip",
       "sha256": "bb7dba1ced3d4e701398dfa05861b83737e71b31768961489dc86e5f7c8d0b8f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-CAP-DEFICIT-001",
+      "version": "0.1.0",
+      "name": "OrbitCapDeficit",
+      "source": "releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/OrbitCapDeficit-v0.1.0.zip",
+      "project_page": "projects/orbitcapdeficit/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/v0.1.0/README.md",
+      "evidence": "Compute the smallest uniform scenario budget increase that preserves the hard peak and advance ceilings.",
+      "tests": 4,
+      "artifact_commit": "2accb0ea7685248b629b9976c852a5f3788f88b4",
+      "sha256": "03a6005fbf57c4a4a847282472b716ad0145f477b895e48d9146630b001bf7df",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2accb0ea7685248b629b9976c852a5f3788f88b4/releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/OrbitCapDeficit-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
