@@ -6605,6 +6605,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a7928f00356192a81ed813b355737fc6b848679a/releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUOTETOLERANCE-001/UniformTailPreferenceQuoteTolerance-v0.1.0.zip",
       "sha256": "308ee51111ecd9acc7bef079370e71eadb0e334910c4c40bd85e05e81f069ed2",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICSELECTIVEGRACE-001",
+      "name": "OrbitTieDiagnosticSelectiveGrace",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICSELECTIVEGRACE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICSELECTIVEGRACE-001/OrbitTieDiagnosticSelectiveGrace-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticselectivegrace/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICSELECTIVEGRACE-001/v0.1.0/README.md",
+      "evidence": "At age six, giving one tick of expiry grace only to diagnostic 2 raises feasible orders from 40 to 58; exactly five selected diagnostic identities recover all 76.",
+      "tests": 4,
+      "artifact_commit": "106a189d8a55a928135ebae541d2010540a03bd4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/106a189d8a55a928135ebae541d2010540a03bd4/releases/RE-SPACE-ORBITTIEDIAGNOSTICSELECTIVEGRACE-001/OrbitTieDiagnosticSelectiveGrace-v0.1.0.zip",
+      "sha256": "8cc78465f77e08d65fe9d725194e86eca40ae33573274b8b346d8541455070c8",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
