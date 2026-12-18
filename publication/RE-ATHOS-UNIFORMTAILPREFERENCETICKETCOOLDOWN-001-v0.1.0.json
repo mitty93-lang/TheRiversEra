@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWN-001",
+  "name": "UniformTailPreferenceTicketCooldown",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWN-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWN-001/UniformTailPreferenceTicketCooldown-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferenceticketcooldown/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWN-001/v0.1.0/README.md",
+  "evidence": "One regular action between two exceptional ticket additions moves the earliest 30% starting budget from 18 to 15; exact one-third remains impossible.",
+  "tests": "2 tests; 216 independent literal residue maps and 1,296 inverse comparisons.",
+  "artifact_commit": "cd89a069504fc7491bb25addfc8d7c46fa3876b1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd89a069504fc7491bb25addfc8d7c46fa3876b1/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWN-001/UniformTailPreferenceTicketCooldown-v0.1.0.zip",
+  "sha256": "a44eaca27005c8e12eebf55c71026883f37b5255f9de3f516b2e0457994c7364",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
