@@ -6785,6 +6785,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/33fc7b6c69ea2445e34e474f87b5b079bc21cb1c/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001/UniformTailPreferenceTicketUncertainStart-v0.1.0.zip",
       "sha256": "7cec94dfedb761a80835225b7d2f4dc9bb91bff26292662ad83a8a6f764d830f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICPHASESPEEDPIVOT-001",
+      "name": "OrbitTieDiagnosticPhaseSpeedPivot",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASESPEEDPIVOT-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASESPEEDPIVOT-001/OrbitTieDiagnosticPhaseSpeedPivot-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticphasespeedpivot/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASESPEEDPIVOT-001/v0.1.0/README.md",
+      "evidence": "A single one-tick speedup on diagnostic 4 is sufficient to reverse the phase 3/4 ranking; none of the other single-speed interventions does.",
+      "tests": 3,
+      "artifact_commit": "668086ce3176276f565fe2131133325ac3c0c87f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/668086ce3176276f565fe2131133325ac3c0c87f/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASESPEEDPIVOT-001/OrbitTieDiagnosticPhaseSpeedPivot-v0.1.0.zip",
+      "sha256": "2786df09d58346939d6c86b47518b949c4cdabcdc30fcad3270d4f5e8fa0b45f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

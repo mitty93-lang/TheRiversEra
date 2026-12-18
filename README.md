@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPreferenceTicketUncertainStart v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001/v0.1.0/README.md) At 30% with three quote regions, one extra launch ticket allows nominal start 15 but uncertainty of up to two extra requires 18. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/33fc7b6c69ea2445e34e474f87b5b079bc21cb1c/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001/UniformTailPreferenceTicketUncertainStart-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticPhaseSpeedPivot v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASESPEEDPIVOT-001/v0.1.0/README.md) A single one-tick speedup on diagnostic 4 is sufficient to reverse the phase 3/4 ranking; none of the other single-speed interventions does. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/668086ce3176276f565fe2131133325ac3c0c87f/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASESPEEDPIVOT-001/OrbitTieDiagnosticPhaseSpeedPivot-v0.1.0.zip).
+
+**Previous release:** [UniformTailPreferenceTicketUncertainStart v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001/v0.1.0/README.md) At 30% with three quote regions, one extra launch ticket allows nominal start 15 but uncertainty of up to two extra requires 18. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/33fc7b6c69ea2445e34e474f87b5b079bc21cb1c/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETUNCERTAINSTART-001/UniformTailPreferenceTicketUncertainStart-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhaseFactorial v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFACTORIAL-001/v0.1.0/README.md) Recall duration reverses the phase 3 versus 4 ranking while the exact retained-order sets are invariant across three timing-information modes. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4c87ad53950af0b8ea97509bf662c72c92c88e77/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFACTORIAL-001/OrbitTieDiagnosticPhaseFactorial-v0.1.0.zip).
 
