@@ -1,0 +1,32 @@
+{
+  "worked": {
+    "feasible": true,
+    "list_cap": 3,
+    "expected_bits": [
+      1,
+      1
+    ],
+    "full_reporting_bits": [
+      16,
+      11
+    ],
+    "tags": [
+      {
+        "states": [
+          0,
+          1,
+          2
+        ],
+        "prefix": "1",
+        "worst_list": 3
+      },
+      {
+        "states": [
+          3
+        ],
+        "prefix": "0",
+        "worst_list": 3
+      }
+    ]
+  }
+}
