@@ -5630,6 +5630,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c4c8364c52aad63fdbf117b885a078768073aa1b/releases/RE-SPACE-ORBITTIEFINITEREPEATMIX-001/OrbitTieFiniteRepeatMix-v0.1.0.zip",
       "sha256": "b87ff302e773d89ed2a2f4e07f24c1876855571977e1ced82c48a8b117476bbb",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001",
+      "name": "UniformTailPooledTagGrace",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/UniformTailPooledTagGrace-v0.1.0.zip",
+      "project_page": "projects/uniformtailpooledtaggrace/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/v0.1.0/README.md",
+      "evidence": "Compute the exact tradeoff between pooled deadline grace and expected failure-tag cost.",
+      "tests": 2,
+      "artifact_commit": "07f756fc9d6c610bdff17fe07d04c7a2993ffff7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07f756fc9d6c610bdff17fe07d04c7a2993ffff7/releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/UniformTailPooledTagGrace-v0.1.0.zip",
+      "sha256": "5df38eaaeb024d1d9d7c3222dccc342d8174aa9a5addc2482bac873450e7599f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
