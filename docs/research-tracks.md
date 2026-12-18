@@ -358,3 +358,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailUncoveredGraceExposure](../projects/uniformtailuncoveredgraceexposure/README.md): Optimize worst expected uncovered grace rather than just failure-to-cover probability.
 
 - [OrbitTieSequentialCalendarChecks](../projects/orbittiesequentialcalendarchecks/README.md): Find exact adaptive sequences of diagnostic checks under a hard per-path fee cap.
+
+- [UniformTailQuantileReserve](../projects/uniformtailquantilereserve/README.md): Compute the smallest robust grace reserve for each required probability coverage level.

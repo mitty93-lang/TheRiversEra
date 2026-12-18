@@ -5990,6 +5990,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de3da823298037e92739703757c01a3b1e2c228a/releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/OrbitTieSequentialCalendarChecks-v0.1.0.zip",
       "sha256": "854083b99bd9c8ceb467a8599d4c9b537a0578bec5a2fbc50cb643409a9f532b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILQUANTILERESERVE-001",
+      "name": "UniformTailQuantileReserve",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILQUANTILERESERVE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILQUANTILERESERVE-001/UniformTailQuantileReserve-v0.1.0.zip",
+      "project_page": "projects/uniformtailquantilereserve/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILQUANTILERESERVE-001/v0.1.0/README.md",
+      "evidence": "Compute the smallest robust grace reserve for each required probability coverage level.",
+      "tests": 1,
+      "artifact_commit": "da6291c9f23ee2312ce1a65c582f72565ad85ad3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/da6291c9f23ee2312ce1a65c582f72565ad85ad3/releases/RE-ATHOS-UNIFORMTAILQUANTILERESERVE-001/UniformTailQuantileReserve-v0.1.0.zip",
+      "sha256": "e09ea56fa26a567fac2c930ca810e0f30df8d442e8cd7fb30db0cf806d079f83",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
