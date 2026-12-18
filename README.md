@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPreferenceFiniteTickets v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEFINITETICKETS-001/v0.1.0/README.md) When three quotes are needed, four equal tickets guarantee only 1/4 confidence while six guarantee 1/3; the 30% tolerance requirement changes from one to zero. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6675dba6d4298df4789f407090d79e838287a9f/releases/RE-ATHOS-UNIFORMTAILPREFERENCEFINITETICKETS-001/UniformTailPreferenceFiniteTickets-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticCombinedGrace v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICCOMBINEDGRACE-001/v0.1.0/README.md) Joint selective grace and service upgrade retains 66 of 76 reference orders, versus 58 or 48 with either alone. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/113fbdd3bcb6fb3cdcdebaf02a99b5e3aeef4f55/releases/RE-SPACE-ORBITTIEDIAGNOSTICCOMBINEDGRACE-001/OrbitTieDiagnosticCombinedGrace-v0.1.0.zip).
+
+**Previous release:** [UniformTailPreferenceFiniteTickets v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEFINITETICKETS-001/v0.1.0/README.md) When three quotes are needed, four equal tickets guarantee only 1/4 confidence while six guarantee 1/3; the 30% tolerance requirement changes from one to zero. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6675dba6d4298df4789f407090d79e838287a9f/releases/RE-ATHOS-UNIFORMTAILPREFERENCEFINITETICKETS-001/UniformTailPreferenceFiniteTickets-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticSelectiveGrace v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICSELECTIVEGRACE-001/v0.1.0/README.md) At age six, giving one tick of expiry grace only to diagnostic 2 raises feasible orders from 40 to 58; exactly five selected diagnostic identities recover all 76. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/106a189d8a55a928135ebae541d2010540a03bd4/releases/RE-SPACE-ORBITTIEDIAGNOSTICSELECTIVEGRACE-001/OrbitTieDiagnosticSelectiveGrace-v0.1.0.zip).
 
