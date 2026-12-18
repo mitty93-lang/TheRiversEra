@@ -5525,6 +5525,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486c84cc1ba7adf08a0c2733930bdb27a3635cad/releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/UniformTailPrefixTagCost-v0.1.0.zip",
       "sha256": "6ff45ea20843b6204e539801e551f6ef16a82708f9b31ae63caba2d338c0a865",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEJOINTPRICEREGRET-001",
+      "name": "OrbitTieJointPriceRegret",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/OrbitTieJointPriceRegret-v0.1.0.zip",
+      "project_page": "projects/orbittiejointpriceregret/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/v0.1.0/README.md",
+      "evidence": "Computes a common schedule minimizing regret against each price world's own exact monitoring optimum.",
+      "tests": 2,
+      "artifact_commit": "53091fb3f17675d2c4a4a560d3b22d7cd40afad4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/53091fb3f17675d2c4a4a560d3b22d7cd40afad4/releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/OrbitTieJointPriceRegret-v0.1.0.zip",
+      "sha256": "4b1f77a8e16a23c40260fd19713ea73e785c338612fff6b5f5bdc5cb128210b3",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

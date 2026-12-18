@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPrefixTagCost v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/v0.1.0/README.md) Optimize expected failure-tag length with a hard shortlist cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486c84cc1ba7adf08a0c2733930bdb27a3635cad/releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/UniformTailPrefixTagCost-v0.1.0.zip).
+**Latest release:** [OrbitTieJointPriceRegret v0.1.0](releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/v0.1.0/README.md) Compare minimizing the worst bill with minimizing the worst regret. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/53091fb3f17675d2c4a4a560d3b22d7cd40afad4/releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/OrbitTieJointPriceRegret-v0.1.0.zip).
+
+**Previous release:** [UniformTailPrefixTagCost v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/v0.1.0/README.md) Optimize expected failure-tag length with a hard shortlist cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486c84cc1ba7adf08a0c2733930bdb27a3635cad/releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/UniformTailPrefixTagCost-v0.1.0.zip).
 
 **Previous release:** [OrbitCapDeficit v0.1.0](releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/v0.1.0/README.md) Compute the smallest uniform scenario budget increase that preserves the hard peak and advance ceilings. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2accb0ea7685248b629b9976c852a5f3788f88b4/releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/OrbitCapDeficit-v0.1.0.zip).
 
@@ -346,6 +348,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [OrbitTieJointPriceRegret](projects/orbittiejointpriceregret/README.md) | Computes a common schedule minimizing regret against each price world's own exact monitoring optimum. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/53091fb3f17675d2c4a4a560d3b22d7cd40afad4/releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/OrbitTieJointPriceRegret-v0.1.0.zip) |
 | [UniformTailPrefixTagCost](projects/uniformtailprefixtagcost/README.md) | Minimizes expected prefix-tag length under a hard worst-case status shortlist ceiling. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486c84cc1ba7adf08a0c2733930bdb27a3635cad/releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/UniformTailPrefixTagCost-v0.1.0.zip) |
 | [OrbitTieJointPriceProfiles](projects/orbittiejointpriceprofiles/README.md) | Computes exact common monitoring schedules under joint price profiles and compares their peak with the rectangular envelope. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c05f56e0e9dc7773477121bfa69ef701ce9c653e/releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/OrbitTieJointPriceProfiles-v0.1.0.zip) |
 | [UniformTailBoundaryTagBudget](projects/uniformtailboundarytagbudget/README.md) | Optimizes compressed failure-state tags to reduce the worst status shortlist for an installed codebook. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2806cc54ac7d8e7880f51c22d6c07def223b98d3/releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/UniformTailBoundaryTagBudget-v0.1.0.zip) |
@@ -569,7 +572,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (366 entries)</summary>
+<summary>Expand complete project directory (367 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -1009,6 +1012,8 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [OrbitTieJointPriceProfiles](projects/orbittiejointpriceprofiles/README.md) | Computes exact common monitoring schedules under joint price profiles and compares their peak with the rectangular envelope. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c05f56e0e9dc7773477121bfa69ef701ce9c653e/releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/OrbitTieJointPriceProfiles-v0.1.0.zip) |
 
 | [UniformTailPrefixTagCost](projects/uniformtailprefixtagcost/README.md) | Minimizes expected prefix-tag length under a hard worst-case status shortlist ceiling. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486c84cc1ba7adf08a0c2733930bdb27a3635cad/releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/UniformTailPrefixTagCost-v0.1.0.zip) |
+
+| [OrbitTieJointPriceRegret](projects/orbittiejointpriceregret/README.md) | Computes a common schedule minimizing regret against each price world's own exact monitoring optimum. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/53091fb3f17675d2c4a4a560d3b22d7cd40afad4/releases/RE-SPACE-ORBITTIEJOINTPRICEREGRET-001/OrbitTieJointPriceRegret-v0.1.0.zip) |
 
 </details>
 
