@@ -1,0 +1,7 @@
+test_literal (test_diagnostic_skip.Exact.test_literal) ... 70 independent literal policy and global ordering cases
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.084s
+
+OK

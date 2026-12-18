@@ -1,0 +1,6 @@
+{
+  "budget": 2,
+  "adaptive": 3,
+  "fixed_skip": 3,
+  "fixed_no_skip": 9
+}
