@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICCALENDARGAPS-001",
+  "name": "OrbitTieDiagnosticCalendarGaps",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICCALENDARGAPS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICCALENDARGAPS-001/OrbitTieDiagnosticCalendarGaps-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticcalendargaps/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICCALENDARGAPS-001/v0.1.0/README.md",
+  "evidence": "Equal total elapsed time is not enough: moving one long observation gap changes the number of viable fixed orders from 36 to 348 of 720.",
+  "tests": 4,
+  "artifact_commit": "7c07599f06468f052dabddae85d0b094f9652d36",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7c07599f06468f052dabddae85d0b094f9652d36/releases/RE-SPACE-ORBITTIEDIAGNOSTICCALENDARGAPS-001/OrbitTieDiagnosticCalendarGaps-v0.1.0.zip",
+  "sha256": "2da9a1d2c3c17db5b68a32cb254206735cb5775d18392cd8e51eeeef9115250f",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
