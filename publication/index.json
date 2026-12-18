@@ -6230,6 +6230,21 @@
       "sha256": "7159998afe4c82109b63298de3fe993d30b37d08a48f25f1fa29173451a00403",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52fb825e3a93ddbfdec452a37678fc71c0252d40/releases/RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001/OrbitEscrowTailMean-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEREGRET-001",
+      "name": "UniformTailPreferenceRegret",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGRET-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGRET-001/UniformTailPreferenceRegret-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceregret/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGRET-001/v0.1.0/README.md",
+      "evidence": "In an exact three-profile example, minimax risk picks steady while minimax regret against the known-preference robust winner picks spiky.",
+      "tests": 2,
+      "artifact_commit": "1f29d512e492f6eec224ae70107a7b65f52c062f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1f29d512e492f6eec224ae70107a7b65f52c062f/releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGRET-001/UniformTailPreferenceRegret-v0.1.0.zip",
+      "sha256": "fe6fcd32d9d99504b0cf51699b640693eefd49ce7c92c7ee1c737f4dc316a89b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

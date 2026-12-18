@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitEscrowTailMean v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001/v0.1.0/README.md) Compute exact upper-tail means of earliest reserve round over weighted scenarios, including partial boundary weights. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52fb825e3a93ddbfdec452a37678fc71c0252d40/releases/RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001/OrbitEscrowTailMean-v0.1.0.zip).
+**Latest release:** [UniformTailPreferenceRegret v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGRET-001/v0.1.0/README.md) In an exact three-profile example, minimax risk picks steady while minimax regret against the known-preference robust winner picks spiky. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1f29d512e492f6eec224ae70107a7b65f52c062f/releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGRET-001/UniformTailPreferenceRegret-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowTailMean v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001/v0.1.0/README.md) Compute exact upper-tail means of earliest reserve round over weighted scenarios, including partial boundary weights. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52fb825e3a93ddbfdec452a37678fc71c0252d40/releases/RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001/OrbitEscrowTailMean-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticFreshnessWindow v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICFRESHNESSWINDOW-001/v0.1.0/README.md) Three-check exact fixture: with two recalls, extending shelf life from two to six checklist advances grows feasible orders from 56 to all 720. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7618c6fc1bde342691e34e641325358f35727862/releases/RE-SPACE-ORBITTIEDIAGNOSTICFRESHNESSWINDOW-001/OrbitTieDiagnosticFreshnessWindow-v0.1.0.zip).
 
