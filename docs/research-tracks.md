@@ -330,3 +330,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailMultiProfileGraceFrontier](../projects/uniformtailmultiprofilegracefrontier/README.md): Find the exact reserve, regret and tag-price frontier across multiple deadline profiles.
 
 - [OrbitTieWindowOpeningFrontier](../projects/orbittiewindowopeningfrontier/README.md): Find the nondominated cost of opening maintenance windows and the worst average reading bill.
+
+- [UniformTailGraceCoverage](../projects/uniformtailgracecoverage/README.md): Optimize the number of complete deadline profiles covered by a fixed reserve versus expected tag price.

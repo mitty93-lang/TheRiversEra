@@ -1,0 +1,112 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001",
+  "name": "UniformTailGraceCoverage",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/UniformTailGraceCoverage-v0.1.0.zip",
+  "project_page": "projects/uniformtailgracecoverage/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/v0.1.0/README.md",
+  "evidence": "Optimize the number of complete deadline profiles covered by a fixed reserve versus expected tag price.",
+  "tests": 1,
+  "artifact_commit": "6cc500e0aa0dbc714f540c1a7f7beec8dc0eabcb",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cc500e0aa0dbc714f540c1a7f7beec8dc0eabcb/releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/UniformTailGraceCoverage-v0.1.0.zip",
+  "sha256": "601cb545afdc457faced638369e682b4881472ffb61fa11986c0266cb66e2b52",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 6035,
+  "scheduled_for": "2026-12-18T05:10:07Z",
+  "qualification_cases": 192,
+  "trees_per_case": 207,
+  "worked": {
+    "deadlines": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        3,
+        3
+      ],
+      [
+        6,
+        3,
+        4,
+        8
+      ],
+      [
+        3,
+        2,
+        6,
+        6
+      ]
+    ],
+    "budget": 1,
+    "frontier": [
+      [
+        2,
+        "36/11",
+        [
+          [
+            15,
+            3,
+            0,
+            1
+          ],
+          [
+            "000",
+            "1",
+            "01",
+            "001"
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      [
+        1,
+        "30/11",
+        [
+          [
+            16,
+            4,
+            1,
+            2
+          ],
+          [
+            "00",
+            "01",
+            "10",
+            "11"
+          ],
+          [
+            2
+          ]
+        ]
+      ],
+      [
+        0,
+        "26/11",
+        [
+          [
+            19,
+            5,
+            5,
+            5
+          ],
+          [
+            "0",
+            "101",
+            "100",
+            "11"
+          ],
+          []
+        ]
+      ]
+    ]
+  }
+}

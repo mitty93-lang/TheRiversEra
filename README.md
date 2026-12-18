@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitCaseRates v0.1.0](releases/RE-ATHOS-ORBIT-CASE-RATES-001/v0.1.0/README.md) Find the minimum number of reserve rounds for outage budgets with unequal or frozen increases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6927602f090496999a62a5e296d236a21ae416ba/releases/RE-ATHOS-ORBIT-CASE-RATES-001/OrbitCaseRates-v0.1.0.zip).
+**Latest release:** [UniformTailGraceCoverage v0.1.0](releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/v0.1.0/README.md) Optimize the number of complete deadline profiles covered by a fixed reserve versus expected tag price. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cc500e0aa0dbc714f540c1a7f7beec8dc0eabcb/releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/UniformTailGraceCoverage-v0.1.0.zip).
+
+**Previous release:** [OrbitCaseRates v0.1.0](releases/RE-ATHOS-ORBIT-CASE-RATES-001/v0.1.0/README.md) Find the minimum number of reserve rounds for outage budgets with unequal or frozen increases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6927602f090496999a62a5e296d236a21ae416ba/releases/RE-ATHOS-ORBIT-CASE-RATES-001/OrbitCaseRates-v0.1.0.zip).
 
 **Previous release:** [OrbitTieWindowOpeningFrontier v0.1.0](releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/v0.1.0/README.md) Find the nondominated cost of opening maintenance windows and the worst average reading bill. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc19af8ab96bd9520b85111d2c3e0ad995974bce/releases/RE-SPACE-ORBITTIEWINDOWOPENINGFRONTIER-001/OrbitTieWindowOpeningFrontier-v0.1.0.zip).
 

@@ -5765,6 +5765,21 @@
       "sha256": "862aa9dcb484c24d75af71a3835b812a569319af5d52aaf6f1252b4c25c62782",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6927602f090496999a62a5e296d236a21ae416ba/releases/RE-ATHOS-ORBIT-CASE-RATES-001/OrbitCaseRates-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001",
+      "name": "UniformTailGraceCoverage",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/UniformTailGraceCoverage-v0.1.0.zip",
+      "project_page": "projects/uniformtailgracecoverage/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/v0.1.0/README.md",
+      "evidence": "Optimize the number of complete deadline profiles covered by a fixed reserve versus expected tag price.",
+      "tests": 1,
+      "artifact_commit": "6cc500e0aa0dbc714f540c1a7f7beec8dc0eabcb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cc500e0aa0dbc714f540c1a7f7beec8dc0eabcb/releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/UniformTailGraceCoverage-v0.1.0.zip",
+      "sha256": "601cb545afdc457faced638369e682b4881472ffb61fa11986c0266cb66e2b52",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
