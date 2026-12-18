@@ -1,0 +1,7 @@
+test_grid (test_crossing_bounds.Oracle.test_grid) ... 48 207 literal model profiles and trees each
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.269s
+
+OK
