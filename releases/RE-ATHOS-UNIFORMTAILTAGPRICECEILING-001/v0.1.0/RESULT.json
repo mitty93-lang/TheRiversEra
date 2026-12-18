@@ -1,0 +1,22 @@
+{
+  "frontier": [
+    {
+      "maximum": 4,
+      "expected_price": "42/19",
+      "tags": [
+        "00",
+        "01",
+        "1"
+      ]
+    },
+    {
+      "maximum": 6,
+      "expected_price": "30/19",
+      "tags": [
+        "0",
+        "10",
+        "11"
+      ]
+    }
+  ]
+}

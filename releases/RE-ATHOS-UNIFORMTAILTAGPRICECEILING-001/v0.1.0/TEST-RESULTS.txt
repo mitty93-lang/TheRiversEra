@@ -1,0 +1,8 @@
+test_corner_cases (test_tag_ceiling.Verify.test_corner_cases) ... ok
+test_oracle (test_tag_ceiling.Verify.test_oracle) ... 104 profiles; 1224 literal partition/tree pairs; 684 budget checks.
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests
+
+OK
