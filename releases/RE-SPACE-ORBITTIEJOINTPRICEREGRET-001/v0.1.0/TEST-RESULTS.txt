@@ -1,0 +1,6 @@
+63 literal scenario menus / 253 exhaustive common cut sets
+..
+----------------------------------------------------------------------
+Ran 2 tests 
+
+OK

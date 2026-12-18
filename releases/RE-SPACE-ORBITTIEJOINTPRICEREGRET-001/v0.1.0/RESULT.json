@@ -1,0 +1,25 @@
+{
+  "worked": {
+    "scenario_optima": [
+      13,
+      15,
+      21
+    ],
+    "minimax_peak": {
+      "worst_bill": 21,
+      "regret": 3,
+      "cuts": [
+        0,
+        3
+      ]
+    },
+    "minimax_regret": {
+      "worst_bill": 22,
+      "regret": 1,
+      "cuts": [
+        2,
+        4
+      ]
+    }
+  }
+}
