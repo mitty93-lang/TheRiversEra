@@ -344,3 +344,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieCalendarSignals](../projects/orbittiecalendarsignals/README.md): Compute exact permit-price frontiers for partial calendar information.
 
 - [UniformTailIntervalStratumMass](../projects/uniformtailintervalstratummass/README.md): Guarantee covered profile probability with interval constraints on disjoint stratum masses.
+
+- [OrbitTieAmbiguousCalendarSignals](../projects/orbittieambiguouscalendarsignals/README.md): Compute cyclic permit frontiers when different calendar reports have overlapping candidate sets.

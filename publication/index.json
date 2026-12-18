@@ -5885,6 +5885,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfb256ce098a5f5611d948b80dcc8457db27f223/releases/RE-ATHOS-UNIFORMTAILINTERVALSTRATUMMASS-001/UniformTailIntervalStratumMass-v0.1.0.zip",
       "sha256": "6470b7b7fbe2601cfcdbb6696e77024b468d544d7581f5045c64a4f23e9f0f4a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEAMBIGUOUSCALENDARSIGNALS-001",
+      "name": "OrbitTieAmbiguousCalendarSignals",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEAMBIGUOUSCALENDARSIGNALS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEAMBIGUOUSCALENDARSIGNALS-001/OrbitTieAmbiguousCalendarSignals-v0.1.0.zip",
+      "project_page": "projects/orbittieambiguouscalendarsignals/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEAMBIGUOUSCALENDARSIGNALS-001/v0.1.0/README.md",
+      "evidence": "Compute cyclic permit frontiers when different calendar reports have overlapping candidate sets.",
+      "tests": 1,
+      "artifact_commit": "764a87f3e7dd0d2750937afbdfddfef85d369271",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/764a87f3e7dd0d2750937afbdfddfef85d369271/releases/RE-SPACE-ORBITTIEAMBIGUOUSCALENDARSIGNALS-001/OrbitTieAmbiguousCalendarSignals-v0.1.0.zip",
+      "sha256": "89de6919720446b84b7754cce306a5cfa6d46d503b559b3d22ac866fca49802d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
