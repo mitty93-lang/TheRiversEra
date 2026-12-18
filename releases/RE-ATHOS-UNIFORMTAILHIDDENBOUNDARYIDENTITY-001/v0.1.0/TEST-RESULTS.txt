@@ -1,0 +1,1 @@
+Two tests passed, including 64 independent inverse-receipt configurations for both optimized objectives.

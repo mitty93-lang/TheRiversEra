@@ -1,0 +1,128 @@
+{
+  "1.1.1-0": {
+    "blocks": [
+      1,
+      1,
+      1
+    ],
+    "flips": 0,
+    "loss": 1,
+    "statuses": 4
+  },
+  "1.1.1-1": {
+    "blocks": [
+      1,
+      1,
+      1
+    ],
+    "flips": 1,
+    "loss": 1,
+    "statuses": 4
+  },
+  "1.1.1.1-0": {
+    "blocks": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "flips": 0,
+    "loss": 1,
+    "statuses": 4
+  },
+  "1.1.1.1-1": {
+    "blocks": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "flips": 1,
+    "loss": 1,
+    "statuses": 4
+  },
+  "1.1.1.1.1-0": {
+    "blocks": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "flips": 0,
+    "loss": 1,
+    "statuses": 4
+  },
+  "1.1.1.1.1-1": {
+    "blocks": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "flips": 1,
+    "loss": 1,
+    "statuses": 4
+  },
+  "1.2.1-0": {
+    "blocks": [
+      1,
+      2,
+      1
+    ],
+    "flips": 0,
+    "loss": 1,
+    "statuses": 4
+  },
+  "1.2.1-1": {
+    "blocks": [
+      1,
+      2,
+      1
+    ],
+    "flips": 1,
+    "loss": 1,
+    "statuses": 4
+  },
+  "2.1.1-0": {
+    "blocks": [
+      2,
+      1,
+      1
+    ],
+    "flips": 0,
+    "loss": 1,
+    "statuses": 4
+  },
+  "2.1.1-1": {
+    "blocks": [
+      2,
+      1,
+      1
+    ],
+    "flips": 1,
+    "loss": 1,
+    "statuses": 4
+  },
+  "2.1.2-0": {
+    "blocks": [
+      2,
+      1,
+      2
+    ],
+    "flips": 0,
+    "loss": 1,
+    "statuses": 4
+  },
+  "2.1.2-1": {
+    "blocks": [
+      2,
+      1,
+      2
+    ],
+    "flips": 1,
+    "loss": 1,
+    "statuses": 4
+  }
+}
