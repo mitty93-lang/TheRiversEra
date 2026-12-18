@@ -1,0 +1,23 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001",
+  "name": "OrbitTieImperfectVerification",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001/OrbitTieImperfectVerification-v0.1.0.zip",
+  "project_page": "projects/orbittieimperfectverification/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001/v0.1.0/README.md",
+  "evidence": "Find when imperfect paid calendar verification improves a fixed cycle menu.",
+  "tests": 1,
+  "artifact_commit": "5bdd4f1624be22eafcf9e8da4d267bf8588ec89b",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bdd4f1624be22eafcf9e8da4d267bf8588ec89b/releases/RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001/OrbitTieImperfectVerification-v0.1.0.zip",
+  "sha256": "93fc0b98b6cfcf8d5d8f0d5c47ef7434f444f0956125bb1343ca78de30f798a2",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 4713,
+  "scheduled_for": "2026-12-18T07:50:00Z",
+  "qualification_cases": 160,
+  "worked": {
+    "no_check": 8,
+    "disjoint_secondary": 6,
+    "overlapping_secondary": 8
+  }
+}

@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailCrossingProfileBounds v0.1.0](releases/RE-ATHOS-UNIFORMTAILCROSSINGPROFILEBOUNDS-001/v0.1.0/README.md) Compute guaranteed covered mass with crossing deadline-profile probability bounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27c30cd6c47cfa67c5d7597ce9e1f7bf17a17d64/releases/RE-ATHOS-UNIFORMTAILCROSSINGPROFILEBOUNDS-001/UniformTailCrossingProfileBounds-v0.1.0.zip).
+**Latest release:** [OrbitTieImperfectVerification v0.1.0](releases/RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001/v0.1.0/README.md) Find when imperfect paid calendar verification improves a fixed cycle menu. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bdd4f1624be22eafcf9e8da4d267bf8588ec89b/releases/RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001/OrbitTieImperfectVerification-v0.1.0.zip).
+
+**Previous release:** [UniformTailCrossingProfileBounds v0.1.0](releases/RE-ATHOS-UNIFORMTAILCROSSINGPROFILEBOUNDS-001/v0.1.0/README.md) Compute guaranteed covered mass with crossing deadline-profile probability bounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/27c30cd6c47cfa67c5d7597ce9e1f7bf17a17d64/releases/RE-ATHOS-UNIFORMTAILCROSSINGPROFILEBOUNDS-001/UniformTailCrossingProfileBounds-v0.1.0.zip).
 
 **Previous release:** [OrbitTieCalendarVerification v0.1.0](releases/RE-SPACE-ORBITTIECALENDARVERIFICATION-001/v0.1.0/README.md) Measure when paying for exact calendar verification beats dispatch under an ambiguous report. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d4507b7715ca2a977a411b420c73db0ed5430e67/releases/RE-SPACE-ORBITTIECALENDARVERIFICATION-001/OrbitTieCalendarVerification-v0.1.0.zip).
 
