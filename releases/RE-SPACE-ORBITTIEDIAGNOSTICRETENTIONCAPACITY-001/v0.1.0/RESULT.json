@@ -1,0 +1,33 @@
+{
+  "recall_caps": [
+    1,
+    2
+  ],
+  "retention_slots": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "qualifying_orders": [
+    [
+      0,
+      180,
+      408,
+      408,
+      408
+    ],
+    [
+      0,
+      180,
+      552,
+      720,
+      720
+    ]
+  ],
+  "orders": 720,
+  "check_cap": 3,
+  "independent_matrix_cases": 7200,
+  "literal_witness_worlds": 10
+}
