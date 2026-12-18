@@ -6590,6 +6590,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c26ab88c8c61dcf32ce270e7b48d00e333de4ca8/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLCEILING-001/OrbitTieDiagnosticRecallCeiling-v0.1.0.zip",
       "sha256": "6ba0dad104c3f9b180c0905050ea5692586ee10159fd2ba1f8e9954a422f441b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEQUOTETOLERANCE-001",
+      "name": "UniformTailPreferenceQuoteTolerance",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUOTETOLERANCE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUOTETOLERANCE-001/UniformTailPreferenceQuoteTolerance-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferencequotetolerance/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUOTETOLERANCE-001/v0.1.0/README.md",
+      "evidence": "For the three-quote stress case, one-third confidence requires zero tolerance, but even a request for one-half requires tolerance one and then certainty is possible.",
+      "tests": 2,
+      "artifact_commit": "a7928f00356192a81ed813b355737fc6b848679a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a7928f00356192a81ed813b355737fc6b848679a/releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUOTETOLERANCE-001/UniformTailPreferenceQuoteTolerance-v0.1.0.zip",
+      "sha256": "308ee51111ecd9acc7bef079370e71eadb0e334910c4c40bd85e05e81f069ed2",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
