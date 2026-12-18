@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICRECALLCEILING-001",
+  "name": "OrbitTieDiagnosticRecallCeiling",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLCEILING-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLCEILING-001/OrbitTieDiagnosticRecallCeiling-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticrecallceiling/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLCEILING-001/v0.1.0/README.md",
+  "evidence": "Perfect timing and instant recall cannot exceed 48 reference orders at expiry six; at expiry seven, speeding diagnostics 3 and 5 is the unique smallest blind substitute for reports.",
+  "tests": 4,
+  "artifact_commit": "c26ab88c8c61dcf32ce270e7b48d00e333de4ca8",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c26ab88c8c61dcf32ce270e7b48d00e333de4ca8/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLCEILING-001/OrbitTieDiagnosticRecallCeiling-v0.1.0.zip",
+  "sha256": "6ba0dad104c3f9b180c0905050ea5692586ee10159fd2ba1f8e9954a422f441b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
