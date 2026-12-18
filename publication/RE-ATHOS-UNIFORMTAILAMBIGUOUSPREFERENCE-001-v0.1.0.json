@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILAMBIGUOUSPREFERENCE-001",
+  "name": "UniformTailAmbiguousPreference",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILAMBIGUOUSPREFERENCE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILAMBIGUOUSPREFERENCE-001/UniformTailAmbiguousPreference-v0.1.0.zip",
+  "project_page": "projects/uniformtailambiguouspreference/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILAMBIGUOUSPREFERENCE-001/v0.1.0/README.md",
+  "evidence": "An ambiguous yes/no preference answer shifts the optimal threshold: at ambiguity 1/10, the exact cut is 139/330 and worst regret 234/275.",
+  "tests": 2,
+  "artifact_commit": "654c3d7b39389721399ecf72ba497655f510b0b9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/654c3d7b39389721399ecf72ba497655f510b0b9/releases/RE-ATHOS-UNIFORMTAILAMBIGUOUSPREFERENCE-001/UniformTailAmbiguousPreference-v0.1.0.zip",
+  "sha256": "375bbb79913aaee50a0dfbd89976d263c93b5abc2ecbc706cc90118abfe43a25",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
