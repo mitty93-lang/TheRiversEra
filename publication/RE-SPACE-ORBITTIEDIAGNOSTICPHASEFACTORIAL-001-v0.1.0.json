@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICPHASEFACTORIAL-001",
+  "name": "OrbitTieDiagnosticPhaseFactorial",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFACTORIAL-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFACTORIAL-001/OrbitTieDiagnosticPhaseFactorial-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticphasefactorial/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFACTORIAL-001/v0.1.0/README.md",
+  "evidence": "Recall duration reverses the phase 3 versus 4 ranking while the exact retained-order sets are invariant across three timing-information modes.",
+  "tests": 3,
+  "artifact_commit": "4c87ad53950af0b8ea97509bf662c72c92c88e77",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4c87ad53950af0b8ea97509bf662c72c92c88e77/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFACTORIAL-001/OrbitTieDiagnosticPhaseFactorial-v0.1.0.zip",
+  "sha256": "b3b875e9c4efbc24c9d96f33e444beed50aa68a8591976e85391a71c3d453e17",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
