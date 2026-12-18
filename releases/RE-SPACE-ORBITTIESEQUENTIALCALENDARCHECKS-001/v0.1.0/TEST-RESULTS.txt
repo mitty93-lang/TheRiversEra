@@ -1,0 +1,7 @@
+test_exact (test_sequential_checks.Oracle.test_exact) ... 160 independent complete policy tree cases
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.010s
+
+OK
