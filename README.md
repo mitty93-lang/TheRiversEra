@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailNestedStratumMass v0.1.0](releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/v0.1.0/README.md) Compute exact guaranteed covered probability under a hierarchy of nested stratum bounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1c8078f841c058759146266ddfb7612f7ae88018/releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/UniformTailNestedStratumMass-v0.1.0.zip).
+**Latest release:** [OrbitTieCalendarVerification v0.1.0](releases/RE-SPACE-ORBITTIECALENDARVERIFICATION-001/v0.1.0/README.md) Measure when paying for exact calendar verification beats dispatch under an ambiguous report. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d4507b7715ca2a977a411b420c73db0ed5430e67/releases/RE-SPACE-ORBITTIECALENDARVERIFICATION-001/OrbitTieCalendarVerification-v0.1.0.zip).
+
+**Previous release:** [UniformTailNestedStratumMass v0.1.0](releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/v0.1.0/README.md) Compute exact guaranteed covered probability under a hierarchy of nested stratum bounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1c8078f841c058759146266ddfb7612f7ae88018/releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/UniformTailNestedStratumMass-v0.1.0.zip).
 
 **Previous release:** [OrbitTieAmbiguousCalendarSignals v0.1.0](releases/RE-SPACE-ORBITTIEAMBIGUOUSCALENDARSIGNALS-001/v0.1.0/README.md) Compute cyclic permit frontiers when different calendar reports have overlapping candidate sets. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/764a87f3e7dd0d2750937afbdfddfef85d369271/releases/RE-SPACE-ORBITTIEAMBIGUOUSCALENDARSIGNALS-001/OrbitTieAmbiguousCalendarSignals-v0.1.0.zip).
 

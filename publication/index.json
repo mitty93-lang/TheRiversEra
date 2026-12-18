@@ -5915,6 +5915,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1c8078f841c058759146266ddfb7612f7ae88018/releases/RE-ATHOS-UNIFORMTAILNESTEDSTRATUMMASS-001/UniformTailNestedStratumMass-v0.1.0.zip",
       "sha256": "d8d089ec6b41bb0d9011061636dcacab412816ce4afa9d8a8b4dcb60229e1a23",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIECALENDARVERIFICATION-001",
+      "name": "OrbitTieCalendarVerification",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIECALENDARVERIFICATION-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIECALENDARVERIFICATION-001/OrbitTieCalendarVerification-v0.1.0.zip",
+      "project_page": "projects/orbittiecalendarverification/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIECALENDARVERIFICATION-001/v0.1.0/README.md",
+      "evidence": "Measure when paying for exact calendar verification beats dispatch under an ambiguous report.",
+      "tests": 1,
+      "artifact_commit": "d4507b7715ca2a977a411b420c73db0ed5430e67",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d4507b7715ca2a977a411b420c73db0ed5430e67/releases/RE-SPACE-ORBITTIECALENDARVERIFICATION-001/OrbitTieCalendarVerification-v0.1.0.zip",
+      "sha256": "d3c05f71b1360aeece34805dd2bd4c290f567ce03ae5c4b7a682e73aebb7376f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

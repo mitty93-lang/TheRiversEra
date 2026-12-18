@@ -348,3 +348,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieAmbiguousCalendarSignals](../projects/orbittieambiguouscalendarsignals/README.md): Compute cyclic permit frontiers when different calendar reports have overlapping candidate sets.
 
 - [UniformTailNestedStratumMass](../projects/uniformtailnestedstratummass/README.md): Compute exact guaranteed covered probability under a hierarchy of nested stratum bounds.
+
+- [OrbitTieCalendarVerification](../projects/orbittiecalendarverification/README.md): Measure when paying for exact calendar verification beats dispatch under an ambiguous report.
