@@ -1,0 +1,100 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001",
+  "name": "UniformTailMultiProfileGraceFrontier",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/UniformTailMultiProfileGraceFrontier-v0.1.0.zip",
+  "project_page": "projects/uniformtailmultiprofilegracefrontier/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/v0.1.0/README.md",
+  "evidence": "Find the exact reserve, regret and tag-price frontier across multiple deadline profiles.",
+  "tests": 1,
+  "artifact_commit": "6ce35a2b2b02f88c8239f7439a16497a5331a816",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6ce35a2b2b02f88c8239f7439a16497a5331a816/releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/UniformTailMultiProfileGraceFrontier-v0.1.0.zip",
+  "sha256": "bf7bdd36cad2017fd7bb03a9f02fffec4c7378cd74ae2c6689b08b8f94c4238b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 5999,
+  "scheduled_for": "2026-12-18T04:40:07Z",
+  "qualification_cases": 144,
+  "trees_per_case": 207,
+  "worked": {
+    "floors": [
+      15,
+      0,
+      0
+    ],
+    "frontier": [
+      [
+        15,
+        1,
+        "50/11",
+        [
+          [
+            15,
+            1,
+            1
+          ],
+          [
+            "001",
+            "01",
+            "000",
+            "1"
+          ]
+        ]
+      ],
+      [
+        15,
+        2,
+        "36/11",
+        [
+          [
+            15,
+            1,
+            2
+          ],
+          [
+            "000",
+            "001",
+            "01",
+            "1"
+          ]
+        ]
+      ],
+      [
+        16,
+        3,
+        "30/11",
+        [
+          [
+            16,
+            2,
+            3
+          ],
+          [
+            "00",
+            "11",
+            "01",
+            "10"
+          ]
+        ]
+      ],
+      [
+        19,
+        5,
+        "26/11",
+        [
+          [
+            19,
+            5,
+            5
+          ],
+          [
+            "0",
+            "101",
+            "100",
+            "11"
+          ]
+        ]
+      ]
+    ]
+  }
+}

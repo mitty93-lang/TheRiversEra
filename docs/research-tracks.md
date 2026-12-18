@@ -326,3 +326,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailGraceRegret](../projects/uniformtailgraceregret/README.md): Distinguish worst absolute grace from excess grace relative to each deadline profile's optimum.
 
 - [OrbitTieMaintenanceWindows](../projects/orbittiemaintenancewindows/README.md): Find the exact cyclic campaign with boundary-specific permitted transitions.
+
+- [UniformTailMultiProfileGraceFrontier](../projects/uniformtailmultiprofilegracefrontier/README.md): Find the exact reserve, regret and tag-price frontier across multiple deadline profiles.

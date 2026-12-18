@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieMaintenanceWindows v0.1.0](releases/RE-SPACE-ORBITTIEMAINTENANCEWINDOWS-001/v0.1.0/README.md) Find the exact cyclic campaign with boundary-specific permitted transitions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f91275761891ff844a40533ea8482a4facd0842b/releases/RE-SPACE-ORBITTIEMAINTENANCEWINDOWS-001/OrbitTieMaintenanceWindows-v0.1.0.zip).
+**Latest release:** [UniformTailMultiProfileGraceFrontier v0.1.0](releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/v0.1.0/README.md) Find the exact reserve, regret and tag-price frontier across multiple deadline profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6ce35a2b2b02f88c8239f7439a16497a5331a816/releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/UniformTailMultiProfileGraceFrontier-v0.1.0.zip).
+
+**Previous release:** [OrbitTieMaintenanceWindows v0.1.0](releases/RE-SPACE-ORBITTIEMAINTENANCEWINDOWS-001/v0.1.0/README.md) Find the exact cyclic campaign with boundary-specific permitted transitions. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f91275761891ff844a40533ea8482a4facd0842b/releases/RE-SPACE-ORBITTIEMAINTENANCEWINDOWS-001/OrbitTieMaintenanceWindows-v0.1.0.zip).
 
 **Previous release:** [UniformTailGraceRegret v0.1.0](releases/RE-ATHOS-UNIFORMTAILGRACEREGRET-001/v0.1.0/README.md) Distinguish worst absolute grace from excess grace relative to each deadline profile's optimum. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f94d7df74609a4f89cc9f35a4cf390f03713a191/releases/RE-ATHOS-UNIFORMTAILGRACEREGRET-001/UniformTailGraceRegret-v0.1.0.zip).
 

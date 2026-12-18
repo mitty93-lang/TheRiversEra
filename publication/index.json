@@ -5720,6 +5720,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f91275761891ff844a40533ea8482a4facd0842b/releases/RE-SPACE-ORBITTIEMAINTENANCEWINDOWS-001/OrbitTieMaintenanceWindows-v0.1.0.zip",
       "sha256": "fa737acd9e95399d7851284bfe9e2c14cd71fb5e86cb91b45fc29ebe96b5972f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001",
+      "name": "UniformTailMultiProfileGraceFrontier",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/UniformTailMultiProfileGraceFrontier-v0.1.0.zip",
+      "project_page": "projects/uniformtailmultiprofilegracefrontier/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/v0.1.0/README.md",
+      "evidence": "Find the exact reserve, regret and tag-price frontier across multiple deadline profiles.",
+      "tests": 1,
+      "artifact_commit": "6ce35a2b2b02f88c8239f7439a16497a5331a816",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6ce35a2b2b02f88c8239f7439a16497a5331a816/releases/RE-ATHOS-UNIFORMTAILMULTIPROFILEGRACEFRONTIER-001/UniformTailMultiProfileGraceFrontier-v0.1.0.zip",
+      "sha256": "bf7bdd36cad2017fd7bb03a9f02fffec4c7378cd74ae2c6689b08b8f94c4238b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
