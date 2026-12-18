@@ -5960,6 +5960,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bdd4f1624be22eafcf9e8da4d267bf8588ec89b/releases/RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001/OrbitTieImperfectVerification-v0.1.0.zip",
       "sha256": "93fc0b98b6cfcf8d5d8f0d5c47ef7434f444f0956125bb1343ca78de30f798a2",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001",
+      "name": "UniformTailUncoveredGraceExposure",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001/UniformTailUncoveredGraceExposure-v0.1.0.zip",
+      "project_page": "projects/uniformtailuncoveredgraceexposure/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001/v0.1.0/README.md",
+      "evidence": "Optimize worst expected uncovered grace rather than just failure-to-cover probability.",
+      "tests": 1,
+      "artifact_commit": "33feef63cfacc2444a9bb939a5502ed8ba5c0180",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/33feef63cfacc2444a9bb939a5502ed8ba5c0180/releases/RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001/UniformTailUncoveredGraceExposure-v0.1.0.zip",
+      "sha256": "a1c5eae24f8ee6fb6d0986c42543a637f16c46ea1941dc8c12e5a2d51a116878",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

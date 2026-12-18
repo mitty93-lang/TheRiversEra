@@ -354,3 +354,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailCrossingProfileBounds](../projects/uniformtailcrossingprofilebounds/README.md): Compute guaranteed covered mass with crossing deadline-profile probability bounds.
 
 - [OrbitTieImperfectVerification](../projects/orbittieimperfectverification/README.md): Find when imperfect paid calendar verification improves a fixed cycle menu.
+
+- [UniformTailUncoveredGraceExposure](../projects/uniformtailuncoveredgraceexposure/README.md): Optimize worst expected uncovered grace rather than just failure-to-cover probability.
