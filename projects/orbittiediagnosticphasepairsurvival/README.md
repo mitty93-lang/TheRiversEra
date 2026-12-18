@@ -1,0 +1,7 @@
+# OrbitTieDiagnosticPhasePairSurvival v0.1.0
+
+Three previous timetable plans each yielded 72 viable diagnostic orders once two scheduled cuts were implemented. What if one cut is delayed and the operator must preselect an order before learning which changed? Under baseline service speed, only 40 orders survive for phase pairs 2+4 and 3+5; 54 survive for 3+4. The strongest of these three guarantees therefore retains 54 of 66 incumbent orders and loses 12; none of the six gains is guaranteed before both changes land. The possible cut outcomes are both cuts, only the first, and only the second. We assume at least one lands.
+
+The fixed order must be viable in every implementation scenario; conditional strategies can be developed separately for each scenario. Thus the intersection provides a preselected order that can be used once the actual implemented configuration is known, not a single policy shown to work when the configuration stays hidden. Use the previous three calendars, 76 original reference orders, diagnostic 4 service unchanged at two ticks, four timing flags with one flip and one erasure, three inspections, two recalls, six-tick expiry. Original PhasePairService: 1fc122d9a90263d8bc1ddf7e50fefcaaae43f3b1.
+
+Run `python diagnostic_phase_pair_survival.py` and `python -m unittest -v`. Independent oracle checks 532 literal order/scenario results across four singles and three pairs. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. Original MIT source.

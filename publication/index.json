@@ -6935,6 +6935,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ece3b45011aad97ef302df507bea0a6e7be6006/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTPLACEMENT-001/UniformTailPreferenceTicketRestPlacement-v0.1.0.zip",
       "sha256": "bac026baf5a233c6ac1c5f793130b951620925703f39db7f27ff6c04770ed7a3",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001",
+      "name": "OrbitTieDiagnosticPhasePairSurvival",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticphasepairsurvival/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md",
+      "evidence": "When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed.",
+      "tests": "3 tests; 532 independent literal order and changed-calendar comparisons.",
+      "artifact_commit": "26b0157f777ca7a3ec9e3a2ba233832a651095e2",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip",
+      "sha256": "2ec649ac3287f3bdc7b92de5150a81f7157e8571e26f252f65dd78efcfcc7f1e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
