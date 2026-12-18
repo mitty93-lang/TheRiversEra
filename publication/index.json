@@ -5585,6 +5585,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ebb45ac43323ff3088a66775988335978e49b3f0/releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/UniformTailTagPriceCeiling-v0.1.0.zip",
       "sha256": "21fd5e2c161103dbc4cd5e0524181a1e998862a1944e2da567a63c8119c8bc0a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIETWOWORLDMIX-001",
+      "name": "OrbitTieTwoWorldMix",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIETWOWORLDMIX-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIETWOWORLDMIX-001/OrbitTieTwoWorldMix-v0.1.0.zip",
+      "project_page": "projects/orbittietwoworldmix/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIETWOWORLDMIX-001/v0.1.0/README.md",
+      "evidence": "Find the exact best repeated schedule mix across two fixed price profiles.",
+      "tests": 2,
+      "artifact_commit": "bc756079d19ea8794c5c3774b38864904f48caef",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc756079d19ea8794c5c3774b38864904f48caef/releases/RE-SPACE-ORBITTIETWOWORLDMIX-001/OrbitTieTwoWorldMix-v0.1.0.zip",
+      "sha256": "3fdd797879ceed5d4d89120b142da5c57ebb576a275623b080e81b743f576bf5",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

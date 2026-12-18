@@ -308,3 +308,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 [UniformTailErasureBudget](../projects/uniformtailerasurebudget/README.md) establishes different exact encoding requirements when the same nominal erasure count has independent class caps or one pooled cap.
 
 - [UniformTailTagPriceCeiling](../projects/uniformtailtagpriceceiling/README.md): Compute the exact average tag price achievable under each hard individual tag ceiling. [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ebb45ac43323ff3088a66775988335978e49b3f0/releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/UniformTailTagPriceCeiling-v0.1.0.zip).
+
+- [OrbitTieTwoWorldMix](../projects/orbittietwoworldmix/README.md): Find the exact best repeated schedule mix across two fixed price profiles. [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc756079d19ea8794c5c3774b38864904f48caef/releases/RE-SPACE-ORBITTIETWOWORLDMIX-001/OrbitTieTwoWorldMix-v0.1.0.zip).
