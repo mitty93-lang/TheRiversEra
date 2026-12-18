@@ -279,6 +279,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitTiePhaseCutCostFrontier](../projects/orbittiephasecutcostfrontier/README.md) extends permitted phase cuts with one-time installation fees and exact nondominated peak reading costs.
 
+[UniformTailBoundaryTagBudget](../projects/uniformtailboundarytagbudget/README.md) extends reported and hidden boundary identities with exactly optimized compressed tags for an installed codebook.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.

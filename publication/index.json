@@ -5465,6 +5465,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd523f2bd5f288180175472f24c9bf31a9d9d41e/releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/OrbitTiePhaseCutCostFrontier-v0.1.0.zip",
       "sha256": "8ac0aa5721f13b02c85b6d849d04ad81aedbc59074d0131c6929976cf2eced2d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001",
+      "name": "UniformTailBoundaryTagBudget",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/UniformTailBoundaryTagBudget-v0.1.0.zip",
+      "project_page": "projects/uniformtailboundarytagbudget/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/v0.1.0/README.md",
+      "evidence": "Optimizes compressed failure-state tags to reduce the worst status shortlist for an installed codebook.",
+      "tests": 2,
+      "artifact_commit": "2806cc54ac7d8e7880f51c22d6c07def223b98d3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2806cc54ac7d8e7880f51c22d6c07def223b98d3/releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/UniformTailBoundaryTagBudget-v0.1.0.zip",
+      "sha256": "e873ff68a21ef70d1ada6245fc178451e92a918bd42e7808a6a80d64caa36220",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

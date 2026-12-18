@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTiePhaseCutCostFrontier v0.1.0](releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/v0.1.0/README.md) Optimize installation fees separately from worst outage-reading bills. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd523f2bd5f288180175472f24c9bf31a9d9d41e/releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/OrbitTiePhaseCutCostFrontier-v0.1.0.zip).
+**Latest release:** [UniformTailBoundaryTagBudget v0.1.0](releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/v0.1.0/README.md) Find the smallest side-information menu that recovers short status lists. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2806cc54ac7d8e7880f51c22d6c07def223b98d3/releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/UniformTailBoundaryTagBudget-v0.1.0.zip).
+
+**Previous release:** [OrbitTiePhaseCutCostFrontier v0.1.0](releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/v0.1.0/README.md) Optimize installation fees separately from worst outage-reading bills. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd523f2bd5f288180175472f24c9bf31a9d9d41e/releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/OrbitTiePhaseCutCostFrontier-v0.1.0.zip).
 
 **Previous release:** [UniformTailHiddenBoundaryIdentity v0.1.0](releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/v0.1.0/README.md) Compare reported and hidden failed-boundary identities. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3845499fdb504cf715ad3ba082628c10cde450d3/releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/UniformTailHiddenBoundaryIdentity-v0.1.0.zip).
 
@@ -338,6 +340,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
+| [UniformTailBoundaryTagBudget](projects/uniformtailboundarytagbudget/README.md) | Optimizes compressed failure-state tags to reduce the worst status shortlist for an installed codebook. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2806cc54ac7d8e7880f51c22d6c07def223b98d3/releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/UniformTailBoundaryTagBudget-v0.1.0.zip) |
 | [OrbitTiePhaseCutCostFrontier](projects/orbittiephasecutcostfrontier/README.md) | Finds the exact tradeoff between installing permitted phase cuts and the worst paid-reading cost. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd523f2bd5f288180175472f24c9bf31a9d9d41e/releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/OrbitTiePhaseCutCostFrontier-v0.1.0.zip) |
 | [UniformTailHiddenBoundaryIdentity](projects/uniformtailhiddenboundaryidentity/README.md) | Separates fixed-codebook ambiguity from the reoptimized optimum when a failed boundary's identity is hidden. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3845499fdb504cf715ad3ba082628c10cde450d3/releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/UniformTailHiddenBoundaryIdentity-v0.1.0.zip) |
 | [OrbitTiePermittedPhaseCuts](projects/orbittiepermittedphasecuts/README.md) | Finds exact outage-monitoring template costs for circular phase labels with explicitly permitted cuts. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eba01fa986e3cc20b19593b34bbdb1c525c36954/releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/OrbitTiePermittedPhaseCuts-v0.1.0.zip) |
@@ -558,7 +561,7 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [GridResidue](projects/gridoresidue/README.md) | Exact equivalence groups for repeated positions on skewed integer grids. | 6 tests | [v0.1.0](releases/RE-ATHOS-GRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f8da9bc669ba7ba525256ef5890c34182fe03487/releases/RE-ATHOS-GRID-001/GridResidue-v0.1.0.zip) |
 
 <details>
-<summary>Expand complete project directory (362 entries)</summary>
+<summary>Expand complete project directory (363 entries)</summary>
 
 | Project | What you can use | Evidence | Latest release |
 | --- | --- | --- | --- |
@@ -991,6 +994,8 @@ Browse the latest indexed projects below, or expand the complete directory for e
 | [UniformTailHiddenBoundaryIdentity](projects/uniformtailhiddenboundaryidentity/README.md) | Separates fixed-codebook ambiguity from the reoptimized optimum when a failed boundary's identity is hidden. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3845499fdb504cf715ad3ba082628c10cde450d3/releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/UniformTailHiddenBoundaryIdentity-v0.1.0.zip) |
 
 | [OrbitTiePhaseCutCostFrontier](projects/orbittiephasecutcostfrontier/README.md) | Finds the exact tradeoff between installing permitted phase cuts and the worst paid-reading cost. | 2 tests | [v0.1.0](releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd523f2bd5f288180175472f24c9bf31a9d9d41e/releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/OrbitTiePhaseCutCostFrontier-v0.1.0.zip) |
+
+| [UniformTailBoundaryTagBudget](projects/uniformtailboundarytagbudget/README.md) | Optimizes compressed failure-state tags to reduce the worst status shortlist for an installed codebook. | 2 tests | [v0.1.0](releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2806cc54ac7d8e7880f51c22d6c07def223b98d3/releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/UniformTailBoundaryTagBudget-v0.1.0.zip) |
 
 </details>
 
