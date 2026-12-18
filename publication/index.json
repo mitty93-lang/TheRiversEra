@@ -5480,6 +5480,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2806cc54ac7d8e7880f51c22d6c07def223b98d3/releases/RE-ATHOS-UNIFORMTAILBOUNDARYTAGBUDGET-001/UniformTailBoundaryTagBudget-v0.1.0.zip",
       "sha256": "e873ff68a21ef70d1ada6245fc178451e92a918bd42e7808a6a80d64caa36220",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001",
+      "name": "OrbitTieJointPriceProfiles",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/OrbitTieJointPriceProfiles-v0.1.0.zip",
+      "project_page": "projects/orbittiejointpriceprofiles/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/v0.1.0/README.md",
+      "evidence": "Computes exact common monitoring schedules under joint price profiles and compares their peak with the rectangular envelope.",
+      "tests": 2,
+      "artifact_commit": "c05f56e0e9dc7773477121bfa69ef701ce9c653e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c05f56e0e9dc7773477121bfa69ef701ce9c653e/releases/RE-SPACE-ORBITTIEJOINTPRICEPROFILES-001/OrbitTieJointPriceProfiles-v0.1.0.zip",
+      "sha256": "bb7dba1ced3d4e701398dfa05861b83737e71b31768961489dc86e5f7c8d0b8f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
