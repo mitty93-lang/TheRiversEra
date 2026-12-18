@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieSharedWindowPermits v0.1.0](releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/v0.1.0/README.md) Compute upfront spend versus worst reading cost when window permits are shared across calendars. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a213ae82619f05956f3bf30f8051e22dc1700a8b/releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/OrbitTieSharedWindowPermits-v0.1.0.zip).
+**Latest release:** [UniformTailGuaranteedProfileMass v0.1.0](releases/RE-ATHOS-UNIFORMTAILGUARANTEEDPROFILEMASS-001/v0.1.0/README.md) Compute minimum covered probability over all distributions satisfying supplied deadline-profile bounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b94cd8d4a4eec07902e8fa173784c6db697fec3e/releases/RE-ATHOS-UNIFORMTAILGUARANTEEDPROFILEMASS-001/UniformTailGuaranteedProfileMass-v0.1.0.zip).
+
+**Previous release:** [OrbitTieSharedWindowPermits v0.1.0](releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/v0.1.0/README.md) Compute upfront spend versus worst reading cost when window permits are shared across calendars. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a213ae82619f05956f3bf30f8051e22dc1700a8b/releases/RE-SPACE-ORBITTIESHAREDWINDOWPERMITS-001/OrbitTieSharedWindowPermits-v0.1.0.zip).
 
 **Previous release:** [UniformTailGraceCoverage v0.1.0](releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/v0.1.0/README.md) Optimize the number of complete deadline profiles covered by a fixed reserve versus expected tag price. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6cc500e0aa0dbc714f540c1a7f7beec8dc0eabcb/releases/RE-ATHOS-UNIFORMTAILGRACECOVERAGE-001/UniformTailGraceCoverage-v0.1.0.zip).
 

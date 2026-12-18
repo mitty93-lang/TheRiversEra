@@ -334,3 +334,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailGraceCoverage](../projects/uniformtailgracecoverage/README.md): Optimize the number of complete deadline profiles covered by a fixed reserve versus expected tag price.
 
 - [OrbitTieSharedWindowPermits](../projects/orbittiesharedwindowpermits/README.md): Compute upfront spend versus worst reading cost when window permits are shared across calendars.
+
+- [UniformTailGuaranteedProfileMass](../projects/uniformtailguaranteedprofilemass/README.md): Compute minimum covered probability over all distributions satisfying supplied deadline-profile bounds.

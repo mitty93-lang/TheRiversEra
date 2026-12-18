@@ -1,0 +1,83 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILGUARANTEEDPROFILEMASS-001",
+  "name": "UniformTailGuaranteedProfileMass",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILGUARANTEEDPROFILEMASS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILGUARANTEEDPROFILEMASS-001/UniformTailGuaranteedProfileMass-v0.1.0.zip",
+  "project_page": "projects/uniformtailguaranteedprofilemass/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILGUARANTEEDPROFILEMASS-001/v0.1.0/README.md",
+  "evidence": "Compute minimum covered probability over all distributions satisfying supplied deadline-profile bounds.",
+  "tests": 1,
+  "artifact_commit": "b94cd8d4a4eec07902e8fa173784c6db697fec3e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b94cd8d4a4eec07902e8fa173784c6db697fec3e/releases/RE-ATHOS-UNIFORMTAILGUARANTEEDPROFILEMASS-001/UniformTailGuaranteedProfileMass-v0.1.0.zip",
+  "sha256": "dbeee0884fc87f0be4a6a05d6cb37039c6340f05e7be382eec06c469aa611d0a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 6514,
+  "scheduled_for": "2026-12-18T05:40:07Z",
+  "qualification_cases": 96,
+  "trees_per_case": 207,
+  "worked": [
+    [
+      "2/5",
+      "36/11",
+      [
+        [
+          15,
+          3,
+          0,
+          1
+        ],
+        [
+          "000",
+          "1",
+          "01",
+          "001"
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    [
+      "1/10",
+      "30/11",
+      [
+        [
+          16,
+          4,
+          1,
+          2
+        ],
+        [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    [
+      0,
+      "26/11",
+      [
+        [
+          19,
+          5,
+          5,
+          5
+        ],
+        [
+          "0",
+          "101",
+          "100",
+          "11"
+        ],
+        []
+      ]
+    ]
+  ]
+}
