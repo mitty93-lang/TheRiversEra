@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailWeightSwitch v0.1.0](releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/v0.1.0/README.md) Exact tail-weight sensitivity map: the steady plan overtakes the spiky plan when weight on the worst fifth exceeds 1/6. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/228c4956517f16cb3696da92b1a47dab6dc8dac1/releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/UniformTailWeightSwitch-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticRetentionCapacity v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICRETENTIONCAPACITY-001/v0.1.0/README.md) With two recalls and three checks per path, one, two and three retained slots qualify 180, 552 and 720 of 720 fixed orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/558ef6a34fe80240aa7ce40fd0ca3a2c12a063d0/releases/RE-SPACE-ORBITTIEDIAGNOSTICRETENTIONCAPACITY-001/OrbitTieDiagnosticRetentionCapacity-v0.1.0.zip).
+
+**Previous release:** [UniformTailWeightSwitch v0.1.0](releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/v0.1.0/README.md) Exact tail-weight sensitivity map: the steady plan overtakes the spiky plan when weight on the worst fifth exceeds 1/6. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/228c4956517f16cb3696da92b1a47dab6dc8dac1/releases/RE-ATHOS-UNIFORMTAILWEIGHTSWITCH-001/UniformTailWeightSwitch-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticRecallBudget v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/v0.1.0/README.md) With a three-check cap, recalling one passed diagnostic makes 408 of 720 fixed orders succeed; a second makes all 720 succeed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afef437d3b109fd64270210f527f1c9c55c98af9/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/OrbitTieDiagnosticRecallBudget-v0.1.0.zip).
 
