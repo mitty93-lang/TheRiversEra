@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETARIFFS-001",
+  "name": "UniformTailPreferenceTariffs",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETARIFFS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETARIFFS-001/UniformTailPreferenceTariffs-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferencetariffs/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETARIFFS-001/v0.1.0/README.md",
+  "evidence": "With preparation tariffs 2/5/1, clean worst-case regret drops at preparation budgets 3 and 8; budgets 4 through 7 buy no further improvement.",
+  "tests": 2,
+  "artifact_commit": "ad145ca5b88108bc56c1e6cccb07c916879d735d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ad145ca5b88108bc56c1e6cccb07c916879d735d/releases/RE-ATHOS-UNIFORMTAILPREFERENCETARIFFS-001/UniformTailPreferenceTariffs-v0.1.0.zip",
+  "sha256": "2366f37565604ad113e713f1d7f55afe9d3b6a377cb126111c9bed85954cde23",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
