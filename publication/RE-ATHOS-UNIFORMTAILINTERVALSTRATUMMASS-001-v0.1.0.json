@@ -1,0 +1,83 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILINTERVALSTRATUMMASS-001",
+  "name": "UniformTailIntervalStratumMass",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILINTERVALSTRATUMMASS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILINTERVALSTRATUMMASS-001/UniformTailIntervalStratumMass-v0.1.0.zip",
+  "project_page": "projects/uniformtailintervalstratummass/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILINTERVALSTRATUMMASS-001/v0.1.0/README.md",
+  "evidence": "Guarantee covered profile probability with interval constraints on disjoint stratum masses.",
+  "tests": 1,
+  "artifact_commit": "bfb256ce098a5f5611d948b80dcc8457db27f223",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfb256ce098a5f5611d948b80dcc8457db27f223/releases/RE-ATHOS-UNIFORMTAILINTERVALSTRATUMMASS-001/UniformTailIntervalStratumMass-v0.1.0.zip",
+  "sha256": "6470b7b7fbe2601cfcdbb6696e77024b468d544d7581f5045c64a4f23e9f0f4a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 6775,
+  "scheduled_for": "2026-12-18T06:40:07Z",
+  "qualification_cases": 48,
+  "trees_per_case": 207,
+  "worked": [
+    [
+      "9/20",
+      "36/11",
+      [
+        [
+          15,
+          3,
+          0,
+          1
+        ],
+        [
+          "000",
+          "1",
+          "01",
+          "001"
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    [
+      "1/10",
+      "30/11",
+      [
+        [
+          16,
+          4,
+          1,
+          2
+        ],
+        [
+          "00",
+          "01",
+          "10",
+          "11"
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    [
+      0,
+      "26/11",
+      [
+        [
+          19,
+          5,
+          5,
+          5
+        ],
+        [
+          "0",
+          "101",
+          "100",
+          "11"
+        ],
+        []
+      ]
+    ]
+  ]
+}

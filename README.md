@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieCalendarSignals v0.1.0](releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/v0.1.0/README.md) Compute exact permit-price frontiers for partial calendar information. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f3b988dc3baf2205e0e237601b82787029aca4d/releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/OrbitTieCalendarSignals-v0.1.0.zip).
+**Latest release:** [UniformTailIntervalStratumMass v0.1.0](releases/RE-ATHOS-UNIFORMTAILINTERVALSTRATUMMASS-001/v0.1.0/README.md) Guarantee covered profile probability with interval constraints on disjoint stratum masses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfb256ce098a5f5611d948b80dcc8457db27f223/releases/RE-ATHOS-UNIFORMTAILINTERVALSTRATUMMASS-001/UniformTailIntervalStratumMass-v0.1.0.zip).
+
+**Previous release:** [OrbitTieCalendarSignals v0.1.0](releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/v0.1.0/README.md) Compute exact permit-price frontiers for partial calendar information. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f3b988dc3baf2205e0e237601b82787029aca4d/releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/OrbitTieCalendarSignals-v0.1.0.zip).
 
 **Previous release:** [UniformTailStratifiedProfileMass v0.1.0](releases/RE-ATHOS-UNIFORMTAILSTRATIFIEDPROFILEMASS-001/v0.1.0/README.md) Compute exact guaranteed covered probability when disjoint deadline-profile strata have specified total masses. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6f4ca71e04c4c6be19c3fa97de131802e660407e/releases/RE-ATHOS-UNIFORMTAILSTRATIFIEDPROFILEMASS-001/UniformTailStratifiedProfileMass-v0.1.0.zip).
 

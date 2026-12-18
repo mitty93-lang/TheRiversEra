@@ -342,3 +342,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailStratifiedProfileMass](../projects/uniformtailstratifiedprofilemass/README.md): Compute exact guaranteed covered probability when disjoint deadline-profile strata have specified total masses.
 
 - [OrbitTieCalendarSignals](../projects/orbittiecalendarsignals/README.md): Compute exact permit-price frontiers for partial calendar information.
+
+- [UniformTailIntervalStratumMass](../projects/uniformtailintervalstratummass/README.md): Guarantee covered profile probability with interval constraints on disjoint stratum masses.
