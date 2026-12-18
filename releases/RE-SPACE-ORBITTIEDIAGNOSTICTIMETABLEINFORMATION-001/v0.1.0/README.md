@@ -1,0 +1,13 @@
+# OrbitTieDiagnosticTimetableInformation v0.1.0
+
+A checklist order can be chosen before the operator knows how long the observation gaps will be. Even after committing to the order, they can use a clock to infer which timetable is unfolding. This example separates three meanings of a checklist that works across timetables.
+
+1. Informed: the fixed order is shared, but the policy knows the realized timetable from the start.
+2. Clock: one policy does not initially know the timetable but observes every forward gap, whether a check is measured or passed.
+3. Blind: one policy can see measurements but not elapsed forward gaps. It may only recall a check if completion meets expiry in every still possible timetable; a failed recall is not a free timing probe.
+
+All modes must return the correct reserve plan for each of ten synthetic calendars and each candidate timetable. Forward asks reveal a bit; recalls consume known diagnostic-specific service time and a recall token. Three measurements and two recalls are allowed. In the [FastPaths timing fixture](https://github.com/mitty93-lang/TheRiversEra/tree/4f054d17d5088fc96d90da8b635677efac834e84/releases/RE-SPACE-ORBITTIEDIAGNOSTICFASTPATHS-001/v0.1.0) with fast diagnostics 1 and 3, all three modes qualify 12 fixed orders. In the stress fixture with fast diagnostics 1 and 5, expiry age seven and three twelve-tick nominal timetables, informed and clock modes qualify 76 orders each; blind qualifies 72. Equal horizon does not make timing information irrelevant. The exact zero-based order (0,2,5,4,1,3) passes with clock information and fails blind.
+
+Production uses calendar bit masks and partitions possible timetables by the observed gap. Diagnostics and timing are independent experimental axes, so every retained calendar is paired with every retained schedule in that branch. A recall is admissible only when it can finish on all remaining timetables. The independent literal oracle uses actual diagnostic rows and a per-scenario vector of deferred ages. It independently verifies all 1,440 informed fixture/order comparisons, then another 176 clock/blind comparisons on the eligible orders. An order failing with full timing information cannot succeed under less information, so this prefilter gives exact weaker-mode totals. A separate test directly checks the timing witness by both methods.
+
+Run `python -B diagnostic_timetable_information.py` and `python -B -m unittest -v`. Results concern the stated synthetic timetable families, not deployed telemetry or operational guarantees. MIT. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
