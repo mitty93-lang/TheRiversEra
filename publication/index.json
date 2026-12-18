@@ -5975,6 +5975,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/33feef63cfacc2444a9bb939a5502ed8ba5c0180/releases/RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001/UniformTailUncoveredGraceExposure-v0.1.0.zip",
       "sha256": "a1c5eae24f8ee6fb6d0986c42543a637f16c46ea1941dc8c12e5a2d51a116878",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001",
+      "name": "OrbitTieSequentialCalendarChecks",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/OrbitTieSequentialCalendarChecks-v0.1.0.zip",
+      "project_page": "projects/orbittiesequentialcalendarchecks/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/v0.1.0/README.md",
+      "evidence": "Find exact adaptive sequences of diagnostic checks under a hard per-path fee cap.",
+      "tests": 1,
+      "artifact_commit": "de3da823298037e92739703757c01a3b1e2c228a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de3da823298037e92739703757c01a3b1e2c228a/releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/OrbitTieSequentialCalendarChecks-v0.1.0.zip",
+      "sha256": "854083b99bd9c8ceb467a8599d4c9b537a0578bec5a2fbc50cb643409a9f532b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

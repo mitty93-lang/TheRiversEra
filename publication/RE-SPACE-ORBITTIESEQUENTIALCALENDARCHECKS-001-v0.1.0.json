@@ -1,0 +1,23 @@
+{
+  "project_id": "RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001",
+  "name": "OrbitTieSequentialCalendarChecks",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/OrbitTieSequentialCalendarChecks-v0.1.0.zip",
+  "project_page": "projects/orbittiesequentialcalendarchecks/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/v0.1.0/README.md",
+  "evidence": "Find exact adaptive sequences of diagnostic checks under a hard per-path fee cap.",
+  "tests": 1,
+  "artifact_commit": "de3da823298037e92739703757c01a3b1e2c228a",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de3da823298037e92739703757c01a3b1e2c228a/releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/OrbitTieSequentialCalendarChecks-v0.1.0.zip",
+  "sha256": "854083b99bd9c8ceb467a8599d4c9b537a0578bec5a2fbc50cb643409a9f532b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 5227,
+  "scheduled_for": "2026-12-18T08:20:00Z",
+  "qualification_cases": 160,
+  "worked": {
+    "budget_0": 9,
+    "budget_1": 9,
+    "budget_2": 3
+  }
+}

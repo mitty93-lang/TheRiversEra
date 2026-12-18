@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailUncoveredGraceExposure v0.1.0](releases/RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001/v0.1.0/README.md) Optimize worst expected uncovered grace rather than just failure-to-cover probability. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/33feef63cfacc2444a9bb939a5502ed8ba5c0180/releases/RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001/UniformTailUncoveredGraceExposure-v0.1.0.zip).
+**Latest release:** [OrbitTieSequentialCalendarChecks v0.1.0](releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/v0.1.0/README.md) Find exact adaptive sequences of diagnostic checks under a hard per-path fee cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de3da823298037e92739703757c01a3b1e2c228a/releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/OrbitTieSequentialCalendarChecks-v0.1.0.zip).
+
+**Previous release:** [UniformTailUncoveredGraceExposure v0.1.0](releases/RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001/v0.1.0/README.md) Optimize worst expected uncovered grace rather than just failure-to-cover probability. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/33feef63cfacc2444a9bb939a5502ed8ba5c0180/releases/RE-ATHOS-UNIFORMTAILUNCOVEREDGRACEEXPOSURE-001/UniformTailUncoveredGraceExposure-v0.1.0.zip).
 
 **Previous release:** [OrbitTieImperfectVerification v0.1.0](releases/RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001/v0.1.0/README.md) Find when imperfect paid calendar verification improves a fixed cycle menu. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5bdd4f1624be22eafcf9e8da4d267bf8588ec89b/releases/RE-SPACE-ORBITTIEIMPERFECTVERIFICATION-001/OrbitTieImperfectVerification-v0.1.0.zip).
 
