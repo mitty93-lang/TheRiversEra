@@ -6185,6 +6185,21 @@
       "sha256": "eba043eab4497e800bbaedf590339918eb18586273c310065bf1311c95b657dc",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/966115d45a0ecf90802e76d5a2a7814ac4fbad1d/releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/OrbitEscrowQuantiles-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEREGIONS-001",
+      "name": "UniformTailPreferenceRegions",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGIONS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGIONS-001/UniformTailPreferenceRegions-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceregions/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGIONS-001/v0.1.0/README.md",
+      "evidence": "Exact three-tail preference regions: the steady and spiky plans tie along 9x + 21y = 11 within the weight simplex.",
+      "tests": 2,
+      "artifact_commit": "e3d432f4a804e3c9539944d1f09e6d9bfe4fcab9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3d432f4a804e3c9539944d1f09e6d9bfe4fcab9/releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGIONS-001/UniformTailPreferenceRegions-v0.1.0.zip",
+      "sha256": "a839b54bd7fa31f251f5f4e00dd3907de3a9de46c39bc6ac0da00d5bb20e8226",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

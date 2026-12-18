@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitEscrowQuantiles v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/v0.1.0/README.md) Compute exact earliest reserve round quantiles both across all weighted outcomes and among feasible plans. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/966115d45a0ecf90802e76d5a2a7814ac4fbad1d/releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/OrbitEscrowQuantiles-v0.1.0.zip).
+**Latest release:** [UniformTailPreferenceRegions v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGIONS-001/v0.1.0/README.md) Exact three-tail preference regions: the steady and spiky plans tie along 9x + 21y = 11 within the weight simplex. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3d432f4a804e3c9539944d1f09e6d9bfe4fcab9/releases/RE-ATHOS-UNIFORMTAILPREFERENCEREGIONS-001/UniformTailPreferenceRegions-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowQuantiles v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/v0.1.0/README.md) Compute exact earliest reserve round quantiles both across all weighted outcomes and among feasible plans. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/966115d45a0ecf90802e76d5a2a7814ac4fbad1d/releases/RE-ATHOS-ORBIT-ESCROW-QUANTILES-001/OrbitEscrowQuantiles-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticRetentionCapacity v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICRETENTIONCAPACITY-001/v0.1.0/README.md) With two recalls and three checks per path, one, two and three retained slots qualify 180, 552 and 720 of 720 fixed orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/558ef6a34fe80240aa7ce40fd0ca3a2c12a063d0/releases/RE-SPACE-ORBITTIEDIAGNOSTICRETENTIONCAPACITY-001/OrbitTieDiagnosticRetentionCapacity-v0.1.0.zip).
 

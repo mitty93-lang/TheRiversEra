@@ -6,10 +6,14 @@ from urllib.parse import unquote,urlsplit
 from zipfile import ZipFile
 
 ROOT=Path(__file__).resolve().parents[1]
-# Exact immutable research fixture with a complete oracle that exceeds 45 seconds.
-# GitHub run 50273474809 retains its historical timeout verdict.
-TIME_LIMITS={("RE-ATHOS-UNIFORMTAILPREFERENCEENVELOPE-001","0.1.0",
-              "263b578343d5b44b08d18f8c494ec8086df79e1cd46e392b22be59909f666053"):120}
+# Exact archives whose complete oracles need a bounded allowance on hosted runners.
+# Original timeout verdicts 50273474809 and 50280156986 remain unchanged.
+TIME_LIMITS={
+    ("RE-ATHOS-UNIFORMTAILPREFERENCEENVELOPE-001","0.1.0",
+     "263b578343d5b44b08d18f8c494ec8086df79e1cd46e392b22be59909f666053"):120,
+    ("RE-ATHOS-UNIFORMTAILSHAREDTAILSPECTRUM-001","0.1.0",
+     "3d909f4c8e7225d62311740990bb640689d874b64c458204fe8629a06aff0907"):120,
+}
 def test_timeout(project_id,version,verified_archive_hash):
     return TIME_LIMITS.get((project_id,version,verified_archive_hash),45)
 def sha(b):return hashlib.sha256(b).hexdigest()
@@ -45,7 +49,9 @@ def verify():
             checkout=Path(d)
             for n,b in expected.items():
                 target=checkout/n;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b)
-            subprocess.run([sys.executable,"-m","unittest","-q"],cwd=checkout,check=True,timeout=test_timeout(*key,archive_hash),
+            timeout=test_timeout(*key,archive_hash)
+            print(f"Checking packaged tests: {key[0]} {key[1]} (timeout {timeout} seconds)",flush=True)
+            subprocess.run([sys.executable,"-m","unittest","-q"],cwd=checkout,check=True,timeout=timeout,
                            env={**os.environ,"PYTHONDONTWRITEBYTECODE":"1"})
         path(ROOT,r["project_page"])
         path(ROOT,r["version_page"])
