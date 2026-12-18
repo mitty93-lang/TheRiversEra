@@ -306,3 +306,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 ### Marked-erasure budget geometry
 
 [UniformTailErasureBudget](../projects/uniformtailerasurebudget/README.md) establishes different exact encoding requirements when the same nominal erasure count has independent class caps or one pooled cap.
+
+- [UniformTailTagPriceCeiling](../projects/uniformtailtagpriceceiling/README.md): Compute the exact average tag price achievable under each hard individual tag ceiling. [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ebb45ac43323ff3088a66775988335978e49b3f0/releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/UniformTailTagPriceCeiling-v0.1.0.zip).

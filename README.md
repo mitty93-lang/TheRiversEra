@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieBillRegretFrontier v0.1.0](releases/RE-SPACE-ORBITTIEBILLREGRETFRONTIER-001/v0.1.0/README.md) Map every exact worst bill and worst regret tradeoff. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2dd2c27abd88dd0e383d523ba3fe7c938497de2f/releases/RE-SPACE-ORBITTIEBILLREGRETFRONTIER-001/OrbitTieBillRegretFrontier-v0.1.0.zip).
+**Latest release:** [UniformTailTagPriceCeiling v0.1.0](releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/v0.1.0/README.md) Compute the exact average tag price achievable under each hard individual tag ceiling. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ebb45ac43323ff3088a66775988335978e49b3f0/releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/UniformTailTagPriceCeiling-v0.1.0.zip).
+
+**Previous release:** [OrbitTieBillRegretFrontier v0.1.0](releases/RE-SPACE-ORBITTIEBILLREGRETFRONTIER-001/v0.1.0/README.md) Map every exact worst bill and worst regret tradeoff. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2dd2c27abd88dd0e383d523ba3fe7c938497de2f/releases/RE-SPACE-ORBITTIEBILLREGRETFRONTIER-001/OrbitTieBillRegretFrontier-v0.1.0.zip).
 
 **Previous release:** [UniformTailAsymmetricTagCost v0.1.0](releases/RE-ATHOS-UNIFORMTAILASYMMETRICTAGCOST-001/v0.1.0/README.md) Optimize tags when the two binary symbols have unequal costs. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0bb876ddca6603da568f28bd7d79dbb99cd43774/releases/RE-ATHOS-UNIFORMTAILASYMMETRICTAGCOST-001/UniformTailAsymmetricTagCost-v0.1.0.zip).
 

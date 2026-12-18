@@ -1,0 +1,32 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001",
+  "name": "UniformTailTagPriceCeiling",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/UniformTailTagPriceCeiling-v0.1.0.zip",
+  "project_page": "projects/uniformtailtagpriceceiling/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/v0.1.0/README.md",
+  "evidence": "Compute the exact average tag price achievable under each hard individual tag ceiling.",
+  "tests": 2,
+  "artifact_commit": "ebb45ac43323ff3088a66775988335978e49b3f0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ebb45ac43323ff3088a66775988335978e49b3f0/releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/UniformTailTagPriceCeiling-v0.1.0.zip",
+  "sha256": "21fd5e2c161103dbc4cd5e0524181a1e998862a1944e2da567a63c8119c8bc0a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-18T02:10:07Z",
+  "archive_bytes": 6307,
+  "expected_parent": "099e1056018ca9b6324d1721638288e93f0a65e4",
+  "literal_partition_tree_pairs": 1224,
+  "oracle_budget_checks": 684,
+  "test_profiles": 104,
+  "worked_ceiling_and_expected": [
+    [
+      4,
+      "42/19"
+    ],
+    [
+      6,
+      "30/19"
+    ]
+  ],
+  "predecessor": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0bb876ddca6603da568f28bd7d79dbb99cd43774/releases/RE-ATHOS-UNIFORMTAILASYMMETRICTAGCOST-001/UniformTailAsymmetricTagCost-v0.1.0.zip"
+}

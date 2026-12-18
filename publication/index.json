@@ -5570,6 +5570,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2dd2c27abd88dd0e383d523ba3fe7c938497de2f/releases/RE-SPACE-ORBITTIEBILLREGRETFRONTIER-001/OrbitTieBillRegretFrontier-v0.1.0.zip",
       "sha256": "fd8db51ab8c1114b28209df6c81e92670b4080d6a1ecc7afb94076bf08e95d44",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001",
+      "name": "UniformTailTagPriceCeiling",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/UniformTailTagPriceCeiling-v0.1.0.zip",
+      "project_page": "projects/uniformtailtagpriceceiling/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/v0.1.0/README.md",
+      "evidence": "Compute the exact average tag price achievable under each hard individual tag ceiling.",
+      "tests": 2,
+      "artifact_commit": "ebb45ac43323ff3088a66775988335978e49b3f0",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ebb45ac43323ff3088a66775988335978e49b3f0/releases/RE-ATHOS-UNIFORMTAILTAGPRICECEILING-001/UniformTailTagPriceCeiling-v0.1.0.zip",
+      "sha256": "21fd5e2c161103dbc4cd5e0524181a1e998862a1944e2da567a63c8119c8bc0a",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
