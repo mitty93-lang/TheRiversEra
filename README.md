@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPreferenceTicketRestBudget v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTBUDGET-001/v0.1.0/README.md) With four total units of inter-exception safeguard, placing all four between the first two exceptions uniquely reaches a 12-unit start; budgets one through three only reach 15. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347856f9e8e8f5f053f10a3c29e38189ade7db71/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTBUDGET-001/UniformTailPreferenceTicketRestBudget-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticPhasePairConfirmation v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRCONFIRMATION-001/v0.1.0/README.md) Asking whether one named phase cut is ready raises the best guaranteed menu from 54 to 60; asking whether both are ready gives no gain. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34ad8a5df80bdb19533c9117cb6dba835cd75da9/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRCONFIRMATION-001/OrbitTieDiagnosticPhasePairConfirmation-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

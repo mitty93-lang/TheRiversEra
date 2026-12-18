@@ -6965,6 +6965,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/347856f9e8e8f5f053f10a3c29e38189ade7db71/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTBUDGET-001/UniformTailPreferenceTicketRestBudget-v0.1.0.zip",
       "sha256": "4dbc24de7212a274d53507c10bdd1289450e2ff8bf9cc0e1edb1ba373c7bd2a5",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRCONFIRMATION-001",
+      "name": "OrbitTieDiagnosticPhasePairConfirmation",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRCONFIRMATION-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRCONFIRMATION-001/OrbitTieDiagnosticPhasePairConfirmation-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticphasepairconfirmation/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRCONFIRMATION-001/v0.1.0/README.md",
+      "evidence": "Asking whether one named phase cut is ready raises the best guaranteed menu from 54 to 60; asking whether both are ready gives no gain.",
+      "tests": "3 tests; 532 independent literal calendar and order comparisons across five reporting partitions.",
+      "artifact_commit": "34ad8a5df80bdb19533c9117cb6dba835cd75da9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34ad8a5df80bdb19533c9117cb6dba835cd75da9/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRCONFIRMATION-001/OrbitTieDiagnosticPhasePairConfirmation-v0.1.0.zip",
+      "sha256": "3c7dfabdb80d489b75c4ecc7b51bc5d50819f05b82fe67808c5ac811d6fb94ba",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
