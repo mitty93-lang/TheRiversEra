@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCESTABLETICKETS-001",
+  "name": "UniformTailPreferenceStableTickets",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCESTABLETICKETS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCESTABLETICKETS-001/UniformTailPreferenceStableTickets-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferencestabletickets/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCESTABLETICKETS-001/v0.1.0/README.md",
+  "evidence": "With three necessary quotes, 17 tickets miss 30% confidence, but every size from 18 onward passes; at confidence 1/3 only multiples of three qualify.",
+  "tests": 2,
+  "artifact_commit": "b498a8df281dc6666892e65b350df207174e5e89",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b498a8df281dc6666892e65b350df207174e5e89/releases/RE-ATHOS-UNIFORMTAILPREFERENCESTABLETICKETS-001/UniformTailPreferenceStableTickets-v0.1.0.zip",
+  "sha256": "db0a4b70012f70af02d748877e303eea5992a1050b7ad79bc7120f13d080b043",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
