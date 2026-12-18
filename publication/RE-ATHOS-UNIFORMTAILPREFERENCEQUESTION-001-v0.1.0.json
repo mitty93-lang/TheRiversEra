@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001",
+  "name": "UniformTailPreferenceQuestion",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001/UniformTailPreferenceQuestion-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferencequestion/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001/v0.1.0/README.md",
+  "evidence": "One optimized yes/no preference threshold at rare-tail weight 13/33 cuts exact worst robust regret from 2 to 6/11 in the worked example.",
+  "tests": 2,
+  "artifact_commit": "3ef9d15f22eefd80452e20dd5f3d5d389c548fc6",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3ef9d15f22eefd80452e20dd5f3d5d389c548fc6/releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUESTION-001/UniformTailPreferenceQuestion-v0.1.0.zip",
+  "sha256": "b6fab5e1ffd488e0f8a5b9d5c2d8e79da80051b69f8e6dcea62977c196381980",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
