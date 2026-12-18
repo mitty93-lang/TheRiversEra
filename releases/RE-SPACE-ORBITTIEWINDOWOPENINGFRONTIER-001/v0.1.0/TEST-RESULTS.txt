@@ -1,0 +1,7 @@
+test_literal (test_opening_frontier.Exact.test_literal) ... 3825 literal sequences across 90 cases
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.017s
+
+OK
