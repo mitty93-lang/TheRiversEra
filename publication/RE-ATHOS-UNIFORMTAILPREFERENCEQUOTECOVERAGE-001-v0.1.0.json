@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEQUOTECOVERAGE-001",
+  "name": "UniformTailPreferenceQuoteCoverage",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUOTECOVERAGE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUOTECOVERAGE-001/UniformTailPreferenceQuoteCoverage-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferencequotecoverage/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUOTECOVERAGE-001/v0.1.0/README.md",
+  "evidence": "With two competing quotes and unknown rate 1–2, exact worst-rate confidence of no excess cost is one-half; three distinct winning rate regions can reduce it to one-third.",
+  "tests": 2,
+  "artifact_commit": "d312a42f8c812f809ff8c211d6a43f3e8686abcc",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d312a42f8c812f809ff8c211d6a43f3e8686abcc/releases/RE-ATHOS-UNIFORMTAILPREFERENCEQUOTECOVERAGE-001/UniformTailPreferenceQuoteCoverage-v0.1.0.zip",
+  "sha256": "9251bb93ac08f9b236063505bd958d7cf55d932a5d89a20f03d14ffc7a45b7ae",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
