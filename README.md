@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieCyclicChangeBudget v0.1.0](releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/v0.1.0/README.md) Optimize fixed two-world repeated monitoring with an explicit closing schedule change. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73a7808e1974a0e8a4ba3d66b2429d167690be9f/releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/OrbitTieCyclicChangeBudget-v0.1.0.zip).
+**Latest release:** [UniformTailRobustGrace v0.1.0](releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/v0.1.0/README.md) Measure exact pooled tag grace across whole joint deadline profiles. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61c3012a9dcd65fb35f8478b515cdac978c6792b/releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/UniformTailRobustGrace-v0.1.0.zip).
+
+**Previous release:** [OrbitTieCyclicChangeBudget v0.1.0](releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/v0.1.0/README.md) Optimize fixed two-world repeated monitoring with an explicit closing schedule change. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73a7808e1974a0e8a4ba3d66b2429d167690be9f/releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/OrbitTieCyclicChangeBudget-v0.1.0.zip).
 
 **Previous release:** [UniformTailPooledTagGrace v0.1.0](releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/v0.1.0/README.md) Compute the exact tradeoff between pooled deadline grace and expected failure-tag cost. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07f756fc9d6c610bdff17fe07d04c7a2993ffff7/releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/UniformTailPooledTagGrace-v0.1.0.zip).
 

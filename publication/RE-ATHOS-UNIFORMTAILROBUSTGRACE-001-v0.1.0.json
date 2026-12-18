@@ -1,0 +1,65 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILROBUSTGRACE-001",
+  "name": "UniformTailRobustGrace",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/UniformTailRobustGrace-v0.1.0.zip",
+  "project_page": "projects/uniformtailrobustgrace/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/v0.1.0/README.md",
+  "evidence": "Measure exact pooled tag grace across whole joint deadline profiles.",
+  "tests": 1,
+  "artifact_commit": "61c3012a9dcd65fb35f8478b515cdac978c6792b",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/61c3012a9dcd65fb35f8478b515cdac978c6792b/releases/RE-ATHOS-UNIFORMTAILROBUSTGRACE-001/UniformTailRobustGrace-v0.1.0.zip",
+  "sha256": "20d977443c267f18da0d15574be0b0dd822014121b43283ff5af19019c74c9ba",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 5630,
+  "scheduled_for": "2026-12-18T03:40:07Z",
+  "qualification_cases": 48,
+  "worked": {
+    "words": [
+      "0000",
+      "1000",
+      "0100",
+      "0010",
+      "0001"
+    ],
+    "weights": [
+      8,
+      1,
+      1,
+      1
+    ],
+    "symbol_prices": [
+      1,
+      3
+    ],
+    "shortlist": 2,
+    "deadlines": [
+      [
+        2,
+        2,
+        2,
+        6
+      ],
+      [
+        4,
+        8,
+        3,
+        3
+      ]
+    ],
+    "grace": 4,
+    "expected": "30/11",
+    "totals": [
+      4,
+      4
+    ],
+    "tags": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "componentwise_envelope": 7
+  }
+}

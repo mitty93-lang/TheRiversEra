@@ -318,3 +318,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailPooledTagGrace](../projects/uniformtailpooledtaggrace/README.md): Compute the exact tradeoff between pooled deadline grace and expected failure-tag cost. [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07f756fc9d6c610bdff17fe07d04c7a2993ffff7/releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/UniformTailPooledTagGrace-v0.1.0.zip).
 
 - [OrbitTieCyclicChangeBudget](../projects/orbittiecyclicchangebudget/README.md): Optimize fixed two-world repeated monitoring with an explicit closing schedule change.
+
+- [UniformTailRobustGrace](../projects/uniformtailrobustgrace/README.md): Measure exact pooled tag grace across whole joint deadline profiles.
