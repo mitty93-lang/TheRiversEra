@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICFORWARDPAIRS-001",
+  "name": "OrbitTieDiagnosticForwardPairs",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDPAIRS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDPAIRS-001/OrbitTieDiagnosticForwardPairs-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticforwardpairs/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDPAIRS-001/v0.1.0/README.md",
+  "evidence": "One phase pair benefits from flags (66 to 70), but three other pairs already reach 72 with or without flags.",
+  "tests": 3,
+  "artifact_commit": "2709341887fdef2c525c212287a41bcdcbe5b926",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2709341887fdef2c525c212287a41bcdcbe5b926/releases/RE-SPACE-ORBITTIEDIAGNOSTICFORWARDPAIRS-001/OrbitTieDiagnosticForwardPairs-v0.1.0.zip",
+  "sha256": "8f8a6ebe84c22b2044bfc1bc84e2f0f6d770bff0fa926d0d6bbd75634ae35140",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
