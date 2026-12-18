@@ -1,0 +1,7 @@
+test_literal (test_grace_regret.Verify.test_literal) ... 48 207 literal profile/tree checks
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.169s
+
+OK
