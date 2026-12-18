@@ -6830,6 +6830,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a0bd50b6e03e3f69e588b470ba9b754d4adc6dac/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001/OrbitTieDiagnosticPhaseFrontier-v0.1.0.zip",
       "sha256": "16324c20dde4e1991b72793c4bc08adee816c9a1ba968794fec8a16e7762236a",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETEXCEPTIONQUOTA-001",
+      "name": "UniformTailPreferenceTicketExceptionQuota",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETEXCEPTIONQUOTA-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETEXCEPTIONQUOTA-001/UniformTailPreferenceTicketExceptionQuota-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceticketexceptionquota/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETEXCEPTIONQUOTA-001/v0.1.0/README.md",
+      "evidence": "At 30% confidence for three regions, a single exceptional one-ticket increase allows starting at 15; two exceptions require 18.",
+      "tests": 2,
+      "artifact_commit": "e154d80970feaf04faa8281d595b89501cb147ca",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e154d80970feaf04faa8281d595b89501cb147ca/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETEXCEPTIONQUOTA-001/UniformTailPreferenceTicketExceptionQuota-v0.1.0.zip",
+      "sha256": "1b82d699492333a9bad1514cbc5956ec74d7c362dacb9a2a1c34fb1b4f99398d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
