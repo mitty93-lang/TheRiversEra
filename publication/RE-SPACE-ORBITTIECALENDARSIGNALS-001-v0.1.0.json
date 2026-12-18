@@ -1,0 +1,25 @@
+{
+  "project_id": "RE-SPACE-ORBITTIECALENDARSIGNALS-001",
+  "name": "OrbitTieCalendarSignals",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/OrbitTieCalendarSignals-v0.1.0.zip",
+  "project_page": "projects/orbittiecalendarsignals/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/v0.1.0/README.md",
+  "evidence": "Compute exact permit-price frontiers for partial calendar information.",
+  "tests": 1,
+  "artifact_commit": "7f3b988dc3baf2205e0e237601b82787029aca4d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f3b988dc3baf2205e0e237601b82787029aca4d/releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/OrbitTieCalendarSignals-v0.1.0.zip",
+  "sha256": "a0fc71d1ff045d994c13b58950961822ef0b6eccbc59691ef2ef35ee2c8b7fea",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 6584,
+  "scheduled_for": "2026-12-18T06:20:00Z",
+  "qualification_cases": 72,
+  "permit_sequence_checks": 7488,
+  "worked": {
+    "spend": 2,
+    "no_signal": 9,
+    "partial_signal": 7,
+    "full_signal": 3
+  }
+}

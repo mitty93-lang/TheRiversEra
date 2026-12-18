@@ -340,3 +340,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieCalendarCommitment](../projects/orbittiecalendarcommitment/README.md): Measure the value of calendar information after upfront purchase of shared permissions.
 
 - [UniformTailStratifiedProfileMass](../projects/uniformtailstratifiedprofilemass/README.md): Compute exact guaranteed covered probability when disjoint deadline-profile strata have specified total masses.
+
+- [OrbitTieCalendarSignals](../projects/orbittiecalendarsignals/README.md): Compute exact permit-price frontiers for partial calendar information.

@@ -5855,6 +5855,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6f4ca71e04c4c6be19c3fa97de131802e660407e/releases/RE-ATHOS-UNIFORMTAILSTRATIFIEDPROFILEMASS-001/UniformTailStratifiedProfileMass-v0.1.0.zip",
       "sha256": "5e790fc562e2de0bcb8c3db4005fc2c6dacc61ea66e2e451a7ac7aa7f4154a99",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIECALENDARSIGNALS-001",
+      "name": "OrbitTieCalendarSignals",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/OrbitTieCalendarSignals-v0.1.0.zip",
+      "project_page": "projects/orbittiecalendarsignals/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/v0.1.0/README.md",
+      "evidence": "Compute exact permit-price frontiers for partial calendar information.",
+      "tests": 1,
+      "artifact_commit": "7f3b988dc3baf2205e0e237601b82787029aca4d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f3b988dc3baf2205e0e237601b82787029aca4d/releases/RE-SPACE-ORBITTIECALENDARSIGNALS-001/OrbitTieCalendarSignals-v0.1.0.zip",
+      "sha256": "a0fc71d1ff045d994c13b58950961822ef0b6eccbc59691ef2ef35ee2c8b7fea",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
