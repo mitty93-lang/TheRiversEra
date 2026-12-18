@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticPhasePairConfirmation v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRCONFIRMATION-001/v0.1.0/README.md) Asking whether one named phase cut is ready raises the best guaranteed menu from 54 to 60; asking whether both are ready gives no gain. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/34ad8a5df80bdb19533c9117cb6dba835cd75da9/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRCONFIRMATION-001/OrbitTieDiagnosticPhasePairConfirmation-v0.1.0.zip).
+**Latest release:** [UniformTailPreferenceTicketRestRounding v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTROUNDING-001/v0.1.0/README.md) A fixed stride rounds each positive rest to a whole action; splitting four units across two intervals permits start 20, versus 24 when concentrated. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3d960f497cd682b3d965613ceb15cd048ea8ab0a/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTROUNDING-001/UniformTailPreferenceTicketRestRounding-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 
