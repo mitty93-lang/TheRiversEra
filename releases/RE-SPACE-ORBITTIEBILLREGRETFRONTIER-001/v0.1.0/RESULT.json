@@ -1,0 +1,54 @@
+{
+  "worked": {
+    "scenario_floors": [
+      25,
+      19,
+      18,
+      15
+    ],
+    "frontier": [
+      {
+        "worst_bill": 25,
+        "worst_regret": 8,
+        "cuts": [
+          0,
+          3
+        ],
+        "scenario_bills": [
+          25,
+          24,
+          18,
+          23
+        ]
+      },
+      {
+        "worst_bill": 27,
+        "worst_regret": 7,
+        "cuts": [
+          3,
+          5
+        ],
+        "scenario_bills": [
+          27,
+          26,
+          23,
+          15
+        ]
+      },
+      {
+        "worst_bill": 28,
+        "worst_regret": 3,
+        "cuts": [
+          2,
+          5
+        ],
+        "scenario_bills": [
+          28,
+          21,
+          21,
+          16
+        ]
+      }
+    ]
+  }
+}

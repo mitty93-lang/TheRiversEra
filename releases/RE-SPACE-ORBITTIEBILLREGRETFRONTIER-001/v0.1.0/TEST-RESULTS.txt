@@ -1,0 +1,6 @@
+63 literal menus / 301 exhaustive common cut sets
+..
+----------------------------------------------------------------------
+Ran 2 tests 
+
+OK
