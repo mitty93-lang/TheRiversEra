@@ -5435,6 +5435,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eba01fa986e3cc20b19593b34bbdb1c525c36954/releases/RE-SPACE-ORBITTIEPERMITTEDPHASECUTS-001/OrbitTiePermittedPhaseCuts-v0.1.0.zip",
       "sha256": "13241a8d1b9d1a3e9f43f512f3603f7ce598a628570562b156358c1f3b353c54",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001",
+      "name": "UniformTailHiddenBoundaryIdentity",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/UniformTailHiddenBoundaryIdentity-v0.1.0.zip",
+      "project_page": "projects/uniformtailhiddenboundaryidentity/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/v0.1.0/README.md",
+      "evidence": "Separates fixed-codebook ambiguity from the reoptimized optimum when a failed boundary's identity is hidden.",
+      "tests": 2,
+      "artifact_commit": "3845499fdb504cf715ad3ba082628c10cde450d3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3845499fdb504cf715ad3ba082628c10cde450d3/releases/RE-ATHOS-UNIFORMTAILHIDDENBOUNDARYIDENTITY-001/UniformTailHiddenBoundaryIdentity-v0.1.0.zip",
+      "sha256": "5157e0948bd90e13ceae49397fa6e4371d0be28be97786de1f5410d64676123f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
