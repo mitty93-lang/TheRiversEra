@@ -6680,6 +6680,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a9ece2709abbb3bdfdb6a713996d13448167ab34/releases/RE-SPACE-ORBITTIEDIAGNOSTICEXPIRYSUBSTITUTION-001/OrbitTieDiagnosticExpirySubstitution-v0.1.0.zip",
       "sha256": "bd0561000c0b394c4f97d728a7016b4043fcdaca0c0e95f18e257438ae3249ba",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001",
+      "name": "UniformTailPreferenceTicketBand",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001/UniformTailPreferenceTicketBand-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceticketband/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001/v0.1.0/README.md",
+      "evidence": "For three necessary quotes, endpoints 13 and 16 pass 30% but interior budget 14 fails at 2/7; the certified safe cover size is two.",
+      "tests": 2,
+      "artifact_commit": "ed4301e2e49f59b7331aec5fcff6b0c64baa10a8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ed4301e2e49f59b7331aec5fcff6b0c64baa10a8/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETBAND-001/UniformTailPreferenceTicketBand-v0.1.0.zip",
+      "sha256": "b47aa111ce79d80f57d42219494e76355cd0d1d0c289a1d89fe426e08bd51d45",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
