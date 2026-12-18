@@ -324,3 +324,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieDirectedSwitchPrice](../projects/orbittiedirectedswitchprice/README.md): Price directed schedule changes including the closing seam.
 
 - [UniformTailGraceRegret](../projects/uniformtailgraceregret/README.md): Distinguish worst absolute grace from excess grace relative to each deadline profile's optimum.
+
+- [OrbitTieMaintenanceWindows](../projects/orbittiemaintenancewindows/README.md): Find the exact cyclic campaign with boundary-specific permitted transitions.
