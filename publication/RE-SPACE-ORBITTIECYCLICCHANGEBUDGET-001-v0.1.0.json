@@ -1,0 +1,18 @@
+{
+  "project_id": "RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001",
+  "name": "OrbitTieCyclicChangeBudget",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/OrbitTieCyclicChangeBudget-v0.1.0.zip",
+  "project_page": "projects/orbittiecyclicchangebudget/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/v0.1.0/README.md",
+  "evidence": "Optimize fixed two-world repeated monitoring with an explicit closing schedule change.",
+  "tests": 1,
+  "artifact_commit": "73a7808e1974a0e8a4ba3d66b2429d167690be9f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73a7808e1974a0e8a4ba3d66b2429d167690be9f/releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/OrbitTieCyclicChangeBudget-v0.1.0.zip",
+  "sha256": "7ff2ef1b9fb0525b69530e50dbc4080267281464ed2e1e56a758f272c5093f76",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 4090,
+  "scheduled_for": "2026-12-18T03:20:00Z",
+  "qualification_cases": 60
+}

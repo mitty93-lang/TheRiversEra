@@ -5645,6 +5645,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07f756fc9d6c610bdff17fe07d04c7a2993ffff7/releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/UniformTailPooledTagGrace-v0.1.0.zip",
       "sha256": "5df38eaaeb024d1d9d7c3222dccc342d8174aa9a5addc2482bac873450e7599f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001",
+      "name": "OrbitTieCyclicChangeBudget",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/OrbitTieCyclicChangeBudget-v0.1.0.zip",
+      "project_page": "projects/orbittiecyclicchangebudget/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/v0.1.0/README.md",
+      "evidence": "Optimize fixed two-world repeated monitoring with an explicit closing schedule change.",
+      "tests": 1,
+      "artifact_commit": "73a7808e1974a0e8a4ba3d66b2429d167690be9f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73a7808e1974a0e8a4ba3d66b2429d167690be9f/releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/OrbitTieCyclicChangeBudget-v0.1.0.zip",
+      "sha256": "7ff2ef1b9fb0525b69530e50dbc4080267281464ed2e1e56a758f272c5093f76",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

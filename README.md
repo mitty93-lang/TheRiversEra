@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPooledTagGrace v0.1.0](releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/v0.1.0/README.md) Compute the exact tradeoff between pooled deadline grace and expected failure-tag cost. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07f756fc9d6c610bdff17fe07d04c7a2993ffff7/releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/UniformTailPooledTagGrace-v0.1.0.zip).
+**Latest release:** [OrbitTieCyclicChangeBudget v0.1.0](releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/v0.1.0/README.md) Optimize fixed two-world repeated monitoring with an explicit closing schedule change. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73a7808e1974a0e8a4ba3d66b2429d167690be9f/releases/RE-SPACE-ORBITTIECYCLICCHANGEBUDGET-001/OrbitTieCyclicChangeBudget-v0.1.0.zip).
+
+**Previous release:** [UniformTailPooledTagGrace v0.1.0](releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/v0.1.0/README.md) Compute the exact tradeoff between pooled deadline grace and expected failure-tag cost. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07f756fc9d6c610bdff17fe07d04c7a2993ffff7/releases/RE-ATHOS-UNIFORMTAILPOOLEDTAGGRACE-001/UniformTailPooledTagGrace-v0.1.0.zip).
 
 **Previous release:** [OrbitTieFiniteRepeatMix v0.1.0](releases/RE-SPACE-ORBITTIEFINITEREPEATMIX-001/v0.1.0/README.md) Compute the exact deterministic optimum for a fixed integer number of repeated schedule assignments. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c4c8364c52aad63fdbf117b885a078768073aa1b/releases/RE-SPACE-ORBITTIEFINITEREPEATMIX-001/OrbitTieFiniteRepeatMix-v0.1.0.zip).
 
