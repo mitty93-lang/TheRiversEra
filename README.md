@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPreferenceTicketExceptionQuota v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETEXCEPTIONQUOTA-001/v0.1.0/README.md) At 30% confidence for three regions, a single exceptional one-ticket increase allows starting at 15; two exceptions require 18. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e154d80970feaf04faa8281d595b89501cb147ca/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETEXCEPTIONQUOTA-001/UniformTailPreferenceTicketExceptionQuota-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticPhaseRetention v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASERETENTION-001/v0.1.0/README.md) Under incumbent retention, the only nondominated choices keep all 66 with no gains or lose two old orders and gain six; a second shortening tick changes no set. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b9f383442c62d0e3783fd51ea785990b096ef6ea/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASERETENTION-001/OrbitTieDiagnosticPhaseRetention-v0.1.0.zip).
+
+**Previous release:** [UniformTailPreferenceTicketExceptionQuota v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETEXCEPTIONQUOTA-001/v0.1.0/README.md) At 30% confidence for three regions, a single exceptional one-ticket increase allows starting at 15; two exceptions require 18. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e154d80970feaf04faa8281d595b89501cb147ca/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETEXCEPTIONQUOTA-001/UniformTailPreferenceTicketExceptionQuota-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhaseFrontier v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001/v0.1.0/README.md) The new 70-order optimum and old 66-order optimum share only 64 orders; accelerating diagnostic 4 below one tick changes none of the six phase sets. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a0bd50b6e03e3f69e588b470ba9b754d4adc6dac/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001/OrbitTieDiagnosticPhaseFrontier-v0.1.0.zip).
 

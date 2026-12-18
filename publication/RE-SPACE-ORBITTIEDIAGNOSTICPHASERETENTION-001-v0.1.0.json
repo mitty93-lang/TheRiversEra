@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICPHASERETENTION-001",
+  "name": "OrbitTieDiagnosticPhaseRetention",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASERETENTION-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASERETENTION-001/OrbitTieDiagnosticPhaseRetention-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticphaseretention/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASERETENTION-001/v0.1.0/README.md",
+  "evidence": "Under incumbent retention, the only nondominated choices keep all 66 with no gains or lose two old orders and gain six; a second shortening tick changes no set.",
+  "tests": 3,
+  "artifact_commit": "b9f383442c62d0e3783fd51ea785990b096ef6ea",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b9f383442c62d0e3783fd51ea785990b096ef6ea/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASERETENTION-001/OrbitTieDiagnosticPhaseRetention-v0.1.0.zip",
+  "sha256": "0c891076e6cbbb510cc03c898f0d766fa556f4d1fe7766fcb0717f78630e6dd6",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
