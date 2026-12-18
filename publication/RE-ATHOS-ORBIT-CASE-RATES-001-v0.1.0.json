@@ -1,0 +1,16 @@
+{
+  "project_id": "RE-ATHOS-ORBIT-CASE-RATES-001",
+  "version": "0.1.0",
+  "name": "OrbitCaseRates",
+  "source": "releases/RE-ATHOS-ORBIT-CASE-RATES-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-CASE-RATES-001/OrbitCaseRates-v0.1.0.zip",
+  "project_page": "projects/orbitcaserates/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-CASE-RATES-001/v0.1.0/README.md",
+  "evidence": "Find the minimum number of reserve rounds for outage budgets with unequal or frozen increases.",
+  "tests": 4,
+  "artifact_commit": "6927602f090496999a62a5e296d236a21ae416ba",
+  "sha256": "862aa9dcb484c24d75af71a3835b812a569319af5d52aaf6f1252b4c25c62782",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6927602f090496999a62a5e296d236a21ae416ba/releases/RE-ATHOS-ORBIT-CASE-RATES-001/OrbitCaseRates-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 42269
+}
