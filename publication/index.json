@@ -6995,6 +6995,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3d960f497cd682b3d965613ceb15cd048ea8ab0a/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETRESTROUNDING-001/UniformTailPreferenceTicketRestRounding-v0.1.0.zip",
       "sha256": "6ab71d248c8c142ebf41d8a4d396cb89a6cf9b45d49401c064a1ad024afae11d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRNOISYCONFIRMATION-001",
+      "name": "OrbitTieDiagnosticPhasePairNoisyConfirmation",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRNOISYCONFIRMATION-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRNOISYCONFIRMATION-001/OrbitTieDiagnosticPhasePairNoisyConfirmation-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticphasepairnoisyconfirmation/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRNOISYCONFIRMATION-001/v0.1.0/README.md",
+      "evidence": "With one wrong answer, the best 60-order guarantee needs three named-cut readiness questions; two or fewer leave 54.",
+      "tests": "3 tests; 532 literal order/calendar cases and 117 independent answer-script comparisons.",
+      "artifact_commit": "29eb721e2a05812bd7f37d7e4ff0c3740894b81e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29eb721e2a05812bd7f37d7e4ff0c3740894b81e/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRNOISYCONFIRMATION-001/OrbitTieDiagnosticPhasePairNoisyConfirmation-v0.1.0.zip",
+      "sha256": "45617d81c378a12226b2d9f393997bc4839fae8c4cd6ca59b4a19f22483bd14e",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
