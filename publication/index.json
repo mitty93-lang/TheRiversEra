@@ -6215,6 +6215,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7618c6fc1bde342691e34e641325358f35727862/releases/RE-SPACE-ORBITTIEDIAGNOSTICFRESHNESSWINDOW-001/OrbitTieDiagnosticFreshnessWindow-v0.1.0.zip",
       "sha256": "89be7930cdaa46ed8b9f23df7ccdfb86ea5fadc3f9497bcd60794429cc6df8a7",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowTailMean",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001/OrbitEscrowTailMean-v0.1.0.zip",
+      "project_page": "projects/orbitescrowtailmean/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001/v0.1.0/README.md",
+      "evidence": "Compute exact upper-tail means of earliest reserve round over weighted scenarios, including partial boundary weights.",
+      "tests": 4,
+      "artifact_commit": "52fb825e3a93ddbfdec452a37678fc71c0252d40",
+      "sha256": "7159998afe4c82109b63298de3fe993d30b37d08a48f25f1fa29173451a00403",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/52fb825e3a93ddbfdec452a37678fc71c0252d40/releases/RE-ATHOS-ORBIT-ESCROW-TAILMEAN-001/OrbitEscrowTailMean-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
