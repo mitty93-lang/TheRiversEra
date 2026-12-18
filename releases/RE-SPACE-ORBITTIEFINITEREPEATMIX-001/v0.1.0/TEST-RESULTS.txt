@@ -1,0 +1,8 @@
+test_invalid (test_repeat_mix.Exact.test_invalid) ... ok
+test_literals (test_repeat_mix.Exact.test_literals) ... 90 profiles and horizons; 24220 literal assignment sequences.
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests
+
+OK
