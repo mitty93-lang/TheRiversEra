@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailWorstTailGrace v0.1.0](releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/v0.1.0/README.md) Compute the worst conditional tail mean of grace under bounded deadline-profile probabilities. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbaabe25986f74bafad708dd0b1ca58b5e2201a9/releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/UniformTailWorstTailGrace-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticSkipValue v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICSKIPVALUE-001/v0.1.0/README.md) Measure the value of irreversible free skips in a fixed diagnostic order. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/668eb990fb35f8351a83a3d38c203ee661ea396c/releases/RE-SPACE-ORBITTIEDIAGNOSTICSKIPVALUE-001/OrbitTieDiagnosticSkipValue-v0.1.0.zip).
+
+**Previous release:** [UniformTailWorstTailGrace v0.1.0](releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/v0.1.0/README.md) Compute the worst conditional tail mean of grace under bounded deadline-profile probabilities. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbaabe25986f74bafad708dd0b1ca58b5e2201a9/releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/UniformTailWorstTailGrace-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowCurve v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-CURVE-001/v0.1.0/README.md) Find every advance funding threshold that changes the optimal delayed outage reserve plans. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486e959cc899b46808cc2eddd9a4753b13fab2d3/releases/RE-ATHOS-ORBIT-ESCROW-CURVE-001/OrbitEscrowCurve-v0.1.0.zip).
 

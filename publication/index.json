@@ -6050,6 +6050,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbaabe25986f74bafad708dd0b1ca58b5e2201a9/releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/UniformTailWorstTailGrace-v0.1.0.zip",
       "sha256": "c1a4eddd184cfcb16eab39e09ad9d02a5329121d9e4d4876e3a8ca20f74ec434",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICSKIPVALUE-001",
+      "name": "OrbitTieDiagnosticSkipValue",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICSKIPVALUE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICSKIPVALUE-001/OrbitTieDiagnosticSkipValue-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticskipvalue/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICSKIPVALUE-001/v0.1.0/README.md",
+      "evidence": "Measure the value of irreversible free skips in a fixed diagnostic order.",
+      "tests": 1,
+      "artifact_commit": "668eb990fb35f8351a83a3d38c203ee661ea396c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/668eb990fb35f8351a83a3d38c203ee661ea396c/releases/RE-SPACE-ORBITTIEDIAGNOSTICSKIPVALUE-001/OrbitTieDiagnosticSkipValue-v0.1.0.zip",
+      "sha256": "f7418b61103a7852ebdaf4554e005ed1495d41e6303b6baf491326cc8be1c1f4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

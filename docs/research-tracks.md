@@ -364,3 +364,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieDiagnosticOrderValue](../projects/orbittiediagnosticordervalue/README.md): Quantify adaptive versus precommitted diagnostic order under the same per-path fee cap.
 
 - [UniformTailWorstTailGrace](../projects/uniformtailworsttailgrace/README.md): Compute the worst conditional tail mean of grace under bounded deadline-profile probabilities.
+
+- [OrbitTieDiagnosticSkipValue](../projects/orbittiediagnosticskipvalue/README.md): Measure the value of irreversible free skips in a fixed diagnostic order.
