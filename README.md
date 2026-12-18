@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticPhasePairs v0.1.0](releases/RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001/v0.1.0/README.md) Three two-phase combinations keep every incumbent order and add six, resolving the one-phase retention tradeoff in the synthetic example. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6bd6847b98a29559943618c3aa90192dd040376c/releases/RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001/OrbitTieDiagnosticPhasePairs-v0.1.0.zip).
+**Latest release:** [UniformTailPreferenceTicketCooldownVolume v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWNVOLUME-001/v0.1.0/README.md) A four-slot rest between exceptions lowers the earliest certified 30% start from 15 to 12 compared with one regular event in a mixed-size fixture. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db5f14b88fc47bcd0228ae3572b39a892d98d4b3/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWNVOLUME-001/UniformTailPreferenceTicketCooldownVolume-v0.1.0.zip).
+
+**Previous release:** [OrbitTieDiagnosticPhasePairs v0.1.0](releases/RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001/v0.1.0/README.md) Three two-phase combinations keep every incumbent order and add six, resolving the one-phase retention tradeoff in the synthetic example. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6bd6847b98a29559943618c3aa90192dd040376c/releases/RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001/OrbitTieDiagnosticPhasePairs-v0.1.0.zip).
 
 **Previous release:** [UniformTailPreferenceTicketCooldown v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWN-001/v0.1.0/README.md) One regular action between two exceptional ticket additions moves the earliest 30% starting budget from 18 to 15; exact one-third remains impossible. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd89a069504fc7491bb25addfc8d7c46fa3876b1/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWN-001/UniformTailPreferenceTicketCooldown-v0.1.0.zip).
 

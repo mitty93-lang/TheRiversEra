@@ -6890,6 +6890,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6bd6847b98a29559943618c3aa90192dd040376c/releases/RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001/OrbitTieDiagnosticPhasePairs-v0.1.0.zip",
       "sha256": "3d4c570b677feaf95c2e5e89d2dd8d4b8ca7f6773806cbd5e180a8e1b01d65a4",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWNVOLUME-001",
+      "name": "UniformTailPreferenceTicketCooldownVolume",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWNVOLUME-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWNVOLUME-001/UniformTailPreferenceTicketCooldownVolume-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceticketcooldownvolume/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWNVOLUME-001/v0.1.0/README.md",
+      "evidence": "A four-slot rest between exceptions lowers the earliest certified 30% start from 15 to 12 compared with one regular event in a mixed-size fixture.",
+      "tests": "2 tests; 216 independent literal residue maps and 1,296 inverse comparisons.",
+      "artifact_commit": "db5f14b88fc47bcd0228ae3572b39a892d98d4b3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db5f14b88fc47bcd0228ae3572b39a892d98d4b3/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWNVOLUME-001/UniformTailPreferenceTicketCooldownVolume-v0.1.0.zip",
+      "sha256": "371e07b3920241aa54b735e824cae46aaa2007be7153c0961f7a359321184e3b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
