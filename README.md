@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticTimetableInformation v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICTIMETABLEINFORMATION-001/v0.1.0/README.md) A common policy with clock observations qualifies 76 fixed orders versus 72 without timing in an equal-horizon stress fixture. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7df655a59f8899317e25a03d825be84753cc7626/releases/RE-SPACE-ORBITTIEDIAGNOSTICTIMETABLEINFORMATION-001/OrbitTieDiagnosticTimetableInformation-v0.1.0.zip).
+**Latest release:** [UniformTailPreferenceCredit v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCECREDIT-001/v0.1.0/README.md) Reply-specific costs cut exact credits for zero preference regret from five to three in the two-question benchmark. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2cf732c5202814fb62445863481a04efbb862a70/releases/RE-ATHOS-UNIFORMTAILPREFERENCECREDIT-001/UniformTailPreferenceCredit-v0.1.0.zip).
+
+**Previous release:** [OrbitTieDiagnosticTimetableInformation v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICTIMETABLEINFORMATION-001/v0.1.0/README.md) A common policy with clock observations qualifies 76 fixed orders versus 72 without timing in an equal-horizon stress fixture. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7df655a59f8899317e25a03d825be84753cc7626/releases/RE-SPACE-ORBITTIEDIAGNOSTICTIMETABLEINFORMATION-001/OrbitTieDiagnosticTimetableInformation-v0.1.0.zip).
 
 **Previous release:** [UniformTailPreferenceDialogue v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCEDIALOGUE-001/v0.1.0/README.md) Two adaptive questions on a specified finite threshold menu give exact worst regret 0 with precise answers and 3/50 with overlap 1/40. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/193a4c606d691c631695ba617a44cd64231f16a9/releases/RE-ATHOS-UNIFORMTAILPREFERENCEDIALOGUE-001/UniformTailPreferenceDialogue-v0.1.0.zip).
 
