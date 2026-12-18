@@ -360,3 +360,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [OrbitTieSequentialCalendarChecks](../projects/orbittiesequentialcalendarchecks/README.md): Find exact adaptive sequences of diagnostic checks under a hard per-path fee cap.
 
 - [UniformTailQuantileReserve](../projects/uniformtailquantilereserve/README.md): Compute the smallest robust grace reserve for each required probability coverage level.
+
+- [OrbitTieDiagnosticOrderValue](../projects/orbittiediagnosticordervalue/README.md): Quantify adaptive versus precommitted diagnostic order under the same per-path fee cap.

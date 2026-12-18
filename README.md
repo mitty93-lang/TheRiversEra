@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailQuantileReserve v0.1.0](releases/RE-ATHOS-UNIFORMTAILQUANTILERESERVE-001/v0.1.0/README.md) Compute the smallest robust grace reserve for each required probability coverage level. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/da6291c9f23ee2312ce1a65c582f72565ad85ad3/releases/RE-ATHOS-UNIFORMTAILQUANTILERESERVE-001/UniformTailQuantileReserve-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticOrderValue v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICORDERVALUE-001/v0.1.0/README.md) Quantify adaptive versus precommitted diagnostic order under the same per-path fee cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/65250c179b0bc85821cea642cf03b7ab2b11ea09/releases/RE-SPACE-ORBITTIEDIAGNOSTICORDERVALUE-001/OrbitTieDiagnosticOrderValue-v0.1.0.zip).
+
+**Previous release:** [UniformTailQuantileReserve v0.1.0](releases/RE-ATHOS-UNIFORMTAILQUANTILERESERVE-001/v0.1.0/README.md) Compute the smallest robust grace reserve for each required probability coverage level. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/da6291c9f23ee2312ce1a65c582f72565ad85ad3/releases/RE-ATHOS-UNIFORMTAILQUANTILERESERVE-001/UniformTailQuantileReserve-v0.1.0.zip).
 
 **Previous release:** [OrbitTieSequentialCalendarChecks v0.1.0](releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/v0.1.0/README.md) Find exact adaptive sequences of diagnostic checks under a hard per-path fee cap. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de3da823298037e92739703757c01a3b1e2c228a/releases/RE-SPACE-ORBITTIESEQUENTIALCALENDARCHECKS-001/OrbitTieSequentialCalendarChecks-v0.1.0.zip).
 
