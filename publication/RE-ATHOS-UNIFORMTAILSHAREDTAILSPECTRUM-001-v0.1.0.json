@@ -1,0 +1,75 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILSHAREDTAILSPECTRUM-001",
+  "name": "UniformTailSharedTailSpectrum",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILSHAREDTAILSPECTRUM-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILSHAREDTAILSPECTRUM-001/UniformTailSharedTailSpectrum-v0.1.0.zip",
+  "project_page": "projects/uniformtailsharedtailspectrum/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILSHAREDTAILSPECTRUM-001/v0.1.0/README.md",
+  "evidence": "Compute a weighted upper-tail risk spectrum under one shared worst-case probability distribution.",
+  "tests": 1,
+  "artifact_commit": "73a880eb896ed6971288bb0d8657bf0f550b56a3",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/73a880eb896ed6971288bb0d8657bf0f550b56a3/releases/RE-ATHOS-UNIFORMTAILSHAREDTAILSPECTRUM-001/UniformTailSharedTailSpectrum-v0.1.0.zip",
+  "sha256": "3d909f4c8e7225d62311740990bb640689d874b64c458204fe8629a06aff0907",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 6912,
+  "scheduled_for": "2026-12-18T09:40:07Z",
+  "qualification_cases": 16,
+  "trees_per_case": 207,
+  "worked": [
+    [
+      "111/10",
+      "36/11",
+      [
+        [
+          15,
+          2,
+          1,
+          2
+        ],
+        [
+          "000",
+          "01",
+          "1",
+          "001"
+        ]
+      ]
+    ],
+    [
+      "61/5",
+      "30/11",
+      [
+        [
+          16,
+          2,
+          3,
+          4
+        ],
+        [
+          "00",
+          "11",
+          "01",
+          "10"
+        ]
+      ]
+    ],
+    [
+      "74/5",
+      "26/11",
+      [
+        [
+          19,
+          5,
+          5,
+          5
+        ],
+        [
+          "0",
+          "101",
+          "100",
+          "11"
+        ]
+      ]
+    ]
+  ]
+}

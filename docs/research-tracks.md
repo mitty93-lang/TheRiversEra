@@ -366,3 +366,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailWorstTailGrace](../projects/uniformtailworsttailgrace/README.md): Compute the worst conditional tail mean of grace under bounded deadline-profile probabilities.
 
 - [OrbitTieDiagnosticSkipValue](../projects/orbittiediagnosticskipvalue/README.md): Measure the value of irreversible free skips in a fixed diagnostic order.
+
+- [UniformTailSharedTailSpectrum](../projects/uniformtailsharedtailspectrum/README.md): Compute a weighted upper-tail risk spectrum under one shared worst-case probability distribution.
