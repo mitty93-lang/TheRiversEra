@@ -1,0 +1,6 @@
+19200 literal evaluated sequences under preselected permits; 64 fixtures
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.027s
+
+OK

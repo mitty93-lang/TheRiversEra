@@ -1,0 +1,8 @@
+# OrbitTieSharedWindowPermits v0.1.0
+Two different orbital monitoring calendars may use the same maintenance permit. The previous pointwise window-opening model paid for an opening at one boundary. This follow-up chooses permits upfront, then allows a cyclic schedule after the operational calendar is known. It prices each permit once if used by any calendar. Objective pairs are upfront spend and worst calendar-average reading cost.
+
+An edge specifies the bitmask of permits required at that boundary, including the return edge. Fix the first schedule and for each last schedule and used-mask retain the lowest scalar reading sum for that calendar. Close the cycle and keep its best average per mask. Combine calendars by taking the union of their masks and the maximum of their averages. A union pays for each permission only once. Equal states with worse score cannot improve any continuation. Price masks only after combining all calendars and retain nondominated pairs.
+
+In the worked two-calendar case, a single permit costs 2 and opens different calendar boundaries for the same cheap mode. Default averages are 9 and 8, while the shared permission enables 3 and 4. Frontier: (0,9),(2,4). If licenses were purchased separately for each calendar, the same pair of modes would cost 4 instead. The result assumes durable, nonconsumable permissions and a known calendar when the schedule is chosen. It does not cover a calendar revealed after dispatch.
+
+Run python -B -m unittest -v test_shared_permits.py. The independent oracle preselects all possible permit sets, then checks literal whole cyclic sequences in 64 cases. MIT. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
