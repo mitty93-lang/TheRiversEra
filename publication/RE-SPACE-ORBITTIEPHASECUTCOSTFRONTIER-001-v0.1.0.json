@@ -1,0 +1,34 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001",
+  "name": "OrbitTiePhaseCutCostFrontier",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/OrbitTiePhaseCutCostFrontier-v0.1.0.zip",
+  "project_page": "projects/orbittiephasecutcostfrontier/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/v0.1.0/README.md",
+  "evidence": "Finds the exact tradeoff between installing permitted phase cuts and the worst paid-reading cost.",
+  "tests": 2,
+  "artifact_commit": "bd523f2bd5f288180175472f24c9bf31a9d9d41e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bd523f2bd5f288180175472f24c9bf31a9d9d41e/releases/RE-SPACE-ORBITTIEPHASECUTCOSTFRONTIER-001/OrbitTiePhaseCutCostFrontier-v0.1.0.zip",
+  "sha256": "8ac0aa5721f13b02c85b6d849d04ad81aedbc59074d0131c6929976cf2eced2d",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-18T00:20:00Z",
+  "archive_bytes": 5528,
+  "expected_parent": "159942858d0eec98a194adbdcb8bb08612d05c50",
+  "independent_cut_choices": 547,
+  "profiles": 56,
+  "worked_fee_peak": [
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      10,
+      5
+    ]
+  ]
+}

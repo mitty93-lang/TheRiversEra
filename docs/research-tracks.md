@@ -277,6 +277,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [UniformTailHiddenBoundaryIdentity](../projects/uniformtailhiddenboundaryidentity/README.md) extends the single-boundary failure model to a receiver that does not learn failure identity.
 
+[OrbitTiePhaseCutCostFrontier](../projects/orbittiephasecutcostfrontier/README.md) extends permitted phase cuts with one-time installation fees and exact nondominated peak reading costs.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
