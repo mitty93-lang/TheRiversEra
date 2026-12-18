@@ -1,0 +1,60 @@
+{
+  "worked": {
+    "joint": {
+      "peak": 6,
+      "cuts": [
+        0,
+        2
+      ],
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "scenario_bills": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    "rectangular": {
+      "peak": 10,
+      "cuts": [
+        0,
+        2
+      ],
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "scenario_bills": [
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    "rectangular_envelope": [
+      5,
+      5,
+      5,
+      5
+    ]
+  }
+}

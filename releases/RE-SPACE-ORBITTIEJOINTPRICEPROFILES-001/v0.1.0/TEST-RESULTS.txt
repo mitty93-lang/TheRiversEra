@@ -1,0 +1,6 @@
+64 synthetic menus / 432 literal schedule evaluations
+..
+----------------------------------------------------------------------
+Ran 2 tests 
+
+OK
