@@ -5510,6 +5510,21 @@
       "sha256": "03a6005fbf57c4a4a847282472b716ad0145f477b895e48d9146630b001bf7df",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2accb0ea7685248b629b9976c852a5f3788f88b4/releases/RE-ATHOS-ORBIT-CAP-DEFICIT-001/OrbitCapDeficit-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001",
+      "name": "UniformTailPrefixTagCost",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/UniformTailPrefixTagCost-v0.1.0.zip",
+      "project_page": "projects/uniformtailprefixtagcost/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/v0.1.0/README.md",
+      "evidence": "Minimizes expected prefix-tag length under a hard worst-case status shortlist ceiling.",
+      "tests": 2,
+      "artifact_commit": "486c84cc1ba7adf08a0c2733930bdb27a3635cad",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486c84cc1ba7adf08a0c2733930bdb27a3635cad/releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/UniformTailPrefixTagCost-v0.1.0.zip",
+      "sha256": "6ff45ea20843b6204e539801e551f6ef16a82708f9b31ae63caba2d338c0a865",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

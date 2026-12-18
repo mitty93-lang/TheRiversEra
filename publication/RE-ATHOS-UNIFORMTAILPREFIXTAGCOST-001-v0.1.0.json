@@ -1,0 +1,27 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001",
+  "name": "UniformTailPrefixTagCost",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/UniformTailPrefixTagCost-v0.1.0.zip",
+  "project_page": "projects/uniformtailprefixtagcost/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/v0.1.0/README.md",
+  "evidence": "Minimizes expected prefix-tag length under a hard worst-case status shortlist ceiling.",
+  "tests": 2,
+  "artifact_commit": "486c84cc1ba7adf08a0c2733930bdb27a3635cad",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486c84cc1ba7adf08a0c2733930bdb27a3635cad/releases/RE-ATHOS-UNIFORMTAILPREFIXTAGCOST-001/UniformTailPrefixTagCost-v0.1.0.zip",
+  "sha256": "6ff45ea20843b6204e539801e551f6ef16a82708f9b31ae63caba2d338c0a865",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scheduled_for": "2026-12-18T01:10:00Z",
+  "archive_bytes": 7953,
+  "expected_parent": "82efaaa24f3f7e0ba084271a63c4331ef1febaf9",
+  "independent_profiles": 48,
+  "worked_expected": [
+    1,
+    1
+  ],
+  "worked_full_reporting": [
+    16,
+    11
+  ]
+}

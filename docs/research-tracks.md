@@ -283,6 +283,8 @@ The integrated energy-balance milestone is now implemented in [EclipseBuffer](..
 
 [OrbitTieJointPriceProfiles](../projects/orbittiejointpriceprofiles/README.md) extends circular monitoring with common-template robust costs over jointly declared phase-price vectors.
 
+[UniformTailPrefixTagCost](../projects/uniformtailprefixtagcost/README.md) extends compressed boundary tags to exact expected prefix length under a hard worst-case shortlist cap.
+
 ## Supporting research inventory
 
 Chronological publication is independent of programme progress. The entries below help with archival validation or data preparation. Their existing evidence, source, and pinned bundles stay in the [release index](../publication/index.json); none is counted as a programme milestone.
