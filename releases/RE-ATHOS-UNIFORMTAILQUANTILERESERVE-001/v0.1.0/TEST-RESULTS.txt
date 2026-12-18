@@ -1,0 +1,7 @@
+test_literal (test_quantile_reserve.Oracle.test_literal) ... 48 207 literal fixtures and trees each
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 3.481s
+
+OK
