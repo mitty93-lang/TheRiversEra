@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEPOOL-001",
+  "name": "UniformTailPreferencePool",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEPOOL-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEPOOL-001/UniformTailPreferencePool-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferencepool/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEPOOL-001/v0.1.0/README.md",
+  "evidence": "Pooling preparation tariffs and reachable question charges puts the first clean improvement at 5 units and zero regret at 11; flat question charges move zero regret to 13.",
+  "tests": 2,
+  "artifact_commit": "78cd66bb91b263086df6b9c40b5fbcbd2bb61582",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78cd66bb91b263086df6b9c40b5fbcbd2bb61582/releases/RE-ATHOS-UNIFORMTAILPREFERENCEPOOL-001/UniformTailPreferencePool-v0.1.0.zip",
+  "sha256": "2284a82666f9789c14793261846923d2f4df7b63722543958e5cc072a1deff0b",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
