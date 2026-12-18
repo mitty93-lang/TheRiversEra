@@ -1,0 +1,61 @@
+[
+  {
+    "ceilings": [
+      9,
+      9,
+      9,
+      9
+    ],
+    "shortlist_cap": 2,
+    "expected_cost": "26/11",
+    "tags": [
+      "0",
+      "100",
+      "101",
+      "11"
+    ]
+  },
+  {
+    "ceilings": [
+      6,
+      3,
+      4,
+      8
+    ],
+    "shortlist_cap": 2,
+    "expected_cost": "36/11",
+    "tags": [
+      "000",
+      "1",
+      "01",
+      "001"
+    ]
+  },
+  {
+    "ceilings": [
+      3,
+      2,
+      6,
+      6
+    ],
+    "shortlist_cap": 2,
+    "expected_cost": null,
+    "tags": null
+  },
+  {
+    "ceilings": [
+      3,
+      2,
+      6,
+      6
+    ],
+    "shortlist_cap": 3,
+    "expected_cost": "15/11",
+    "tags": [
+      "0",
+      "0",
+      "1",
+      "1"
+    ]
+  }
+]

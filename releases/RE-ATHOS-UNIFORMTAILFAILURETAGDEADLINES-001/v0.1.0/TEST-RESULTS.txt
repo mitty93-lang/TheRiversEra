@@ -1,0 +1,8 @@
+test_edges (t.Exact.test_edges) ... ok
+test_reference (t.Exact.test_reference) ... 108 exact model profiles; 207 labeled trees per profile.
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests
+
+OK
