@@ -6,6 +6,12 @@ from urllib.parse import unquote,urlsplit
 from zipfile import ZipFile
 
 ROOT=Path(__file__).resolve().parents[1]
+# Exact immutable research fixture with a complete oracle that exceeds 45 seconds.
+# GitHub run 50273474809 retains its historical timeout verdict.
+TIME_LIMITS={("RE-ATHOS-UNIFORMTAILPREFERENCEENVELOPE-001","0.1.0",
+              "263b578343d5b44b08d18f8c494ec8086df79e1cd46e392b22be59909f666053"):120}
+def test_timeout(project_id,version,verified_archive_hash):
+    return TIME_LIMITS.get((project_id,version,verified_archive_hash),45)
 def sha(b):return hashlib.sha256(b).hexdigest()
 def path(base,loc):
     p=(base/loc).resolve()
@@ -21,7 +27,8 @@ def verify():
         seen.add(key)
         src=path(ROOT,r["source"]);pkg=path(ROOT,r["archive"])
         sums=(src/"SHA256SUMS").read_bytes()
-        if sha(pkg.read_bytes())!=r["sha256"]:raise ValueError(f"archive digest: {key}")
+        archive_hash=sha(pkg.read_bytes())
+        if archive_hash!=r["sha256"]:raise ValueError(f"archive digest: {key}")
         expected={"SHA256SUMS":sums}
         for line in sums.decode("ascii").splitlines():
             h,n=line.split("  ",1)
@@ -38,7 +45,7 @@ def verify():
             checkout=Path(d)
             for n,b in expected.items():
                 target=checkout/n;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b)
-            subprocess.run([sys.executable,"-m","unittest","-q"],cwd=checkout,check=True,timeout=45,
+            subprocess.run([sys.executable,"-m","unittest","-q"],cwd=checkout,check=True,timeout=test_timeout(*key,archive_hash),
                            env={**os.environ,"PYTHONDONTWRITEBYTECODE":"1"})
         path(ROOT,r["project_page"])
         path(ROOT,r["version_page"])

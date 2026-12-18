@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001",
+  "name": "OrbitTieDiagnosticRecallBudget",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/OrbitTieDiagnosticRecallBudget-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticrecallbudget/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/v0.1.0/README.md",
+  "evidence": "With a three-check cap, recalling one passed diagnostic makes 408 of 720 fixed orders succeed; a second makes all 720 succeed.",
+  "tests": 4,
+  "artifact_commit": "afef437d3b109fd64270210f527f1c9c55c98af9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/afef437d3b109fd64270210f527f1c9c55c98af9/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLBUDGET-001/OrbitTieDiagnosticRecallBudget-v0.1.0.zip",
+  "sha256": "6946f2055f28ce58c8a470f02cfac387b7429ba70b20b642e11a713030c29d17",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
