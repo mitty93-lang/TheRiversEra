@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEEXCHANGE-001",
+  "name": "UniformTailPreferenceExchange",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEEXCHANGE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEEXCHANGE-001/UniformTailPreferenceExchange-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferenceexchange/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEEXCHANGE-001/v0.1.0/README.md",
+  "evidence": "At regret ceiling 1, the cheapest choice switches at exchange rate 3/2: prepare two cheap plans and ask, or prepare the standalone middle plan.",
+  "tests": 2,
+  "artifact_commit": "b7edcb4811d6786efea6b2b700ae5f4c51300bca",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b7edcb4811d6786efea6b2b700ae5f4c51300bca/releases/RE-ATHOS-UNIFORMTAILPREFERENCEEXCHANGE-001/UniformTailPreferenceExchange-v0.1.0.zip",
+  "sha256": "2f9c11ab4f28768444a45016dcea6cb87435cf4c6b27142ef2e7431054ff2ed4",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
