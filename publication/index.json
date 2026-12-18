@@ -6320,6 +6320,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f054d17d5088fc96d90da8b635677efac834e84/releases/RE-SPACE-ORBITTIEDIAGNOSTICFASTPATHS-001/OrbitTieDiagnosticFastPaths-v0.1.0.zip",
       "sha256": "636bab9872fe45113cf11210244bf6bd190c466cc6ea1566a07eab25b861b5d7",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEDIALOGUE-001",
+      "name": "UniformTailPreferenceDialogue",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEDIALOGUE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEDIALOGUE-001/UniformTailPreferenceDialogue-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferencedialogue/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEDIALOGUE-001/v0.1.0/README.md",
+      "evidence": "Two adaptive questions on a specified finite threshold menu give exact worst regret 0 with precise answers and 3/50 with overlap 1/40.",
+      "tests": 2,
+      "artifact_commit": "193a4c606d691c631695ba617a44cd64231f16a9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/193a4c606d691c631695ba617a44cd64231f16a9/releases/RE-ATHOS-UNIFORMTAILPREFERENCEDIALOGUE-001/UniformTailPreferenceDialogue-v0.1.0.zip",
+      "sha256": "047cbd852220d931c0cde40abe17258e3cb3ffeb3e8ab3f334dcd671881b4489",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
