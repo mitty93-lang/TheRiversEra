@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCEFINITETICKETS-001",
+  "name": "UniformTailPreferenceFiniteTickets",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEFINITETICKETS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEFINITETICKETS-001/UniformTailPreferenceFiniteTickets-v0.1.0.zip",
+  "project_page": "projects/uniformtailpreferencefinitetickets/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCEFINITETICKETS-001/v0.1.0/README.md",
+  "evidence": "When three quotes are needed, four equal tickets guarantee only 1/4 confidence while six guarantee 1/3; the 30% tolerance requirement changes from one to zero.",
+  "tests": 2,
+  "artifact_commit": "a6675dba6d4298df4789f407090d79e838287a9f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a6675dba6d4298df4789f407090d79e838287a9f/releases/RE-ATHOS-UNIFORMTAILPREFERENCEFINITETICKETS-001/UniformTailPreferenceFiniteTickets-v0.1.0.zip",
+  "sha256": "c207b394028ed2d7f1e27297a45e960563785fc0a34891b4776c40c720a387d2",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
