@@ -362,3 +362,5 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [UniformTailQuantileReserve](../projects/uniformtailquantilereserve/README.md): Compute the smallest robust grace reserve for each required probability coverage level.
 
 - [OrbitTieDiagnosticOrderValue](../projects/orbittiediagnosticordervalue/README.md): Quantify adaptive versus precommitted diagnostic order under the same per-path fee cap.
+
+- [UniformTailWorstTailGrace](../projects/uniformtailworsttailgrace/README.md): Compute the worst conditional tail mean of grace under bounded deadline-profile probabilities.

@@ -6035,6 +6035,21 @@
       "sha256": "1a5d74ab8328a582f63dd36de1d85d6b6d4d1dd0233cfb673c7ae6dc401fd1ae",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/486e959cc899b46808cc2eddd9a4753b13fab2d3/releases/RE-ATHOS-ORBIT-ESCROW-CURVE-001/OrbitEscrowCurve-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001",
+      "name": "UniformTailWorstTailGrace",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/UniformTailWorstTailGrace-v0.1.0.zip",
+      "project_page": "projects/uniformtailworsttailgrace/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/v0.1.0/README.md",
+      "evidence": "Compute the worst conditional tail mean of grace under bounded deadline-profile probabilities.",
+      "tests": 1,
+      "artifact_commit": "dbaabe25986f74bafad708dd0b1ca58b5e2201a9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbaabe25986f74bafad708dd0b1ca58b5e2201a9/releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/UniformTailWorstTailGrace-v0.1.0.zip",
+      "sha256": "c1a4eddd184cfcb16eab39e09ad9d02a5329121d9e4d4876e3a8ca20f74ec434",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

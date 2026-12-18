@@ -1,0 +1,24 @@
+{
+  "project_id": "RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001",
+  "name": "UniformTailWorstTailGrace",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/UniformTailWorstTailGrace-v0.1.0.zip",
+  "project_page": "projects/uniformtailworsttailgrace/README.md",
+  "version_page": "releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/v0.1.0/README.md",
+  "evidence": "Compute the worst conditional tail mean of grace under bounded deadline-profile probabilities.",
+  "tests": 1,
+  "artifact_commit": "dbaabe25986f74bafad708dd0b1ca58b5e2201a9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbaabe25986f74bafad708dd0b1ca58b5e2201a9/releases/RE-ATHOS-UNIFORMTAILWORSTTAILGRACE-001/UniformTailWorstTailGrace-v0.1.0.zip",
+  "sha256": "c1a4eddd184cfcb16eab39e09ad9d02a5329121d9e4d4876e3a8ca20f74ec434",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 6871,
+  "scheduled_for": "2026-12-18T09:10:07Z",
+  "qualification_cases": 48,
+  "trees_per_case": 207,
+  "worked_at_cost_36_11": {
+    "1": "37/10",
+    "1/2": "36/5",
+    "1/5": "15"
+  }
+}
