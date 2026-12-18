@@ -1,0 +1,7 @@
+test_grid (test_interval_mass.Oracle.test_grid) ... 48 207 literal fixtures and trees per fixture; integral grid distributions independently checked
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.306s
+
+OK
