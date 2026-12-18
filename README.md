@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailAmbiguousPreference v0.1.0](releases/RE-ATHOS-UNIFORMTAILAMBIGUOUSPREFERENCE-001/v0.1.0/README.md) An ambiguous yes/no preference answer shifts the optimal threshold: at ambiguity 1/10, the exact cut is 139/330 and worst regret 234/275. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/654c3d7b39389721399ecf72ba497655f510b0b9/releases/RE-ATHOS-UNIFORMTAILAMBIGUOUSPREFERENCE-001/UniformTailAmbiguousPreference-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticFastPaths v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICFASTPATHS-001/v0.1.0/README.md) Two fast recall paths: widest pooled coverage and strongest worst-timetable coverage select different pairs, but all pairs leave 12 common fixed orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f054d17d5088fc96d90da8b635677efac834e84/releases/RE-SPACE-ORBITTIEDIAGNOSTICFASTPATHS-001/OrbitTieDiagnosticFastPaths-v0.1.0.zip).
+
+**Previous release:** [UniformTailAmbiguousPreference v0.1.0](releases/RE-ATHOS-UNIFORMTAILAMBIGUOUSPREFERENCE-001/v0.1.0/README.md) An ambiguous yes/no preference answer shifts the optimal threshold: at ambiguity 1/10, the exact cut is 139/330 and worst regret 234/275. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/654c3d7b39389721399ecf72ba497655f510b0b9/releases/RE-ATHOS-UNIFORMTAILAMBIGUOUSPREFERENCE-001/UniformTailAmbiguousPreference-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticRecallService v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLSERVICE-001/v0.1.0/README.md) Timed recall must finish before expiry: a two-tick service duration lowers first-gap feasibility from 348 to 56 of 720 fixed orders. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/535cafb0a43a294cd52cfc246a42e1a35ebb9772/releases/RE-SPACE-ORBITTIEDIAGNOSTICRECALLSERVICE-001/OrbitTieDiagnosticRecallService-v0.1.0.zip).
 

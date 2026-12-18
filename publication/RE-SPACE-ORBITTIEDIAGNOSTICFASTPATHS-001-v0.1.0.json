@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICFASTPATHS-001",
+  "name": "OrbitTieDiagnosticFastPaths",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFASTPATHS-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFASTPATHS-001/OrbitTieDiagnosticFastPaths-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticfastpaths/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICFASTPATHS-001/v0.1.0/README.md",
+  "evidence": "Two fast recall paths: widest pooled coverage and strongest worst-timetable coverage select different pairs, but all pairs leave 12 common fixed orders.",
+  "tests": 4,
+  "artifact_commit": "4f054d17d5088fc96d90da8b635677efac834e84",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4f054d17d5088fc96d90da8b635677efac834e84/releases/RE-SPACE-ORBITTIEDIAGNOSTICFASTPATHS-001/OrbitTieDiagnosticFastPaths-v0.1.0.zip",
+  "sha256": "636bab9872fe45113cf11210244bf6bd190c466cc6ea1566a07eab25b861b5d7",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
