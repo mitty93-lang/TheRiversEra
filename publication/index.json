@@ -6905,6 +6905,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/db5f14b88fc47bcd0228ae3572b39a892d98d4b3/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWNVOLUME-001/UniformTailPreferenceTicketCooldownVolume-v0.1.0.zip",
       "sha256": "371e07b3920241aa54b735e824cae46aaa2007be7153c0961f7a359321184e3b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSERVICE-001",
+      "name": "OrbitTieDiagnosticPhasePairService",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSERVICE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSERVICE-001/OrbitTieDiagnosticPhasePairService-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticphasepairservice/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSERVICE-001/v0.1.0/README.md",
+      "evidence": "All three qualified phase-pair order sets remain exactly unchanged at zero, one and the original two service ticks, so no speed upgrade is needed for their six additional orders.",
+      "tests": "3 tests; 760 independent literal incumbent and service-alternative comparisons.",
+      "artifact_commit": "f48047c9d58e96bfbecdc0f54b71a63490288a6e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f48047c9d58e96bfbecdc0f54b71a63490288a6e/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSERVICE-001/OrbitTieDiagnosticPhasePairService-v0.1.0.zip",
+      "sha256": "42de7cedb0a6a4469f719b5ba6a7e9117e698790e01cd02c0c7394713157e09d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
