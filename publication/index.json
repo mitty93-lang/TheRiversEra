@@ -6875,6 +6875,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cd89a069504fc7491bb25addfc8d7c46fa3876b1/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETCOOLDOWN-001/UniformTailPreferenceTicketCooldown-v0.1.0.zip",
       "sha256": "a44eaca27005c8e12eebf55c71026883f37b5255f9de3f516b2e0457994c7364",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001",
+      "name": "OrbitTieDiagnosticPhasePairs",
+      "version": "0.1.0",
+      "source": "releases/RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001/v0.1.0",
+      "archive": "releases/RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001/OrbitTieDiagnosticPhasePairs-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticphasepairs/README.md",
+      "version_page": "releases/RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001/v0.1.0/README.md",
+      "evidence": "Three two-phase combinations keep every incumbent order and add six, resolving the one-phase retention tradeoff in the synthetic example.",
+      "tests": "3 local tests; 1,216 independent literal incumbent and pair comparisons.",
+      "artifact_commit": "6bd6847b98a29559943618c3aa90192dd040376c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6bd6847b98a29559943618c3aa90192dd040376c/releases/RE-ORBITTIEDIAGNOSTICPHASEPAIRS-001/OrbitTieDiagnosticPhasePairs-v0.1.0.zip",
+      "sha256": "3d4c570b677feaf95c2e5e89d2dd8d4b8ca7f6773806cbd5e180a8e1b01d65a4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
