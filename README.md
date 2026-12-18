@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPreferenceTicketVariableStride v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETVARIABLESTRIDE-001/v0.1.0/README.md) At confidence 30% with three quote regions, allowed batches 3 or 4 can start at 15; batches 2 or 3 require 16. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a916e52e0c74b7bc6a1207a7894730371a9c2384/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETVARIABLESTRIDE-001/UniformTailPreferenceTicketVariableStride-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticPhaseFrontier v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001/v0.1.0/README.md) The new 70-order optimum and old 66-order optimum share only 64 orders; accelerating diagnostic 4 below one tick changes none of the six phase sets. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a0bd50b6e03e3f69e588b470ba9b754d4adc6dac/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001/OrbitTieDiagnosticPhaseFrontier-v0.1.0.zip).
+
+**Previous release:** [UniformTailPreferenceTicketVariableStride v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETVARIABLESTRIDE-001/v0.1.0/README.md) At confidence 30% with three quote regions, allowed batches 3 or 4 can start at 15; batches 2 or 3 require 16. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a916e52e0c74b7bc6a1207a7894730371a9c2384/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETVARIABLESTRIDE-001/UniformTailPreferenceTicketVariableStride-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhaseSpeedPivot v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASESPEEDPIVOT-001/v0.1.0/README.md) A single one-tick speedup on diagnostic 4 is sufficient to reverse the phase 3/4 ranking; none of the other single-speed interventions does. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/668086ce3176276f565fe2131133325ac3c0c87f/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASESPEEDPIVOT-001/OrbitTieDiagnosticPhaseSpeedPivot-v0.1.0.zip).
 

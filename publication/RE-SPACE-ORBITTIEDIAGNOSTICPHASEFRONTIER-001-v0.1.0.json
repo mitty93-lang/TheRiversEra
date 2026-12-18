@@ -1,0 +1,15 @@
+{
+  "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001",
+  "name": "OrbitTieDiagnosticPhaseFrontier",
+  "version": "0.1.0",
+  "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001/v0.1.0",
+  "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001/OrbitTieDiagnosticPhaseFrontier-v0.1.0.zip",
+  "project_page": "projects/orbittiediagnosticphasefrontier/README.md",
+  "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001/v0.1.0/README.md",
+  "evidence": "The new 70-order optimum and old 66-order optimum share only 64 orders; accelerating diagnostic 4 below one tick changes none of the six phase sets.",
+  "tests": 3,
+  "artifact_commit": "a0bd50b6e03e3f69e588b470ba9b754d4adc6dac",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a0bd50b6e03e3f69e588b470ba9b754d4adc6dac/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEFRONTIER-001/OrbitTieDiagnosticPhaseFrontier-v0.1.0.zip",
+  "sha256": "16324c20dde4e1991b72793c4bc08adee816c9a1ba968794fec8a16e7762236a",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
