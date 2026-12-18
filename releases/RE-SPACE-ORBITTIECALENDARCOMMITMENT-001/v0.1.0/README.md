@@ -1,0 +1,8 @@
+# OrbitTieCalendarCommitment v0.1.0
+SharedWindowPermits bought durable permissions before the calendar became known, then allowed a schedule chosen for that calendar. This companion isolates the value of that information. Compare fixed cyclic commitment before observing the calendar with the same upfront permit choices but schedule selection after observing it. Costs are scalar readings per calendar. This is not a guaranteed energy saving.
+
+Under commitment, a transition must exist in every calendar at the corresponding boundary, including the seam. Union the permit requirements across calendars, then keep cumulative readings separately for each calendar. At the root price the union and form the worst average. Under reveal-before-scheduling, the unchanged predecessor allows separate cycles while retaining one common upfront permit union. Neither model purchases after the calendar is known. Both return exact nondominated spend versus worst reading averages.
+
+Worked one-slot cycle: modes A, B and default C have calendar bills (3,7,9) and (7,3,9). A and B require the same permit costing 2; C is free. Without the permit both conditions score 9. Buying it scores 7 with commitment versus 3 if the calendar is known before schedule selection. This is a four-unit value of information at the same permit spend in the specified fixture.
+
+Run python -B -m unittest -v test_calendar_commitment.py. Independent preselection of every permit set and literal enumeration of whole cyclic sequences verifies both frontiers across 56 finite menus. Original MIT terms; shared_permits.py retained byte-for-byte. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
