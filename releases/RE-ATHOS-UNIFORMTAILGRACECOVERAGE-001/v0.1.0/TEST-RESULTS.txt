@@ -1,0 +1,7 @@
+test_literal (test_grace_coverage.Oracle.test_literal) ... 192 profiles with 207 labeled trees each
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.760s
+
+OK
