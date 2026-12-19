@@ -1,0 +1,7 @@
+# Three candidates determine the cheapest readiness plan
+
+The earlier solver scanned every allowed count of first-source questions. The same optimum needs only three candidate plans, regardless of the caps: satisfy the whole report with the first source, satisfy it with the second, or buy both sources. For example, near one trillion permitted errors or omissions, this calculation still examines no more than three candidates. That is an operation-count statement, not a constant bit-cost claim for arbitrarily large integers.
+
+Write k for the sum of false-ready and false-not-ready bounds and e for allowed omissions. A one-source certificate needs k+e+1 questions. A cheapest mixed certificate with both orientations contributing has exactly 2k+e+1 questions, with each source contributing at least k+1 and meeting its cap. On that allowable interval, cost varies linearly with the first-source count. Check only the cheaper endpoint; on equal prices, keep the deterministic tie rule. In a plan with one source contributing at most k, its contribution to the ambiguity margin is zero, so it can be omitted without weakening the certificate and at strictly lower cost.
+
+Run python -m unittest -v. Tests compare the constant-candidate method with the prior scanning solver across the finite grid and check explicit large-integer cases. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
