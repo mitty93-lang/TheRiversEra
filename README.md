@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [UniformTailPreferenceTicketTariffInverse v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETTARIFFINVERSE-001/v0.1.0/README.md) Exact prefix quota pricing yields minimum costs 8, 5, 2, and 1 for starting counts 12, 16, 20, and 24 in the four-need example. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de02d4d7163cb0afc44a7428b400e555c8feed78/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETTARIFFINVERSE-001/UniformTailPreferenceTicketTariffInverse-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticPhasePairEarlyStop v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001/v0.1.0/README.md) Stop after f+1 matching answers, reducing the clean one-error test from four queries to two without changing the worst-case bound. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d1351e41a38d416cc2e9a1cc0fb0491d2520c39/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001/OrbitTieDiagnosticPhasePairEarlyStop-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

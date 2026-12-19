@@ -7085,6 +7085,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de02d4d7163cb0afc44a7428b400e555c8feed78/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETTARIFFINVERSE-001/UniformTailPreferenceTicketTariffInverse-v0.1.0.zip",
       "sha256": "b83f2d6e5b94828191d542e4550b40dd1963bcef2d6e3f9f8452f8b6004a7389",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001",
+      "name": "OrbitTieDiagnosticPhasePairEarlyStop",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001/OrbitTieDiagnosticPhasePairEarlyStop-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticphasepairearlystop/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001/v0.1.0/README.md",
+      "evidence": "Stop after f+1 matching answers, reducing the clean one-error test from four queries to two without changing the worst-case bound.",
+      "tests": "6 archive tests; 1,520 independently enumerated bounded-fault transcripts and prior literal fixture checks.",
+      "artifact_commit": "6d1351e41a38d416cc2e9a1cc0fb0491d2520c39",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d1351e41a38d416cc2e9a1cc0fb0491d2520c39/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001/OrbitTieDiagnosticPhasePairEarlyStop-v0.1.0.zip",
+      "sha256": "14427a322da6802a7a56540416272403912a346c3959e0e50675841b4e3a9a1f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
