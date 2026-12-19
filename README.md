@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessPriorityTriage v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYTRIAGE-001/v0.1.0/README.md) Optimizes weighted readiness case selection under a guaranteed budget, rather than maximizing case count. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/596b80e7c0938e186dfa71939d3446caedd25f7f/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYTRIAGE-001/OrbitTieDiagnosticReadinessPriorityTriage-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessPriorityBudgetFrontier v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYBUDGETFRONTIER-001/v0.1.0/README.md) Computes an exact spend-to-priority curve for a certified cohort and returns the least budget needed for a requested priority. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cf253305e4e30a4ec9fe3a1e9b90e2234dea3b88/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYBUDGETFRONTIER-001/OrbitTieDiagnosticReadinessPriorityBudgetFrontier-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

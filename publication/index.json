@@ -7355,6 +7355,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/596b80e7c0938e186dfa71939d3446caedd25f7f/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYTRIAGE-001/OrbitTieDiagnosticReadinessPriorityTriage-v0.1.0.zip",
       "sha256": "1c7168f9c77a23cb6a671569458a119ff83177f5c22d6ee330bf1db1efaed947",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYBUDGETFRONTIER-001",
+      "name": "OrbitTieDiagnosticReadinessPriorityBudgetFrontier",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYBUDGETFRONTIER-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYBUDGETFRONTIER-001/OrbitTieDiagnosticReadinessPriorityBudgetFrontier-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessprioritybudgetfrontier/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYBUDGETFRONTIER-001/v0.1.0/README.md",
+      "evidence": "Computes an exact spend-to-priority curve for a certified cohort and returns the least budget needed for a requested priority.",
+      "tests": "2 archive tests; 1,125 full literal subset profile grids.",
+      "artifact_commit": "cf253305e4e30a4ec9fe3a1e9b90e2234dea3b88",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cf253305e4e30a4ec9fe3a1e9b90e2234dea3b88/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYBUDGETFRONTIER-001/OrbitTieDiagnosticReadinessPriorityBudgetFrontier-v0.1.0.zip",
+      "sha256": "2dd4b4b3c6fdafe4d16ce053a1462feee692a05e0c577942ee2c85d007492f22",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
