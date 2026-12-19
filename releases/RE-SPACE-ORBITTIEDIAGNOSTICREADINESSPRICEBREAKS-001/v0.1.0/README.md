@@ -1,0 +1,5 @@
+# When is the longer readiness report cheaper?
+
+In the two-source example with capacities four and three, the shortest certificate uses four answers from the first source. The alternative uses three answers from each source. If a second-source answer costs one unit, both plans cost the same when the first-source price is exactly three. Below three the shorter report is cheaper; above three the longer report is cheaper. The tool gives the exact switch instead of requiring repeated price guesses.
+
+Each candidate plan (x,y) has normalized cost rx+y, where r is the first-to-second price ratio. The earlier corner theorem provides both pure candidates and both ends of the mixed interval. Take the least of these affine costs. A price is a true switch only if two distinct candidate lines coincide there at the global minimum; other crossings are discarded. All comparisons use exact rational numbers. Mixed interior plans may tie when endpoints tie, so the output describes the minimum cost and switch points, not every tied script. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
