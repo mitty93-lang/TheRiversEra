@@ -7190,6 +7190,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/58c333c804b24d5f13c609b562c254ae8417b4b5/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001/OrbitTieDiagnosticReadinessPriceBreaks-v0.1.0.zip",
       "sha256": "567176910f754ca0c59aa4d7d3573cc5b06a8901c9700cfee0dbf48e15b0d15b",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEREGRET-001",
+      "name": "OrbitTieDiagnosticReadinessPriceRegret",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEREGRET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEREGRET-001/OrbitTieDiagnosticReadinessPriceRegret-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesspriceregret/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEREGRET-001/v0.1.0/README.md",
+      "evidence": "Under an uncertain input price, an interior readiness script minimizes worst-case regret and beats both priced candidate endpoints.",
+      "tests": "2 archive tests, 4,410 independently enumerated plan and interval scenarios.",
+      "artifact_commit": "f4b0010a8b40fb591a4be80ffe069bbdbca62ba0",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f4b0010a8b40fb591a4be80ffe069bbdbca62ba0/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEREGRET-001/OrbitTieDiagnosticReadinessPriceRegret-v0.1.0.zip",
+      "sha256": "374b314f50473e3d2c8477306e01eb001658d0b3a72cdddb47efd5949a0ba1f8",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

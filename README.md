@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessPriceBreaks v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001/v0.1.0/README.md) Exactly locates the price ratio where the shorter or longer readiness script becomes cheapest. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/58c333c804b24d5f13c609b562c254ae8417b4b5/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001/OrbitTieDiagnosticReadinessPriceBreaks-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessPriceRegret v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEREGRET-001/v0.1.0/README.md) Under an uncertain input price, an interior readiness script minimizes worst-case regret and beats both priced candidate endpoints. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f4b0010a8b40fb591a4be80ffe069bbdbca62ba0/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEREGRET-001/OrbitTieDiagnosticReadinessPriceRegret-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 
