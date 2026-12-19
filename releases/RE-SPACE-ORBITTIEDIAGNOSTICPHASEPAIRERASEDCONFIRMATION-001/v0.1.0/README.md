@@ -1,0 +1,5 @@
+# Readiness questions with one error and one omission
+
+For phase pair 3+4, three readiness answers protected 60 viable order choices with one wrong answer allowed. If one answer may additionally be visibly missing, three queries protect only 54; four individually named readiness questions recover 60. With one omission, the two opposite single-ready scenarios need at least three remaining differing answer positions to withstand one flip. Asking whether both are ready does not separate those two scenarios.
+
+We compare all fixed question strings of lengths three and four across the three established frontier phase pairs, with repeats permitted. For each possible delivered string, intersect orders in configurations that could have produced it, then take the smallest resulting menu. The literal oracle independently creates reports by marking one omitted answer and flipping at most one other answer, then checks each configuration by stored order histories. The actual configuration is known when executing the chosen order. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT code.
