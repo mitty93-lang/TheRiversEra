@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessScenarioCore v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCORE-001/v0.1.0/README.md) Finds a deletion-irreducible scenario core preserving a fixed budget optimum while returning the full-scenario certified plan. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5ce8741b27f663f7e3dc1555e92c6b1bbcae8ae8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCORE-001/OrbitTieDiagnosticReadinessScenarioCore-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessScenarioMinimum v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOMINIMUM-001/v0.1.0/README.md) Finds the smallest scenario subset preserving a fixed planning optimum, while retaining the original all-scenario plan. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7d42140add054836e3a417508856def28a82c0c/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOMINIMUM-001/OrbitTieDiagnosticReadinessScenarioMinimum-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

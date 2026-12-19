@@ -7460,6 +7460,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5ce8741b27f663f7e3dc1555e92c6b1bbcae8ae8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCORE-001/OrbitTieDiagnosticReadinessScenarioCore-v0.1.0.zip",
       "sha256": "d62ed2198b445df5ad4ff48ed0893c0a8eaea06727dc434bc88bcdb8832050a4",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOMINIMUM-001",
+      "name": "OrbitTieDiagnosticReadinessScenarioMinimum",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOMINIMUM-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOMINIMUM-001/OrbitTieDiagnosticReadinessScenarioMinimum-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessscenariominimum/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOMINIMUM-001/v0.1.0/README.md",
+      "evidence": "Finds the smallest scenario subset preserving a fixed planning optimum, while retaining the original all-scenario plan.",
+      "tests": "2 archive tests, 480 literal complete-subset profile grids.",
+      "artifact_commit": "d7d42140add054836e3a417508856def28a82c0c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d7d42140add054836e3a417508856def28a82c0c/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOMINIMUM-001/OrbitTieDiagnosticReadinessScenarioMinimum-v0.1.0.zip",
+      "sha256": "2ef12a573334013d208f6eecc6fd4504c87b157f761160958b05501e78baddff",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
