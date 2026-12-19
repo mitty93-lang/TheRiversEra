@@ -7205,6 +7205,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f4b0010a8b40fb591a4be80ffe069bbdbca62ba0/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEREGRET-001/OrbitTieDiagnosticReadinessPriceRegret-v0.1.0.zip",
       "sha256": "374b314f50473e3d2c8477306e01eb001658d0b3a72cdddb47efd5949a0ba1f8",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSMIXEDREGRET-001",
+      "name": "OrbitTieDiagnosticReadinessMixedRegret",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSMIXEDREGRET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSMIXEDREGRET-001/OrbitTieDiagnosticReadinessMixedRegret-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessmixedregret/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSMIXEDREGRET-001/v0.1.0/README.md",
+      "evidence": "Mixing fully certifying plans reduces worst expected price regret from 1.5 to 1 in the exact example.",
+      "tests": "2 archive tests, 735 independently enumerated full-plan geometries.",
+      "artifact_commit": "15572681f57fd5853062938bba37579f45cec77a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/15572681f57fd5853062938bba37579f45cec77a/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSMIXEDREGRET-001/OrbitTieDiagnosticReadinessMixedRegret-v0.1.0.zip",
+      "sha256": "af62ec5addbcb22a0873c1586ede0978d3ab77936e3fd6b3c5bb0c79bf6e4bbf",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
