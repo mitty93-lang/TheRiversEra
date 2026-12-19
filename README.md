@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticPhasePairErasedConfirmation v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRERASEDCONFIRMATION-001/v0.1.0/README.md) With one wrong and one visibly missing answer, four named readiness questions recover 60 viable choices; three guarantee only 54. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848a62a39b6ede811abeeb43f25e506d29fc0a0a/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRERASEDCONFIRMATION-001/OrbitTieDiagnosticPhasePairErasedConfirmation-v0.1.0.zip).
+**Latest release:** [UniformTailPreferenceTicketPricedAction v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETPRICEDACTION-001/v0.1.0/README.md) With unequal action prices, a mixed placement permits start 16, while buying only early actions requires 24. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9628231df0e533f861892536dea21a84cc42679d/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETPRICEDACTION-001/UniformTailPreferenceTicketPricedAction-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

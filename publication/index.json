@@ -7040,6 +7040,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/848a62a39b6ede811abeeb43f25e506d29fc0a0a/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRERASEDCONFIRMATION-001/OrbitTieDiagnosticPhasePairErasedConfirmation-v0.1.0.zip",
       "sha256": "f524139819554edebeb50b83ae9b0a561c26bb7461644d506ef1329f8a005926",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETPRICEDACTION-001",
+      "name": "UniformTailPreferenceTicketPricedAction",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETPRICEDACTION-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETPRICEDACTION-001/UniformTailPreferenceTicketPricedAction-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceticketpricedaction/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETPRICEDACTION-001/v0.1.0/README.md",
+      "evidence": "With unequal action prices, a mixed placement permits start 16, while buying only early actions requires 24.",
+      "tests": "2 tests; 576 independent full-allocation scenarios.",
+      "artifact_commit": "9628231df0e533f861892536dea21a84cc42679d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9628231df0e533f861892536dea21a84cc42679d/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETPRICEDACTION-001/UniformTailPreferenceTicketPricedAction-v0.1.0.zip",
+      "sha256": "4c34f950609db6d203af4c65ad7cf8affd776a21933a50451658765b25ed3b81",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
