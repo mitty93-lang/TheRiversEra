@@ -7235,6 +7235,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfea6e54ccf5baaa943a1a995376516ad49ca3d9/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTREGRET-001/OrbitTieDiagnosticReadinessCohortRegret-v0.1.0.zip",
       "sha256": "f42eccefb4e952b0bf57efaa5f317746c28cb923d267b8879db48340865a56a5",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTFRONTIER-001",
+      "name": "OrbitTieDiagnosticReadinessCohortFrontier",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTFRONTIER-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTFRONTIER-001/OrbitTieDiagnosticReadinessCohortFrontier-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscohortfrontier/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTFRONTIER-001/v0.1.0/README.md",
+      "evidence": "Global finite-cohort optimization improves exact average worst regret from 2.25 to 2.125 relative to rounding the selected pair.",
+      "tests": "2 archive tests, 900 independent full-batch enumeration scenarios.",
+      "artifact_commit": "ba3a58163d4ac923a1aac7de965869a0f376f881",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba3a58163d4ac923a1aac7de965869a0f376f881/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTFRONTIER-001/OrbitTieDiagnosticReadinessCohortFrontier-v0.1.0.zip",
+      "sha256": "1bbb3efa37c94bf4ec65f2df66044107d0c7d07aaeb12ee438690b8d991dddc7",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

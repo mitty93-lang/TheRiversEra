@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessCohortRegret v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTREGRET-001/v0.1.0/README.md) Exactly rounds the chosen readiness mixture for a finite cohort; three or six cases reach the fractional regret bound without randomness. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfea6e54ccf5baaa943a1a995376516ad49ca3d9/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTREGRET-001/OrbitTieDiagnosticReadinessCohortRegret-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessCohortFrontier v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTFRONTIER-001/v0.1.0/README.md) Global finite-cohort optimization improves exact average worst regret from 2.25 to 2.125 relative to rounding the selected pair. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba3a58163d4ac923a1aac7de965869a0f376f881/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTFRONTIER-001/OrbitTieDiagnosticReadinessCohortFrontier-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 
