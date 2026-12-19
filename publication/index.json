@@ -7160,6 +7160,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ca31e12f70d47ac60d923d48c7d36ef132f1f5a8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOST-001/OrbitTieDiagnosticReadinessCost-v0.1.0.zip",
       "sha256": "46c3c7fb41ecd581988e1c5ea237e24a95ab97188902c15966e60296fa873e6c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOSTCORNERS-001",
+      "name": "OrbitTieDiagnosticReadinessCostCorners",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOSTCORNERS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOSTCORNERS-001/OrbitTieDiagnosticReadinessCostCorners-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscostcorners/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOSTCORNERS-001/v0.1.0/README.md",
+      "evidence": "At most three candidate plans suffice to minimize two-source readiness cost exactly, with no scan over cap sizes.",
+      "tests": "2 archive tests, 26,244 comparisons against the prior scan and three large-integer cases.",
+      "artifact_commit": "4574ed0050a05e3e75ebbbff6d5a424745c17d3d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4574ed0050a05e3e75ebbbff6d5a424745c17d3d/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOSTCORNERS-001/OrbitTieDiagnosticReadinessCostCorners-v0.1.0.zip",
+      "sha256": "73f499a8f1ccb7c672425b226263b482f05a998f1ca53e89545c23e97df9dd07",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
