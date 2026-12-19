@@ -1,0 +1,3 @@
+# Fixed-action frontloading
+
+Once the budget is counted as whole regular actions rather than nominal volume, putting all compulsory actions between the first two exceptions maximizes every prefix requirement. That shrinks the set of reachable totals: at exception count j, add j exceptional increments, the compulsory prefix of ordinary actions, and any number of extra ordinary actions. The smaller set cannot make a worst-case guarantee worse. For three needs, ordinary +3 and exceptional +1, assigning two actions to the first gap permits 12 initial slots at 30%; one action in each gap needs 15. This does not contradict nominal-volume rounding, which may change the action total. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
