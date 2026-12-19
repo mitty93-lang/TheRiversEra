@@ -7430,6 +7430,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/683972b722161a0c066df2fc5c26b9a8a54e6abb/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYSCENARIOS-001/OrbitTieDiagnosticReadinessPriorityScenarios-v0.1.0.zip",
       "sha256": "c6443062d3ea5899807e8f4d8824fa0e8a29175086703b0d888726d546399a35",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREDUCTION-001",
+      "name": "OrbitTieDiagnosticReadinessScenarioReduction",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREDUCTION-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREDUCTION-001/OrbitTieDiagnosticReadinessScenarioReduction-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessscenarioreduction/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREDUCTION-001/v0.1.0/README.md",
+      "evidence": "Reduces typed loss scenarios by exact dominance with an auditable cover map, preserving separate incomparable outages.",
+      "tests": "2 archive tests; 480 full-subset profile grids and explicit dominance-cover validation.",
+      "artifact_commit": "eb523c29beae402fb67c85ce8c35af02f4503a9e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb523c29beae402fb67c85ce8c35af02f4503a9e/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREDUCTION-001/OrbitTieDiagnosticReadinessScenarioReduction-v0.1.0.zip",
+      "sha256": "61db1525226b9dfa858b4abe7365e819f1cb1c1809fc4ca0d8c6d5c3ef9790fd",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
