@@ -7280,6 +7280,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b54f71ffc7eeb474b52a71342dffba6add74fd8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTLINEAR-001/OrbitTieDiagnosticReadinessCohortLinear-v0.1.0.zip",
       "sha256": "2011f024d1b6b18a4668511a4cee0bda9ccc4db92c5cca441c26e233229f12bd",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTSCHEDULE-001",
+      "name": "OrbitTieDiagnosticReadinessCohortSchedule",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTSCHEDULE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTSCHEDULE-001/OrbitTieDiagnosticReadinessCohortSchedule-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscohortschedule/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTSCHEDULE-001/v0.1.0/README.md",
+      "evidence": "Turns exact cohort aggregates into direct-index individually certifying case schedules with checked prefix-balance bounds.",
+      "tests": "2 archive tests, 2,592 profiles and a 10,000-case random-access witness.",
+      "artifact_commit": "2db4618cd73a1b8bdac0b5cdda5941e11f5a3732",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db4618cd73a1b8bdac0b5cdda5941e11f5a3732/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTSCHEDULE-001/OrbitTieDiagnosticReadinessCohortSchedule-v0.1.0.zip",
+      "sha256": "d5b7eaeff1dbe6e0520c7423d64d2b15938d5f6bff1e59f1e8e5821d401c44fe",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
