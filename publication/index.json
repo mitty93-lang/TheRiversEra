@@ -7385,6 +7385,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3a72e59420f7d09eacd8e85b73be9a4ffcadbf85/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYCOVERAGE-001/OrbitTieDiagnosticReadinessPriorityCoverage-v0.1.0.zip",
       "sha256": "3002ae1dd8af1efd914725ebf8999188f16086abadf603b971ea224385fa071d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYQUOTA-001",
+      "name": "OrbitTieDiagnosticReadinessPriorityQuota",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYQUOTA-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYQUOTA-001/OrbitTieDiagnosticReadinessPriorityQuota-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesspriorityquota/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYQUOTA-001/v0.1.0/README.md",
+      "evidence": "Plans the least-cost certifying cohort subset under both aggregate targets and explicit per-script representation quotas.",
+      "tests": "2 archive tests; 1,125 literal subset profile grids with multiple target and quota combinations.",
+      "artifact_commit": "8fa898f47e5fdd060e62342b55c7eb3c432d9293",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8fa898f47e5fdd060e62342b55c7eb3c432d9293/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYQUOTA-001/OrbitTieDiagnosticReadinessPriorityQuota-v0.1.0.zip",
+      "sha256": "8a89338b0325d791d8d5645955003b08bb1d7625c97e03ecd55441057667f5ca",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
