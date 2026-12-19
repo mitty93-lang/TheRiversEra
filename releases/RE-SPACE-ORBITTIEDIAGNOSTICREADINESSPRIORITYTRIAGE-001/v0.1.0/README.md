@@ -1,0 +1,5 @@
+# When two affordable cases are not better than one
+
+Earlier budget triage maximized the number of cases. Some assignments give different value to different script types. With budget nine in the worked example, an equal-priority plan performs two low-cost cases. When one first-source-only case is worth five and each second-source-only case is worth one, the best guaranteed choice performs the single high-value case. Neither plan changes the original readiness certificates.
+
+The solver stores the least spend for each achievable total priority after processing a script group. A more expensive plan at the same priority cannot help any remaining group, so discard it. At the high admissible source price, the selected subset is affordable at all lower prices because the first-source counts are nonnegative. Ties prefer the lower spend. Weights are explicit nonnegative integers by script type; scores are not inferred from people or real priorities. The independent test checks every small literal case subset, including zero priorities, under the same budget. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
