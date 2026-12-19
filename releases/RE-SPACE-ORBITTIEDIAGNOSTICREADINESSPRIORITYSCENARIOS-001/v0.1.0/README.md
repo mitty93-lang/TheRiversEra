@@ -1,0 +1,5 @@
+# Reserve for distinct readiness-loss scenarios
+
+A coordinator can specify that one of several typed loss scenarios may occur, without assuming all happen simultaneously. If either source-only group may lose its two selected cases but not both in the same scenario, all four cases cost 24 and guarantee two completed cases. If simultaneous loss is explicitly added, the same guarantee is infeasible. Merging mutually exclusive scenarios would lose that distinction.
+
+For each listed scenario, a group's maximal specified loss minimizes its nonnegative coverage and priority contribution. The state keeps those surviving totals separately by scenario and caps them at their targets. A positive group quota is enforced under each scenario's worst loss, equivalently the largest loss of that group among scenarios. This is a finite model of listed planning contingencies only. Tests enumerate every small subset and every deletion allowed by each scenario independently, rather than replacing them with a synthetic combined outage. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
