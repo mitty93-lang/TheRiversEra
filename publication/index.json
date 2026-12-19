@@ -7535,6 +7535,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0666e9faa0849c991b152c722e0f382a15c2e1b3/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWCOST-001/OrbitTieDiagnosticReadinessScenarioReviewCost-v0.1.0.zip",
       "sha256": "172633a637f3c49e24bc59ef1e0b73c85283a37724445f19a7dd2e85e6e8de9f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWFRONTIER-001",
+      "name": "OrbitTieDiagnosticReadinessScenarioReviewFrontier",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWFRONTIER-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWFRONTIER-001/OrbitTieDiagnosticReadinessScenarioReviewFrontier-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessscenarioreviewfrontier/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWFRONTIER-001/v0.1.0/README.md",
+      "evidence": "Exact count-versus-effort readiness review frontier by independent blocker groups and nondominated table combination.",
+      "tests": "2 archive tests, 800 global literal subset comparisons and a 20-component benchmark.",
+      "artifact_commit": "257fdbf0b57b3c3be1593a0c22a072eef5ef88f8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257fdbf0b57b3c3be1593a0c22a072eef5ef88f8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWFRONTIER-001/OrbitTieDiagnosticReadinessScenarioReviewFrontier-v0.1.0.zip",
+      "sha256": "dbc7d99eb6b0fced671c02e20e62b92d33c085a03e86b8ae881c2b9b8498e734",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

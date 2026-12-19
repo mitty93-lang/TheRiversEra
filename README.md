@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessScenarioReviewCost v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWCOST-001/v0.1.0/README.md) Minimizes explicit readiness scenario review effort rather than the number of scenarios, with exact integer effort and deterministic ties. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0666e9faa0849c991b152c722e0f382a15c2e1b3/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWCOST-001/OrbitTieDiagnosticReadinessScenarioReviewCost-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessScenarioReviewFrontier v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWFRONTIER-001/v0.1.0/README.md) Exact count-versus-effort readiness review frontier by independent blocker groups and nondominated table combination. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/257fdbf0b57b3c3be1593a0c22a072eef5ef88f8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWFRONTIER-001/OrbitTieDiagnosticReadinessScenarioReviewFrontier-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 
