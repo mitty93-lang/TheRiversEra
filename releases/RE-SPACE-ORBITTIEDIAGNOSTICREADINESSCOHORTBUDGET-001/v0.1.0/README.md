@@ -1,0 +1,5 @@
+# How much of the readiness batch can we afford?
+
+A team has an exact planned order of readiness cases, a budget, and a range for the first price relative to the second. This tool reports the longest prefix affordable at every price and the longest prefix affordable at at least one price. For the simple three-case illustration and budget nine, it guarantees two cases and identifies three as possible. The two endpoints coincide when price uncertainty does not affect the budget crossing.
+
+Each case has nonnegative question counts, so cumulative spend never falls with a longer prefix. The prior direct-prefix counter makes one spend evaluation independent of prefix length. Binary search finds the longest affordable prefix and counts exact equality as affordable. Since first-source count is nonnegative, worst spend is at the high price and best spend at the low price. This does not reorder cases or execute a purchase. Independent tests walk each small planned sequence to validate both endpoints, including exact price fractions and budget equality. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
