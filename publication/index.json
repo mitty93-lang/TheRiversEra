@@ -7265,6 +7265,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/613727634b16cfd4952ab5417e6bbef2a76e9403/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTINTERVAL-001/OrbitTieDiagnosticReadinessCohortInterval-v0.1.0.zip",
       "sha256": "91926c8a489a9b60da79e7b5d347136b705027c8e55d3ea79d90e799678d8af9",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTLINEAR-001",
+      "name": "OrbitTieDiagnosticReadinessCohortLinear",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTLINEAR-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTLINEAR-001/OrbitTieDiagnosticReadinessCohortLinear-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscohortlinear/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTLINEAR-001/v0.1.0/README.md",
+      "evidence": "Uses translated intervals to solve whole-cohort readiness regret with linearly many type-count evaluations instead of a quadratic split scan.",
+      "tests": "2 archive tests, 10,584 exact reference comparisons, and a 10,000-case cohort.",
+      "artifact_commit": "6b54f71ffc7eeb474b52a71342dffba6add74fd8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b54f71ffc7eeb474b52a71342dffba6add74fd8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTLINEAR-001/OrbitTieDiagnosticReadinessCohortLinear-v0.1.0.zip",
+      "sha256": "2011f024d1b6b18a4668511a4cee0bda9ccc4db92c5cca441c26e233229f12bd",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

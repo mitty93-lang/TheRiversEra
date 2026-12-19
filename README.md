@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessCohortInterval v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTINTERVAL-001/v0.1.0/README.md) Computes the exact entire-cohort regret by compressing mixed count combinations into integer intervals; 400-case fixture reaches 1.8. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/613727634b16cfd4952ab5417e6bbef2a76e9403/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTINTERVAL-001/OrbitTieDiagnosticReadinessCohortInterval-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessCohortLinear v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTLINEAR-001/v0.1.0/README.md) Uses translated intervals to solve whole-cohort readiness regret with linearly many type-count evaluations instead of a quadratic split scan. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b54f71ffc7eeb474b52a71342dffba6add74fd8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTLINEAR-001/OrbitTieDiagnosticReadinessCohortLinear-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 
