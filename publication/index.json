@@ -7325,6 +7325,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc7e55c7e52e8730e35a90595dbe57a07f3d1c35/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTBUDGET-001/OrbitTieDiagnosticReadinessCohortBudget-v0.1.0.zip",
       "sha256": "03bc426785ec4bbdf70ca33ef8f8ac345436769a7e9c94afdfe4b066b8ff9a04",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTTRIAGE-001",
+      "name": "OrbitTieDiagnosticReadinessCohortTriage",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTTRIAGE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTTRIAGE-001/OrbitTieDiagnosticReadinessCohortTriage-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscohorttriage/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTTRIAGE-001/v0.1.0/README.md",
+      "evidence": "Maximizes affordable equal-priority cases when reordering is allowed, using compact script multiplicities rather than expanding the cohort.",
+      "tests": "2 archive tests; 1,350 profile grids and literal subset enumeration across six budgets.",
+      "artifact_commit": "488cb3a7536696268323cdff0e9777085c10922f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/488cb3a7536696268323cdff0e9777085c10922f/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTTRIAGE-001/OrbitTieDiagnosticReadinessCohortTriage-v0.1.0.zip",
+      "sha256": "7afa2ba97fe8f5085bc30a2eb5428bf8086c01658d2e4ae4ca3f3f4519a56958",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
