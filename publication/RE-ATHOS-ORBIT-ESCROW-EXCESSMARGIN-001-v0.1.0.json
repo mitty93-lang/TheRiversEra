@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-EXCESSMARGIN-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowExcessMargin",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-EXCESSMARGIN-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-EXCESSMARGIN-001/OrbitEscrowExcessMargin-v0.1.0.zip",
+  "project_page": "projects/orbitescrowexcessmargin/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-EXCESSMARGIN-001/v0.1.0/README.md",
+  "evidence": "Calculate the minimum scenario weight transfer that pushes weighted excess above budget for earliest reserve round.",
+  "tests": 4,
+  "artifact_commit": "1302b0a2c20d631cdbd6b5c5a0ec937f750f1e08",
+  "sha256": "975dd37d5237069e64ca86ae4f4b78d0f48449e62fb1fc66c6d92f28a52ab068",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1302b0a2c20d631cdbd6b5c5a0ec937f750f1e08/releases/RE-ATHOS-ORBIT-ESCROW-EXCESSMARGIN-001/OrbitEscrowExcessMargin-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 65962
+}
