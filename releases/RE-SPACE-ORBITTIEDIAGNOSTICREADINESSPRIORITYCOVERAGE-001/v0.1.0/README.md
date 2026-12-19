@@ -1,0 +1,5 @@
+# Readiness budgeting with both a coverage floor and a priority target
+
+A supervisor may require at least two finished cases even when one high-priority case would score better on its own. In the worked cohort, a budget of nine reaches priority five if only one case is required. Requiring two cases lowers the best score to two. To guarantee two cases and priority at least five together, the minimum budget is twelve, at which one high-priority and one low-priority case reach six.
+
+Track the least possible spend for each pair of exact case count and exact total priority. Two selections with the same count and priority remain interchangeable for all subsequent additive updates, so discard the pricier one. Evaluate at the upper possible source price for guarantees across the interval. This models explicit synthetic priorities and a fixed reorderable cohort without case dependencies. Independent tests enumerate every small literal subset and answer both budget and score queries. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
