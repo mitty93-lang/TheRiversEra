@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessCohortSchedule v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTSCHEDULE-001/v0.1.0/README.md) Turns exact cohort aggregates into direct-index individually certifying case schedules with checked prefix-balance bounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db4618cd73a1b8bdac0b5cdda5941e11f5a3732/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTSCHEDULE-001/OrbitTieDiagnosticReadinessCohortSchedule-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessCohortPrefix v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTPREFIX-001/v0.1.0/README.md) Computes exact aggregate counts and worst average price regret for any realized prefix or window without walking the cohort. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b90d65f2eeb64c56c4df5dd7b1e5f487569de0b9/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTPREFIX-001/OrbitTieDiagnosticReadinessCohortPrefix-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

@@ -7295,6 +7295,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2db4618cd73a1b8bdac0b5cdda5941e11f5a3732/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTSCHEDULE-001/OrbitTieDiagnosticReadinessCohortSchedule-v0.1.0.zip",
       "sha256": "d5b7eaeff1dbe6e0520c7423d64d2b15938d5f6bff1e59f1e8e5821d401c44fe",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTPREFIX-001",
+      "name": "OrbitTieDiagnosticReadinessCohortPrefix",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTPREFIX-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTPREFIX-001/OrbitTieDiagnosticReadinessCohortPrefix-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscohortprefix/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTPREFIX-001/v0.1.0/README.md",
+      "evidence": "Computes exact aggregate counts and worst average price regret for any realized prefix or window without walking the cohort.",
+      "tests": "2 archive tests, 1,350 profile grids with every feasible small window checked.",
+      "artifact_commit": "b90d65f2eeb64c56c4df5dd7b1e5f487569de0b9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b90d65f2eeb64c56c4df5dd7b1e5f487569de0b9/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTPREFIX-001/OrbitTieDiagnosticReadinessCohortPrefix-v0.1.0.zip",
+      "sha256": "47b7d363412d83ed215ba02b297bd37c2917d9eb4bc42c13dd83b9fdfd1da43c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
