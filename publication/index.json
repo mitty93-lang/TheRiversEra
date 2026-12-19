@@ -7520,6 +7520,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/54eb61c68499f3eb3fcc1adbe870b200d6525e08/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCOVER-001/OrbitTieDiagnosticReadinessScenarioCover-v0.1.0.zip",
       "sha256": "af7d5fd25c1f53c3be618519e336b607c1528237f0cbd88fcaeca10a3c624b05",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWCOST-001",
+      "name": "OrbitTieDiagnosticReadinessScenarioReviewCost",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWCOST-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWCOST-001/OrbitTieDiagnosticReadinessScenarioReviewCost-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessscenarioreviewcost/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWCOST-001/v0.1.0/README.md",
+      "evidence": "Minimizes explicit readiness scenario review effort rather than the number of scenarios, with exact integer effort and deterministic ties.",
+      "tests": "2 archive tests, 900 exhaustive seeded-family comparisons and equal-price parity.",
+      "artifact_commit": "0666e9faa0849c991b152c722e0f382a15c2e1b3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0666e9faa0849c991b152c722e0f382a15c2e1b3/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREVIEWCOST-001/OrbitTieDiagnosticReadinessScenarioReviewCost-v0.1.0.zip",
+      "sha256": "172633a637f3c49e24bc59ef1e0b73c85283a37724445f19a7dd2e85e6e8de9f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
