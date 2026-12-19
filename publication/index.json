@@ -7445,6 +7445,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/eb523c29beae402fb67c85ce8c35af02f4503a9e/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOREDUCTION-001/OrbitTieDiagnosticReadinessScenarioReduction-v0.1.0.zip",
       "sha256": "61db1525226b9dfa858b4abe7365e819f1cb1c1809fc4ca0d8c6d5c3ef9790fd",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCORE-001",
+      "name": "OrbitTieDiagnosticReadinessScenarioCore",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCORE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCORE-001/OrbitTieDiagnosticReadinessScenarioCore-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessscenariocore/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCORE-001/v0.1.0/README.md",
+      "evidence": "Finds a deletion-irreducible scenario core preserving a fixed budget optimum while returning the full-scenario certified plan.",
+      "tests": "2 archive tests; 480 independent literal subset profile grids and all retained single deletion checks.",
+      "artifact_commit": "5ce8741b27f663f7e3dc1555e92c6b1bbcae8ae8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5ce8741b27f663f7e3dc1555e92c6b1bbcae8ae8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCORE-001/OrbitTieDiagnosticReadinessScenarioCore-v0.1.0.zip",
+      "sha256": "d62ed2198b445df5ad4ff48ed0893c0a8eaea06727dc434bc88bcdb8832050a4",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
