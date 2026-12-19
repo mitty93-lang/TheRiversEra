@@ -1,0 +1,5 @@
+# Plan a finite batch without drawing lots
+
+The previous mixed readiness plan assigned two-thirds of cases to the second source and one-third to the first. A team processing a fixed batch can allocate those proportions deterministically. With three or six cases it exactly reaches the ideal worst-case average price regret of one unit. The best two-case implementation has regret 1.5; the four-case implementation improves to 1.125. Each individual schedule still certifies readiness.
+
+For the two schedules returned by the existing mixture solver, the price objective is convex and piecewise linear in the assigned fraction. Its exact real-valued minimizer is known, so the best batch allocation on the integer grid is one of the two neighbours of that fraction. This optimizes the realization of that chosen pair, not every possible heterogeneous batch. For a common unknown price, the adverse endpoints are the same as in the fractional model. The included independent oracle examines every integer split of each returned pair across the test grid. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
