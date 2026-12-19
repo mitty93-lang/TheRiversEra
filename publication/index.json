@@ -7070,6 +7070,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/912578ff7af5d7178ec47952865bce3bc432ffed/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRREPORTTHRESHOLD-001/OrbitTieDiagnosticPhasePairReportThreshold-v0.1.0.zip",
       "sha256": "b3665889c2efd8c404c3349330497aad583ec3f34290178bbdece2627f558896",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETTARIFFINVERSE-001",
+      "name": "UniformTailPreferenceTicketTariffInverse",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETTARIFFINVERSE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETTARIFFINVERSE-001/UniformTailPreferenceTicketTariffInverse-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferencetickettariffinverse/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETTARIFFINVERSE-001/v0.1.0/README.md",
+      "evidence": "Exact prefix quota pricing yields minimum costs 8, 5, 2, and 1 for starting counts 12, 16, 20, and 24 in the four-need example.",
+      "tests": "Two tests and 320 independent full-allocation comparisons.",
+      "artifact_commit": "de02d4d7163cb0afc44a7428b400e555c8feed78",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/de02d4d7163cb0afc44a7428b400e555c8feed78/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETTARIFFINVERSE-001/UniformTailPreferenceTicketTariffInverse-v0.1.0.zip",
+      "sha256": "b83f2d6e5b94828191d542e4550b40dd1963bcef2d6e3f9f8452f8b6004a7389",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
