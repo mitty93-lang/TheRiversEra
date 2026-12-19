@@ -7310,6 +7310,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b90d65f2eeb64c56c4df5dd7b1e5f487569de0b9/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTPREFIX-001/OrbitTieDiagnosticReadinessCohortPrefix-v0.1.0.zip",
       "sha256": "47b7d363412d83ed215ba02b297bd37c2917d9eb4bc42c13dd83b9fdfd1da43c",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTBUDGET-001",
+      "name": "OrbitTieDiagnosticReadinessCohortBudget",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTBUDGET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTBUDGET-001/OrbitTieDiagnosticReadinessCohortBudget-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscohortbudget/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTBUDGET-001/v0.1.0/README.md",
+      "evidence": "Finds the longest guaranteed and possible readiness prefixes under price uncertainty using exact budget crossing.",
+      "tests": "2 archive tests, 1,350 scheduling profiles with seven budget levels and literal per-case checks.",
+      "artifact_commit": "bc7e55c7e52e8730e35a90595dbe57a07f3d1c35",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bc7e55c7e52e8730e35a90595dbe57a07f3d1c35/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTBUDGET-001/OrbitTieDiagnosticReadinessCohortBudget-v0.1.0.zip",
+      "sha256": "03bc426785ec4bbdf70ca33ef8f8ac345436769a7e9c94afdfe4b066b8ff9a04",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
