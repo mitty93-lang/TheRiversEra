@@ -7250,6 +7250,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ba3a58163d4ac923a1aac7de965869a0f376f881/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTFRONTIER-001/OrbitTieDiagnosticReadinessCohortFrontier-v0.1.0.zip",
       "sha256": "1bbb3efa37c94bf4ec65f2df66044107d0c7d07aaeb12ee438690b8d991dddc7",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTINTERVAL-001",
+      "name": "OrbitTieDiagnosticReadinessCohortInterval",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTINTERVAL-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTINTERVAL-001/OrbitTieDiagnosticReadinessCohortInterval-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscohortinterval/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTINTERVAL-001/v0.1.0/README.md",
+      "evidence": "Computes the exact entire-cohort regret by compressing mixed count combinations into integer intervals; 400-case fixture reaches 1.8.",
+      "tests": "2 archive tests, 3,456 comparisons with the prior exact frontier.",
+      "artifact_commit": "613727634b16cfd4952ab5417e6bbef2a76e9403",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/613727634b16cfd4952ab5417e6bbef2a76e9403/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTINTERVAL-001/OrbitTieDiagnosticReadinessCohortInterval-v0.1.0.zip",
+      "sha256": "91926c8a489a9b60da79e7b5d347136b705027c8e55d3ea79d90e799678d8af9",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
