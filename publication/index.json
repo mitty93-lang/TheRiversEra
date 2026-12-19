@@ -7370,6 +7370,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cf253305e4e30a4ec9fe3a1e9b90e2234dea3b88/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYBUDGETFRONTIER-001/OrbitTieDiagnosticReadinessPriorityBudgetFrontier-v0.1.0.zip",
       "sha256": "2dd4b4b3c6fdafe4d16ce053a1462feee692a05e0c577942ee2c85d007492f22",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYCOVERAGE-001",
+      "name": "OrbitTieDiagnosticReadinessPriorityCoverage",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYCOVERAGE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYCOVERAGE-001/OrbitTieDiagnosticReadinessPriorityCoverage-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessprioritycoverage/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYCOVERAGE-001/v0.1.0/README.md",
+      "evidence": "Adds exact minimum-case coverage to priority budgeting; the worked two-case priority-five target needs twelve instead of nine.",
+      "tests": "2 archive tests; 1,125 literal full-subset profile grids.",
+      "artifact_commit": "3a72e59420f7d09eacd8e85b73be9a4ffcadbf85",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3a72e59420f7d09eacd8e85b73be9a4ffcadbf85/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYCOVERAGE-001/OrbitTieDiagnosticReadinessPriorityCoverage-v0.1.0.zip",
+      "sha256": "3002ae1dd8af1efd914725ebf8999188f16086abadf603b971ea224385fa071d",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
