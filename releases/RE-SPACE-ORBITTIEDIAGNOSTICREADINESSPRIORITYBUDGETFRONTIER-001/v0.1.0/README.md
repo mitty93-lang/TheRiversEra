@@ -1,0 +1,5 @@
+# Turn a priority target into a guaranteed readiness budget
+
+Instead of solving weighted triage separately for each spending cap, compute the exact nondominated spending and priority curve. In the worked five-case plan, budgets of three and six buy priority one and two respectively. A priority target of three already needs nine, and nine can actually reach five. A target of eighteen is impossible even if funding increases, because total available priority is seventeen.
+
+After each script group, a choice that costs at least as much and provides no more priority than another cannot help any remaining group. The solver keeps only the increasing cost and priority frontier and binary-searches the first point that reaches a requested priority. Evaluate the curve at the high admissible price for budgeting guaranteed across lower prices. This remains a fixed cohort with explicit synthetic priorities; no real purchase is executed. The independent checker enumerates all individual subsets and derives a frontier without the pruning algorithm. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
