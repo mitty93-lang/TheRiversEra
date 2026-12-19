@@ -1,0 +1,5 @@
+# One contingency summary for several planning profiles
+
+A report can now share one exact scenario summary across a finite list of budgets and priorities. In the worked example, the profile that prioritizes first-source cases must retain a first-source loss scenario; the profile that prioritizes second-source cases must retain the other. Each alone has a one-scenario summary. The smallest shared summary includes both, preserving minimum prices of 18 and six.
+
+The solver first preserves the complete vector of all-scenario optima, including infeasibility. It checks sublists from smallest to largest and returns the first preserving that vector. Each returned operational plan remains its own original all-scenario witness. These results apply only to the discrete profiles supplied, not an untested continuous range of objectives. Exact search is intended for short review lists. The independent test enumerates literal case subsets and all smaller scenario summaries, including cases where one profile is infeasible. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
