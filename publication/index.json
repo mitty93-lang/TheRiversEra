@@ -7145,6 +7145,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9026dca0accedc32707e54e4e8e3d54227c4cf/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001/OrbitTieDiagnosticReadinessCapacity-v0.1.0.zip",
       "sha256": "ddcc3a89ec70a7ca4ae0215b49bb8aa29f66c404c74ddf708bfd542b03a1149f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOST-001",
+      "name": "OrbitTieDiagnosticReadinessCost",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOST-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOST-001/OrbitTieDiagnosticReadinessCost-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscost/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOST-001/v0.1.0/README.md",
+      "evidence": "Under unequal source prices, six readiness questions can cost 15 units while the shortest four-question plan costs 16.",
+      "tests": "2 archive tests, 2,592 full-allocation scenarios.",
+      "artifact_commit": "ca31e12f70d47ac60d923d48c7d36ef132f1f5a8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ca31e12f70d47ac60d923d48c7d36ef132f1f5a8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOST-001/OrbitTieDiagnosticReadinessCost-v0.1.0.zip",
+      "sha256": "46c3c7fb41ecd581988e1c5ea237e24a95ab97188902c15966e60296fa873e6c",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

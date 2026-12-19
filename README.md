@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessCapacity v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001/v0.1.0/README.md) Capacity limits move a four-question readiness certificate to six at caps 3+3, and make it infeasible at caps 3+2 in the example. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9026dca0accedc32707e54e4e8e3d54227c4cf/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001/OrbitTieDiagnosticReadinessCapacity-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessCost v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOST-001/v0.1.0/README.md) Under unequal source prices, six readiness questions can cost 15 units while the shortest four-question plan costs 16. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ca31e12f70d47ac60d923d48c7d36ef132f1f5a8/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOST-001/OrbitTieDiagnosticReadinessCost-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 
