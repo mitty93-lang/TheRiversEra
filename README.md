@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticPhasePairNoisyConfirmation v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRNOISYCONFIRMATION-001/v0.1.0/README.md) With one wrong answer, the best 60-order guarantee needs three named-cut readiness questions; two or fewer leave 54. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29eb721e2a05812bd7f37d7e4ff0c3740894b81e/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRNOISYCONFIRMATION-001/OrbitTieDiagnosticPhasePairNoisyConfirmation-v0.1.0.zip).
+**Latest release:** [UniformTailPreferenceTicketFixedActionFrontload v0.1.0](releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETFIXEDACTIONFRONTLOAD-001/v0.1.0/README.md) At fixed whole-action budget, frontloading shrinks reachable increments; the worked starting count is 12 instead of 15. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbbc2d5f4ad604eab933620ae4467a2430485fd1/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETFIXEDACTIONFRONTLOAD-001/UniformTailPreferenceTicketFixedActionFrontload-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

@@ -7010,6 +7010,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29eb721e2a05812bd7f37d7e4ff0c3740894b81e/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRNOISYCONFIRMATION-001/OrbitTieDiagnosticPhasePairNoisyConfirmation-v0.1.0.zip",
       "sha256": "45617d81c378a12226b2d9f393997bc4839fae8c4cd6ca59b4a19f22483bd14e",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-UNIFORMTAILPREFERENCETICKETFIXEDACTIONFRONTLOAD-001",
+      "name": "UniformTailPreferenceTicketFixedActionFrontload",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETFIXEDACTIONFRONTLOAD-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETFIXEDACTIONFRONTLOAD-001/UniformTailPreferenceTicketFixedActionFrontload-v0.1.0.zip",
+      "project_page": "projects/uniformtailpreferenceticketfixedactionfrontload/README.md",
+      "version_page": "releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETFIXEDACTIONFRONTLOAD-001/v0.1.0/README.md",
+      "evidence": "At fixed whole-action budget, frontloading shrinks reachable increments; the worked starting count is 12 instead of 15.",
+      "tests": "2 tests, 443,940 literal membership implications.",
+      "artifact_commit": "dbbc2d5f4ad604eab933620ae4467a2430485fd1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbbc2d5f4ad604eab933620ae4467a2430485fd1/releases/RE-ATHOS-UNIFORMTAILPREFERENCETICKETFIXEDACTIONFRONTLOAD-001/UniformTailPreferenceTicketFixedActionFrontload-v0.1.0.zip",
+      "sha256": "5e83e582c354018f584c59492e85aecc84268f72c2ee998aefddd9e1a3b06599",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
