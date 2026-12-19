@@ -7505,6 +7505,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c2d9c32313d92d1deb124f7431443959ea1a257e/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOBLOCKERS-001/OrbitTieDiagnosticReadinessScenarioBlockers-v0.1.0.zip",
       "sha256": "b52f3578b0cb2ad71958e6571b9f536273f93451417a5e51872ff179ad69db12",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCOVER-001",
+      "name": "OrbitTieDiagnosticReadinessScenarioCover",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCOVER-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCOVER-001/OrbitTieDiagnosticReadinessScenarioCover-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessscenariocover/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCOVER-001/v0.1.0/README.md",
+      "evidence": "Finds the exact minimum blocker-cover scenario subset using forced singletons and a disjoint-blocker lower bound.",
+      "tests": "2 archive tests, 128 exhaustive small families and 600 seeded literal-subset comparisons.",
+      "artifact_commit": "54eb61c68499f3eb3fcc1adbe870b200d6525e08",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/54eb61c68499f3eb3fcc1adbe870b200d6525e08/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCOVER-001/OrbitTieDiagnosticReadinessScenarioCover-v0.1.0.zip",
+      "sha256": "af7d5fd25c1f53c3be618519e336b607c1528237f0cbd88fcaeca10a3c624b05",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

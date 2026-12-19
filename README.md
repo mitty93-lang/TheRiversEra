@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessScenarioBlockers v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOBLOCKERS-001/v0.1.0/README.md) Explains exact shared scenario cores as minimal blocking sets for every cheaper alternative plan. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c2d9c32313d92d1deb124f7431443959ea1a257e/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOBLOCKERS-001/OrbitTieDiagnosticReadinessScenarioBlockers-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessScenarioCover v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCOVER-001/v0.1.0/README.md) Finds the exact minimum blocker-cover scenario subset using forced singletons and a disjoint-blocker lower bound. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/54eb61c68499f3eb3fcc1adbe870b200d6525e08/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOCOVER-001/OrbitTieDiagnosticReadinessScenarioCover-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 
