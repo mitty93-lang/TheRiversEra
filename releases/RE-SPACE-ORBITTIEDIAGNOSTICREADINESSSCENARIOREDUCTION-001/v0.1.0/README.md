@@ -1,0 +1,5 @@
+# Remove redundant readiness-loss scenarios without merging distinct outages
+
+A plan may be reviewed against a long list that repeats cases, describes smaller versions of listed losses, or specifies more losses than physically available. This tool clips typed loss counts at actual group capacity, removes duplicates, and keeps the componentwise maximal scenarios. It also returns a map from every original entry to a retained scenario that covers it. Two incomparable losses, such as separate complete outages of source A or source B, remain separate.
+
+For any selected group count, survivors are nonincreasing in each loss component. Thus a componentwise worse scenario implies every nonnegative coverage, priority and group-quota condition in a dominated scenario. Clipping is exact because no loss above availability can affect a selected count. This reduction never unions incomparable scenarios. The independent test enumerates original unreduced scenario choices and literal case subsets and compares least feasible cost while validating the returned dominance map. Run python -m unittest -v. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT.
