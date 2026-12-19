@@ -7490,6 +7490,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07fddee47af4162a409c710ff9de92b574186b56/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOPROFILECORE-001/OrbitTieDiagnosticReadinessScenarioProfileCore-v0.1.0.zip",
       "sha256": "7b4b20c41c9be8144cbc4cce21069384e3fe390182d3eb8eed4e9ee79637775d",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOBLOCKERS-001",
+      "name": "OrbitTieDiagnosticReadinessScenarioBlockers",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOBLOCKERS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOBLOCKERS-001/OrbitTieDiagnosticReadinessScenarioBlockers-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessscenarioblockers/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOBLOCKERS-001/v0.1.0/README.md",
+      "evidence": "Explains exact shared scenario cores as minimal blocking sets for every cheaper alternative plan.",
+      "tests": "2 archive tests, 480 profile grids compared with the preceding repeated-solve procedure.",
+      "artifact_commit": "c2d9c32313d92d1deb124f7431443959ea1a257e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c2d9c32313d92d1deb124f7431443959ea1a257e/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSSCENARIOBLOCKERS-001/OrbitTieDiagnosticReadinessScenarioBlockers-v0.1.0.zip",
+      "sha256": "b52f3578b0cb2ad71958e6571b9f536273f93451417a5e51872ff179ad69db12",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
