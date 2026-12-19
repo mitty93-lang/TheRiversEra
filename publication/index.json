@@ -7400,6 +7400,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8fa898f47e5fdd060e62342b55c7eb3c432d9293/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYQUOTA-001/OrbitTieDiagnosticReadinessPriorityQuota-v0.1.0.zip",
       "sha256": "8a89338b0325d791d8d5645955003b08bb1d7625c97e03ecd55441057667f5ca",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYRESERVE-001",
+      "name": "OrbitTieDiagnosticReadinessPriorityReserve",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYRESERVE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYRESERVE-001/OrbitTieDiagnosticReadinessPriorityReserve-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesspriorityreserve/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYRESERVE-001/v0.1.0/README.md",
+      "evidence": "Computes the least-cost readiness selection preserving coverage, priority and representation after bounded cancellation.",
+      "tests": "2 archive tests; 480 profile grids with every selected and canceled subset enumerated.",
+      "artifact_commit": "f1b6de74bd831dd74e53b1f1b0b62e4271f27951",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f1b6de74bd831dd74e53b1f1b0b62e4271f27951/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYRESERVE-001/OrbitTieDiagnosticReadinessPriorityReserve-v0.1.0.zip",
+      "sha256": "6645a3038438c4eda3daa2dd311643b356af10d7437e6181bb6546f2a78e9a0f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

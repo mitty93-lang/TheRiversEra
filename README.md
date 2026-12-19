@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessPriorityQuota v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYQUOTA-001/v0.1.0/README.md) Plans the least-cost certifying cohort subset under both aggregate targets and explicit per-script representation quotas. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8fa898f47e5fdd060e62342b55c7eb3c432d9293/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYQUOTA-001/OrbitTieDiagnosticReadinessPriorityQuota-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessPriorityReserve v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYRESERVE-001/v0.1.0/README.md) Computes the least-cost readiness selection preserving coverage, priority and representation after bounded cancellation. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f1b6de74bd831dd74e53b1f1b0b62e4271f27951/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYRESERVE-001/OrbitTieDiagnosticReadinessPriorityReserve-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 
