@@ -7220,6 +7220,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/15572681f57fd5853062938bba37579f45cec77a/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSMIXEDREGRET-001/OrbitTieDiagnosticReadinessMixedRegret-v0.1.0.zip",
       "sha256": "af62ec5addbcb22a0873c1586ede0978d3ab77936e3fd6b3c5bb0c79bf6e4bbf",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTREGRET-001",
+      "name": "OrbitTieDiagnosticReadinessCohortRegret",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTREGRET-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTREGRET-001/OrbitTieDiagnosticReadinessCohortRegret-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscohortregret/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTREGRET-001/v0.1.0/README.md",
+      "evidence": "Exactly rounds the chosen readiness mixture for a finite cohort; three or six cases reach the fractional regret bound without randomness.",
+      "tests": "2 archive tests, 7,776 independently enumerated cohort-split profiles.",
+      "artifact_commit": "bfea6e54ccf5baaa943a1a995376516ad49ca3d9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfea6e54ccf5baaa943a1a995376516ad49ca3d9/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTREGRET-001/OrbitTieDiagnosticReadinessCohortRegret-v0.1.0.zip",
+      "sha256": "f42eccefb4e952b0bf57efaa5f317746c28cb923d267b8879db48340865a56a5",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
