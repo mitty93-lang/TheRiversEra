@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessOrientation v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSORIENTATION-001/v0.1.0/README.md) Exact directional ambiguity formula shows four repeated named questions withstand one omission where alternating names can be ambiguous even with none. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b5379010be34feea5428b042fd2d0873ede8abd/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSORIENTATION-001/OrbitTieDiagnosticReadinessOrientation-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessCapacity v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001/v0.1.0/README.md) Capacity limits move a four-question readiness certificate to six at caps 3+3, and make it infeasible at caps 3+2 in the example. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9026dca0accedc32707e54e4e8e3d54227c4cf/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001/OrbitTieDiagnosticReadinessCapacity-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

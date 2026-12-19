@@ -7130,6 +7130,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b5379010be34feea5428b042fd2d0873ede8abd/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSORIENTATION-001/OrbitTieDiagnosticReadinessOrientation-v0.1.0.zip",
       "sha256": "b93570bc70b18f38dd0a39588369ff3e92a29bb9e8b8834e39e175b4b1f838a9",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001",
+      "name": "OrbitTieDiagnosticReadinessCapacity",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001/OrbitTieDiagnosticReadinessCapacity-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesscapacity/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001/v0.1.0/README.md",
+      "evidence": "Capacity limits move a four-question readiness certificate to six at caps 3+3, and make it infeasible at caps 3+2 in the example.",
+      "tests": "2 archive tests, 1,764 exhaustive capacity and fault profiles.",
+      "artifact_commit": "cb9026dca0accedc32707e54e4e8e3d54227c4cf",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cb9026dca0accedc32707e54e4e8e3d54227c4cf/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCAPACITY-001/OrbitTieDiagnosticReadinessCapacity-v0.1.0.zip",
+      "sha256": "ddcc3a89ec70a7ca4ae0215b49bb8aa29f66c404c74ddf708bfd542b03a1149f",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
