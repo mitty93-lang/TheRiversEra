@@ -7340,6 +7340,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/488cb3a7536696268323cdff0e9777085c10922f/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOHORTTRIAGE-001/OrbitTieDiagnosticReadinessCohortTriage-v0.1.0.zip",
       "sha256": "7afa2ba97fe8f5085bc30a2eb5428bf8086c01658d2e4ae4ca3f3f4519a56958",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYTRIAGE-001",
+      "name": "OrbitTieDiagnosticReadinessPriorityTriage",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYTRIAGE-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYTRIAGE-001/OrbitTieDiagnosticReadinessPriorityTriage-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinessprioritytriage/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYTRIAGE-001/v0.1.0/README.md",
+      "evidence": "Optimizes weighted readiness case selection under a guaranteed budget, rather than maximizing case count.",
+      "tests": "2 archive tests; 1,125 profile grids with independent exhaustive literal subset validation.",
+      "artifact_commit": "596b80e7c0938e186dfa71939d3446caedd25f7f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/596b80e7c0938e186dfa71939d3446caedd25f7f/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRIORITYTRIAGE-001/OrbitTieDiagnosticReadinessPriorityTriage-v0.1.0.zip",
+      "sha256": "1c7168f9c77a23cb6a671569458a119ff83177f5c22d6ee330bf1db1efaed947",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
