@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticReadinessCostCorners v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOSTCORNERS-001/v0.1.0/README.md) At most three candidate plans suffice to minimize two-source readiness cost exactly, with no scan over cap sizes. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4574ed0050a05e3e75ebbbff6d5a424745c17d3d/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOSTCORNERS-001/OrbitTieDiagnosticReadinessCostCorners-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticReadinessPriceBreaks v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001/v0.1.0/README.md) Exactly locates the price ratio where the shorter or longer readiness script becomes cheapest. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/58c333c804b24d5f13c609b562c254ae8417b4b5/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001/OrbitTieDiagnosticReadinessPriceBreaks-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

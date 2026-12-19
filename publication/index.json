@@ -7175,6 +7175,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4574ed0050a05e3e75ebbbff6d5a424745c17d3d/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSCOSTCORNERS-001/OrbitTieDiagnosticReadinessCostCorners-v0.1.0.zip",
       "sha256": "73f499a8f1ccb7c672425b226263b482f05a998f1ca53e89545c23e97df9dd07",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001",
+      "name": "OrbitTieDiagnosticReadinessPriceBreaks",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001/OrbitTieDiagnosticReadinessPriceBreaks-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticreadinesspricebreaks/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001/v0.1.0/README.md",
+      "evidence": "Exactly locates the price ratio where the shorter or longer readiness script becomes cheapest.",
+      "tests": "2 archive tests; 2,304 profile grids compared across exact positive price probes.",
+      "artifact_commit": "58c333c804b24d5f13c609b562c254ae8417b4b5",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/58c333c804b24d5f13c609b562c254ae8417b4b5/releases/RE-SPACE-ORBITTIEDIAGNOSTICREADINESSPRICEBREAKS-001/OrbitTieDiagnosticReadinessPriceBreaks-v0.1.0.zip",
+      "sha256": "567176910f754ca0c59aa4d7d3573cc5b06a8901c9700cfee0dbf48e15b0d15b",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
