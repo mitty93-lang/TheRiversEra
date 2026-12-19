@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-SHIFT-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowShift",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-SHIFT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-SHIFT-001/OrbitEscrowShift-v0.1.0.zip",
+  "project_page": "projects/orbitescrowshift/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-SHIFT-001/v0.1.0/README.md",
+  "evidence": "Stress-test earliest reserve round limits by redistributing bounded weight among observed feasible outcomes.",
+  "tests": 4,
+  "artifact_commit": "df72642bdc4e49b66ceb30281129c93d13a7abbb",
+  "sha256": "e067f4474731b13674e0e2eee1b5438678967456063c17ff09b6516d74e8cfc0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df72642bdc4e49b66ceb30281129c93d13a7abbb/releases/RE-ATHOS-ORBIT-ESCROW-SHIFT-001/OrbitEscrowShift-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 63066
+}
