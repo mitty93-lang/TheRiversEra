@@ -2,7 +2,7 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitTieDiagnosticPhasePairEarlyStop v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001/v0.1.0/README.md) Stop after f+1 matching answers, reducing the clean one-error test from four queries to two without changing the worst-case bound. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d1351e41a38d416cc2e9a1cc0fb0491d2520c39/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001/OrbitTieDiagnosticPhasePairEarlyStop-v0.1.0.zip).
+**Latest release:** [OrbitTieDiagnosticDirectionalReadiness v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICDIRECTIONALREADINESS-001/v0.1.0/README.md) Directional fault limits give distinct stopping counts for ready and not ready, with an exact worst-case report length of a+b+e+1. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2a32cfa4aff6bcd57c93bf41436ff7119c2dacd2/releases/RE-SPACE-ORBITTIEDIAGNOSTICDIRECTIONALREADINESS-001/OrbitTieDiagnosticDirectionalReadiness-v0.1.0.zip).
 
 **Previous release:** [OrbitTieDiagnosticPhasePairSurvival v0.1.0](releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/v0.1.0/README.md) When either one of two cuts can be delayed, three formerly tied plans guarantee 40, 54 and 40 preselected orders; none of six gains is guaranteed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/26b0157f777ca7a3ec9e3a2ba233832a651095e2/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIRSURVIVAL-001/OrbitTieDiagnosticPhasePairSurvival-v0.1.0.zip).
 

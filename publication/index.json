@@ -7100,6 +7100,21 @@
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6d1351e41a38d416cc2e9a1cc0fb0491d2520c39/releases/RE-SPACE-ORBITTIEDIAGNOSTICPHASEPAIREARLYSTOP-001/OrbitTieDiagnosticPhasePairEarlyStop-v0.1.0.zip",
       "sha256": "14427a322da6802a7a56540416272403912a346c3959e0e50675841b4e3a9a1f",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-SPACE-ORBITTIEDIAGNOSTICDIRECTIONALREADINESS-001",
+      "name": "OrbitTieDiagnosticDirectionalReadiness",
+      "version": "0.1.0",
+      "source": "releases/RE-SPACE-ORBITTIEDIAGNOSTICDIRECTIONALREADINESS-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ORBITTIEDIAGNOSTICDIRECTIONALREADINESS-001/OrbitTieDiagnosticDirectionalReadiness-v0.1.0.zip",
+      "project_page": "projects/orbittiediagnosticdirectionalreadiness/README.md",
+      "version_page": "releases/RE-SPACE-ORBITTIEDIAGNOSTICDIRECTIONALREADINESS-001/v0.1.0/README.md",
+      "evidence": "Directional fault limits give distinct stopping counts for ready and not ready, with an exact worst-case report length of a+b+e+1.",
+      "tests": "2 archive tests with independently enumerated bounded transcripts and tight constructive cases.",
+      "artifact_commit": "2a32cfa4aff6bcd57c93bf41436ff7119c2dacd2",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2a32cfa4aff6bcd57c93bf41436ff7119c2dacd2/releases/RE-SPACE-ORBITTIEDIAGNOSTICDIRECTIONALREADINESS-001/OrbitTieDiagnosticDirectionalReadiness-v0.1.0.zip",
+      "sha256": "39d54696caea168df72166c6ea253662b20738490fbe1efd640c3665e970ac95",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
