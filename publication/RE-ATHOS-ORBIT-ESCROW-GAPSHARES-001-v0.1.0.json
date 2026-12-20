@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-GAPSHARES-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowGapShares",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-GAPSHARES-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-GAPSHARES-001/OrbitEscrowGapShares-v0.1.0.zip",
+  "project_page": "projects/orbitescrowgapshares/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-GAPSHARES-001/v0.1.0/README.md",
+  "evidence": "Separate transfer and receiving constraints in failure and excess shortfalls for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "0908a82153742b04f43cdaab0ddb4a6bec87a221",
+  "sha256": "c2246996f9fad81c884f10a16a78a77f7ff5559894606f5353ed82a8677c7aac",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0908a82153742b04f43cdaab0ddb4a6bec87a221/releases/RE-ATHOS-ORBIT-ESCROW-GAPSHARES-001/OrbitEscrowGapShares-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 87310
+}

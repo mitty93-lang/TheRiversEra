@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-RESILIENTROUNDS-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowResilientRounds",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-RESILIENTROUNDS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-RESILIENTROUNDS-001/OrbitEscrowResilientRounds-v0.1.0.zip",
+  "project_page": "projects/orbitescrowresilientrounds/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-RESILIENTROUNDS-001/v0.1.0/README.md",
+  "evidence": "Compute minimum upgrade rounds that tolerate a shared budget of missed increments for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "0908a82153742b04f43cdaab0ddb4a6bec87a221",
+  "sha256": "ce743ad630bb3319c30c59daf9932114a4be29bc6748f8fe5f11e458ae58d973",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0908a82153742b04f43cdaab0ddb4a6bec87a221/releases/RE-ATHOS-ORBIT-ESCROW-RESILIENTROUNDS-001/OrbitEscrowResilientRounds-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 96373
+}

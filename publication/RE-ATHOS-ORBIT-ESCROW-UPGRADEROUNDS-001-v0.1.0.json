@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-UPGRADEROUNDS-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowUpgradeRounds",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-UPGRADEROUNDS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-UPGRADEROUNDS-001/OrbitEscrowUpgradeRounds-v0.1.0.zip",
+  "project_page": "projects/orbitescrowupgraderounds/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-UPGRADEROUNDS-001/v0.1.0/README.md",
+  "evidence": "Find the earliest joint capacity upgrade meeting both failure and excess targets for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "0908a82153742b04f43cdaab0ddb4a6bec87a221",
+  "sha256": "e22bc8e51d994ce0e8293fcf84236eae7761692eb63cb383ef5932bf5c7efb2f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0908a82153742b04f43cdaab0ddb4a6bec87a221/releases/RE-ATHOS-ORBIT-ESCROW-UPGRADEROUNDS-001/OrbitEscrowUpgradeRounds-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 92362
+}

@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSBUDGET-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossBudget",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSBUDGET-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSBUDGET-001/OrbitEscrowLossBudget-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossbudget/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSBUDGET-001/v0.1.0/README.md",
+  "evidence": "Find the largest guaranteed missed-increment budget by a fixed deadline and exhibit the first failing split for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "0908a82153742b04f43cdaab0ddb4a6bec87a221",
+  "sha256": "8b960f19f46b9daef637cbda5025d4ef0d94b166d10465d8de56169b0f608e6d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0908a82153742b04f43cdaab0ddb4a6bec87a221/releases/RE-ATHOS-ORBIT-ESCROW-LOSSBUDGET-001/OrbitEscrowLossBudget-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 99041
+}

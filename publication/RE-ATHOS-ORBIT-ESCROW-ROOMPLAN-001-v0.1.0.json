@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-ROOMPLAN-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowRoomPlan",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-ROOMPLAN-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-ROOMPLAN-001/OrbitEscrowRoomPlan-v0.1.0.zip",
+  "project_page": "projects/orbitescrowroomplan/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-ROOMPLAN-001/v0.1.0/README.md",
+  "evidence": "Minimize receiving capacity then weight moved for reserve completion rounds under failure and excess limits.",
+  "tests": 4,
+  "artifact_commit": "0908a82153742b04f43cdaab0ddb4a6bec87a221",
+  "sha256": "f29481e04a9480ffd7e3483fbcbe3f5af42c6b4ae57b79a0d72eea09c6653389",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0908a82153742b04f43cdaab0ddb4a6bec87a221/releases/RE-ATHOS-ORBIT-ESCROW-ROOMPLAN-001/OrbitEscrowRoomPlan-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 81027
+}

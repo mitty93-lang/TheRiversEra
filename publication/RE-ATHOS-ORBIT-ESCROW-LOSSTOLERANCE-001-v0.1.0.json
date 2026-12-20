@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSTOLERANCE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossTolerance",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOLERANCE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOLERANCE-001/OrbitEscrowLossTolerance-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlosstolerance/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOLERANCE-001/v0.1.0/README.md",
+  "evidence": "Find the maximum number of missed increments compatible with an exact success probability target for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "0908a82153742b04f43cdaab0ddb4a6bec87a221",
+  "sha256": "cb40ebef4070378fb0038c4c1492d3e98342463aff5bcadc11782a40013c11d8",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0908a82153742b04f43cdaab0ddb4a6bec87a221/releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOLERANCE-001/OrbitEscrowLossTolerance-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 108493
+}
