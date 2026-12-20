@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-RELIEFPLAN-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowReliefPlan",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-RELIEFPLAN-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-RELIEFPLAN-001/OrbitEscrowReliefPlan-v0.1.0.zip",
+  "project_page": "projects/orbitescrowreliefplan/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-RELIEFPLAN-001/v0.1.0/README.md",
+  "evidence": "Find the smallest redistribution meeting both failure and excess budgets for earliest reserve round.",
+  "tests": 4,
+  "artifact_commit": "3090a8f834cc5085acb0d900b757e69a1100b9b6",
+  "sha256": "4c1e8776228ccf53e6a75921012cc13b276537da09a19912ca483322649767db",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3090a8f834cc5085acb0d900b757e69a1100b9b6/releases/RE-ATHOS-ORBIT-ESCROW-RELIEFPLAN-001/OrbitEscrowReliefPlan-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 69156
+}
