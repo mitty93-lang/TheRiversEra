@@ -1,0 +1,10 @@
+id,item,quantity,nominal specification,substitution or note
+01,Matched printed coupons,6,260 x 38 mm per coupon,Make three of each topology on same stock
+02,Backing seam tape,1 roll,thin flexible matte,Use equal tape area on each seam inside guards
+03,Optical station base,1,100 x 64 x 4 mm,OpenSCAD part or dimensionally documented flat board
+04,Guide rails,4,3 mm wall and height,Preserve 38.6 mm nominal clearance
+05,Mounting fasteners,4,3 mm nominal,If mounted use 3.5 mm clearance holes or documented clamps
+06,Camera and rigid stand,1 set,adjustable focus and locked view,Same device and settings for single-reader comparison
+07,Diffuse light and opaque mask,1 set,fixed 20 x 8 mm ROI,Software mask or matte physical aperture
+08,Caliper or printed scale tool,1,0.5 mm scale-check resolution,Record actual instrument and accuracy
+09,Coupon truth log,1,station edge and fixture IDs,Independent from decoder input
