@@ -1,0 +1,16 @@
+# MB-02 | Expandable Möbius storage architecture
+
+## Mechanical path
+Each removable keyed carrier contains a half-twisted ribbon. The locally flat read/write window sees edge A on one transport lap and edge B on the next. Keep the half-twist outside the sensing window; apply Rev A clearances and seam guards. Interchangeable carriers use a common mechanical datum. Identify each carrier independently from its rack bay. Treat a bay position as a location hint, never as a carrier identifier.
+
+## Addressing and growth
+For usable station count L per run, logical address n resolves as q = floor(n/(2L)), e = floor((n mod 2L)/L), p = n mod L. Canonical inverse: n = 2Lq + Le + p. The tuple is cartridge ID q, witnessed run e (A or B), and station p. The inverse is unique for e in {0,1} and 0 ≤ p < L. Consecutive sectors 0–23, 24–47 and 48–71 refer to A0–A23 on cartridge 0, B0–B23 on cartridge 0, and A0–A23 on cartridge 1 respectively for L=24. The architecture permits any nonnegative cartridge ID. The included CLI bounds input strings to 1,024 hex digits. Adding the next cartridge increases the installed slot count by 2L and changes no prior mapping. Spare positions and record redundancy reduce capacity on the selected physical media format.
+
+## Electrical and controller interfaces
+Host submits block operation and address. Controller chooses cartridge, checks independently read carrier ID, then seeks the requested run and station using separate witness and position marks. Do not acknowledge a successful read or enable a write without matching both requested and observed addresses. If witness or position is ambiguous, clear the stale observation, resynchronize at a registration mark, and apply the configured motion/time budget. On exhaustion, return an explicit timeout. Provide independent motor stop and write inhibit on removal. Recording head, current driver, media material and endurance must be matched to the writable carrier as specified in Rev A.
+
+## Persistence and recovery
+For physical media, use the Rev A two-bank write design: write the inactive bank, validate its address and integrity, seal it, install one selector, advance the durable generation anchor, then refresh the other selector. Reopen after interruption by selecting a sealed bank with the anchored generation and matching carrier/run/station. An older bank cannot stand in for an anchored newer record. Preserve a valid old bank before the anchor transition. The software reference uses a single SQLite transaction per block, full synchronous mode, and returns only matching checksum bytes. It substitutes host persistence for the carrier controller and does not drive motors, sensors or recording heads.
+
+## Contributor interfaces
+Mechanical: keep existing Rev A coupon drawings and submit carrier/reel/transport changes against the keyed datum. Electronics: document the interface levels, safe idle state and inhibition behavior of the proposed head and motor control. Media: provide actual usable station count after ECC, banks, anchors and guards. Firmware: implement insertion identity, address witness, head enable, readback and bounded recovery. Host: preserve the address inverse, reject unavailable carriers, and return a distinct integrity error. Use the repository attribution license and specify your source revision in proposed changes.

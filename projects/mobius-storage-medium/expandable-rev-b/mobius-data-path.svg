@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 345">
+<title>MB-02 expandable Möbius cartridge architecture</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#235789"/></marker></defs>
+<rect width="1020" height="345" fill="#f4f8ff"/>
+<g fill="#10233c" font-family="sans-serif"><text x="36" y="46" font-size="26" font-weight="bold">MB-02 · Expandable Möbius storage</text>
+<g fill="#fff" stroke="#235789" stroke-width="2"><rect x="36" y="85" width="194" height="82"/><rect x="276" y="85" width="194" height="82"/><rect x="516" y="85" width="194" height="82"/><rect x="756" y="85" width="226" height="82"/></g>
+<g font-size="17"><text x="55" y="117">Host block address</text><text x="55" y="143">read / write</text><text x="295" y="117">Logical mapper</text><text x="295" y="143">carrier · run · station</text><text x="535" y="117">Carrier ID + witness</text><text x="535" y="143">request = observed</text><text x="776" y="117">Fixed head / recovery</text><text x="776" y="143">bank + generation anchor</text></g>
+<g stroke="#235789" stroke-width="2.5" marker-end="url(#a)"><path d="M230 126H272"/><path d="M470 126H512"/><path d="M710 126H752"/></g>
+<rect x="36" y="204" width="946" height="94" fill="#dceafb" stroke="#235789"/>
+<g font-size="17"><text x="55" y="237">Cartridge 0 · A then B</text><text x="307" y="237">Cartridge 1 · A then B</text><text x="559" y="237">Cartridge 2 · A then B</text><text x="811" y="237">Add carriers →</text><text x="55" y="273">One half-twist per cartridge; independent edge witnesses disambiguate same-position reads.</text></g></g></svg>
