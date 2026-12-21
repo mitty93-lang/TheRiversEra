@@ -1,0 +1,23 @@
+{
+  "longitudinal_cell_counts_tested": 160,
+  "all_start_target_checks": 11025280,
+  "opposite_edge_after_one_lap": 51520,
+  "matching_witness_reads": 25760,
+  "rejected_witness_controls": 128800,
+  "same_position_two_addresses": 25760,
+  "example": {
+    "ordinary": {
+      "cells_per_coupon": 48,
+      "reachable": 24,
+      "worst_forward_ticks": 23,
+      "mean_reachable_ticks": 11.5
+    },
+    "half-twist": {
+      "cells_per_coupon": 48,
+      "reachable": 48,
+      "worst_forward_ticks": 47,
+      "mean_reachable_ticks": 23.5
+    }
+  },
+  "unit": "cell ticks in a forward-only ideal graph"
+}

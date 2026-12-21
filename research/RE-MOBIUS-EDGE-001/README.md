@@ -1,7 +1,9 @@
 # Möbius Edge Storage
 
-**Research track RE-MOBIUS-EDGE-001 · Engineering checkpoint 0.2**  
+**Research track RE-MOBIUS-EDGE-001 · Complete project package 0.5**  
 **Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**
+
+[Complete project ZIP](Mobius-Edge-Storage-Project-0.5.zip) · [Package guide](PACKAGE.md) · [ZIP checksum](PROJECT-RELEASE-SHA256.txt)
 
 **Can one reader reach both edge runs of a storage ribbon without switching tracks?** In our model, a half-twist joins both edge runs into one continuous route. The reader passes the same longitudinal position twice, once in each local orientation. The project tests whether those two observations can identify different storage locations reliably.
 
@@ -47,3 +49,7 @@ Test repeated updates and stale records to see whether a reader can recognize an
 ## Credit and license
 
 Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Use the [Synthicsoft attribution license](LICENSE-SYNTHICSOFT-ATTRIBUTION) (`LicenseRef-NULLIFY-Attribution-1.0`). Cite the track ID and the commit of the checkpoint you used.
+
+## Later checkpoints
+
+[Repeated writes](REPEATED-RESTART.md) · [Selector-copy faults](SELECTOR-COPY-FAULTS.md) · [Single-reader feasibility](SINGLE-READER-FEASIBILITY.md).
