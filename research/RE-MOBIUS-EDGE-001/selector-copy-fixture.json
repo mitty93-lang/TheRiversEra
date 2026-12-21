@@ -1,0 +1,12 @@
+{
+  "predecessor": "6fffce5bc2f7c1c8fb4ae88b833da94ea88db8e5",
+  "track": "RE-MOBIUS-EDGE-001",
+  "expected": {
+    "cases": 114912,
+    "stable": 196992,
+    "holds": 32832,
+    "negative": 459648
+  },
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "verifiedUtc": "2026-12-21T10:42:29.118Z"
+}

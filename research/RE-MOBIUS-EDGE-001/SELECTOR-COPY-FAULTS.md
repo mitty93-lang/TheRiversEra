@@ -1,0 +1,8 @@
+# RE-MOBIUS-EDGE-001 · Selector-copy checkpoint 0.4
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+This extends [generation-aware restart](REPEATED-RESTART.md). Given a slot already confirmed by the prior phase/address gate, model two selector copies with independent erasure and a fresh, trusted generation anchor. A copy is eligible only when its generation matches the anchor and it names a valid bank. If eligible copies disagree, hold. The eligible result must name a complete bank record of that generation.
+
+The model stages and seals the new bank, publishes its first selector copy, advances the anchor, then refreshes the second copy. Each step is ordered and atomic in this software model. Before advancing the anchor the old value remains visible, and afterward the new value is visible. At both transitions there is an interval when only one copy names the anchored generation; erasing that particular copy causes a hold. Once both copies match, removing one does not stop recovery. The test oracle identifies these windows directly by operation index, not by calling the recovery function.
+
+Run `node research/RE-MOBIUS-EDGE-001/verify-selector-copies.js`. The [fixture](selector-copy-fixture.json) gives exact expected counts. It covers both bank orientations, generation values 0–512, all pairs of two-bit payloads, all seven cuts, individual erasures, contradictions, missing anchor and wrong-bank controls. No source of hardware atomicity, anchor freshness, fault independence, physical durability, or security authentication is claimed. No topology comparison is made by this selector-only fixture; the same downstream contract applies to both prior graph models. [Exact existing license](LICENSE-SYNTHICSOFT-ATTRIBUTION).
