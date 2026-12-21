@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossJoint",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossjoint/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/v0.1.0/README.md",
+  "evidence": "Size the smallest paired transfer and receiving increase needed to meet an exact probability target for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "3e81cab6fd281bb0408707d70d734150e01dcdb9",
+  "sha256": "06dcb354eb66d00e331be62a0f12a82875eb2097bd1c6fec749065043a71944c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 124214
+}

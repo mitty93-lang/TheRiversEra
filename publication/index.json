@@ -7774,6 +7774,54 @@
       "sha256": "cb40ebef4070378fb0038c4c1492d3e98342463aff5bcadc11782a40013c11d8",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0908a82153742b04f43cdaab0ddb4a6bec87a221/releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOLERANCE-001/OrbitEscrowLossTolerance-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossDeadline",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001/OrbitEscrowLossDeadline-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossdeadline/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001/v0.1.0/README.md",
+      "evidence": "Find the earliest round meeting an exact reliability target after a fixed number of missed capacity increments for reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "3e81cab6fd281bb0408707d70d734150e01dcdb9",
+      "sha256": "1473c915da6fd2f9c6e2a6e68950f030d01fb1d6fd2b3f0ec4f4409ff4e855f6",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001/OrbitEscrowLossDeadline-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSTOPUP-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossTopUp",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOPUP-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOPUP-001/OrbitEscrowLossTopUp-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlosstopup/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOPUP-001/v0.1.0/README.md",
+      "evidence": "Size the smallest transfer-only or receiving-only capacity increase needed to meet an exact probability target for reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "3e81cab6fd281bb0408707d70d734150e01dcdb9",
+      "sha256": "76202f97e11182f4bc3a6a0b92d98d4255cf6694defb9cd34fff1a7cef842fdf",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOPUP-001/OrbitEscrowLossTopUp-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossJoint",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossjoint/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/v0.1.0/README.md",
+      "evidence": "Size the smallest paired transfer and receiving increase needed to meet an exact probability target for reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "3e81cab6fd281bb0408707d70d734150e01dcdb9",
+      "sha256": "06dcb354eb66d00e331be62a0f12a82875eb2097bd1c6fec749065043a71944c",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

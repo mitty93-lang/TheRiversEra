@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossDeadline",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001/OrbitEscrowLossDeadline-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossdeadline/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001/v0.1.0/README.md",
+  "evidence": "Find the earliest round meeting an exact reliability target after a fixed number of missed capacity increments for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "3e81cab6fd281bb0408707d70d734150e01dcdb9",
+  "sha256": "1473c915da6fd2f9c6e2a6e68950f030d01fb1d6fd2b3f0ec4f4409ff4e855f6",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEADLINE-001/OrbitEscrowLossDeadline-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 112790
+}
