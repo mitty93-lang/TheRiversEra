@@ -1,0 +1,13 @@
+{
+  "research": "RE-MOBIUS-EDGE-001",
+  "checkpoint": "0.2",
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "predecessor": "d8cca1edebc3bb22d3fa5988078a3fed09336ffd",
+  "scope": "abstract finite cuts between modeled atomic effects only",
+  "expected": {
+    "cuts": 2726400,
+    "old": 2318400,
+    "fresh": 408000,
+    "controls": 12816000
+  }
+}
