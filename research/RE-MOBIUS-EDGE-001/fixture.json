@@ -1,0 +1,20 @@
+{
+  "track": "RE-MOBIUS-EDGE-001",
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "version": "0.1.0",
+  "scope": "deterministic offline software; no hardware qualification",
+  "control": "two untwisted L-site edge cycles",
+  "candidate": "one twisted 2L-site cycle",
+  "integerSegmentRange": [
+    1,
+    160
+  ],
+  "expected": {
+    "lengths": 160,
+    "graphCycles": 480,
+    "transitions": 11076800,
+    "addresses": 51520,
+    "resumeChecks": 360640,
+    "invalidChecks": 6
+  }
+}
