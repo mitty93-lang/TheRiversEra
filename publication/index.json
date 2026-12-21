@@ -7822,6 +7822,22 @@
       "sha256": "06dcb354eb66d00e331be62a0f12a82875eb2097bd1c6fec749065043a71944c",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-SPACE-ECLIPSERAMP-001",
+      "version": "0.1.0",
+      "name": "EclipseRamp",
+      "source": "releases/RE-SPACE-ECLIPSERAMP-001/v0.1.0",
+      "archive": "releases/RE-SPACE-ECLIPSERAMP-001/EclipseRamp-v0.1.0.zip",
+      "project_page": "projects/eclipseramp/README.md",
+      "version_page": "releases/RE-SPACE-ECLIPSERAMP-001/v0.1.0/README.md",
+      "evidence": "Exact periodic load and storage boundary for linear generation ramps in the pinned illustrative EclipseBuffer fixture; seven numerical CLI cases, three invalid-input cases.",
+      "tests": 2,
+      "artifact_commit": "2afe937b153a8acf9878bd9efb8e45c90f2c2a26",
+      "sha256": "181df145f3af3feade4e32e2071c3cf642cede0de9096832ab27aabeffc01e8d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2afe937b153a8acf9878bd9efb8e45c90f2c2a26/releases/RE-SPACE-ECLIPSERAMP-001/EclipseRamp-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

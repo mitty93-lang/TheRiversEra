@@ -2,7 +2,9 @@
 
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitEscrowLossJoint v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/v0.1.0/README.md) Size the smallest paired transfer and receiving increase needed to meet an exact probability target for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip).
+**Latest release:** [EclipseRamp v0.1.0](releases/RE-SPACE-ECLIPSERAMP-001/v0.1.0/README.md) Size a recurring solar eclipse load while allowing gradual generation at sunrise and sunset. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2afe937b153a8acf9878bd9efb8e45c90f2c2a26/releases/RE-SPACE-ECLIPSERAMP-001/EclipseRamp-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossJoint v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/v0.1.0/README.md) Size the smallest paired transfer and receiving increase needed to meet an exact probability target for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossTopUp v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOPUP-001/v0.1.0/README.md) Size the smallest transfer-only or receiving-only capacity increase needed to meet an exact probability target for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOPUP-001/OrbitEscrowLossTopUp-v0.1.0.zip).
 
