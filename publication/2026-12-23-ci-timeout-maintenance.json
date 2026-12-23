@@ -1,0 +1,12 @@
+{
+  "schema": "rivers-era.ci-maintenance.v1",
+  "base_commit": "1a07e9dee69896b625dc11f9583610d49f2b963f",
+  "failed_runs": [
+    51461474924,
+    51462290047
+  ],
+  "cause": "Aggregate 12-minute hosted verifier budget exhausted while prior tests passed; no unit test assertion failure recorded.",
+  "repair": "Increase only job timeout to 30 minutes. All per-package bounds, entire verifier, checkout pin, permissions and triggers unchanged.",
+  "independent_review": "PASS",
+  "release_bytes_changed": false
+}
