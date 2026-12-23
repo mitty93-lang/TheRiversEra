@@ -1,0 +1,221 @@
+{
+  "binding_scenarios": [
+    {
+      "delivery_day": 1,
+      "outage_start": 25
+    },
+    {
+      "delivery_day": 2,
+      "outage_start": 25
+    },
+    {
+      "delivery_day": 3,
+      "outage_start": 25
+    }
+  ],
+  "impossible_scenarios": 0,
+  "robust_minimum_units": 8,
+  "robust_model_volume_L": "8",
+  "scenario_count": 15,
+  "scenarios": [
+    {
+      "at_boundary": {
+        "min_stock_L": "15.09997121984",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 1,
+      "minimum_units": 2,
+      "one_unit_less": {
+        "min_stock_L": "14.09997121984",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 5
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.09997121984",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 2,
+      "minimum_units": 2,
+      "one_unit_less": {
+        "min_stock_L": "14.09997121984",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 5
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.09997121984",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 3,
+      "minimum_units": 2,
+      "one_unit_less": {
+        "min_stock_L": "14.09997121984",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 5
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.58580650624",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 1,
+      "minimum_units": 4,
+      "one_unit_less": {
+        "min_stock_L": "14.58580650624",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 10
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.58580650624",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 2,
+      "minimum_units": 4,
+      "one_unit_less": {
+        "min_stock_L": "14.58580650624",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 10
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.58580650624",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 3,
+      "minimum_units": 4,
+      "one_unit_less": {
+        "min_stock_L": "14.58580650624",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 10
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.07164179264",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 1,
+      "minimum_units": 5,
+      "one_unit_less": {
+        "min_stock_L": "14.07164179264",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 15
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.07164179264",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 2,
+      "minimum_units": 5,
+      "one_unit_less": {
+        "min_stock_L": "14.07164179264",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 15
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.07164179264",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 3,
+      "minimum_units": 5,
+      "one_unit_less": {
+        "min_stock_L": "14.07164179264",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 15
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.55747707904",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 1,
+      "minimum_units": 7,
+      "one_unit_less": {
+        "min_stock_L": "14.55747707904",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 20
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.55747707904",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 2,
+      "minimum_units": 7,
+      "one_unit_less": {
+        "min_stock_L": "14.55747707904",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 20
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.55747707904",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 3,
+      "minimum_units": 7,
+      "one_unit_less": {
+        "min_stock_L": "14.55747707904",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 20
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.04331236544",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 1,
+      "minimum_units": 8,
+      "one_unit_less": {
+        "min_stock_L": "14.04331236544",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 25
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.04331236544",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 2,
+      "minimum_units": 8,
+      "one_unit_less": {
+        "min_stock_L": "14.04331236544",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 25
+    },
+    {
+      "at_boundary": {
+        "min_stock_L": "15.04331236544",
+        "unserved_L": "0.000000000"
+      },
+      "delivery_day": 3,
+      "minimum_units": 8,
+      "one_unit_less": {
+        "min_stock_L": "14.04331236544",
+        "unserved_L": "0.000000000"
+      },
+      "outage_start": 25
+    }
+  ],
+  "schema": "habitatwater.delivery-boundary.v1",
+  "scope": "fictional two-tank mass accounting and modeled discrete threshold; no physical reserve or water safety claim",
+  "status": "feasible",
+  "units_L": "1"
+}

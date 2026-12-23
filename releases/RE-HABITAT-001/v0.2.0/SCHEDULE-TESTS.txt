@@ -1,0 +1,12 @@
+test_independent_grid (test_delivery_schedule.Test.test_independent_grid) ... ok
+test_invalid_date_caps (test_delivery_schedule.Test.test_invalid_date_caps) ... ok
+test_bad_input (test_split_delivery.SplitTest.test_bad_input) ... ok
+test_exact_independent_paths (test_split_delivery.SplitTest.test_exact_independent_paths) ... ok
+test_zero_budget (test_split_delivery.SplitTest.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.346s
+
+OK
+Independent allocation paths: 1536
+Independent rational paths: 1767 feasible worksheets: 10

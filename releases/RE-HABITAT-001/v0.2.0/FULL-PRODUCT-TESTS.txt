@@ -1,0 +1,35 @@
+test_independent_exhaustive_grid (test_delivery_boundary.Test.test_independent_exhaustive_grid) ... ok
+test_validation (test_delivery_boundary.Test.test_validation) ... ok
+test_independent_grid (test_delivery_omission.Test.test_independent_grid) ... ok
+test_invalid_date_caps (test_delivery_omission.Test.test_invalid_date_caps) ... ok
+test_independent_grid (test_delivery_schedule.Test.test_independent_grid) ... ok
+test_invalid_date_caps (test_delivery_schedule.Test.test_invalid_date_caps) ... ok
+test_cli_validation_messages (test_habitat_water.WaterTests.test_cli_validation_messages) ... ok
+test_example_regenerates_via_cli (test_habitat_water.WaterTests.test_example_regenerates_via_cli) ... ok
+test_initial_reserve_is_explicit (test_habitat_water.WaterTests.test_initial_reserve_is_explicit) ... ok
+test_inline_deliveries_and_overflow (test_habitat_water.WaterTests.test_inline_deliveries_and_overflow) ... ok
+test_invalid_input_rejected (test_habitat_water.WaterTests.test_invalid_input_rejected) ... ok
+test_one_day_lag_and_nominal_closed_form (test_habitat_water.WaterTests.test_one_day_lag_and_nominal_closed_form) ... ok
+test_outage_retains_feed_and_recovers_backlog (test_habitat_water.WaterTests.test_outage_retains_feed_and_recovers_backlog) ... ok
+test_perfect_allocation_long_run (test_habitat_water.WaterTests.test_perfect_allocation_long_run) ... ok
+test_seeded_model_grid_conserves_inventory (test_habitat_water.WaterTests.test_seeded_model_grid_conserves_inventory) ... ok
+test_sensitivity_corner_order (test_habitat_water.WaterTests.test_sensitivity_corner_order) ... ok
+test_waste_overflow_and_capture (test_habitat_water.WaterTests.test_waste_overflow_and_capture) ... ok
+test_zero_recovery (test_habitat_water.WaterTests.test_zero_recovery) ... ok
+test_full_workbook (test_habitat_workbook.Test.test_full_workbook) ... ok
+test_invalid_queries (test_habitat_workbook.Test.test_invalid_queries) ... ok
+test_bad_input (test_split_delivery.SplitTest.test_bad_input) ... ok
+test_exact_independent_paths (test_split_delivery.SplitTest.test_exact_independent_paths) ... ok
+test_zero_budget (test_split_delivery.SplitTest.test_zero_budget) ... ok
+test_independent_paths (test_timing_envelope.Test.test_independent_paths) ... ok
+test_invalid (test_timing_envelope.Test.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 2.647s
+
+OK
+Independent exact discrete forward paths: 3888 feasible worksheets: 9
+Independent allocation paths: 6144
+Independent allocation paths: 1536
+Independent rational paths: 1767 feasible worksheets: 10
+Independent rational timing scenario paths: 1440

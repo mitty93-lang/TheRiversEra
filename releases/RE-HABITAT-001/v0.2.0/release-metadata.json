@@ -1,0 +1,12 @@
+{
+  "project_id": "RE-HABITAT-001",
+  "name": "HabitatWater Workbook",
+  "version": "0.2.0",
+  "creator": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "evidence_level": "Fictional exact-decimal accounting with independent rational comparisons and integrated workbook",
+  "python": "3.10+",
+  "runtime_dependencies": [],
+  "entrypoint": "python habitat_workbook.py workbook-example.json",
+  "legacy_license": "MIT"
+}

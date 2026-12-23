@@ -1,0 +1,1 @@
+{"config":{"days":30,"crew":4,"per_crew":3.785411784,"potable_capacity":160,"initial_potable":120,"reserve":30,"waste_capacity":80,"initial_waste":0,"capture":1,"yield_fraction":0.98,"throughput":30},"outage_length":6,"outage_starts":[1,5,10,15,20,25],"delivery_volume_L":20,"delivery_days":[5,10,15,20,25,30]}

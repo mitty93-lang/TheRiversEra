@@ -1,0 +1,268 @@
+{
+  "checked_totals": [
+    {
+      "feasible_allocations": 0,
+      "total_units": 0
+    },
+    {
+      "feasible_allocations": 0,
+      "total_units": 1
+    },
+    {
+      "feasible_allocations": 0,
+      "total_units": 2
+    },
+    {
+      "feasible_allocations": 0,
+      "total_units": 3
+    },
+    {
+      "feasible_allocations": 0,
+      "total_units": 4
+    },
+    {
+      "feasible_allocations": 0,
+      "total_units": 5
+    },
+    {
+      "feasible_allocations": 0,
+      "total_units": 6
+    },
+    {
+      "feasible_allocations": 0,
+      "total_units": 7
+    },
+    {
+      "feasible_allocations": 5,
+      "total_units": 8
+    }
+  ],
+  "feasible_minimum_allocations": [
+    {
+      "early_units": 4,
+      "late_units": 4,
+      "scenarios": [
+        {
+          "minimum_stock_L": "17.09997121984",
+          "outage_start": 5,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "15.58580650624",
+          "outage_start": 10,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "18.07164179264",
+          "outage_start": 15,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "16.55747707904",
+          "outage_start": 20,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "15.04331236544",
+          "outage_start": 25,
+          "total_losses_L": "32.95668763456",
+          "unserved_L": "0.000000000"
+        }
+      ],
+      "worst_losses_L": "34.25385469184"
+    },
+    {
+      "early_units": 5,
+      "late_units": 3,
+      "scenarios": [
+        {
+          "minimum_stock_L": "18.09997121984",
+          "outage_start": 5,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "16.58580650624",
+          "outage_start": 10,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "18.07164179264",
+          "outage_start": 15,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "16.55747707904",
+          "outage_start": 20,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "15.04331236544",
+          "outage_start": 25,
+          "total_losses_L": "32.95668763456",
+          "unserved_L": "0.000000000"
+        }
+      ],
+      "worst_losses_L": "34.25385469184"
+    },
+    {
+      "early_units": 6,
+      "late_units": 2,
+      "scenarios": [
+        {
+          "minimum_stock_L": "19.09997121984",
+          "outage_start": 5,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "17.58580650624",
+          "outage_start": 10,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "18.07164179264",
+          "outage_start": 15,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "16.55747707904",
+          "outage_start": 20,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "15.04331236544",
+          "outage_start": 25,
+          "total_losses_L": "32.95668763456",
+          "unserved_L": "0.000000000"
+        }
+      ],
+      "worst_losses_L": "34.25385469184"
+    },
+    {
+      "early_units": 7,
+      "late_units": 1,
+      "scenarios": [
+        {
+          "minimum_stock_L": "20.09997121984",
+          "outage_start": 5,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "18.58580650624",
+          "outage_start": 10,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "18.07164179264",
+          "outage_start": 15,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "16.55747707904",
+          "outage_start": 20,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "15.04331236544",
+          "outage_start": 25,
+          "total_losses_L": "32.95668763456",
+          "unserved_L": "0.000000000"
+        }
+      ],
+      "worst_losses_L": "34.25385469184"
+    },
+    {
+      "early_units": 8,
+      "late_units": 0,
+      "scenarios": [
+        {
+          "minimum_stock_L": "21.09997121984",
+          "outage_start": 5,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "19.58580650624",
+          "outage_start": 10,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "18.07164179264",
+          "outage_start": 15,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "16.55747707904",
+          "outage_start": 20,
+          "total_losses_L": "34.25385469184",
+          "unserved_L": "0.000000000"
+        },
+        {
+          "minimum_stock_L": "15.04331236544",
+          "outage_start": 25,
+          "total_losses_L": "32.95668763456",
+          "unserved_L": "0.000000000"
+        }
+      ],
+      "worst_losses_L": "34.25385469184"
+    }
+  ],
+  "least_worst_loss_allocation": {
+    "early_units": 4,
+    "late_units": 4,
+    "scenarios": [
+      {
+        "minimum_stock_L": "17.09997121984",
+        "outage_start": 5,
+        "total_losses_L": "34.25385469184",
+        "unserved_L": "0.000000000"
+      },
+      {
+        "minimum_stock_L": "15.58580650624",
+        "outage_start": 10,
+        "total_losses_L": "34.25385469184",
+        "unserved_L": "0.000000000"
+      },
+      {
+        "minimum_stock_L": "18.07164179264",
+        "outage_start": 15,
+        "total_losses_L": "34.25385469184",
+        "unserved_L": "0.000000000"
+      },
+      {
+        "minimum_stock_L": "16.55747707904",
+        "outage_start": 20,
+        "total_losses_L": "34.25385469184",
+        "unserved_L": "0.000000000"
+      },
+      {
+        "minimum_stock_L": "15.04331236544",
+        "outage_start": 25,
+        "total_losses_L": "32.95668763456",
+        "unserved_L": "0.000000000"
+      }
+    ],
+    "worst_losses_L": "34.25385469184"
+  },
+  "minimum_total_units": 8,
+  "scenario_paths": 225,
+  "schema": "habitatwater.split-delivery.v1",
+  "scope": "fictional numerical accounting, no physical qualification"
+}

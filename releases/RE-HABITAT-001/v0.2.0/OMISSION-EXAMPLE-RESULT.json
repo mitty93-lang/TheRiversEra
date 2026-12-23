@@ -1,0 +1,195 @@
+{
+  "checked_totals": [
+    {
+      "feasible": 0,
+      "total_units": 0
+    },
+    {
+      "feasible": 0,
+      "total_units": 1
+    },
+    {
+      "feasible": 3,
+      "total_units": 2
+    }
+  ],
+  "delivery_days": [
+    1,
+    2,
+    3
+  ],
+  "least_worst_loss": {
+    "scenarios": [
+      {
+        "delivered_L": "2",
+        "losses_L": "4",
+        "minimum_stock_L": "1",
+        "name": "fictional",
+        "omitted_day": null,
+        "unserved_L": "0"
+      },
+      {
+        "delivered_L": "2",
+        "losses_L": "4",
+        "minimum_stock_L": "1",
+        "name": "fictional",
+        "omitted_day": 1,
+        "unserved_L": "0"
+      },
+      {
+        "delivered_L": "1",
+        "losses_L": "4",
+        "minimum_stock_L": "0",
+        "name": "fictional",
+        "omitted_day": 2,
+        "unserved_L": "0"
+      },
+      {
+        "delivered_L": "1",
+        "losses_L": "4",
+        "minimum_stock_L": "0",
+        "name": "fictional",
+        "omitted_day": 3,
+        "unserved_L": "0"
+      }
+    ],
+    "units": [
+      0,
+      1,
+      1
+    ],
+    "worst_losses_L": "4"
+  },
+  "minimum_allocations": [
+    {
+      "scenarios": [
+        {
+          "delivered_L": "2",
+          "losses_L": "4",
+          "minimum_stock_L": "1",
+          "name": "fictional",
+          "omitted_day": null,
+          "unserved_L": "0"
+        },
+        {
+          "delivered_L": "2",
+          "losses_L": "4",
+          "minimum_stock_L": "1",
+          "name": "fictional",
+          "omitted_day": 1,
+          "unserved_L": "0"
+        },
+        {
+          "delivered_L": "1",
+          "losses_L": "4",
+          "minimum_stock_L": "0",
+          "name": "fictional",
+          "omitted_day": 2,
+          "unserved_L": "0"
+        },
+        {
+          "delivered_L": "1",
+          "losses_L": "4",
+          "minimum_stock_L": "0",
+          "name": "fictional",
+          "omitted_day": 3,
+          "unserved_L": "0"
+        }
+      ],
+      "units": [
+        0,
+        1,
+        1
+      ],
+      "worst_losses_L": "4"
+    },
+    {
+      "scenarios": [
+        {
+          "delivered_L": "2",
+          "losses_L": "4",
+          "minimum_stock_L": "1",
+          "name": "fictional",
+          "omitted_day": null,
+          "unserved_L": "0"
+        },
+        {
+          "delivered_L": "1",
+          "losses_L": "4",
+          "minimum_stock_L": "0",
+          "name": "fictional",
+          "omitted_day": 1,
+          "unserved_L": "0"
+        },
+        {
+          "delivered_L": "2",
+          "losses_L": "4",
+          "minimum_stock_L": "1",
+          "name": "fictional",
+          "omitted_day": 2,
+          "unserved_L": "0"
+        },
+        {
+          "delivered_L": "1",
+          "losses_L": "4",
+          "minimum_stock_L": "0",
+          "name": "fictional",
+          "omitted_day": 3,
+          "unserved_L": "0"
+        }
+      ],
+      "units": [
+        1,
+        0,
+        1
+      ],
+      "worst_losses_L": "4"
+    },
+    {
+      "scenarios": [
+        {
+          "delivered_L": "2",
+          "losses_L": "4",
+          "minimum_stock_L": "1",
+          "name": "fictional",
+          "omitted_day": null,
+          "unserved_L": "0"
+        },
+        {
+          "delivered_L": "1",
+          "losses_L": "4",
+          "minimum_stock_L": "0",
+          "name": "fictional",
+          "omitted_day": 1,
+          "unserved_L": "0"
+        },
+        {
+          "delivered_L": "1",
+          "losses_L": "4",
+          "minimum_stock_L": "0",
+          "name": "fictional",
+          "omitted_day": 2,
+          "unserved_L": "0"
+        },
+        {
+          "delivered_L": "2",
+          "losses_L": "4",
+          "minimum_stock_L": "1",
+          "name": "fictional",
+          "omitted_day": 3,
+          "unserved_L": "0"
+        }
+      ],
+      "units": [
+        1,
+        1,
+        0
+      ],
+      "worst_losses_L": "4"
+    }
+  ],
+  "minimum_total_units": 2,
+  "scenario_paths": 40,
+  "schema": "habitatwater.omission.v1",
+  "scope": "fictional numerical accounting only, no physical reserve or water safety claim"
+}

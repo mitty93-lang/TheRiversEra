@@ -1,0 +1,35 @@
+{
+  "config": {
+    "days": 4,
+    "crew": 1,
+    "per_crew": 1,
+    "potable_capacity": 8,
+    "initial_potable": 3,
+    "reserve": 0,
+    "waste_capacity": 0,
+    "initial_waste": 0,
+    "capture": 0,
+    "yield_fraction": 0,
+    "throughput": 0
+  },
+  "scenarios": [
+    {
+      "name": "fictional",
+      "outages": []
+    }
+  ],
+  "delivery_days": [
+    1,
+    2,
+    3
+  ],
+  "date_caps_units": [
+    3,
+    3,
+    3
+  ],
+  "maximum_total_units": 6,
+  "unit_L": 1,
+  "minimum_stock_L": 0,
+  "max_unserved_L": 0
+}

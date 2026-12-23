@@ -1,0 +1,252 @@
+{
+  "queries": [
+    {
+      "id": "simulation",
+      "operation": "simulation",
+      "input": {
+        "config": {
+          "days": 4,
+          "crew": 1,
+          "per_crew": 1,
+          "potable_capacity": 8,
+          "initial_potable": 3,
+          "reserve": 0,
+          "waste_capacity": 0,
+          "initial_waste": 0,
+          "capture": 0,
+          "yield_fraction": 0,
+          "throughput": 0
+        },
+        "outages": [],
+        "deliveries": []
+      }
+    },
+    {
+      "id": "timing",
+      "operation": "timing",
+      "input": {
+        "config": {
+          "days": 30,
+          "crew": 4,
+          "per_crew": 3.785411784,
+          "potable_capacity": 160,
+          "initial_potable": 120,
+          "reserve": 30,
+          "waste_capacity": 80,
+          "initial_waste": 0,
+          "capture": 1,
+          "yield_fraction": 0.98,
+          "throughput": 30
+        },
+        "outage_length": 6,
+        "outage_starts": [
+          1,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "delivery_volume_L": 20,
+        "delivery_days": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30
+        ]
+      }
+    },
+    {
+      "id": "boundary",
+      "operation": "boundary",
+      "input": {
+        "config": {
+          "days": 30,
+          "crew": 4,
+          "per_crew": 3.785411784,
+          "potable_capacity": 160,
+          "initial_potable": 120,
+          "reserve": 30,
+          "waste_capacity": 80,
+          "initial_waste": 0,
+          "capture": 1,
+          "yield_fraction": 0.98,
+          "throughput": 30
+        },
+        "outage_length": 6,
+        "outage_starts": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "delivery_days": [
+          1,
+          2,
+          3
+        ],
+        "maximum_units": 200,
+        "unit_L": 1,
+        "minimum_stock_L": 15,
+        "max_unserved_L": 0
+      }
+    },
+    {
+      "id": "two-date",
+      "operation": "two-date",
+      "input": {
+        "config": {
+          "days": 30,
+          "crew": 4,
+          "per_crew": 3.785411784,
+          "potable_capacity": 160,
+          "initial_potable": 120,
+          "reserve": 30,
+          "waste_capacity": 80,
+          "initial_waste": 0,
+          "capture": 1,
+          "yield_fraction": 0.98,
+          "throughput": 30
+        },
+        "outage_length": 6,
+        "outage_starts": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "delivery_days": [
+          3,
+          18
+        ],
+        "unit_L": 1,
+        "minimum_stock_L": 15,
+        "max_unserved_L": 0,
+        "maximum_total_units": 30
+      }
+    },
+    {
+      "id": "multi-date",
+      "operation": "multi-date",
+      "input": {
+        "config": {
+          "days": 30,
+          "crew": 4,
+          "per_crew": 3.785411784,
+          "potable_capacity": 160,
+          "initial_potable": 120,
+          "reserve": 30,
+          "waste_capacity": 80,
+          "initial_waste": 0,
+          "capture": 1,
+          "yield_fraction": 0.98,
+          "throughput": 30
+        },
+        "delivery_days": [
+          3,
+          12,
+          18
+        ],
+        "unit_L": 1,
+        "minimum_stock_L": 15,
+        "max_unserved_L": 0,
+        "maximum_total_units": 30,
+        "scenarios": [
+          {
+            "name": "outage-5",
+            "outages": [
+              [
+                5,
+                10
+              ]
+            ]
+          },
+          {
+            "name": "outage-10",
+            "outages": [
+              [
+                10,
+                15
+              ]
+            ]
+          },
+          {
+            "name": "outage-15",
+            "outages": [
+              [
+                15,
+                20
+              ]
+            ]
+          },
+          {
+            "name": "outage-20",
+            "outages": [
+              [
+                20,
+                25
+              ]
+            ]
+          },
+          {
+            "name": "outage-25",
+            "outages": [
+              [
+                25,
+                30
+              ]
+            ]
+          }
+        ],
+        "date_caps_units": [
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "id": "single-omission",
+      "operation": "single-omission",
+      "input": {
+        "config": {
+          "days": 4,
+          "crew": 1,
+          "per_crew": 1,
+          "potable_capacity": 8,
+          "initial_potable": 3,
+          "reserve": 0,
+          "waste_capacity": 0,
+          "initial_waste": 0,
+          "capture": 0,
+          "yield_fraction": 0,
+          "throughput": 0
+        },
+        "scenarios": [
+          {
+            "name": "fictional",
+            "outages": []
+          }
+        ],
+        "delivery_days": [
+          1,
+          2,
+          3
+        ],
+        "date_caps_units": [
+          3,
+          3,
+          3
+        ],
+        "maximum_total_units": 6,
+        "unit_L": 1,
+        "minimum_stock_L": 0,
+        "max_unserved_L": 0
+      }
+    }
+  ]
+}
