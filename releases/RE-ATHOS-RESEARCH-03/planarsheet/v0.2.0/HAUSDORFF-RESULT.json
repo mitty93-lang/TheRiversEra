@@ -1,0 +1,27 @@
+{
+  "first_to_second": {
+    "distance_squared": "2",
+    "source_witness": [
+      "0",
+      "0"
+    ],
+    "target_projection": [
+      "1",
+      "1"
+    ]
+  },
+  "schema": "athos.planar-hausdorff.v1",
+  "second_to_first": {
+    "distance_squared": "8",
+    "source_witness": [
+      "4",
+      "4"
+    ],
+    "target_projection": [
+      "2",
+      "2"
+    ]
+  },
+  "symmetric_distance_squared": "8",
+  "unit": "cm"
+}

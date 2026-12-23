@@ -1,0 +1,20 @@
+{
+  "area_exact": "72",
+  "central_x2_y2_xy": [
+    "5506/9",
+    "3634/9",
+    "-290/9"
+  ],
+  "centroid_exact": [
+    "91/18",
+    "73/18"
+  ],
+  "hole_count": 2,
+  "raw_x2_y2_xy": [
+    "2452",
+    "1588",
+    "1444"
+  ],
+  "schema": "athos.planar-holes.v1",
+  "unit": "cm"
+}

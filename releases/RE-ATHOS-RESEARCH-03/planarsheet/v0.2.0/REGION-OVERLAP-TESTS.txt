@@ -1,0 +1,13 @@
+test_in_hole (test_planar_region_overlap.Test.test_in_hole) ... ok
+test_invalid_holes (test_planar_region_overlap.Test.test_invalid_holes) ... ok
+test_rectangular_frames (test_planar_region_overlap.Test.test_rectangular_frames) ... ok
+test_invalid (test_planar_concave_overlap.Test.test_invalid) ... ok
+test_orthogonal_overlap (test_planar_concave_overlap.Test.test_orthogonal_overlap) ... ok
+test_triangle_fractional (test_planar_concave_overlap.Test.test_triangle_fractional) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.487s
+
+OK
+Independent frame-cell cases: 144
+Independent grid-cell reference cases: 256

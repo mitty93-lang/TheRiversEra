@@ -1,0 +1,30 @@
+{
+  "intersection_over_union": "3/10",
+  "overlap": {
+    "area": "3",
+    "centroid": [
+      "5/2",
+      "1/2"
+    ],
+    "raw_x2_y2_xy": [
+      "21",
+      "1",
+      "15/4"
+    ]
+  },
+  "schema": "athos.planar-concave-overlap.v1",
+  "triangle_pairs": 16,
+  "union": {
+    "area": "10",
+    "centroid": [
+      "17/10",
+      "7/5"
+    ],
+    "raw_x2_y2_xy": [
+      "142/3",
+      "94/3",
+      "16"
+    ]
+  },
+  "unit": "cm"
+}

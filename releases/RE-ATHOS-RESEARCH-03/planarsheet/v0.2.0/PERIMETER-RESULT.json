@@ -1,0 +1,24 @@
+{
+  "area": "32",
+  "area_over_total_length_squared_interval": [
+    "1/32",
+    "1/32"
+  ],
+  "decimal_digits_per_edge": 30,
+  "hole_length_intervals": [
+    [
+      "8",
+      "8"
+    ]
+  ],
+  "outer_length_interval": [
+    "24",
+    "24"
+  ],
+  "schema": "athos.planar-boundary-length.v1",
+  "total_length_interval": [
+    "32",
+    "32"
+  ],
+  "unit": "cm"
+}

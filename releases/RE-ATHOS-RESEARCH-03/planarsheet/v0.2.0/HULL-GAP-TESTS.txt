@@ -1,0 +1,13 @@
+test_convex (test_planar_hull_gap.Test.test_convex) ... ok
+test_notch (test_planar_hull_gap.Test.test_notch) ... ok
+test_rectangular_frames (test_planar_hull_gap.Test.test_rectangular_frames) ... ok
+test_frames (test_planar_perimeter.Test.test_frames) ... ok
+test_invalid (test_planar_perimeter.Test.test_invalid) ... ok
+test_irrational (test_planar_perimeter.Test.test_irrational) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.691s
+
+OK
+Independent convex enclosure frame cases: 225
+Independent rectangular frame cases: 225

@@ -1,0 +1,21 @@
+{
+  "area_exact": "144",
+  "central_x2_y2_xy": [
+    "5444",
+    "7268/9",
+    "-2036/3"
+  ],
+  "centroid_exact": [
+    "103/6",
+    "-1/18"
+  ],
+  "determinant": "-2",
+  "orientation_reversed": true,
+  "raw_x2_y2_xy": [
+    "47880",
+    "808",
+    "-816"
+  ],
+  "schema": "athos.planar-affine.v1",
+  "unit": "cm"
+}

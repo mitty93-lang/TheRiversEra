@@ -1,0 +1,24 @@
+{
+  "area_exact": "78",
+  "central_x2_y2_xy": [
+    "2890/3",
+    "34667/78",
+    "-434/3"
+  ],
+  "centroid_exact": [
+    "17/3",
+    "301/78"
+  ],
+  "component_areas": [
+    "72",
+    "6"
+  ],
+  "component_count": 2,
+  "raw_x2_y2_xy": [
+    "3468",
+    "1606",
+    "1561"
+  ],
+  "schema": "athos.planar-components.v1",
+  "unit": "cm"
+}

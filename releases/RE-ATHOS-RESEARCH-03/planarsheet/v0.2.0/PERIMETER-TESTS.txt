@@ -1,0 +1,14 @@
+test_frames (test_planar_perimeter.Test.test_frames) ... ok
+test_invalid (test_planar_perimeter.Test.test_invalid) ... ok
+test_irrational (test_planar_perimeter.Test.test_irrational) ... ok
+test_asymmetric_hole (test_planar_spread.Test.test_asymmetric_hole) ... ok
+test_exact_bracket (test_planar_spread.Test.test_exact_bracket) ... ok
+test_hole_square_symmetry (test_planar_spread.Test.test_hole_square_symmetry) ... ok
+test_rectangle_rational_rotations (test_planar_spread.Test.test_rectangle_rational_rotations) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.318s
+
+OK
+Independent rectangular frame cases: 225
+Independent rectangle spread cases: 160

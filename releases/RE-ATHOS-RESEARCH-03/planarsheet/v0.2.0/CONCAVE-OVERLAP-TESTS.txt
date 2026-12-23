@@ -1,0 +1,13 @@
+test_invalid (test_planar_concave_overlap.Test.test_invalid) ... ok
+test_orthogonal_overlap (test_planar_concave_overlap.Test.test_orthogonal_overlap) ... ok
+test_triangle_fractional (test_planar_concave_overlap.Test.test_triangle_fractional) ... ok
+test_bowtie (test_planar_partition.PartitionTest.test_bowtie) ... ok
+test_collinear (test_planar_partition.PartitionTest.test_collinear) ... ok
+test_orthogonal_notches (test_planar_partition.PartitionTest.test_orthogonal_notches) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.331s
+
+OK
+Independent grid-cell reference cases: 256
+Independent orthogonal partition cases: 270

@@ -1,0 +1,22 @@
+test_cli (test_planar.Tests.test_cli) ... ok
+test_collinear_forward_ok (test_planar.Tests.test_collinear_forward_ok) ... ok
+test_cross_touch_and_backtrack_rejected (test_planar.Tests.test_cross_touch_and_backtrack_rejected) ... ok
+test_duplicate_and_bad_inputs (test_planar.Tests.test_duplicate_and_bad_inputs) ... ok
+test_l_shape_independent_rectangles (test_planar.Tests.test_l_shape_independent_rectangles) ... ok
+test_reversed_and_translated (test_planar.Tests.test_reversed_and_translated) ... ok
+test_independent_transformed_vertices (test_planar_affine.Test.test_independent_transformed_vertices) ... ok
+test_singular (test_planar_affine.Test.test_singular) ... ok
+test_exact_rectangle_subtraction (test_planar_holes.Test.test_exact_rectangle_subtraction) ... ok
+test_invalid (test_planar_holes.Test.test_invalid) ... ok
+test_notch_outside (test_planar_holes.Test.test_notch_outside) ... ok
+test_independent_l_rectangles (test_planar_moments.Test.test_independent_l_rectangles) ... ok
+test_reject_bowtie (test_planar_moments.Test.test_reject_bowtie) ... ok
+test_triangle (test_planar_moments.Test.test_triangle) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.165s
+
+OK
+Independent transformed polygon cases: 496
+Independent rectangle-hole cases: 450
+Independent rectangle-union cases: 270

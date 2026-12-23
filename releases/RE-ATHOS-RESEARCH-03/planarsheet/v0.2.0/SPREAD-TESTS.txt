@@ -1,0 +1,14 @@
+test_asymmetric_hole (test_planar_spread.Test.test_asymmetric_hole) ... ok
+test_exact_bracket (test_planar_spread.Test.test_exact_bracket) ... ok
+test_hole_square_symmetry (test_planar_spread.Test.test_hole_square_symmetry) ... ok
+test_rectangle_rational_rotations (test_planar_spread.Test.test_rectangle_rational_rotations) ... ok
+test_exact_rectangle_subtraction (test_planar_holes.Test.test_exact_rectangle_subtraction) ... ok
+test_invalid (test_planar_holes.Test.test_invalid) ... ok
+test_notch_outside (test_planar_holes.Test.test_notch_outside) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.197s
+
+OK
+Independent rectangle spread cases: 160
+Independent rectangle-hole cases: 450

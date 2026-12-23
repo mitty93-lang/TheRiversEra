@@ -1,0 +1,14 @@
+{
+  "contact": "separated",
+  "distance_squared": "2",
+  "first_witness": [
+    "1",
+    "1"
+  ],
+  "schema": "athos.planar-gap.v1",
+  "second_witness": [
+    "2",
+    "2"
+  ],
+  "unit": "cm"
+}

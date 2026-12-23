@@ -1,0 +1,30 @@
+{
+  "central_x2_y2_xy": [
+    "10259/540",
+    "10259/540",
+    "607/270"
+  ],
+  "normalized_covariance": [
+    [
+      "10259/8100",
+      "607/4050"
+    ],
+    [
+      "607/4050",
+      "10259/8100"
+    ]
+  ],
+  "overlap_area": "2",
+  "raw_x2_y2_xy": [
+    "235/3",
+    "235/3",
+    "739/12"
+  ],
+  "schema": "athos.planar-union-moments.v1",
+  "union_area": "15",
+  "union_centroid": [
+    "179/90",
+    "179/90"
+  ],
+  "unit": "cm"
+}

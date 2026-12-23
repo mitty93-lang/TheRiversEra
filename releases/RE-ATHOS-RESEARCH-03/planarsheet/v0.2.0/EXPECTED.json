@@ -1,0 +1,12 @@
+{
+  "area_exact": "6",
+  "centroid_exact": [
+    "3/2",
+    "1"
+  ],
+  "input_sha256": "5cba28422523522977573a572fdf1ee8114ced7bfed9dcc42b5240354458e4f9",
+  "schema": "athos.planar-sheet.v1",
+  "unit": "cm",
+  "vertex_order": "counterclockwise",
+  "vertices": 6
+}

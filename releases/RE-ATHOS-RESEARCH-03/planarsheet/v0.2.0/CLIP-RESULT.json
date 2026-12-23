@@ -1,0 +1,24 @@
+{
+  "area_exact": "2",
+  "centroid_exact": [
+    "5/3",
+    "2/3"
+  ],
+  "dimension": "area",
+  "schema": "athos.planar-clip.v1",
+  "unit": "cm",
+  "vertices": [
+    [
+      "1",
+      "2"
+    ],
+    [
+      "1",
+      "0"
+    ],
+    [
+      "3",
+      "0"
+    ]
+  ]
+}

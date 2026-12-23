@@ -1,0 +1,13 @@
+test_frame_multiplicity (test_planar_coverage.Test.test_frame_multiplicity) ... ok
+test_identical (test_planar_coverage.Test.test_identical) ... ok
+test_invalid_units (test_planar_coverage.Test.test_invalid_units) ... ok
+test_in_hole (test_planar_region_overlap.Test.test_in_hole) ... ok
+test_invalid_holes (test_planar_region_overlap.Test.test_invalid_holes) ... ok
+test_rectangular_frames (test_planar_region_overlap.Test.test_rectangular_frames) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.985s
+
+OK
+Independent triple-frame cell cases: 81
+Independent frame-cell cases: 144

@@ -1,0 +1,680 @@
+{
+  "input_sha256": "77884bb0cbede9508e8a36e494c218eb6309f6e2da3fdd9fd0ceffc565eef914",
+  "results": [
+    {
+      "id": "area",
+      "operation": "area",
+      "result": {
+        "area_exact": "6",
+        "centroid_exact": [
+          "3/2",
+          "1"
+        ],
+        "schema": "athos.planar-sheet.v1",
+        "unit": "cm",
+        "vertex_order": "counterclockwise",
+        "vertices": 6
+      }
+    },
+    {
+      "id": "moments",
+      "operation": "moments",
+      "result": {
+        "area_exact": "6",
+        "central_x2_y2_xy": [
+          "17/2",
+          "4",
+          "-3"
+        ],
+        "centroid_exact": [
+          "3/2",
+          "1"
+        ],
+        "normalized_covariance": [
+          [
+            "17/12",
+            "-1/2"
+          ],
+          [
+            "-1/2",
+            "2/3"
+          ]
+        ],
+        "raw_x2_y2_xy": [
+          "22",
+          "10",
+          "6"
+        ],
+        "schema": "athos.planar-moments.v1",
+        "unit": "cm",
+        "vertex_order": "counterclockwise",
+        "vertices": 6
+      }
+    },
+    {
+      "id": "holes",
+      "operation": "holes",
+      "result": {
+        "area_exact": "72",
+        "central_x2_y2_xy": [
+          "5506/9",
+          "3634/9",
+          "-290/9"
+        ],
+        "centroid_exact": [
+          "91/18",
+          "73/18"
+        ],
+        "hole_count": 2,
+        "raw_x2_y2_xy": [
+          "2452",
+          "1588",
+          "1444"
+        ],
+        "schema": "athos.planar-holes.v1",
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "affine",
+      "operation": "affine",
+      "result": {
+        "area_exact": "144",
+        "central_x2_y2_xy": [
+          "5444",
+          "7268/9",
+          "-2036/3"
+        ],
+        "centroid_exact": [
+          "103/6",
+          "-1/18"
+        ],
+        "determinant": "-2",
+        "orientation_reversed": true,
+        "raw_x2_y2_xy": [
+          "47880",
+          "808",
+          "-816"
+        ],
+        "schema": "athos.planar-affine.v1",
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "components",
+      "operation": "components",
+      "result": {
+        "area_exact": "78",
+        "central_x2_y2_xy": [
+          "2890/3",
+          "34667/78",
+          "-434/3"
+        ],
+        "centroid_exact": [
+          "17/3",
+          "301/78"
+        ],
+        "component_areas": [
+          "72",
+          "6"
+        ],
+        "component_count": 2,
+        "raw_x2_y2_xy": [
+          "3468",
+          "1606",
+          "1561"
+        ],
+        "schema": "athos.planar-components.v1",
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "clip",
+      "operation": "clip",
+      "result": {
+        "area_exact": "2",
+        "centroid_exact": [
+          "5/3",
+          "2/3"
+        ],
+        "dimension": "area",
+        "schema": "athos.planar-clip.v1",
+        "unit": "cm",
+        "vertices": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "1",
+            "0"
+          ],
+          [
+            "3",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "intersection",
+      "operation": "intersection",
+      "result": {
+        "contact": "area",
+        "intersection_area": "2",
+        "intersection_centroid": [
+          "5/3",
+          "5/3"
+        ],
+        "intersection_over_union": "2/15",
+        "intersection_vertices": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "3",
+            "1"
+          ],
+          [
+            "1",
+            "3"
+          ]
+        ],
+        "schema": "athos.planar-intersection.v1",
+        "union_area": "15",
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "union",
+      "operation": "union",
+      "result": {
+        "central_x2_y2_xy": [
+          "10259/540",
+          "10259/540",
+          "607/270"
+        ],
+        "normalized_covariance": [
+          [
+            "10259/8100",
+            "607/4050"
+          ],
+          [
+            "607/4050",
+            "10259/8100"
+          ]
+        ],
+        "overlap_area": "2",
+        "raw_x2_y2_xy": [
+          "235/3",
+          "235/3",
+          "739/12"
+        ],
+        "schema": "athos.planar-union-moments.v1",
+        "union_area": "15",
+        "union_centroid": [
+          "179/90",
+          "179/90"
+        ],
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "gap",
+      "operation": "gap",
+      "result": {
+        "contact": "separated",
+        "distance_squared": "2",
+        "first_witness": [
+          "1",
+          "1"
+        ],
+        "schema": "athos.planar-gap.v1",
+        "second_witness": [
+          "2",
+          "2"
+        ],
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "hausdorff",
+      "operation": "hausdorff",
+      "result": {
+        "first_to_second": {
+          "distance_squared": "8",
+          "source_witness": [
+            "0",
+            "0"
+          ],
+          "target_projection": [
+            "2",
+            "2"
+          ]
+        },
+        "schema": "athos.planar-hausdorff.v1",
+        "second_to_first": {
+          "distance_squared": "9/2",
+          "source_witness": [
+            "3",
+            "2"
+          ],
+          "target_projection": [
+            "3/2",
+            "1/2"
+          ]
+        },
+        "symmetric_distance_squared": "8",
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "minkowski",
+      "operation": "minkowski",
+      "result": {
+        "area": "9/2",
+        "centroid": [
+          "3",
+          "3"
+        ],
+        "schema": "athos.planar-minkowski.v1",
+        "unit": "cm",
+        "vertices": [
+          [
+            "2",
+            "2"
+          ],
+          [
+            "5",
+            "2"
+          ],
+          [
+            "2",
+            "5"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "partition",
+      "operation": "partition",
+      "result": {
+        "area": "8",
+        "centroid": [
+          "2",
+          "5/4"
+        ],
+        "raw_x2_y2_xy": [
+          "140/3",
+          "56/3",
+          "20"
+        ],
+        "schema": "athos.planar-partition.v1",
+        "triangles": [
+          {
+            "area": "3/2",
+            "vertices": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "4",
+                "3"
+              ],
+              [
+                "3",
+                "3"
+              ]
+            ]
+          },
+          {
+            "area": "1",
+            "vertices": [
+              [
+                "4",
+                "0"
+              ],
+              [
+                "3",
+                "3"
+              ],
+              [
+                "3",
+                "1"
+              ]
+            ]
+          },
+          {
+            "area": "2",
+            "vertices": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "4",
+                "0"
+              ],
+              [
+                "3",
+                "1"
+              ]
+            ]
+          },
+          {
+            "area": "1",
+            "vertices": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          {
+            "area": "3/2",
+            "vertices": [
+              [
+                "0",
+                "3"
+              ],
+              [
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          {
+            "area": "1",
+            "vertices": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "3"
+              ],
+              [
+                "0",
+                "3"
+              ]
+            ]
+          }
+        ],
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "concave-overlap",
+      "operation": "concave-overlap",
+      "result": {
+        "intersection_over_union": "3/10",
+        "overlap": {
+          "area": "3",
+          "centroid": [
+            "5/2",
+            "1/2"
+          ],
+          "raw_x2_y2_xy": [
+            "21",
+            "1",
+            "15/4"
+          ]
+        },
+        "schema": "athos.planar-concave-overlap.v1",
+        "triangle_pairs": 16,
+        "union": {
+          "area": "10",
+          "centroid": [
+            "17/10",
+            "7/5"
+          ],
+          "raw_x2_y2_xy": [
+            "142/3",
+            "94/3",
+            "16"
+          ]
+        },
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "region-overlap",
+      "operation": "region-overlap",
+      "result": {
+        "intersection_over_union": "1/3",
+        "overlap": {
+          "area": "11",
+          "centroid": [
+            "81/22",
+            "59/22"
+          ],
+          "raw_x2_y2_xy": [
+            "473/3",
+            "323/3",
+            "429/4"
+          ]
+        },
+        "schema": "athos.planar-region-overlap.v1",
+        "signed_triangle_pairs": 16,
+        "union": {
+          "area": "33",
+          "centroid": [
+            "239/66",
+            "167/66"
+          ],
+          "raw_x2_y2_xy": [
+            "567",
+            "283",
+            "1201/4"
+          ]
+        },
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "coverage",
+      "operation": "coverage",
+      "result": {
+        "exactly_one": {
+          "area": "9",
+          "centroid": [
+            "53/18",
+            "53/18"
+          ],
+          "raw_x2_y2_xy": [
+            "103",
+            "103",
+            "289/4"
+          ]
+        },
+        "exactly_three": {
+          "area": "6",
+          "centroid": [
+            "8/3",
+            "5/2"
+          ],
+          "raw_x2_y2_xy": [
+            "46",
+            "42",
+            "40"
+          ]
+        },
+        "exactly_two": {
+          "area": "9",
+          "centroid": [
+            "31/18",
+            "11/6"
+          ],
+          "raw_x2_y2_xy": [
+            "39",
+            "43",
+            "95/4"
+          ]
+        },
+        "schema": "athos.planar-three-coverage.v1",
+        "union": {
+          "area": "24",
+          "centroid": [
+            "29/12",
+            "29/12"
+          ],
+          "raw_x2_y2_xy": [
+            "188",
+            "188",
+            "136"
+          ]
+        },
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "spread",
+      "operation": "spread",
+      "result": {
+        "area": "32",
+        "centroid": [
+          "3",
+          "3"
+        ],
+        "covariance": [
+          [
+            "10/3",
+            "0"
+          ],
+          [
+            "0",
+            "10/3"
+          ]
+        ],
+        "decimal_digits": 30,
+        "determinant": "100/9",
+        "discriminant": "0",
+        "isotropic": true,
+        "principal_variance_intervals": [
+          [
+            "10/3",
+            "10/3"
+          ],
+          [
+            "10/3",
+            "10/3"
+          ]
+        ],
+        "schema": "athos.planar-principal-spread.v1",
+        "trace": "20/3",
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "perimeter",
+      "operation": "perimeter",
+      "result": {
+        "area": "32",
+        "area_over_total_length_squared_interval": [
+          "1/32",
+          "1/32"
+        ],
+        "decimal_digits_per_edge": 30,
+        "hole_length_intervals": [
+          [
+            "8",
+            "8"
+          ]
+        ],
+        "outer_length_interval": [
+          "24",
+          "24"
+        ],
+        "schema": "athos.planar-boundary-length.v1",
+        "total_length_interval": [
+          "32",
+          "32"
+        ],
+        "unit": "cm"
+      }
+    },
+    {
+      "id": "hull-gap",
+      "operation": "hull-gap",
+      "result": {
+        "convex_enclosure": {
+          "area": "36",
+          "centroid": [
+            "3",
+            "3"
+          ],
+          "raw_x2_y2_xy": [
+            "432",
+            "432",
+            "324"
+          ]
+        },
+        "enclosure_minus_region": {
+          "area": "4",
+          "centroid": [
+            "3",
+            "3"
+          ],
+          "raw_x2_y2_xy": [
+            "112/3",
+            "112/3",
+            "36"
+          ]
+        },
+        "hull_boundary_interval": [
+          "24",
+          "24"
+        ],
+        "hull_vertices": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "6",
+            "0"
+          ],
+          [
+            "6",
+            "6"
+          ],
+          [
+            "0",
+            "6"
+          ]
+        ],
+        "region": {
+          "area": "32",
+          "centroid": [
+            "3",
+            "3"
+          ],
+          "raw_x2_y2_xy": [
+            "1184/3",
+            "1184/3",
+            "288"
+          ]
+        },
+        "region_fraction": "8/9",
+        "schema": "athos.planar-hull-gap.v1",
+        "unit": "cm"
+      }
+    }
+  ],
+  "schema": "athos.planarsheet.workbook.v1"
+}

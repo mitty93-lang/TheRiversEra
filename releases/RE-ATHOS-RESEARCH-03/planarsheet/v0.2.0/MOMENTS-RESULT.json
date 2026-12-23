@@ -1,0 +1,31 @@
+{
+  "area_exact": "6",
+  "central_x2_y2_xy": [
+    "17/2",
+    "4",
+    "-3"
+  ],
+  "centroid_exact": [
+    "3/2",
+    "1"
+  ],
+  "normalized_covariance": [
+    [
+      "17/12",
+      "-1/2"
+    ],
+    [
+      "-1/2",
+      "2/3"
+    ]
+  ],
+  "raw_x2_y2_xy": [
+    "22",
+    "10",
+    "6"
+  ],
+  "schema": "athos.planar-moments.v1",
+  "unit": "cm",
+  "vertex_order": "counterclockwise",
+  "vertices": 6
+}

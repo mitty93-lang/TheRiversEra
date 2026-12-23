@@ -1,0 +1,26 @@
+{
+  "contact": "area",
+  "intersection_area": "2",
+  "intersection_centroid": [
+    "5/3",
+    "5/3"
+  ],
+  "intersection_over_union": "2/15",
+  "intersection_vertices": [
+    [
+      "1",
+      "1"
+    ],
+    [
+      "3",
+      "1"
+    ],
+    [
+      "1",
+      "3"
+    ]
+  ],
+  "schema": "athos.planar-intersection.v1",
+  "union_area": "15",
+  "unit": "cm"
+}

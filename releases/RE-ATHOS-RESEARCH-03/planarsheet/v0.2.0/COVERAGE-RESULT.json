@@ -1,0 +1,52 @@
+{
+  "exactly_one": {
+    "area": "9",
+    "centroid": [
+      "53/18",
+      "53/18"
+    ],
+    "raw_x2_y2_xy": [
+      "103",
+      "103",
+      "289/4"
+    ]
+  },
+  "exactly_three": {
+    "area": "6",
+    "centroid": [
+      "8/3",
+      "5/2"
+    ],
+    "raw_x2_y2_xy": [
+      "46",
+      "42",
+      "40"
+    ]
+  },
+  "exactly_two": {
+    "area": "9",
+    "centroid": [
+      "31/18",
+      "11/6"
+    ],
+    "raw_x2_y2_xy": [
+      "39",
+      "43",
+      "95/4"
+    ]
+  },
+  "schema": "athos.planar-three-coverage.v1",
+  "union": {
+    "area": "24",
+    "centroid": [
+      "29/12",
+      "29/12"
+    ],
+    "raw_x2_y2_xy": [
+      "188",
+      "188",
+      "136"
+    ]
+  },
+  "unit": "cm"
+}

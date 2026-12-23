@@ -1,0 +1,63 @@
+{
+  "convex_enclosure": {
+    "area": "36",
+    "centroid": [
+      "3",
+      "3"
+    ],
+    "raw_x2_y2_xy": [
+      "432",
+      "432",
+      "324"
+    ]
+  },
+  "enclosure_minus_region": {
+    "area": "4",
+    "centroid": [
+      "3",
+      "3"
+    ],
+    "raw_x2_y2_xy": [
+      "112/3",
+      "112/3",
+      "36"
+    ]
+  },
+  "hull_boundary_interval": [
+    "24",
+    "24"
+  ],
+  "hull_vertices": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "6",
+      "0"
+    ],
+    [
+      "6",
+      "6"
+    ],
+    [
+      "0",
+      "6"
+    ]
+  ],
+  "region": {
+    "area": "32",
+    "centroid": [
+      "3",
+      "3"
+    ],
+    "raw_x2_y2_xy": [
+      "1184/3",
+      "1184/3",
+      "288"
+    ]
+  },
+  "region_fraction": "8/9",
+  "schema": "athos.planar-hull-gap.v1",
+  "unit": "cm"
+}
