@@ -27,3 +27,8 @@ The documented NASA figures inform the demonstration inputs. Tank sizes, timing,
 Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
 [Download HabitatWater v0.1.0 ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a3c8bcb788df4345b41780250220c14aa28ed9a/releases/RE-HABITAT-001/HabitatWater-v0.1.0.zip) · SHA-256 `b3a2ece946cb5189bcc78f84090b4e1180a88eecbfa664b77c0582f41eb9cdce`.
+
+
+## HabitatWater Workbook v0.2.0
+
+[Complete workbook documentation](../../releases/RE-HABITAT-001/v0.2.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5f01cd36a451f1ea697137dd631f165db7ef713/releases/RE-HABITAT-001/HabitatWater-Workbook-v0.2.0.zip). Six native educational numerical workflows, exact decimal outputs, exact replay, and 25 independent tests. The original v0.1.0 remains available. SHA-256 `560cf351987e91508a7650982d559e7a7fa203f6f02b4daff4b2aa3e109995a0`.

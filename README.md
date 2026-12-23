@@ -1,6 +1,9 @@
 # The Rivers Era
 
-**Latest release:** [ATHOS PlanarSheet Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-03/planarsheet/v0.2.0/README.md) One exact geometry workbook runs 18 native operations, including area, moments, holes, affine transforms and region comparison. Independently reviewed, 58 tests passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a17054620af41936fb0fec925ccaa5ca2013bb57/releases/RE-ATHOS-RESEARCH-03/planarsheet/ATHOS-PlanarSheet-Workbook-v0.2.0.zip).
+**Latest release:** [HabitatWater Workbook v0.2.0](releases/RE-HABITAT-001/v0.2.0/README.md) Complete educational mass-accounting and scenario comparison application with six native workflows, 25 independent tests and exact reproducible workbook. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5f01cd36a451f1ea697137dd631f165db7ef713/releases/RE-HABITAT-001/HabitatWater-Workbook-v0.2.0.zip).
+
+
+**Previous release:** [ATHOS PlanarSheet Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-03/planarsheet/v0.2.0/README.md) One exact geometry workbook runs 18 native operations, including area, moments, holes, affine transforms and region comparison. Independently reviewed, 58 tests passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a17054620af41936fb0fec925ccaa5ca2013bb57/releases/RE-ATHOS-RESEARCH-03/planarsheet/ATHOS-PlanarSheet-Workbook-v0.2.0.zip).
 
 
 [Public failure ledger](FAILURE-LEDGER.md)

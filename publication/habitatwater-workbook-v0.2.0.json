@@ -1,0 +1,39 @@
+{
+  "schema": "rivers-era.release-receipt.v1",
+  "scheduled_for": "2026-12-23T23:17:00Z",
+  "base_commit": "235d8054f38c103ca112251b00ffe6160aa12dbb",
+  "artifact_commit": "e5f01cd36a451f1ea697137dd631f165db7ef713",
+  "release": {
+    "project_id": "RE-HABITAT-001",
+    "name": "HabitatWater Workbook",
+    "version": "0.2.0",
+    "source": "releases/RE-HABITAT-001/v0.2.0",
+    "archive": "releases/RE-HABITAT-001/HabitatWater-Workbook-v0.2.0.zip",
+    "project_page": "projects/habitatwater/README.md",
+    "version_page": "releases/RE-HABITAT-001/v0.2.0/README.md",
+    "evidence": "Six integrated native fictional volume-accounting workflows; 25 independent tests, deterministic archive and exact workbook readback.",
+    "tests": 25,
+    "artifact_commit": "e5f01cd36a451f1ea697137dd631f165db7ef713",
+    "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5f01cd36a451f1ea697137dd631f165db7ef713/releases/RE-HABITAT-001/HabitatWater-Workbook-v0.2.0.zip",
+    "sha256": "560cf351987e91508a7650982d559e7a7fa203f6f02b4daff4b2aa3e109995a0",
+    "license": "LicenseRef-NULLIFY-Attribution-1.0",
+    "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+    "type": "additive product upgrade"
+  },
+  "archive_bytes": 50485,
+  "prior_archive_sha256": "b3a2ece946cb5189bcc78f84090b4e1180a88eecbfa664b77c0582f41eb9cdce",
+  "independent_review": {
+    "decision": "PASS",
+    "candidate_sha256": "560cf351987e91508a7650982d559e7a7fa203f6f02b4daff4b2aa3e109995a0",
+    "tests": 25,
+    "manifest_entries": 48,
+    "workflows": 6,
+    "workbook_report_sha256": "c21e62f7a52d73622f3f1fbdf8d8e9f1bdcdafabbbe39cb802d6e6022feba61d",
+    "deterministic_repack": true,
+    "exact_native_replay": true,
+    "malformed_input_rejection": true,
+    "license_verified": true,
+    "prior_grant_preserved": true
+  },
+  "scope": "Fictional two-tank volume accounting for numerical education, not a physical reserve, water treatment, water safety or operational qualification."
+}
