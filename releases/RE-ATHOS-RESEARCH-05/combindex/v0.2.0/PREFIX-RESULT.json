@@ -1,0 +1,11 @@
+{
+  "prefix": [
+    0,
+    2
+  ],
+  "prefix_count": 1,
+  "schema": "athos.combindex-prefix.v1",
+  "start_rank": 4,
+  "stop_rank": 5,
+  "total_count": 16
+}

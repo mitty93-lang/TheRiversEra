@@ -1,0 +1,11 @@
+test_bad (test_combindex.Checks.test_bad) ... ok
+test_bounds (test_combindex.Checks.test_bounds) ... ok
+test_cli (test_combindex.Checks.test_cli) ... ok
+test_example (test_combindex.Checks.test_example) ... ok
+test_large_round_trip (test_combindex.Checks.test_large_round_trip) ... ok
+test_oracle (test_combindex.Checks.test_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.052s
+
+OK

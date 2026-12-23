@@ -1,0 +1,27 @@
+test_bad (test_combindex.Checks.test_bad) ... ok
+test_bounds (test_combindex.Checks.test_bounds) ... ok
+test_cli (test_combindex.Checks.test_cli) ... ok
+test_example (test_combindex.Checks.test_example) ... ok
+test_large_round_trip (test_combindex.Checks.test_large_round_trip) ... ok
+test_oracle (test_combindex.Checks.test_oracle) ... ok
+test_complete_workbook (test_combindex_workbook.Test.test_complete_workbook) ... ok
+test_invalid_query (test_combindex_workbook.Test.test_invalid_query) ... ok
+test_conflict (test_conditioned_index.Test.test_conflict) ... ok
+test_filtered_independent (test_conditioned_index.Test.test_filtered_independent) ... ok
+test_large (test_conditioned_index.Test.test_large) ... ok
+test_filtered_reference (test_interval_index.Tests.test_filtered_reference) ... ok
+test_large (test_interval_index.Tests.test_large) ... ok
+test_exhaustive (test_prefix_index.Test.test_exhaustive) ... ok
+test_invalid (test_prefix_index.Test.test_invalid) ... ok
+test_large_partition (test_prefix_index.Test.test_large_partition) ... ok
+test_exact_filtered_lexicographic (test_quota_index.Tests.test_exact_filtered_lexicographic) ... ok
+test_large_and_invalid (test_quota_index.Tests.test_large_and_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 5.222s
+
+OK
+Exact independently enumerated conditioned rank round trips: 1272 infeasible scenarios: 693
+Independent filtered interval cases: 8176 infeasible: 3346
+Independent exact prefix ranges: 188410 empty: 151614
+Independent filtered lexicographic subsets: 21845

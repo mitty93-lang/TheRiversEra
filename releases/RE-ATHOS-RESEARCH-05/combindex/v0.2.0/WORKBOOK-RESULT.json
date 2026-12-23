@@ -1,0 +1,94 @@
+{
+  "input_sha256": "40eff6db7f88493241dcb8a100e4d534051c7d34e90328ef8bc57d90481d4a5a",
+  "results": [
+    {
+      "id": "unconstrained",
+      "operation": "unconstrained",
+      "result": {
+        "count": 10,
+        "k": 3,
+        "n": 5,
+        "rank": 6,
+        "subset": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "exact-quota",
+      "operation": "exact-quota",
+      "result": {
+        "count": 12,
+        "quotas": [
+          1,
+          1,
+          1
+        ],
+        "rank": 5,
+        "schema": "athos.combindex-quota.v1",
+        "subset": [
+          1,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "id": "interval-quota",
+      "operation": "interval-quota",
+      "result": {
+        "count": 21,
+        "rank": 5,
+        "realized_counts": [
+          1,
+          0,
+          2
+        ],
+        "schema": "athos.combindex-interval.v1",
+        "subset": [
+          0,
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "id": "prefix-interval",
+      "operation": "prefix-interval",
+      "result": {
+        "prefix": [
+          0,
+          2
+        ],
+        "prefix_count": 1,
+        "schema": "athos.combindex-prefix.v1",
+        "start_rank": 4,
+        "stop_rank": 5,
+        "total_count": 16
+      }
+    },
+    {
+      "id": "conditioned",
+      "operation": "conditioned",
+      "result": {
+        "count": 7,
+        "rank": 3,
+        "realized_counts": [
+          1,
+          1,
+          1
+        ],
+        "schema": "athos.combindex-conditioned.v1",
+        "subset": [
+          2,
+          3,
+          7
+        ]
+      }
+    }
+  ],
+  "schema": "athos.combindex.workbook.v1",
+  "scope": "finite exact educational subset counting and ranking"
+}

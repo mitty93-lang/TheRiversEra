@@ -1,0 +1,15 @@
+{
+  "count": 7,
+  "rank": 3,
+  "realized_counts": [
+    1,
+    1,
+    1
+  ],
+  "schema": "athos.combindex-conditioned.v1",
+  "subset": [
+    2,
+    3,
+    7
+  ]
+}

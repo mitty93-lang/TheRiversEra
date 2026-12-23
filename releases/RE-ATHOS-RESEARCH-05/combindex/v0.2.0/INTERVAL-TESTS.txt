@@ -1,0 +1,17 @@
+test_bad (test_combindex.Checks.test_bad) ... ok
+test_bounds (test_combindex.Checks.test_bounds) ... ok
+test_cli (test_combindex.Checks.test_cli) ... ok
+test_example (test_combindex.Checks.test_example) ... ok
+test_large_round_trip (test_combindex.Checks.test_large_round_trip) ... ok
+test_oracle (test_combindex.Checks.test_oracle) ... ok
+test_filtered_reference (test_interval_index.Tests.test_filtered_reference) ... ok
+test_large (test_interval_index.Tests.test_large) ... ok
+test_exact_filtered_lexicographic (test_quota_index.Tests.test_exact_filtered_lexicographic) ... ok
+test_large_and_invalid (test_quota_index.Tests.test_large_and_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.299s
+
+OK
+Independent filtered interval cases: 8176 infeasible: 3346
+Independent filtered lexicographic subsets: 21845
