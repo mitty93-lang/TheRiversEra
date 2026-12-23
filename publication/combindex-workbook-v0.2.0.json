@@ -1,0 +1,43 @@
+{
+  "schema": "rivers-era.release-receipt.v1",
+  "scheduled_for": "2026-12-23T23:40:07Z",
+  "base_commit": "1eac97a4269c9755ebd3dabe3ac3c11057fb6b55",
+  "artifact_commit": "fc54a1251832890846a7e0321ea0dc1a85d33369",
+  "release": {
+    "project_id": "RE-ATHOS-RESEARCH-05",
+    "name": "ATHOS CombIndex Workbook",
+    "version": "0.2.0",
+    "source": "releases/RE-ATHOS-RESEARCH-05/combindex/v0.2.0",
+    "archive": "releases/RE-ATHOS-RESEARCH-05/combindex/ATHOS-CombIndex-Workbook-v0.2.0.zip",
+    "project_page": "projects/athosresearch05/README.md",
+    "version_page": "releases/RE-ATHOS-RESEARCH-05/combindex/v0.2.0/README.md",
+    "evidence": "Complete five-operation exact finite subset rank/unrank workbook; independently reviewed 18 tests, exact native replay and deterministic archive.",
+    "tests": 18,
+    "artifact_commit": "fc54a1251832890846a7e0321ea0dc1a85d33369",
+    "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc54a1251832890846a7e0321ea0dc1a85d33369/releases/RE-ATHOS-RESEARCH-05/combindex/ATHOS-CombIndex-Workbook-v0.2.0.zip",
+    "sha256": "adba4ecc950ef2a884bf2ddbfc1c3d122ecdb578a59ef4fb7dd2c18110715bef",
+    "license": "LicenseRef-NULLIFY-Attribution-1.0",
+    "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+    "prior_version": "releases/RE-ATHOS-RESEARCH-05/v0.1.0/combindex.zip",
+    "type": "additive product upgrade"
+  },
+  "archive_bytes": 28382,
+  "prior_archive_sha256": "4209acd7c04b2a553a061727894279cc694306dc322306a50ed591de44e8de8e",
+  "independent_review": {
+    "decision": "PASS",
+    "candidate_sha256": "adba4ecc950ef2a884bf2ddbfc1c3d122ecdb578a59ef4fb7dd2c18110715bef",
+    "tests": 18,
+    "manifest_entries": 40,
+    "operations": 5,
+    "exact_report_sha256": "bf285af82080493508393b28c70be39e7e34c5722592bedfc9cc78ac96424550",
+    "deterministic_rebuild": true,
+    "prior_grant_preserved": true,
+    "license_verified": true,
+    "conditioned_roundtrips": 1272,
+    "infeasible_conditions": 693,
+    "interval_cases": 8176,
+    "prefix_ranges": 188410,
+    "quota_comparisons": 21845
+  },
+  "scope": "educational finite combinatorial counting and ranking; not a cryptanalytic or operational system"
+}

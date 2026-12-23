@@ -7857,6 +7857,24 @@
       "license": "LicenseRef-NULLIFY-Attribution-1.0",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-05",
+      "name": "ATHOS CombIndex Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-05/combindex/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-05/combindex/ATHOS-CombIndex-Workbook-v0.2.0.zip",
+      "project_page": "projects/athosresearch05/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-05/combindex/v0.2.0/README.md",
+      "evidence": "Complete five-operation exact finite subset rank/unrank workbook; independently reviewed 18 tests, exact native replay and deterministic archive.",
+      "tests": 18,
+      "artifact_commit": "fc54a1251832890846a7e0321ea0dc1a85d33369",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc54a1251832890846a7e0321ea0dc1a85d33369/releases/RE-ATHOS-RESEARCH-05/combindex/ATHOS-CombIndex-Workbook-v0.2.0.zip",
+      "sha256": "adba4ecc950ef2a884bf2ddbfc1c3d122ecdb578a59ef4fb7dd2c18110715bef",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-05/v0.1.0/combindex.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
