@@ -1,0 +1,90 @@
+{
+  "first_cycle_within_tolerance": 5,
+  "periodic": {
+    "capacity_wh": "540",
+    "classification": "unique",
+    "days": 2,
+    "map": {
+      "offset_wh": "828/5",
+      "output_max_wh": "1548/5",
+      "output_min_wh": "180",
+      "slope": "54/125"
+    },
+    "periodic_initial_wh": [
+      "20700/71",
+      "20700/71"
+    ],
+    "schema": "heatbuffer.retention-cycle.v1",
+    "scope": "fictional passive thermal accounting only"
+  },
+  "schema": "heatbuffer.retention-startup.v1",
+  "scope": "fictional passive thermal accounting only",
+  "steady_balances": [
+    {
+      "accepted_wh": "420",
+      "delivered_wh": "192",
+      "initial_wh": "20700/71",
+      "retention_loss_wh": "228",
+      "spilled_wh": "180",
+      "unmet_wh": "108"
+    }
+  ],
+  "tested_cycles": 10,
+  "trace": [
+    {
+      "cycle": 0,
+      "distance_to_periodic_set_wh": "13600/71",
+      "stock_wh": "100"
+    },
+    {
+      "cycle": 1,
+      "distance_to_periodic_set_wh": "29376/355",
+      "stock_wh": "1044/5"
+    },
+    {
+      "cycle": 2,
+      "distance_to_periodic_set_wh": "1586304/44375",
+      "stock_wh": "159876/625"
+    },
+    {
+      "cycle": 3,
+      "distance_to_periodic_set_wh": "85660416/5546875",
+      "stock_wh": "21570804/78125"
+    },
+    {
+      "cycle": 4,
+      "distance_to_periodic_set_wh": "4625662464/693359375",
+      "stock_wh": "2782010916/9765625"
+    },
+    {
+      "cycle": 5,
+      "distance_to_periodic_set_wh": "249785773056/86669921875",
+      "stock_wh": "352377026964/1220703125"
+    },
+    {
+      "cycle": 6,
+      "distance_to_periodic_set_wh": "13488431745024/10833740234375",
+      "stock_wh": "44296914143556/152587890625"
+    },
+    {
+      "cycle": 7,
+      "distance_to_periodic_set_wh": "728375314231296/1354217529296875",
+      "stock_wh": "5550602699689524/19073486328125"
+    },
+    {
+      "cycle": 8,
+      "distance_to_periodic_set_wh": "39332266968489984/169277191162109375",
+      "stock_wh": "694553712775421796/2384185791015625"
+    },
+    {
+      "cycle": 9,
+      "distance_to_periodic_set_wh": "2123942416298459136/21159648895263671875",
+      "stock_wh": "86858546363896214484/298023223876953125"
+    },
+    {
+      "cycle": 10,
+      "distance_to_periodic_set_wh": "114692890480116793344/2644956111907958984375",
+      "stock_wh": "10859442237903325269636/37252902984619140625"
+    }
+  ]
+}

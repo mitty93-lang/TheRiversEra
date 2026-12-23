@@ -1,0 +1,21 @@
+test_independent_hand_paths (test_heat_retention.Test.test_independent_hand_paths) ... ok
+test_legacy_identity (test_heat_retention.Test.test_legacy_identity) ... ok
+test_cli (test_heat_sequence.SequenceTest.test_cli) ... ok
+test_independent_paths (test_heat_sequence.SequenceTest.test_independent_paths) ... ok
+test_invalid (test_heat_sequence.SequenceTest.test_invalid) ... ok
+test_single_day_identity (test_heat_sequence.SequenceTest.test_single_day_identity) ... ok
+test_cli_matches_example (test_heatbuffer.HeatBufferTests.test_cli_matches_example) ... ok
+test_every_interval_conserves_energy (test_heatbuffer.HeatBufferTests.test_every_interval_conserves_energy) ... ok
+test_example_capacity_and_saturation (test_heatbuffer.HeatBufferTests.test_example_capacity_and_saturation) ... ok
+test_initial_capacity_edge_and_idle (test_heatbuffer.HeatBufferTests.test_initial_capacity_edge_and_idle) ... ok
+test_malformed_schedule (test_heatbuffer.HeatBufferTests.test_malformed_schedule) ... ok
+test_phase_plateau_and_inverse (test_heatbuffer.HeatBufferTests.test_phase_plateau_and_inverse) ... ok
+test_reject_invalid_material (test_heatbuffer.HeatBufferTests.test_reject_invalid_material) ... ok
+test_zero_latent (test_heatbuffer.HeatBufferTests.test_zero_latent) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.698s
+
+OK
+Independent hand recurrence paths: 252
+Independent two-day paths: 2052

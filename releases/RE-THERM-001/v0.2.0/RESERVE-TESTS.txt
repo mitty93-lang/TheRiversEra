@@ -1,0 +1,13 @@
+test_exact_threshold (test_heat_reserve.Test.test_exact_threshold) ... ok
+test_multi_day (test_heat_reserve.Test.test_multi_day) ... ok
+test_sampled_independent_forward (test_heat_reserve.Test.test_sampled_independent_forward) ... ok
+test_exact_contraction (test_heat_startup.StartupTest.test_exact_contraction) ... ok
+test_neutral_and_horizon (test_heat_startup.StartupTest.test_neutral_and_horizon) ... ok
+test_reference_cycle_trajectory (test_heat_startup.StartupTest.test_reference_cycle_trajectory) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.650s
+
+OK
+Independent forward service cases: 4104
+Independent startup state comparisons: 4860

@@ -1,0 +1,25 @@
+{
+  "common_initial_wh": "360",
+  "minimum_capacity_wh": "480",
+  "minimum_mass_kg": "80/9",
+  "scenarios": [
+    {
+      "minimum_capacity_wh": "480",
+      "minimum_initial_wh": "360",
+      "name": "normal",
+      "reason": null,
+      "status": "feasible"
+    },
+    {
+      "minimum_capacity_wh": "240",
+      "minimum_initial_wh": "240",
+      "name": "low-supply",
+      "reason": null,
+      "status": "feasible"
+    }
+  ],
+  "schema": "heatbuffer.capacity-threshold.v1",
+  "scope": "fictional passive thermal accounting only; fixed supplied rates and retention",
+  "specific_capacity_wh_per_kg": "54",
+  "status": "feasible"
+}

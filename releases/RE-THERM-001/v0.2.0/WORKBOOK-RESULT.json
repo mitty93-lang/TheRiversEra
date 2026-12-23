@@ -1,0 +1,441 @@
+{
+  "input_sha256": "ac9062f91212519964ed4d5b09799854cd940272a7e91a2fb4a94546b5698366",
+  "results": [
+    {
+      "id": "ideal-day",
+      "operation": "ideal-day",
+      "result": {
+        "accepted_charge_wh": 540.0,
+        "balance_residual_wh": 0.0,
+        "capacity_components_wh": {
+          "latent": 500.0,
+          "liquid_sensible": 20.0,
+          "solid_sensible": 20.0
+        },
+        "capacity_wh": 540.0,
+        "delivered_wh": 540.0,
+        "final_state": {
+          "liquid_fraction": 0.0,
+          "temperature_c": 20.0
+        },
+        "final_wh": 0.0,
+        "initial_state": {
+          "liquid_fraction": 0.0,
+          "temperature_c": 20.0
+        },
+        "initial_wh": 0.0,
+        "spill_wh": 180.0,
+        "steps": [
+          {
+            "accepted_charge_wh": 0.0,
+            "delivered_wh": 0.0,
+            "end_minute": 360,
+            "end_wh": 0.0,
+            "liquid_fraction": 0.0,
+            "net_w": 0.0,
+            "requested_wh": 0.0,
+            "spill_wh": 0.0,
+            "start_minute": 0,
+            "temperature_c": 20.0,
+            "unmet_wh": 0.0
+          },
+          {
+            "accepted_charge_wh": 540.0,
+            "delivered_wh": 0.0,
+            "end_minute": 720,
+            "end_wh": 540.0,
+            "liquid_fraction": 1.0,
+            "net_w": 120.0,
+            "requested_wh": 720.0,
+            "spill_wh": 180.0,
+            "start_minute": 360,
+            "temperature_c": 28.0,
+            "unmet_wh": 0.0
+          },
+          {
+            "accepted_charge_wh": 0.0,
+            "delivered_wh": 540.0,
+            "end_minute": 1080,
+            "end_wh": 0.0,
+            "liquid_fraction": 0.0,
+            "net_w": -100.0,
+            "requested_wh": -600.0,
+            "spill_wh": 0.0,
+            "start_minute": 720,
+            "temperature_c": 20.0,
+            "unmet_wh": 60.0
+          },
+          {
+            "accepted_charge_wh": 0.0,
+            "delivered_wh": 0.0,
+            "end_minute": 1440,
+            "end_wh": 0.0,
+            "liquid_fraction": 0.0,
+            "net_w": 0.0,
+            "requested_wh": 0.0,
+            "spill_wh": 0.0,
+            "start_minute": 1080,
+            "temperature_c": 20.0,
+            "unmet_wh": 0.0
+          }
+        ],
+        "unmet_wh": 60.0
+      }
+    },
+    {
+      "id": "retention-rate",
+      "operation": "retention-rate",
+      "result": {
+        "accepted_wh": "240",
+        "capacity_wh": "540",
+        "delivered_wh": "96",
+        "final_wh": "168",
+        "intervals": [
+          {
+            "accepted_wh": "240",
+            "delivered_wh": "0",
+            "end_minute": 720,
+            "remaining_wh": "330",
+            "retention_loss_wh": "10"
+          },
+          {
+            "accepted_wh": "0",
+            "delivered_wh": "96",
+            "end_minute": 1440,
+            "remaining_wh": "168",
+            "retention_loss_wh": "66"
+          }
+        ],
+        "retention_loss_wh": "76",
+        "schema": "heatbuffer.retention-rate.v1",
+        "scope": "fictional thermal energy bookkeeping, not equipment qualification",
+        "spilled_wh": "120",
+        "unmet_wh": "24"
+      }
+    },
+    {
+      "id": "multi-day",
+      "operation": "multi-day",
+      "result": {
+        "accepted_wh": "420",
+        "capacity_wh": "540",
+        "days": [
+          {
+            "accepted_wh": "240",
+            "day": 1,
+            "delivered_wh": "96",
+            "final_wh": "168",
+            "initial_wh": "100",
+            "retention_loss_wh": "76",
+            "spilled_wh": "120",
+            "unmet_wh": "24"
+          },
+          {
+            "accepted_wh": "180",
+            "day": 2,
+            "delivered_wh": "96",
+            "final_wh": "1044/5",
+            "initial_wh": "168",
+            "retention_loss_wh": "216/5",
+            "spilled_wh": "60",
+            "unmet_wh": "84"
+          }
+        ],
+        "delivered_wh": "192",
+        "final_wh": "1044/5",
+        "initial_wh": "100",
+        "retention_loss_wh": "596/5",
+        "schema": "heatbuffer.retention-sequence.v1",
+        "scope": "fictional passive thermal accounting; not equipment qualification",
+        "spilled_wh": "180",
+        "unmet_wh": "108"
+      }
+    },
+    {
+      "id": "periodic-state",
+      "operation": "periodic-state",
+      "result": {
+        "capacity_wh": "540",
+        "classification": "unique",
+        "days": 2,
+        "map": {
+          "offset_wh": "828/5",
+          "output_max_wh": "1548/5",
+          "output_min_wh": "180",
+          "slope": "54/125"
+        },
+        "periodic_initial_wh": [
+          "20700/71",
+          "20700/71"
+        ],
+        "schema": "heatbuffer.retention-cycle.v1",
+        "scope": "fictional passive thermal accounting only"
+      }
+    },
+    {
+      "id": "startup",
+      "operation": "startup",
+      "result": {
+        "first_cycle_within_tolerance": 5,
+        "periodic": {
+          "capacity_wh": "540",
+          "classification": "unique",
+          "days": 2,
+          "map": {
+            "offset_wh": "828/5",
+            "output_max_wh": "1548/5",
+            "output_min_wh": "180",
+            "slope": "54/125"
+          },
+          "periodic_initial_wh": [
+            "20700/71",
+            "20700/71"
+          ],
+          "schema": "heatbuffer.retention-cycle.v1",
+          "scope": "fictional passive thermal accounting only"
+        },
+        "schema": "heatbuffer.retention-startup.v1",
+        "scope": "fictional passive thermal accounting only",
+        "steady_balances": [
+          {
+            "accepted_wh": "420",
+            "delivered_wh": "192",
+            "initial_wh": "20700/71",
+            "retention_loss_wh": "228",
+            "spilled_wh": "180",
+            "unmet_wh": "108"
+          }
+        ],
+        "tested_cycles": 10,
+        "trace": [
+          {
+            "cycle": 0,
+            "distance_to_periodic_set_wh": "13600/71",
+            "stock_wh": "100"
+          },
+          {
+            "cycle": 1,
+            "distance_to_periodic_set_wh": "29376/355",
+            "stock_wh": "1044/5"
+          },
+          {
+            "cycle": 2,
+            "distance_to_periodic_set_wh": "1586304/44375",
+            "stock_wh": "159876/625"
+          },
+          {
+            "cycle": 3,
+            "distance_to_periodic_set_wh": "85660416/5546875",
+            "stock_wh": "21570804/78125"
+          },
+          {
+            "cycle": 4,
+            "distance_to_periodic_set_wh": "4625662464/693359375",
+            "stock_wh": "2782010916/9765625"
+          },
+          {
+            "cycle": 5,
+            "distance_to_periodic_set_wh": "249785773056/86669921875",
+            "stock_wh": "352377026964/1220703125"
+          },
+          {
+            "cycle": 6,
+            "distance_to_periodic_set_wh": "13488431745024/10833740234375",
+            "stock_wh": "44296914143556/152587890625"
+          },
+          {
+            "cycle": 7,
+            "distance_to_periodic_set_wh": "728375314231296/1354217529296875",
+            "stock_wh": "5550602699689524/19073486328125"
+          },
+          {
+            "cycle": 8,
+            "distance_to_periodic_set_wh": "39332266968489984/169277191162109375",
+            "stock_wh": "694553712775421796/2384185791015625"
+          },
+          {
+            "cycle": 9,
+            "distance_to_periodic_set_wh": "2123942416298459136/21159648895263671875",
+            "stock_wh": "86858546363896214484/298023223876953125"
+          },
+          {
+            "cycle": 10,
+            "distance_to_periodic_set_wh": "114692890480116793344/2644956111907958984375",
+            "stock_wh": "10859442237903325269636/37252902984619140625"
+          }
+        ]
+      }
+    },
+    {
+      "id": "finite-reserve",
+      "operation": "finite-reserve",
+      "result": {
+        "capacity_wh": "540",
+        "minimum_initial_wh": "200",
+        "required_stocks": [
+          {
+            "day": 1,
+            "interval": 1,
+            "minimum_end_wh": "300",
+            "minimum_start_wh": "200"
+          },
+          {
+            "day": 1,
+            "interval": 2,
+            "minimum_end_wh": "60",
+            "minimum_start_wh": "300"
+          }
+        ],
+        "schema": "heatbuffer.finite-reserve.v1",
+        "scope": "fictional passive thermal accounting only",
+        "status": "feasible",
+        "terminal_reserve_wh": "60",
+        "threshold_final_wh": "60",
+        "threshold_unmet_wh": "0"
+      }
+    },
+    {
+      "id": "sampled-capacity",
+      "operation": "sampled-capacity",
+      "result": {
+        "candidates": [
+          {
+            "capacity_wh": "108",
+            "common_minimum_initial_wh": null,
+            "mass_kg": "2",
+            "scenarios": [
+              {
+                "minimum_initial_wh": null,
+                "name": "normal",
+                "reason": "stock-capacity",
+                "status": "infeasible"
+              },
+              {
+                "minimum_initial_wh": null,
+                "name": "low-supply",
+                "reason": "stock-capacity",
+                "status": "infeasible"
+              }
+            ],
+            "status": "infeasible"
+          },
+          {
+            "capacity_wh": "216",
+            "common_minimum_initial_wh": null,
+            "mass_kg": "4",
+            "scenarios": [
+              {
+                "minimum_initial_wh": null,
+                "name": "normal",
+                "reason": "stock-capacity",
+                "status": "infeasible"
+              },
+              {
+                "minimum_initial_wh": null,
+                "name": "low-supply",
+                "reason": "stock-capacity",
+                "status": "infeasible"
+              }
+            ],
+            "status": "infeasible"
+          },
+          {
+            "capacity_wh": "324",
+            "common_minimum_initial_wh": null,
+            "mass_kg": "6",
+            "scenarios": [
+              {
+                "minimum_initial_wh": null,
+                "name": "normal",
+                "reason": "stock-capacity",
+                "status": "infeasible"
+              },
+              {
+                "minimum_initial_wh": "240",
+                "name": "low-supply",
+                "reason": null,
+                "status": "feasible"
+              }
+            ],
+            "status": "infeasible"
+          },
+          {
+            "capacity_wh": "432",
+            "common_minimum_initial_wh": null,
+            "mass_kg": "8",
+            "scenarios": [
+              {
+                "minimum_initial_wh": null,
+                "name": "normal",
+                "reason": "stock-capacity",
+                "status": "infeasible"
+              },
+              {
+                "minimum_initial_wh": "240",
+                "name": "low-supply",
+                "reason": null,
+                "status": "feasible"
+              }
+            ],
+            "status": "infeasible"
+          },
+          {
+            "capacity_wh": "540",
+            "common_minimum_initial_wh": "360",
+            "mass_kg": "10",
+            "scenarios": [
+              {
+                "minimum_initial_wh": "360",
+                "name": "normal",
+                "reason": null,
+                "status": "feasible"
+              },
+              {
+                "minimum_initial_wh": "240",
+                "name": "low-supply",
+                "reason": null,
+                "status": "feasible"
+              }
+            ],
+            "status": "feasible"
+          }
+        ],
+        "minimum_sampled_initial_wh": "360",
+        "minimum_sampled_mass_kg": "10",
+        "schema": "heatbuffer.discrete-scenario-sizing.v1",
+        "scope": "fictional passive thermal accounting, sampled alternatives only"
+      }
+    },
+    {
+      "id": "continuous-capacity",
+      "operation": "continuous-capacity",
+      "result": {
+        "common_initial_wh": "360",
+        "minimum_capacity_wh": "480",
+        "minimum_mass_kg": "80/9",
+        "scenarios": [
+          {
+            "minimum_capacity_wh": "480",
+            "minimum_initial_wh": "360",
+            "name": "normal",
+            "reason": null,
+            "status": "feasible"
+          },
+          {
+            "minimum_capacity_wh": "240",
+            "minimum_initial_wh": "240",
+            "name": "low-supply",
+            "reason": null,
+            "status": "feasible"
+          }
+        ],
+        "schema": "heatbuffer.capacity-threshold.v1",
+        "scope": "fictional passive thermal accounting only; fixed supplied rates and retention",
+        "specific_capacity_wh_per_kg": "54",
+        "status": "feasible"
+      }
+    }
+  ],
+  "schema": "heatbuffer.workbook.v1",
+  "scope": "idealized educational thermal-energy accounting, not an installation or equipment qualification"
+}

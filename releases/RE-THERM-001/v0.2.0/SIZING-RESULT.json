@@ -1,0 +1,108 @@
+{
+  "candidates": [
+    {
+      "capacity_wh": "108",
+      "common_minimum_initial_wh": null,
+      "mass_kg": "2",
+      "scenarios": [
+        {
+          "minimum_initial_wh": null,
+          "name": "normal",
+          "reason": "stock-capacity",
+          "status": "infeasible"
+        },
+        {
+          "minimum_initial_wh": null,
+          "name": "low-supply",
+          "reason": "stock-capacity",
+          "status": "infeasible"
+        }
+      ],
+      "status": "infeasible"
+    },
+    {
+      "capacity_wh": "216",
+      "common_minimum_initial_wh": null,
+      "mass_kg": "4",
+      "scenarios": [
+        {
+          "minimum_initial_wh": null,
+          "name": "normal",
+          "reason": "stock-capacity",
+          "status": "infeasible"
+        },
+        {
+          "minimum_initial_wh": null,
+          "name": "low-supply",
+          "reason": "stock-capacity",
+          "status": "infeasible"
+        }
+      ],
+      "status": "infeasible"
+    },
+    {
+      "capacity_wh": "324",
+      "common_minimum_initial_wh": null,
+      "mass_kg": "6",
+      "scenarios": [
+        {
+          "minimum_initial_wh": null,
+          "name": "normal",
+          "reason": "stock-capacity",
+          "status": "infeasible"
+        },
+        {
+          "minimum_initial_wh": "240",
+          "name": "low-supply",
+          "reason": null,
+          "status": "feasible"
+        }
+      ],
+      "status": "infeasible"
+    },
+    {
+      "capacity_wh": "432",
+      "common_minimum_initial_wh": null,
+      "mass_kg": "8",
+      "scenarios": [
+        {
+          "minimum_initial_wh": null,
+          "name": "normal",
+          "reason": "stock-capacity",
+          "status": "infeasible"
+        },
+        {
+          "minimum_initial_wh": "240",
+          "name": "low-supply",
+          "reason": null,
+          "status": "feasible"
+        }
+      ],
+      "status": "infeasible"
+    },
+    {
+      "capacity_wh": "540",
+      "common_minimum_initial_wh": "360",
+      "mass_kg": "10",
+      "scenarios": [
+        {
+          "minimum_initial_wh": "360",
+          "name": "normal",
+          "reason": null,
+          "status": "feasible"
+        },
+        {
+          "minimum_initial_wh": "240",
+          "name": "low-supply",
+          "reason": null,
+          "status": "feasible"
+        }
+      ],
+      "status": "feasible"
+    }
+  ],
+  "minimum_sampled_initial_wh": "360",
+  "minimum_sampled_mass_kg": "10",
+  "schema": "heatbuffer.discrete-scenario-sizing.v1",
+  "scope": "fictional passive thermal accounting, sampled alternatives only"
+}

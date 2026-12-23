@@ -1,0 +1,12 @@
+test_multiple_service_profiles (test_heat_sizing.Test.test_multiple_service_profiles) ... ok
+test_rate_impossible (test_heat_sizing.Test.test_rate_impossible) ... ok
+test_exact_threshold (test_heat_reserve.Test.test_exact_threshold) ... ok
+test_multi_day (test_heat_reserve.Test.test_multi_day) ... ok
+test_sampled_independent_forward (test_heat_reserve.Test.test_sampled_independent_forward) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.676s
+
+OK
+Independent scenario-stock points: 15624
+Independent forward service cases: 4104

@@ -1,0 +1,12 @@
+test_capacity_grid (test_heat_capacity.Test.test_capacity_grid) ... ok
+test_known_exact (test_heat_capacity.Test.test_known_exact) ... ok
+test_zero_retention_impossible (test_heat_capacity.Test.test_zero_retention_impossible) ... ok
+test_multiple_service_profiles (test_heat_sizing.Test.test_multiple_service_profiles) ... ok
+test_rate_impossible (test_heat_sizing.Test.test_rate_impossible) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.518s
+
+OK
+Independent capacity candidate comparisons: 240
+Independent scenario-stock points: 15624

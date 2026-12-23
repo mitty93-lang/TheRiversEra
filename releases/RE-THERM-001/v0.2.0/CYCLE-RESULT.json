@@ -1,0 +1,17 @@
+{
+  "capacity_wh": "540",
+  "classification": "unique",
+  "days": 2,
+  "map": {
+    "offset_wh": "828/5",
+    "output_max_wh": "1548/5",
+    "output_min_wh": "180",
+    "slope": "54/125"
+  },
+  "periodic_initial_wh": [
+    "20700/71",
+    "20700/71"
+  ],
+  "schema": "heatbuffer.retention-cycle.v1",
+  "scope": "fictional passive thermal accounting only"
+}

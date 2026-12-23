@@ -1,0 +1,46 @@
+{
+  "material": {
+    "mass_kg": 10,
+    "min_c": 20,
+    "transition_c": 24,
+    "max_c": 28,
+    "solid_cp_j_kg_k": 1800,
+    "liquid_cp_j_kg_k": 1800,
+    "latent_j_kg": 180000
+  },
+  "initial_wh": 100,
+  "days": [
+    [
+      {
+        "minutes": 720,
+        "net_w": 30,
+        "retention": 0.9,
+        "charge_limit_w": 20,
+        "delivery_limit_w": 20
+      },
+      {
+        "minutes": 720,
+        "net_w": -10,
+        "retention": 0.8,
+        "charge_limit_w": 20,
+        "delivery_limit_w": 8
+      }
+    ],
+    [
+      {
+        "minutes": 720,
+        "net_w": -15,
+        "retention": 0.8,
+        "charge_limit_w": 20,
+        "delivery_limit_w": 8
+      },
+      {
+        "minutes": 720,
+        "net_w": 20,
+        "retention": 0.75,
+        "charge_limit_w": 15,
+        "delivery_limit_w": 20
+      }
+    ]
+  ]
+}

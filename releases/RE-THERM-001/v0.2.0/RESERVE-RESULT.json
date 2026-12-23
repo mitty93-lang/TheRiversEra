@@ -1,0 +1,24 @@
+{
+  "capacity_wh": "540",
+  "minimum_initial_wh": "200",
+  "required_stocks": [
+    {
+      "day": 1,
+      "interval": 1,
+      "minimum_end_wh": "300",
+      "minimum_start_wh": "200"
+    },
+    {
+      "day": 1,
+      "interval": 2,
+      "minimum_end_wh": "60",
+      "minimum_start_wh": "300"
+    }
+  ],
+  "schema": "heatbuffer.finite-reserve.v1",
+  "scope": "fictional passive thermal accounting only",
+  "status": "feasible",
+  "terminal_reserve_wh": "60",
+  "threshold_final_wh": "60",
+  "threshold_unmet_wh": "0"
+}

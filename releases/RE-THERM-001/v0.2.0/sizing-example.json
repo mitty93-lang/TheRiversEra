@@ -1,0 +1,64 @@
+{
+  "material": {
+    "mass_kg": 10,
+    "min_c": 20,
+    "transition_c": 24,
+    "max_c": 28,
+    "solid_cp_j_kg_k": 1800,
+    "liquid_cp_j_kg_k": 1800,
+    "latent_j_kg": 180000
+  },
+  "mass_candidates_kg": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "scenarios": [
+    {
+      "name": "normal",
+      "days": [
+        [
+          {
+            "minutes": 720,
+            "net_w": 10,
+            "retention": 1,
+            "charge_limit_w": 30,
+            "delivery_limit_w": 30
+          },
+          {
+            "minutes": 720,
+            "net_w": -15,
+            "retention": 0.5,
+            "charge_limit_w": 30,
+            "delivery_limit_w": 30
+          }
+        ]
+      ],
+      "terminal_reserve_wh": 60
+    },
+    {
+      "name": "low-supply",
+      "days": [
+        [
+          {
+            "minutes": 720,
+            "net_w": 0,
+            "retention": 0.5,
+            "charge_limit_w": 30,
+            "delivery_limit_w": 30
+          },
+          {
+            "minutes": 720,
+            "net_w": -5,
+            "retention": 1,
+            "charge_limit_w": 30,
+            "delivery_limit_w": 30
+          }
+        ]
+      ],
+      "terminal_reserve_wh": 60
+    }
+  ]
+}

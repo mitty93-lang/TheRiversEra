@@ -1,0 +1,27 @@
+{
+  "accepted_wh": "240",
+  "capacity_wh": "540",
+  "delivered_wh": "96",
+  "final_wh": "168",
+  "intervals": [
+    {
+      "accepted_wh": "240",
+      "delivered_wh": "0",
+      "end_minute": 720,
+      "remaining_wh": "330",
+      "retention_loss_wh": "10"
+    },
+    {
+      "accepted_wh": "0",
+      "delivered_wh": "96",
+      "end_minute": 1440,
+      "remaining_wh": "168",
+      "retention_loss_wh": "66"
+    }
+  ],
+  "retention_loss_wh": "76",
+  "schema": "heatbuffer.retention-rate.v1",
+  "scope": "fictional thermal energy bookkeeping, not equipment qualification",
+  "spilled_wh": "120",
+  "unmet_wh": "24"
+}
