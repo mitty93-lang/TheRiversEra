@@ -1,8 +1,11 @@
 # The Rivers Era
 
+**Latest release:** [ATHOS PlanarSheet Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-03/planarsheet/v0.2.0/README.md) One exact geometry workbook runs 18 native operations, including area, moments, holes, affine transforms and region comparison. Independently reviewed, 58 tests passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a17054620af41936fb0fec925ccaa5ca2013bb57/releases/RE-ATHOS-RESEARCH-03/planarsheet/ATHOS-PlanarSheet-Workbook-v0.2.0.zip).
+
+
 [Public failure ledger](FAILURE-LEDGER.md)
 
-**Latest release:** [OrbitEscrowLossJoint v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/v0.1.0/README.md) Size the smallest paired transfer and receiving increase needed to meet an exact probability target for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip).
+**Previous release:** [OrbitEscrowLossJoint v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/v0.1.0/README.md) Size the smallest paired transfer and receiving increase needed to meet an exact probability target for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossTopUp v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOPUP-001/v0.1.0/README.md) Size the smallest transfer-only or receiving-only capacity increase needed to meet an exact probability target for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSTOPUP-001/OrbitEscrowLossTopUp-v0.1.0.zip).
 

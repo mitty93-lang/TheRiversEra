@@ -7822,6 +7822,24 @@
       "sha256": "06dcb354eb66d00e331be62a0f12a82875eb2097bd1c6fec749065043a71944c",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e81cab6fd281bb0408707d70d734150e01dcdb9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINT-001/OrbitEscrowLossJoint-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-03",
+      "name": "ATHOS PlanarSheet Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-03/planarsheet/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-03/planarsheet/ATHOS-PlanarSheet-Workbook-v0.2.0.zip",
+      "project_page": "projects/athosresearch03/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-03/planarsheet/v0.2.0/README.md",
+      "evidence": "Integrated exact planar geometry workbook with 18 native operations. Independent clean extraction: 58 tests, exact replay, deterministic archive, malformed-input rejection.",
+      "tests": 58,
+      "artifact_commit": "a17054620af41936fb0fec925ccaa5ca2013bb57",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a17054620af41936fb0fec925ccaa5ca2013bb57/releases/RE-ATHOS-RESEARCH-03/planarsheet/ATHOS-PlanarSheet-Workbook-v0.2.0.zip",
+      "sha256": "a70def89a59221278b20b6c581c1abf6ab40387b050fcc0ba4ec70c44810a269",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/planarsheet.zip",
+      "type": "additive product upgrade"
     }
   ]
 }

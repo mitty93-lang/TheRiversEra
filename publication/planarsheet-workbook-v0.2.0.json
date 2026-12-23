@@ -1,0 +1,39 @@
+{
+  "schema": "rivers-era.release-receipt.v1",
+  "scheduled_for": "2026-12-23T23:10:07Z",
+  "base_commit": "d7a57afc4b5de0b8d712f78685fb1f7d9ce8149f",
+  "artifact_commit": "a17054620af41936fb0fec925ccaa5ca2013bb57",
+  "release": {
+    "project_id": "RE-ATHOS-RESEARCH-03",
+    "name": "ATHOS PlanarSheet Workbook",
+    "version": "0.2.0",
+    "source": "releases/RE-ATHOS-RESEARCH-03/planarsheet/v0.2.0",
+    "archive": "releases/RE-ATHOS-RESEARCH-03/planarsheet/ATHOS-PlanarSheet-Workbook-v0.2.0.zip",
+    "project_page": "projects/athosresearch03/README.md",
+    "version_page": "releases/RE-ATHOS-RESEARCH-03/planarsheet/v0.2.0/README.md",
+    "evidence": "Integrated exact planar geometry workbook with 18 native operations. Independent clean extraction: 58 tests, exact replay, deterministic archive, malformed-input rejection.",
+    "tests": 58,
+    "artifact_commit": "a17054620af41936fb0fec925ccaa5ca2013bb57",
+    "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a17054620af41936fb0fec925ccaa5ca2013bb57/releases/RE-ATHOS-RESEARCH-03/planarsheet/ATHOS-PlanarSheet-Workbook-v0.2.0.zip",
+    "sha256": "a70def89a59221278b20b6c581c1abf6ab40387b050fcc0ba4ec70c44810a269",
+    "license": "LicenseRef-NULLIFY-Attribution-1.0",
+    "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+    "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/planarsheet.zip",
+    "type": "additive product upgrade"
+  },
+  "archive_bytes": 79517,
+  "prior_archive_sha256": "85dcebf3c7320ab66371816d3db1ba7ef2e64117a0993aa4319ef31ed26385b8",
+  "independent_review": {
+    "decision": "PASS",
+    "candidate_sha256": "a70def89a59221278b20b6c581c1abf6ab40387b050fcc0ba4ec70c44810a269",
+    "tests": 58,
+    "manifest_entries": 114,
+    "operations": 18,
+    "exact_replay": true,
+    "deterministic_repack": true,
+    "malformed_input_rejection": true,
+    "license_verified": true,
+    "legacy_grant_retained": true
+  },
+  "scope": "pure planar geometry mathematics; additive original PlanarSheet version"
+}
