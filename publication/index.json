@@ -7875,6 +7875,23 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-05/v0.1.0/combindex.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-THERM-001",
+      "name": "HeatBuffer Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-THERM-001/v0.2.0",
+      "archive": "releases/RE-THERM-001/HeatBuffer-Workbook-v0.2.0.zip",
+      "project_page": "projects/heatbuffer/README.md",
+      "version_page": "releases/RE-THERM-001/v0.2.0/README.md",
+      "evidence": "Eight native idealized thermal-energy accounting workflows, exact native replay and independent mathematical reference comparisons; 31 tests passed.",
+      "tests": 31,
+      "artifact_commit": "70b5c5caba4887a944d5b331b4cc958a2b11cfd8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/70b5c5caba4887a944d5b331b4cc958a2b11cfd8/releases/RE-THERM-001/HeatBuffer-Workbook-v0.2.0.zip",
+      "sha256": "187dce67f57f0fad5408e9df3c03afaff86886ca39c3c007930f13f36aa4cbca",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "additive product upgrade"
     }
   ]
 }
