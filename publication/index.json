@@ -8245,6 +8245,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-04/v0.1.0/boundcheck.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-SPACE-STORAGE-001",
+      "name": "EclipseBuffer Classroom Cycle Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-SPACE-STORAGE-001/v0.2.0",
+      "archive": "releases/RE-SPACE-STORAGE-001/EclipseBuffer-Classroom-Cycle-Workbook-v0.2.0.zip",
+      "project_page": "projects/eclipsebuffer/README.md",
+      "version_page": "releases/RE-SPACE-STORAGE-001/v0.2.0/README.md",
+      "evidence": "Standalone educational symbolic token ledger, exact fractional credit/debit prefix arithmetic, inclusive bound flags distinct from return-to-start, declared finite cases, static HTML and JSON/CSV export, byte-exact replay. Four native tests including 2,187 closed-form quarter-token cases and 243 additional independent three-turn symbolic cases; 12 manifest pins, deterministic rebuild and literal README example verified. Conceptual lineage only; no predecessor executable or optimizer included.",
+      "tests": 4,
+      "artifact_commit": "ad47e3240baa582327d421ee84361f32276328b8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ad47e3240baa582327d421ee84361f32276328b8/releases/RE-SPACE-STORAGE-001/EclipseBuffer-Classroom-Cycle-Workbook-v0.2.0.zip",
+      "sha256": "aeb6c7505749adb9fc1f5471632186902d3e4c4580a299085202e4cf59e0f1a6",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip",
+      "type": "standalone abstract classroom edition; conceptual lineage"
     }
   ]
 }

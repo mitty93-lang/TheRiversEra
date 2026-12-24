@@ -1,0 +1,33 @@
+{
+  "project_id": "RE-SPACE-STORAGE-001",
+  "name": "EclipseBuffer Classroom Cycle Workbook",
+  "version": "0.2.0",
+  "source": "releases/RE-SPACE-STORAGE-001/v0.2.0",
+  "archive": "releases/RE-SPACE-STORAGE-001/EclipseBuffer-Classroom-Cycle-Workbook-v0.2.0.zip",
+  "project_page": "projects/eclipsebuffer/README.md",
+  "version_page": "releases/RE-SPACE-STORAGE-001/v0.2.0/README.md",
+  "evidence": "Standalone educational symbolic token ledger, exact fractional credit/debit prefix arithmetic, inclusive bound flags distinct from return-to-start, declared finite cases, static HTML and JSON/CSV export, byte-exact replay. Four native tests including 2,187 closed-form quarter-token cases and 243 additional independent three-turn symbolic cases; 12 manifest pins, deterministic rebuild and literal README example verified. Conceptual lineage only; no predecessor executable or optimizer included.",
+  "tests": 4,
+  "artifact_commit": "ad47e3240baa582327d421ee84361f32276328b8",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ad47e3240baa582327d421ee84361f32276328b8/releases/RE-SPACE-STORAGE-001/EclipseBuffer-Classroom-Cycle-Workbook-v0.2.0.zip",
+  "sha256": "aeb6c7505749adb9fc1f5471632186902d3e4c4580a299085202e4cf59e0f1a6",
+  "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "prior_version": "releases/RE-SPACE-STORAGE-001/EclipseBuffer-v0.1.0.zip",
+  "type": "standalone abstract classroom edition; conceptual lineage",
+  "base_commit": "c26d9c8a1dcc30ee69191260cde1a1ead776c77b",
+  "zip_bytes": 13617,
+  "embedded_checksums": 12,
+  "prior_artifact_sha256": "fc913f377ed0e41eed7a2ac17f7585de0a3e39027e3624ad76bebfdc705c4f8c",
+  "prior_artifact_blob": "24c48abdc66f44feb1a005534e8df8e1d9b125a2",
+  "packaged_symbolic_cases": 2187,
+  "independent_three_turn_cases": 243,
+  "isolated_acceptance": {
+    "result": "Four fictional cases, inclusive prefix bounds and return-to-start distinguished; literal README minimal worksheet returned exact demonstrated prefix values 1 and 0. Fresh four-test extraction, exact report/export/verify, deterministic source rebuild.",
+    "output_sha256": {
+      "example-study.zip": "f795f5eed3cd612549240a25ce67852fe85209e797bca1a456e72f90f404cd47",
+      "mini-study.zip": "08384a3ea94d45ae2370bedbd0a41a1864d382d0f74627fc63718f27f2c21f6c"
+    },
+    "scope": "Standalone fictional dimensionless symbolic arithmetic, no original executable code, optimizer, predecessor ZIP, physical quantities or real hardware/flight calculations."
+  }
+}
