@@ -7892,6 +7892,24 @@
       "license": "LicenseRef-NULLIFY-Attribution-1.0",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001",
+      "name": "ATHOS UrnPosterior Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001/urnposterior/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001/urnposterior/ATHOS-UrnPosterior-Workbook-v0.2.0.zip",
+      "project_page": "projects/athosresearch/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001/urnposterior/v0.2.0/README.md",
+      "evidence": "Ten integrated finite educational exact probability workflows, impossible-event handling and independent labeled enumeration; 28 tests passed.",
+      "tests": 28,
+      "artifact_commit": "d9031b9c123e2a796ee57f31c52bfeda4172e89f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d9031b9c123e2a796ee57f31c52bfeda4172e89f/releases/RE-ATHOS-RESEARCH-001/urnposterior/ATHOS-UrnPosterior-Workbook-v0.2.0.zip",
+      "sha256": "e9c32bee16d90498d1b993dffb9981c990a144f11b97010351afa6d802dc65ec",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-001/v0.1.0/urnposterior.zip",
+      "type": "additive product upgrade"
     }
   ]
 }

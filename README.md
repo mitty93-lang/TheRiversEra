@@ -1,6 +1,9 @@
 # The Rivers Era
 
-**Latest release:** [HeatBuffer Workbook v0.2.0](releases/RE-THERM-001/v0.2.0/README.md) Complete educational thermal-energy accounting application with eight integrated numerical workflows, 31 independent tests and exact reproducible output. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/70b5c5caba4887a944d5b331b4cc958a2b11cfd8/releases/RE-THERM-001/HeatBuffer-Workbook-v0.2.0.zip).
+**Latest release:** [ATHOS UrnPosterior Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-001/urnposterior/v0.2.0/README.md) Complete exact educational finite probability application with ten integrated operations, 28 independent tests, impossible-event handling and reproducible output. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d9031b9c123e2a796ee57f31c52bfeda4172e89f/releases/RE-ATHOS-RESEARCH-001/urnposterior/ATHOS-UrnPosterior-Workbook-v0.2.0.zip).
+
+
+**Previous release:** [HeatBuffer Workbook v0.2.0](releases/RE-THERM-001/v0.2.0/README.md) Complete educational thermal-energy accounting application with eight integrated numerical workflows, 31 independent tests and exact reproducible output. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/70b5c5caba4887a944d5b331b4cc958a2b11cfd8/releases/RE-THERM-001/HeatBuffer-Workbook-v0.2.0.zip).
 
 
 **Previous release:** [ATHOS CombIndex Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-05/combindex/v0.2.0/README.md) Complete exact combinatorial mathematics workbook with five native operations, including constrained subset counts, rank/unrank and prefix ranges. Independently reviewed, 18 tests passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fc54a1251832890846a7e0321ea0dc1a85d33369/releases/RE-ATHOS-RESEARCH-05/combindex/ATHOS-CombIndex-Workbook-v0.2.0.zip).

@@ -1,0 +1,41 @@
+{
+  "schema": "rivers-era.release-receipt.v1",
+  "scheduled_for": "2026-12-24T00:10:07Z",
+  "base_commit": "31330dcc6973d1b2ffa74b6fd2e7b5bcbda2613f",
+  "artifact_commit": "d9031b9c123e2a796ee57f31c52bfeda4172e89f",
+  "release": {
+    "project_id": "RE-ATHOS-RESEARCH-001",
+    "name": "ATHOS UrnPosterior Workbook",
+    "version": "0.2.0",
+    "source": "releases/RE-ATHOS-RESEARCH-001/urnposterior/v0.2.0",
+    "archive": "releases/RE-ATHOS-RESEARCH-001/urnposterior/ATHOS-UrnPosterior-Workbook-v0.2.0.zip",
+    "project_page": "projects/athosresearch/README.md",
+    "version_page": "releases/RE-ATHOS-RESEARCH-001/urnposterior/v0.2.0/README.md",
+    "evidence": "Ten integrated finite educational exact probability workflows, impossible-event handling and independent labeled enumeration; 28 tests passed.",
+    "tests": 28,
+    "artifact_commit": "d9031b9c123e2a796ee57f31c52bfeda4172e89f",
+    "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d9031b9c123e2a796ee57f31c52bfeda4172e89f/releases/RE-ATHOS-RESEARCH-001/urnposterior/ATHOS-UrnPosterior-Workbook-v0.2.0.zip",
+    "sha256": "e9c32bee16d90498d1b993dffb9981c990a144f11b97010351afa6d802dc65ec",
+    "license": "LicenseRef-NULLIFY-Attribution-1.0",
+    "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+    "prior_version": "releases/RE-ATHOS-RESEARCH-001/v0.1.0/urnposterior.zip",
+    "type": "additive product upgrade"
+  },
+  "archive_bytes": 57486,
+  "prior_archive_sha256": "41fe6176ecff65242a95b2afc1454fa2613289382517ea1d2be3471bf51e7e45",
+  "independent_review": {
+    "decision": "PASS",
+    "candidate_sha256": "e9c32bee16d90498d1b993dffb9981c990a144f11b97010351afa6d802dc65ec",
+    "tests": 28,
+    "manifest_entries": 63,
+    "workflows": 10,
+    "report_sha256": "6c9b4e5bed1d604e826fc9cfebc991322e5a23677d507320ac36ae9dc01307da",
+    "deterministic_repack": true,
+    "exact_native_replay": true,
+    "impossible_event_hold": true,
+    "malformed_input_rejection": true,
+    "license_verified": true,
+    "prior_grant_preserved": true
+  },
+  "scope": "Exact finite classroom urn probability mathematics; no wagering, targeting or physical application."
+}
