@@ -8281,6 +8281,25 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ACCESS-004/ChartTeller-v0.1.0.zip",
       "type": "standalone fictional educational chart revision comparison"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-03-SPANPROOF",
+      "parent_project_id": "RE-ATHOS-RESEARCH-03",
+      "name": "ATHOS SpanProof Interval-Set Workshop",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-03-SPANPROOF/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-03-SPANPROOF/ATHOS-SpanProof-Interval-Set-Workshop-v0.2.0.zip",
+      "project_page": "projects/spanproof/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-03-SPANPROOF/v0.2.0/README.md",
+      "evidence": "Complete educational abstract rational number-line interval workshop: coverage and overlap, common partition and depth-pair categories, union/intersection/symmetric difference, JSON/CSV/static HTML, exact reproducible evidence archive. Twelve native tests, 576 built-in rational references and 1,000 separately independently enumerated rational midpoint comparisons, strict UTF-8 and malformed-input rejection, 21 manifest hashes.",
+      "tests": 12,
+      "artifact_commit": "c5fb3074de6687217b8151111d30b2f4d5c2d6fd",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c5fb3074de6687217b8151111d30b2f4d5c2d6fd/releases/RE-ATHOS-RESEARCH-03-SPANPROOF/ATHOS-SpanProof-Interval-Set-Workshop-v0.2.0.zip",
+      "sha256": "4eaba3060ace8033d8d775f12faf5beed1f4714bbdf145b2570acd891819f68c",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/spanproof.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
