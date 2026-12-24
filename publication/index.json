@@ -8170,6 +8170,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-Studio-v0.2.0.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ARCHIVE-EPUB-001",
+      "name": "FolioLinks Review Studio",
+      "version": "0.2.0",
+      "source": "releases/RE-ARCHIVE-EPUB-001/v0.2.0",
+      "archive": "releases/RE-ARCHIVE-EPUB-001/FolioLinks-Review-Studio-v0.2.0.zip",
+      "project_page": "projects/foliolinks/README.md",
+      "version_page": "releases/RE-ARCHIVE-EPUB-001/v0.2.0/README.md",
+      "evidence": "Complete local metadata-only EPUB structural review with exact native source replay, numbered version graph, positional comparison, explicit occurrence marks, committed inventory pin, deterministic review packets and independent original-source verification. Integrated CLI and loopback HTTP test plus three unchanged native tests passed; five injected persistent corruption cases across five operations held; 17 manifest pins and byte-identical rebuild verified.",
+      "tests": 4,
+      "artifact_commit": "6c7af2d0f197b167932e6ac2dd3c1c5af2730876",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c7af2d0f197b167932e6ac2dd3c1c5af2730876/releases/RE-ARCHIVE-EPUB-001/FolioLinks-Review-Studio-v0.2.0.zip",
+      "sha256": "89b37c4dcb34357c84d7159338073db833cf0955c48dce9f80410bf8ecfe7765",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ARCHIVE-EPUB-001/FolioLinks-v0.1.0.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
