@@ -1,0 +1,124 @@
+{
+  "polynomial_studies": [
+    {
+      "convergence": {
+        "linear": {
+          "comparisons": [
+            {
+              "coarse_error": "13/160",
+              "coarse_step": "1/2",
+              "finer_error": "53/2560",
+              "finer_step": "1/4",
+              "order_estimate": 1.97251926,
+              "status": "matches_order"
+            },
+            {
+              "coarse_error": "53/2560",
+              "coarse_step": "1/4",
+              "finer_error": "213/40960",
+              "finer_step": "1/8",
+              "order_estimate": 1.99321083,
+              "status": "matches_order"
+            }
+          ],
+          "expected_order": 2,
+          "status": "pass"
+        },
+        "mixed": {
+          "comparisons": [
+            {
+              "coarse_error": "1/120",
+              "coarse_step": "1/2",
+              "finer_error": "1/1920",
+              "finer_step": "1/4",
+              "order_estimate": 4.0,
+              "status": "matches_order"
+            },
+            {
+              "coarse_error": "1/1920",
+              "coarse_step": "1/4",
+              "finer_error": "1/30720",
+              "finer_step": "1/8",
+              "order_estimate": 4.0,
+              "status": "matches_order"
+            }
+          ],
+          "expected_order": 4,
+          "status": "pass"
+        }
+      },
+      "levels": [
+        {
+          "h": "1/2",
+          "linear": "9/32",
+          "linear_error": "13/160",
+          "mixed": "5/24",
+          "mixed_error": "1/120",
+          "panels": 2
+        },
+        {
+          "h": "1/4",
+          "linear": "113/512",
+          "linear_error": "53/2560",
+          "mixed": "77/384",
+          "mixed_error": "1/1920",
+          "panels": 4
+        },
+        {
+          "h": "1/8",
+          "linear": "1681/8192",
+          "linear_error": "213/40960",
+          "mixed": "1229/6144",
+          "mixed_error": "1/30720",
+          "panels": 8
+        }
+      ],
+      "reference": "1/5"
+    }
+  ],
+  "refinement": [
+    {
+      "comparisons": [
+        {
+          "coarse_error": "1",
+          "coarse_step": "1",
+          "finer_error": "1/4",
+          "finer_step": "1/2",
+          "order_estimate": 2.0,
+          "status": "matches_order"
+        },
+        {
+          "coarse_error": "1/4",
+          "coarse_step": "1/2",
+          "finer_error": "1/16",
+          "finer_step": "1/4",
+          "order_estimate": 2.0,
+          "status": "matches_order"
+        }
+      ],
+      "expected_order": 2,
+      "status": "pass"
+    }
+  ],
+  "sampled": [
+    {
+      "difference": "-3/2",
+      "linear_area": "23",
+      "mixed_area": "43/2",
+      "panels": [
+        {
+          "area": "9",
+          "from": "0",
+          "method": "quadratic",
+          "to": "3"
+        },
+        {
+          "area": "25/2",
+          "from": "3",
+          "method": "linear_tail",
+          "to": "4"
+        }
+      ]
+    }
+  ]
+}

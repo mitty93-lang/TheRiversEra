@@ -1,0 +1,48 @@
+EXPECTED.json: OK
+LICENSE: OK
+NOTICE: OK
+README.md: OK
+area.py: OK
+example.json: OK
+test_area.py: OK
+test_actual_cli (test_area.Tests.test_actual_cli) ... ok
+test_bad_input (test_area.Tests.test_bad_input) ... ok
+test_linear_tail (test_area.Tests.test_linear_tail) ... ok
+test_polynomial_exactness (test_area.Tests.test_polynomial_exactness) ... ok
+test_rational_translation (test_area.Tests.test_rational_translation) ... ok
+test_uniform_simpson_rule (test_area.Tests.test_uniform_simpson_rule) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.074s
+
+OK
+EXPECTED.json: OK
+LICENSE: OK
+NOTICE: OK
+README.md: OK
+example.json: OK
+refineorder.py: OK
+test_refineorder.py: OK
+test_cli (test_refineorder.Refinement.test_cli) ... ok
+test_exact_finer (test_refineorder.Refinement.test_exact_finer) ... ok
+test_independent_cubic_centered_derivative (test_refineorder.Refinement.test_independent_cubic_centered_derivative) ... ok
+test_invalid_floating_input (test_refineorder.Refinement.test_invalid_floating_input) ... ok
+test_reversed_h (test_refineorder.Refinement.test_reversed_h) ... ok
+test_wrong_order (test_refineorder.Refinement.test_wrong_order) ... ok
+test_zero_then_nonzero (test_refineorder.Refinement.test_zero_then_nonzero) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.041s
+
+OK
+test_bad_panels (test_workbook.Workbook.test_bad_panels) ... ok
+test_cli (test_workbook.Workbook.test_cli) ... ok
+test_empty (test_workbook.Workbook.test_empty) ... ok
+test_exact_cubic (test_workbook.Workbook.test_exact_cubic) ... ok
+test_invalid_study (test_workbook.Workbook.test_invalid_study) ... ok
+test_quartic_closed_form (test_workbook.Workbook.test_quartic_closed_form) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.065s
+
+OK
