@@ -1,0 +1,18 @@
+{
+  "product":"ReviewDesk Studio Handoff",
+  "catalogue_id":"RE-ACCESS-REVIEWDESK-001",
+  "version":"0.3.0",
+  "base_commit":"f610bdd3a7f00b2d97f05adf77d0e3dfa41ce0cf",
+  "upstream_release":"ReviewDesk Studio v0.2.0",
+  "new_native_tests_passed":16,
+  "new_native_tests_total":16,
+  "prior_native_tests_passed":3,
+  "prior_native_tests_total":3,
+  "exact_reference_cases":81,
+  "demo_package_bytes":689,
+  "demo_package_sha256":"1a897d9401ae8fea3c8b1bf0be338c20d2bc974a29cbcd655796a87ad98b812b",
+  "demo_source_revisions":[1,0],
+  "demo_recipient_revisions":[0,0],
+  "demo_text_outcomes":["identical","identical"],
+  "scope":"Source-complete local text-only handoff and recipient workspace; fictional text, ordinary terminal controls, no external transfer, human experiment, assistive hardware or clinical qualification."
+}
