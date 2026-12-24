@@ -1039,3 +1039,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [TableTrail Studio v0.1.0](releases/RE-ACCESS-TABLETRAIL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a45459910d91617d677818f89699d50098b2ec18/releases/RE-ACCESS-TABLETRAIL-001/TableTrail-Studio-v0.1.0.zip) · SHA-256 98360a82225e71f8e1126201eb0cf2b4d41704c9cf5dc8660ff15c227b66924f.
 
 - [ATHOS InterpProof Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-INTERPPROOF/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc13134e967e897c98004af077d2c051528aaae5/releases/RE-ATHOS-RESEARCH-001-INTERPPROOF/ATHOS-InterpProof-Studio-v0.1.0.zip) · SHA-256 63d49690d3bf71c16e940f18a3760578c81d647dba0120f2dd938f3f7dec19c7.
+
+- [Chronology Studio v0.1.0](releases/RE-ARCHIVE-CHRONOLOGY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be19303bff8f5f7af03e77f4f9214f973f8ba605/releases/RE-ARCHIVE-CHRONOLOGY-001/Chronology-Studio-v0.1.0.zip) · SHA-256 88494b6b35e1bc2b31499163b508aef7ac7d6c1d0e3bca93f36c95981437aa01.

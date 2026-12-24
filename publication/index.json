@@ -8576,6 +8576,41 @@
         "example_report_sha256": "f6a3c0b4e792627010586a462dceb689bbb71ccb01d4e3f1ed93a6f0fd5df7ff",
         "scope": "Abstract fictional rational classroom polynomial relationships only."
       }
+    },
+    {
+      "project_id": "RE-ARCHIVE-CHRONOLOGY-001",
+      "parent_project_id": "RE-ARCHIVE-DATE-001",
+      "related_project_ids": [
+        "RE-ARCHIVE-READINGCOPY-001"
+      ],
+      "name": "Chronology Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-CHRONOLOGY-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-CHRONOLOGY-001/Chronology-Studio-v0.1.0.zip",
+      "project_page": "projects/chronology/README.md",
+      "version_page": "releases/RE-ARCHIVE-CHRONOLOGY-001/v0.1.0/README.md",
+      "evidence": "Fictional booklet collection calendar-precision classroom worksheet: year/month/day bounds, possible and required pairwise relations, concrete date witnesses, explicit editorial statements and conservative reading layers. Five native tests, 256 ordered pairs, 1,646,089 packaged literal assignments and 36,609 additional independent assignments passed.",
+      "tests": 5,
+      "artifact_commit": "be19303bff8f5f7af03e77f4f9214f973f8ba605",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be19303bff8f5f7af03e77f4f9214f973f8ba605/releases/RE-ARCHIVE-CHRONOLOGY-001/Chronology-Studio-v0.1.0.zip",
+      "sha256": "88494b6b35e1bc2b31499163b508aef7ac7d6c1d0e3bca93f36c95981437aa01",
+      "archive_bytes": 59035,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "fictional educational archival date-precision workflow",
+      "verification": {
+        "independent": "PASS",
+        "manifest_pins": 16,
+        "crc_entries": 17,
+        "packaged_ordered_pairs": 256,
+        "packaged_literal_assignments": 1646089,
+        "additional_pairs": 28,
+        "additional_claims": 60,
+        "additional_literal_assignments": 36609,
+        "deterministic_rebuild": true,
+        "example_report_sha256": "9452e7f8b734481d4d7056a9035ce1027d19803150ef7b70cf4f7cb80bfe7aa1",
+        "scope": "Invented classroom collection only; no actual identities, authorship, priority or legal inference."
+      }
     }
   ]
 }
