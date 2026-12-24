@@ -12,3 +12,7 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
 ## ReviewDesk Studio v0.2.0
 
 Multi-document local revision application with guided two-switch review, persistent histories and exact export. [Documentation](../../releases/RE-ACCESS-REVIEWDESK-001/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/90b123777bf3df0936023488177344dbb00d88c2/releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-Studio-v0.2.0.zip).
+
+## ReviewDesk Studio Handoff v0.3.0
+
+Deliberately selected current document snapshots can be packaged after exact content-bound review, verified offline, compared against a recipient's workspace or restored as a fresh editable workspace. Original Studio editing remains unchanged and local. [Documentation](../../releases/RE-ACCESS-REVIEWDESK-001/v0.3.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1fea0233030673bf8f82ec22d2003bc15728c69d/releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-Studio-Handoff-v0.3.0.zip) · [Release receipt](../../publication/reviewdesk-studio-handoff-v0.3.0.json).

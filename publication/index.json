@@ -8152,6 +8152,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-05/v0.1.0/radixwork.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ACCESS-REVIEWDESK-001",
+      "name": "ReviewDesk Studio Handoff",
+      "version": "0.3.0",
+      "source": "releases/RE-ACCESS-REVIEWDESK-001/v0.3.0",
+      "archive": "releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-Studio-Handoff-v0.3.0.zip",
+      "project_page": "projects/reviewdesk/README.md",
+      "version_page": "releases/RE-ACCESS-REVIEWDESK-001/v0.3.0/README.md",
+      "evidence": "Complete local multi-document handoff and recipient restore of deliberately selected current text snapshots, exact revision-bound preview, guided cancellation, deterministic package, recipient comparison and continuing original Studio editing. 19 native tests, 81 independent comparison vectors and 5 additional benign malformed-package controls; 26 manifest hashes and deterministic rebuild verified.",
+      "tests": 19,
+      "artifact_commit": "1fea0233030673bf8f82ec22d2003bc15728c69d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1fea0233030673bf8f82ec22d2003bc15728c69d/releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-Studio-Handoff-v0.3.0.zip",
+      "sha256": "7d9dbe8296c692312a3e75835d4ae8b2eebf3c839a945f95540c0e357768e0b2",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-Studio-v0.2.0.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
