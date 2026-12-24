@@ -7928,6 +7928,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-GRID-001/HomeGridReplay-v0.1.0.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-04",
+      "name": "ATHOS MatrixRelations Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-04/matrixrelations/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-04/matrixrelations/ATHOS-MatrixRelations-Workbook-v0.2.0.zip",
+      "project_page": "projects/athosresearch/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-04/matrixrelations/v0.2.0/README.md",
+      "evidence": "Complete bounded educational rational linear algebra workbook: rank, bases, row certificates, square inverse and multiple right-hand-side worksheets. 11 independent tests passed.",
+      "tests": 11,
+      "artifact_commit": "980bc9356d3a18f9fe18a94c4b7bf138ec906b8b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/980bc9356d3a18f9fe18a94c4b7bf138ec906b8b/releases/RE-ATHOS-RESEARCH-04/matrixrelations/ATHOS-MatrixRelations-Workbook-v0.2.0.zip",
+      "sha256": "f457b999023617bf206ea3cd974edd5815b86ac59657d35a1f4d052817a59879",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-04/v0.1.0/matrixrelations.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
