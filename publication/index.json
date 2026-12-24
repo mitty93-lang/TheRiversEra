@@ -8114,6 +8114,25 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-02/v0.1.0/gridsurvey.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-05-TRENDGUARD",
+      "parent_project_id": "RE-ATHOS-RESEARCH-05",
+      "name": "ATHOS TrendGuard Studio",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-05-TRENDGUARD/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-05-TRENDGUARD/ATHOS-TrendGuard-Studio-v0.2.0.zip",
+      "project_page": "projects/trendguard/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-05-TRENDGUARD/v0.2.0/README.md",
+      "evidence": "Complete local educational multiple-series CSV statistics study with exact least squares and median-slope fits, full observations/residuals, omission sensitivity, static SVG/HTML and JSON export, exact replay verification. Eleven native tests including 49 analytic reference lines; 18 manifest hashes.",
+      "tests": 11,
+      "artifact_commit": "3b6cdf7f54c446734f847b11e09233e0884fa3c4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3b6cdf7f54c446734f847b11e09233e0884fa3c4/releases/RE-ATHOS-RESEARCH-05-TRENDGUARD/ATHOS-TrendGuard-Studio-v0.2.0.zip",
+      "sha256": "8119b599190b32afe8e2a8d571a7d59bea9cfa145844d359cec63a71ba2d2ee6",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-05/v0.1.0/trendguard.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
