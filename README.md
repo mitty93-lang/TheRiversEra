@@ -1,6 +1,8 @@
 # The Rivers Era
 
-**Latest release:** [PauliShot Confidence Workbook v0.2.0](releases/RE-QUANTUM-SHOTS-001/v0.2.0/README.md) Complete educational synthetic count family confidence and exact pairwise model-fidelity comparison. 6 new and 3 original tests passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69a0ec9e08919c724ea0def7191a1248ad1ce0a7/releases/RE-QUANTUM-SHOTS-001/PauliShot-Confidence-Workbook-v0.2.0.zip).
+**Latest release:** [ATHOS ChainMark Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-05/chainmark/v0.2.0/README.md) Exact educational finite-state occupancy, transitions and first arrivals. Four integrated and six original tests independently passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1371cf0ff041c2a2682094505a9d9de64d121bca/releases/RE-ATHOS-RESEARCH-05/chainmark/ATHOS-ChainMark-Workbook-v0.2.0.zip).
+
+**Previous release:** [PauliShot Confidence Workbook v0.2.0](releases/RE-QUANTUM-SHOTS-001/v0.2.0/README.md) Complete educational synthetic count family confidence and exact pairwise model-fidelity comparison. 6 new and 3 original tests passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69a0ec9e08919c724ea0def7191a1248ad1ce0a7/releases/RE-QUANTUM-SHOTS-001/PauliShot-Confidence-Workbook-v0.2.0.zip).
 
 **Previous release:** [ATHOS Numerical Methods Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-04/numerical-methods/v0.2.0/README.md) Exact sampled quadrature and analytic polynomial refinement studies, with 6 integrated and 13 original component tests passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7e21a2a86eb9521727eada025b522c2a0a78fe1/releases/RE-ATHOS-RESEARCH-04/numerical-methods/ATHOS-Numerical-Methods-Workbook-v0.2.0.zip).
 
