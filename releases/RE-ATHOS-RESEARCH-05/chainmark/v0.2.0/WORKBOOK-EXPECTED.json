@@ -1,0 +1,80 @@
+{
+  "arrival_cdf": [
+    "0",
+    "1/4",
+    "7/16",
+    "37/64"
+  ],
+  "baseline": {
+    "rows_by_step": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "3/4",
+        "1/4"
+      ],
+      [
+        "11/16",
+        "5/16"
+      ],
+      [
+        "43/64",
+        "21/64"
+      ]
+    ],
+    "states": [
+      "ready",
+      "waiting"
+    ]
+  },
+  "conditional_mean_arrival_step": "67/37",
+  "expected_sampled_visits_including_start": [
+    "199/64",
+    "57/64"
+  ],
+  "expected_transition_counts": [
+    [
+      "117/64",
+      "39/64"
+    ],
+    [
+      "9/32",
+      "9/32"
+    ]
+  ],
+  "first_arrival_by_step": [
+    "0",
+    "1/4",
+    "3/16",
+    "9/64"
+  ],
+  "survival_by_step": [
+    "1",
+    "3/4",
+    "9/16",
+    "27/64"
+  ],
+  "targets": [
+    "waiting"
+  ],
+  "unarrived_state_mass_by_step": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "3/4",
+      "0"
+    ],
+    [
+      "9/16",
+      "0"
+    ],
+    [
+      "27/64",
+      "0"
+    ]
+  ]
+}

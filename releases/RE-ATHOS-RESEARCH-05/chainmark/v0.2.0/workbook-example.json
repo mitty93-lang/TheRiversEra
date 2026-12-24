@@ -1,0 +1,26 @@
+{
+  "chain": {
+    "states": [
+      "ready",
+      "waiting"
+    ],
+    "start": [
+      "1",
+      "0"
+    ],
+    "transition": [
+      [
+        "3/4",
+        "1/4"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "steps": 3
+  },
+  "targets": [
+    "waiting"
+  ]
+}
