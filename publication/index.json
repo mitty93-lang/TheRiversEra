@@ -8226,6 +8226,25 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/rankaudit.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-04-BOUNDCHECK",
+      "parent_project_id": "RE-ATHOS-RESEARCH-04",
+      "name": "ATHOS BoundCheck Interval Workshop",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-04-BOUNDCHECK/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-04-BOUNDCHECK/ATHOS-BoundCheck-Interval-Workshop-v0.2.0.zip",
+      "project_page": "projects/boundcheck/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-04-BOUNDCHECK/v0.2.0/README.md",
+      "evidence": "Complete local classroom abstract interval arithmetic with original rational enclosure, midpoint partition union covering full input domain, finite scalar sample ranges/witnesses, dependency overlaps, static SVG/HTML plus CSV/JSON exact replay. Ten native tests including 56 cases/4,536 samples and independent 25 multistep examples/12,100 rational step-sample comparisons with 200 witness checks; 18 manifest hashes and deterministic rebuild.",
+      "tests": 10,
+      "artifact_commit": "2bc3987340aa5db65984a2944c3e0b2a4305cfd1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2bc3987340aa5db65984a2944c3e0b2a4305cfd1/releases/RE-ATHOS-RESEARCH-04-BOUNDCHECK/ATHOS-BoundCheck-Interval-Workshop-v0.2.0.zip",
+      "sha256": "46e4fad36796a4c4578bef82c67ed47510f6b2662f8137f57f9af39f6d950bea",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-04/v0.1.0/boundcheck.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
