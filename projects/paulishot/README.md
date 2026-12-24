@@ -11,3 +11,7 @@ For m observed axes, each exact binomial tail inversion receives (1−confidence
 The [original Clopper–Pearson paper](https://doi.org/10.1093/biomet/26.4.404) describes exact binomial limits. The code includes unchanged PauliInverse, independently checks a closed-form cubic endpoint, and enumerates the complete joint sampling outcomes on 16 fixed configurations under an independent-trials design. The proof, rather than those finite test fixtures alone, establishes the stated coverage.
 
 Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. See LICENSE and NOTICE.
+
+## Current workbook v0.2.0
+
+[Documentation](../../releases/RE-QUANTUM-SHOTS-001/v0.2.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69a0ec9e08919c724ea0def7191a1248ad1ce0a7/releases/RE-QUANTUM-SHOTS-001/PauliShot-Confidence-Workbook-v0.2.0.zip). Extends the original single-study inference to simultaneously bounded, predeclared families of educational synthetic studies.

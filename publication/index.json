@@ -8021,6 +8021,24 @@
         "releases/RE-ATHOS-RESEARCH-04/v0.1.0/refineorder.zip"
       ],
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-QUANTUM-SHOTS-001",
+      "name": "PauliShot Confidence Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-QUANTUM-SHOTS-001/v0.2.0",
+      "archive": "releases/RE-QUANTUM-SHOTS-001/PauliShot-Confidence-Workbook-v0.2.0.zip",
+      "project_page": "projects/paulishot/README.md",
+      "version_page": "releases/RE-QUANTUM-SHOTS-001/v0.2.0/README.md",
+      "evidence": "Integrated synthetic classroom Pauli count family confidence and exact pairwise fidelity comparison, 6 new and 3 original tests independently passed; 512 joint outcome enumerations.",
+      "tests": 9,
+      "artifact_commit": "69a0ec9e08919c724ea0def7191a1248ad1ce0a7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69a0ec9e08919c724ea0def7191a1248ad1ce0a7/releases/RE-QUANTUM-SHOTS-001/PauliShot-Confidence-Workbook-v0.2.0.zip",
+      "sha256": "615d10c21d474c7a71f23ef406dd86753f156972d218e483c44e671073a844ac",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-QUANTUM-SHOTS-001/PauliShot-v0.1.0.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
