@@ -553,3 +553,6 @@ See [research and evidence](research-method.md) for the acceptance standard.
 - [EnsembleLens Studio v0.1.0](../releases/RE-QUANTUM-ENSEMBLELENS-001/v0.1.0/README.md) Pure abstract one-qubit classroom ensemble comparison, exact density/purity/axis probabilities and named component weights versus state equality. Five native tests, 1,540 paired ensemble cases, 9,240 probability comparisons, 15 additional exact pair checks.
 
 - [ATHOS BlockProfile Studio v0.1.0](../releases/RE-ATHOS-RESEARCH-001-BLOCKPROFILE/v0.1.0/README.md) Pure labeled tile grouping profile counts and profile-local lexicographic witness retrieval classroom exercise. Eight native tests, 511 allowed-size subsets, 228,292 grouped memberships and 168 additional independent witness requests.
+
+
+- [TextTable Studio v0.1.0](../releases/RE-ARCHIVE-TEXTTABLE-001/v0.1.0/README.md) Fictional classroom text-table authoring and verified UTF-8 CSV export, preserving literal permitted content, line endings, quotes and leading zeros. Nine integrated/original native tests, 1,000 reference cases and independent CLI verification; compatibility-prefix rejection and deterministic archive checks passed. No spreadsheet execution or real records.
