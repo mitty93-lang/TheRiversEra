@@ -8478,6 +8478,35 @@
         "independent_sample_comparisons": 576,
         "scope": "Offline abstract classroom dimensionless polynomial identities and integration."
       }
+    },
+    {
+      "project_id": "RE-ACCESS-READINGCHOICE-001",
+      "parent_project_id": "RE-ACCESS-001",
+      "name": "ReadingChoice Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-READINGCHOICE-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-READINGCHOICE-001/ReadingChoice-Studio-v0.1.0.zip",
+      "project_page": "projects/readingchoice/README.md",
+      "version_page": "releases/RE-ACCESS-READINGCHOICE-001/v0.1.0/README.md",
+      "evidence": "Offline two-switch fictional classroom reading and response workflow: read-only passages, editable selections, review, explicit approval, and digest-pinned draft recovery. Four native tests, 512 reachable states, 896 independent transitions, and additional real CLI save/resume/approval verified.",
+      "tests": 4,
+      "artifact_commit": "1bdc69b3121d893aa08187f559f090b2a5e83136",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bdc69b3121d893aa08187f559f090b2a5e83136/releases/RE-ACCESS-READINGCHOICE-001/ReadingChoice-Studio-v0.1.0.zip",
+      "sha256": "ccfdb23c97f94b8ee2c94c145efd0fb994022057b4551ed5063c3b5fcc9cd817",
+      "archive_bytes": 74238,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "offline educational explicit-input accessibility research",
+      "verification": {
+        "independent": "PASS",
+        "manifest_pins": 15,
+        "crc_entries": 16,
+        "reachable_states": 512,
+        "independent_transitions": 896,
+        "deterministic_rebuild": true,
+        "example_approved_sha256": "9c0b5c7cc6e2d5349c62954c70912386a7969c4f259a34a6d7a3a328464e43fb",
+        "scope": "Fictional lesson content, no learner data, no evaluation of learner ability, no hardware or screen-reader conformance qualification."
+      }
     }
   ]
 }
