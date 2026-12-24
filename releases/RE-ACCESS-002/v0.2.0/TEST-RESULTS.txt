@@ -1,0 +1,25 @@
+test_cli (test_review.Tests.test_cli) ... ok
+test_declaration_and_csv (test_review.Tests.test_declaration_and_csv) ... ok
+test_example (test_review.Tests.test_example) ... ok
+test_invalid (test_review.Tests.test_invalid) ... ok
+test_reference (test_review.Tests.test_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.533s
+
+OK
+test_alpha_matches_known_opaque_equivalent (test_contrastweave.Tests.test_alpha_matches_known_opaque_equivalent) ... ok
+test_boundary_rounding_not_compliance (test_contrastweave.Tests.test_boundary_rounding_not_compliance) ... ok
+test_cli_artifact_and_failure_gate (test_contrastweave.Tests.test_cli_artifact_and_failure_gate) ... ok
+test_cli_bad_json_has_no_report (test_contrastweave.Tests.test_cli_bad_json_has_no_report) ... ok
+test_invalid_manifests (test_contrastweave.Tests.test_invalid_manifests) ... ok
+test_same_pair_different_rules (test_contrastweave.Tests.test_same_pair_different_rules) ... ok
+test_srgb_branch (test_contrastweave.Tests.test_srgb_branch) ... ok
+test_themes_are_checked_independently (test_contrastweave.Tests.test_themes_are_checked_independently) ... ok
+test_transparent_surface_requires_explicit_canvas (test_contrastweave.Tests.test_transparent_surface_requires_explicit_canvas) ... ok
+test_w3c_extremes_and_symmetry (test_contrastweave.Tests.test_w3c_extremes_and_symmetry) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.182s
+
+OK
