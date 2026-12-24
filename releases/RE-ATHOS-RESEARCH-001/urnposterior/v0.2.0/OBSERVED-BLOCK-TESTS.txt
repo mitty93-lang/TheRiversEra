@@ -1,0 +1,17 @@
+test_interval_observation (test_block_observed.Tests.test_interval_observation) ... ok
+test_invalid (test_block_observed.Tests.test_invalid) ... ok
+test_exact_labeled_sequences (test_block_predictive.Tests.test_exact_labeled_sequences) ... ok
+test_invalid (test_block_predictive.Tests.test_invalid) ... ok
+test_full_posterior (test_observed_inventory.Tests.test_full_posterior) ... ok
+test_invalid (test_observed_inventory.Tests.test_invalid) ... ok
+test_exact_permutations (test_conditional_arrival.Tests.test_exact_permutations) ... ok
+test_invalid (test_conditional_arrival.Tests.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.466s
+
+OK
+Independent observed block cases: 144
+Independent labeled permutation predictive cases: 160
+Independent labeled-permutation posterior cases: 96
+Independent exact labeled-permutation cases: 200

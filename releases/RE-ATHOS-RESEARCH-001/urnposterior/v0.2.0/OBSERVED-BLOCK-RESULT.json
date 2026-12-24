@@ -1,0 +1,38 @@
+{
+  "combined_probability_given_prior": "2/9",
+  "conditional_block_probability": "20/27",
+  "next_draw": {
+    "first_target": "0",
+    "neither": "3/10",
+    "other_target": "1/5",
+    "unfilled": "1/2"
+  },
+  "remaining_inventory": [
+    {
+      "probability": "1/2",
+      "remaining_first": 0,
+      "remaining_neither": 0,
+      "remaining_other": 0,
+      "urn": "A"
+    },
+    {
+      "probability": "3/10",
+      "remaining_first": 0,
+      "remaining_neither": 1,
+      "remaining_other": 0,
+      "urn": "B"
+    },
+    {
+      "probability": "1/5",
+      "remaining_first": 0,
+      "remaining_neither": 0,
+      "remaining_other": 1,
+      "urn": "B"
+    }
+  ],
+  "source_posterior": {
+    "A": "1/2",
+    "B": "1/2"
+  },
+  "status": "ready"
+}

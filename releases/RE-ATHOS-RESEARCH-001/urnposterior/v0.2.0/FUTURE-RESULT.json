@@ -1,0 +1,106 @@
+{
+  "condition_probability": "3/10",
+  "covariance": "-4/243",
+  "distribution": [
+    {
+      "other_counts": [
+        0,
+        0
+      ],
+      "probability": "2/27",
+      "source_given_counts": {
+        "A": "0",
+        "B": "1"
+      },
+      "unfilled": [
+        0,
+        1
+      ]
+    },
+    {
+      "other_counts": [
+        0,
+        0
+      ],
+      "probability": "10/27",
+      "source_given_counts": {
+        "A": "1",
+        "B": "0"
+      },
+      "unfilled": [
+        0,
+        2
+      ]
+    },
+    {
+      "other_counts": [
+        0,
+        1
+      ],
+      "probability": "4/27",
+      "source_given_counts": {
+        "A": "0",
+        "B": "1"
+      },
+      "unfilled": [
+        0,
+        1
+      ]
+    },
+    {
+      "other_counts": [
+        1,
+        0
+      ],
+      "probability": "4/27",
+      "source_given_counts": {
+        "A": "0",
+        "B": "1"
+      },
+      "unfilled": [
+        0,
+        1
+      ]
+    },
+    {
+      "other_counts": [
+        1,
+        0
+      ],
+      "probability": "5/27",
+      "source_given_counts": {
+        "A": "1",
+        "B": "0"
+      },
+      "unfilled": [
+        0,
+        2
+      ]
+    },
+    {
+      "other_counts": [
+        1,
+        1
+      ],
+      "probability": "2/27",
+      "source_given_counts": {
+        "A": "0",
+        "B": "1"
+      },
+      "unfilled": [
+        0,
+        1
+      ]
+    }
+  ],
+  "expected_other_counts": [
+    "11/27",
+    "2/9"
+  ],
+  "future_draws": [
+    1,
+    2
+  ],
+  "probability_both_positive": "2/27",
+  "status": "ready"
+}

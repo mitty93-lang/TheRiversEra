@@ -1,0 +1,27 @@
+{
+  "posterior": {
+    "A": "9/10",
+    "B": "1/10"
+  },
+  "status": "ready",
+  "steps": [
+    {
+      "color": "red",
+      "evidence_probability": "1/2",
+      "posterior": {
+        "A": "3/4",
+        "B": "1/4"
+      },
+      "step": 1
+    },
+    {
+      "color": "red",
+      "evidence_probability": "5/8",
+      "posterior": {
+        "A": "9/10",
+        "B": "1/10"
+      },
+      "step": 2
+    }
+  ]
+}

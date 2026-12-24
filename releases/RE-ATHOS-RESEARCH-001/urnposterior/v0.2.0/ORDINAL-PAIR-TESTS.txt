@@ -1,0 +1,29 @@
+test_interval_observation (test_block_observed.Tests.test_interval_observation) ... ok
+test_invalid (test_block_observed.Tests.test_invalid) ... ok
+test_exact_labeled_sequences (test_block_predictive.Tests.test_exact_labeled_sequences) ... ok
+test_invalid (test_block_predictive.Tests.test_invalid) ... ok
+test_exact_permutations (test_conditional_arrival.Tests.test_exact_permutations) ... ok
+test_invalid (test_conditional_arrival.Tests.test_invalid) ... ok
+test_invalid (test_future_pair.Tests.test_invalid) ... ok
+test_joint_labelled_reference (test_future_pair.Tests.test_joint_labelled_reference) ... ok
+test_full_posterior (test_observed_inventory.Tests.test_full_posterior) ... ok
+test_invalid (test_observed_inventory.Tests.test_invalid) ... ok
+test_direct_permutations (test_ordinal_arrival.Test.test_direct_permutations) ... ok
+test_invalid (test_ordinal_arrival.Test.test_invalid) ... ok
+test_invalid (test_ordinal_pair.Test.test_invalid) ... ok
+test_labelled_oracle (test_ordinal_pair.Test.test_labelled_oracle) ... ok
+test_invalid (test_sequential_blocks.Tests.test_invalid) ... ok
+test_sequential_labeled (test_sequential_blocks.Tests.test_sequential_labeled) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.009s
+
+OK
+Independent observed block cases: 144
+Independent labeled permutation predictive cases: 160
+Independent exact labeled-permutation cases: 200
+Independent exact future-pair cases: 128
+Independent labeled-permutation posterior cases: 96
+Exact labelled ordinal-arrival cases: 120
+Independent exact joint ordinal cases: 120
+Independent sequential block cases: 162

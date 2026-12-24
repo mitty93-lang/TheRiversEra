@@ -1,0 +1,42 @@
+test_invalid (test_arrival_pair.Tests.test_invalid) ... ok
+test_joint_labeled_permutation_mixture (test_arrival_pair.Tests.test_joint_labeled_permutation_mixture) ... ok
+test_interval_observation (test_block_observed.Tests.test_interval_observation) ... ok
+test_invalid (test_block_observed.Tests.test_invalid) ... ok
+test_exact_labeled_sequences (test_block_predictive.Tests.test_exact_labeled_sequences) ... ok
+test_invalid (test_block_predictive.Tests.test_invalid) ... ok
+test_exact_permutations (test_conditional_arrival.Tests.test_exact_permutations) ... ok
+test_invalid (test_conditional_arrival.Tests.test_invalid) ... ok
+test_invalid (test_future_pair.Tests.test_invalid) ... ok
+test_joint_labelled_reference (test_future_pair.Tests.test_joint_labelled_reference) ... ok
+test_full_posterior (test_observed_inventory.Tests.test_full_posterior) ... ok
+test_invalid (test_observed_inventory.Tests.test_invalid) ... ok
+test_direct_permutations (test_ordinal_arrival.Test.test_direct_permutations) ... ok
+test_invalid (test_ordinal_arrival.Test.test_invalid) ... ok
+test_invalid (test_ordinal_pair.Test.test_invalid) ... ok
+test_labelled_oracle (test_ordinal_pair.Test.test_labelled_oracle) ... ok
+test_invalid (test_sequential_blocks.Tests.test_invalid) ... ok
+test_sequential_labeled (test_sequential_blocks.Tests.test_sequential_labeled) ... ok
+test_impossible_visible (test_urn_workbook.Test.test_impossible_visible) ... ok
+test_invalid_queries (test_urn_workbook.Test.test_invalid_queries) ... ok
+test_workbook (test_urn_workbook.Test.test_workbook) ... ok
+test_bad_priors (test_urnposterior.Experiment.test_bad_priors) ... ok
+test_cli (test_urnposterior.Experiment.test_cli) ... ok
+test_closed_form (test_urnposterior.Experiment.test_closed_form) ... ok
+test_duplicate_json (test_urnposterior.Experiment.test_duplicate_json) ... ok
+test_impossible_no_invented_posterior (test_urnposterior.Experiment.test_impossible_no_invented_posterior) ... ok
+test_opposite_observations (test_urnposterior.Experiment.test_opposite_observations) ... ok
+test_predictive_probability (test_urnposterior.Experiment.test_predictive_probability) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 2.440s
+
+OK
+Independent joint labeled permutations: 270
+Independent observed block cases: 144
+Independent labeled permutation predictive cases: 160
+Independent exact labeled-permutation cases: 200
+Independent exact future-pair cases: 128
+Independent labeled-permutation posterior cases: 96
+Exact labelled ordinal-arrival cases: 120
+Independent exact joint ordinal cases: 120
+Independent sequential block cases: 162

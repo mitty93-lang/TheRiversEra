@@ -1,0 +1,56 @@
+{
+  "expected_remaining": {
+    "first_target": "10/27",
+    "neither": "28/27",
+    "other_target": "28/27"
+  },
+  "joint_inventory": [
+    {
+      "probability": "5/27",
+      "remaining_first": 0,
+      "remaining_neither": 1,
+      "remaining_other": 1,
+      "urn": "A"
+    },
+    {
+      "probability": "5/27",
+      "remaining_first": 1,
+      "remaining_neither": 1,
+      "remaining_other": 0,
+      "urn": "A"
+    },
+    {
+      "probability": "5/27",
+      "remaining_first": 1,
+      "remaining_neither": 0,
+      "remaining_other": 1,
+      "urn": "A"
+    },
+    {
+      "probability": "2/9",
+      "remaining_first": 0,
+      "remaining_neither": 2,
+      "remaining_other": 1,
+      "urn": "B"
+    },
+    {
+      "probability": "2/9",
+      "remaining_first": 0,
+      "remaining_neither": 1,
+      "remaining_other": 2,
+      "urn": "B"
+    }
+  ],
+  "next_draw": {
+    "exhausted": "0",
+    "first_target": "5/27",
+    "neither": "11/27",
+    "other_target": "11/27"
+  },
+  "observed_event_probability_given_prior": "3/10",
+  "source_posterior": {
+    "A": "5/9",
+    "B": "4/9"
+  },
+  "status": "ready"
+}

@@ -1,0 +1,566 @@
+{
+  "held_queries": 0,
+  "input_sha256": "2103b5bcab82a65b46c6b3e02456ea5485476394469306ab3b3cd08fd721b830",
+  "results": [
+    {
+      "id": "origin-posterior",
+      "operation": "origin-posterior",
+      "result": {
+        "posterior": {
+          "A": "9/10",
+          "B": "1/10"
+        },
+        "status": "ready",
+        "steps": [
+          {
+            "color": "red",
+            "evidence_probability": "1/2",
+            "posterior": {
+              "A": "3/4",
+              "B": "1/4"
+            },
+            "step": 1
+          },
+          {
+            "color": "red",
+            "evidence_probability": "5/8",
+            "posterior": {
+              "A": "9/10",
+              "B": "1/10"
+            },
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrival-pair",
+      "operation": "arrival-pair",
+      "result": {
+        "arrivals": {
+          "both_completed": "7/12",
+          "completion_by_draw": [
+            "0",
+            "11/45",
+            "61/180"
+          ],
+          "gap_on_completion": [
+            {
+              "draw_gap": 1,
+              "probability": "7/18"
+            },
+            {
+              "draw_gap": 2,
+              "probability": "7/36"
+            }
+          ],
+          "incomplete_exhausted": "1/12",
+          "incomplete_remaining": "1/3",
+          "joint": [
+            {
+              "both_draw": 2,
+              "first_draw": 1,
+              "first_target": 0,
+              "probability": "11/90"
+            },
+            {
+              "both_draw": 3,
+              "first_draw": 1,
+              "first_target": 0,
+              "probability": "1/10"
+            },
+            {
+              "both_draw": 3,
+              "first_draw": 2,
+              "first_target": 0,
+              "probability": "13/180"
+            },
+            {
+              "both_draw": 2,
+              "first_draw": 1,
+              "first_target": 1,
+              "probability": "11/90"
+            },
+            {
+              "both_draw": 3,
+              "first_draw": 1,
+              "first_target": 1,
+              "probability": "17/180"
+            },
+            {
+              "both_draw": 3,
+              "first_draw": 2,
+              "first_target": 1,
+              "probability": "13/180"
+            }
+          ]
+        },
+        "evidence_probability": "1",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "conditional-arrival",
+      "operation": "conditional-arrival",
+      "result": {
+        "completed": "22/27",
+        "exhausted_without_second": "5/27",
+        "first_observation_probability_given_evidence": "3/10",
+        "mean_wait_capped_at_horizon": "50/27",
+        "mean_wait_given_completion": "35/22",
+        "remaining_without_second": "0",
+        "second_arrival_by_wait": [
+          "11/27",
+          "1/3",
+          "2/27"
+        ],
+        "status": "ready"
+      }
+    },
+    {
+      "id": "observed-inventory",
+      "operation": "observed-inventory",
+      "result": {
+        "expected_remaining": {
+          "first_target": "10/27",
+          "neither": "28/27",
+          "other_target": "28/27"
+        },
+        "joint_inventory": [
+          {
+            "probability": "5/27",
+            "remaining_first": 0,
+            "remaining_neither": 1,
+            "remaining_other": 1,
+            "urn": "A"
+          },
+          {
+            "probability": "5/27",
+            "remaining_first": 1,
+            "remaining_neither": 1,
+            "remaining_other": 0,
+            "urn": "A"
+          },
+          {
+            "probability": "5/27",
+            "remaining_first": 1,
+            "remaining_neither": 0,
+            "remaining_other": 1,
+            "urn": "A"
+          },
+          {
+            "probability": "2/9",
+            "remaining_first": 0,
+            "remaining_neither": 2,
+            "remaining_other": 1,
+            "urn": "B"
+          },
+          {
+            "probability": "2/9",
+            "remaining_first": 0,
+            "remaining_neither": 1,
+            "remaining_other": 2,
+            "urn": "B"
+          }
+        ],
+        "next_draw": {
+          "exhausted": "0",
+          "first_target": "5/27",
+          "neither": "11/27",
+          "other_target": "11/27"
+        },
+        "observed_event_probability_given_prior": "3/10",
+        "source_posterior": {
+          "A": "5/9",
+          "B": "4/9"
+        },
+        "status": "ready"
+      }
+    },
+    {
+      "id": "block-predictive",
+      "operation": "block-predictive",
+      "result": {
+        "block_draws": 2,
+        "count_distribution": [
+          {
+            "first_target": 0,
+            "neither": 2,
+            "other_target": 0,
+            "probability": "2/27",
+            "source_given_counts": {
+              "A": "0",
+              "B": "1"
+            },
+            "unfilled": 0
+          },
+          {
+            "first_target": 0,
+            "neither": 1,
+            "other_target": 1,
+            "probability": "13/27",
+            "source_given_counts": {
+              "A": "5/13",
+              "B": "8/13"
+            },
+            "unfilled": 0
+          },
+          {
+            "first_target": 0,
+            "neither": 0,
+            "other_target": 2,
+            "probability": "2/27",
+            "source_given_counts": {
+              "A": "0",
+              "B": "1"
+            },
+            "unfilled": 0
+          },
+          {
+            "first_target": 1,
+            "neither": 1,
+            "other_target": 0,
+            "probability": "5/27",
+            "source_given_counts": {
+              "A": "1",
+              "B": "0"
+            },
+            "unfilled": 0
+          },
+          {
+            "first_target": 1,
+            "neither": 0,
+            "other_target": 1,
+            "probability": "5/27",
+            "source_given_counts": {
+              "A": "1",
+              "B": "0"
+            },
+            "unfilled": 0
+          }
+        ],
+        "expected_counts": {
+          "first_target": "10/27",
+          "neither": "22/27",
+          "other_target": "22/27",
+          "unfilled": "0"
+        },
+        "observed_event_probability_given_prior": "3/10",
+        "probability_any_other": "20/27",
+        "probability_unfilled": "0",
+        "source_posterior": {
+          "A": "5/9",
+          "B": "4/9"
+        },
+        "status": "ready"
+      }
+    },
+    {
+      "id": "block-observed",
+      "operation": "block-observed",
+      "result": {
+        "combined_probability_given_prior": "2/9",
+        "conditional_block_probability": "20/27",
+        "next_draw": {
+          "first_target": "0",
+          "neither": "3/10",
+          "other_target": "1/5",
+          "unfilled": "1/2"
+        },
+        "remaining_inventory": [
+          {
+            "probability": "1/2",
+            "remaining_first": 0,
+            "remaining_neither": 0,
+            "remaining_other": 0,
+            "urn": "A"
+          },
+          {
+            "probability": "3/10",
+            "remaining_first": 0,
+            "remaining_neither": 1,
+            "remaining_other": 0,
+            "urn": "B"
+          },
+          {
+            "probability": "1/5",
+            "remaining_first": 0,
+            "remaining_neither": 0,
+            "remaining_other": 1,
+            "urn": "B"
+          }
+        ],
+        "source_posterior": {
+          "A": "1/2",
+          "B": "1/2"
+        },
+        "status": "ready"
+      }
+    },
+    {
+      "id": "sequential-blocks",
+      "operation": "sequential-blocks",
+      "result": {
+        "combined_probability_given_prior": "1/9",
+        "next_draw": {
+          "first_target": "0",
+          "neither": "0",
+          "other_target": "0",
+          "unfilled": "1"
+        },
+        "remaining_inventory": [
+          {
+            "probability": "1",
+            "remaining_first": 0,
+            "remaining_neither": 0,
+            "remaining_other": 0,
+            "urn": "B"
+          }
+        ],
+        "status": "ready",
+        "timeline": [
+          {
+            "block": 1,
+            "combined_probability_given_prior": "2/9",
+            "conditional_probability": "20/27",
+            "source_posterior": {
+              "A": "1/2",
+              "B": "1/2"
+            }
+          },
+          {
+            "block": 2,
+            "combined_probability_given_prior": "1/9",
+            "conditional_probability": "1/2",
+            "source_posterior": {
+              "B": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "future-pair",
+      "operation": "future-pair",
+      "result": {
+        "condition_probability": "3/10",
+        "covariance": "-4/243",
+        "distribution": [
+          {
+            "other_counts": [
+              0,
+              0
+            ],
+            "probability": "2/27",
+            "source_given_counts": {
+              "A": "0",
+              "B": "1"
+            },
+            "unfilled": [
+              0,
+              1
+            ]
+          },
+          {
+            "other_counts": [
+              0,
+              0
+            ],
+            "probability": "10/27",
+            "source_given_counts": {
+              "A": "1",
+              "B": "0"
+            },
+            "unfilled": [
+              0,
+              2
+            ]
+          },
+          {
+            "other_counts": [
+              0,
+              1
+            ],
+            "probability": "4/27",
+            "source_given_counts": {
+              "A": "0",
+              "B": "1"
+            },
+            "unfilled": [
+              0,
+              1
+            ]
+          },
+          {
+            "other_counts": [
+              1,
+              0
+            ],
+            "probability": "4/27",
+            "source_given_counts": {
+              "A": "0",
+              "B": "1"
+            },
+            "unfilled": [
+              0,
+              1
+            ]
+          },
+          {
+            "other_counts": [
+              1,
+              0
+            ],
+            "probability": "5/27",
+            "source_given_counts": {
+              "A": "1",
+              "B": "0"
+            },
+            "unfilled": [
+              0,
+              2
+            ]
+          },
+          {
+            "other_counts": [
+              1,
+              1
+            ],
+            "probability": "2/27",
+            "source_given_counts": {
+              "A": "0",
+              "B": "1"
+            },
+            "unfilled": [
+              0,
+              1
+            ]
+          }
+        ],
+        "expected_other_counts": [
+          "11/27",
+          "2/9"
+        ],
+        "future_draws": [
+          1,
+          2
+        ],
+        "probability_both_positive": "2/27",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "ordinal-arrival",
+      "operation": "ordinal-arrival",
+      "result": {
+        "arrived": "5/9",
+        "condition_probability": "3/10",
+        "distribution": [
+          {
+            "draw": 1,
+            "probability": "11/27",
+            "source_posterior": {
+              "A": "5/11",
+              "B": "6/11"
+            },
+            "state": "arrival"
+          },
+          {
+            "draw": 2,
+            "probability": "4/27",
+            "source_posterior": {
+              "A": "0",
+              "B": "1"
+            },
+            "state": "arrival"
+          },
+          {
+            "draw": null,
+            "probability": "4/9",
+            "source_posterior": {
+              "A": "5/6",
+              "B": "1/6"
+            },
+            "state": "insufficient"
+          }
+        ],
+        "horizon": 2,
+        "insufficient_inventory": "4/9",
+        "mean_draw_given_arrival": "19/15",
+        "ordinal": 1,
+        "pending_after_horizon": "0",
+        "schema": "athos.urn-ordinal-arrival.v1",
+        "status": "ready"
+      }
+    },
+    {
+      "id": "ordinal-pair",
+      "operation": "ordinal-pair",
+      "result": {
+        "both_arrived": "2/27",
+        "condition_probability": "3/10",
+        "covariance_given_both": "0",
+        "distribution": [
+          {
+            "draws": [
+              1,
+              2
+            ],
+            "probability": "2/27",
+            "source_posterior": {
+              "A": "0",
+              "B": "1"
+            },
+            "state": "both"
+          },
+          {
+            "draws": [
+              null,
+              null
+            ],
+            "probability": "4/9",
+            "source_posterior": {
+              "A": "5/6",
+              "B": "1/6"
+            },
+            "state": "insufficient_first"
+          },
+          {
+            "draws": [
+              1,
+              null
+            ],
+            "probability": "1/3",
+            "source_posterior": {
+              "A": "5/9",
+              "B": "4/9"
+            },
+            "state": "insufficient_second"
+          },
+          {
+            "draws": [
+              2,
+              null
+            ],
+            "probability": "4/27",
+            "source_posterior": {
+              "A": "0",
+              "B": "1"
+            },
+            "state": "insufficient_second"
+          }
+        ],
+        "horizon": 2,
+        "mean_gap_given_both": "1",
+        "ordinals": [
+          1,
+          2
+        ],
+        "schema": "athos.urn-ordinal-pair.v1",
+        "status": "ready"
+      }
+    }
+  ],
+  "schema": "athos.urn-workbook.v1",
+  "scope": "exact finite classroom probability"
+}

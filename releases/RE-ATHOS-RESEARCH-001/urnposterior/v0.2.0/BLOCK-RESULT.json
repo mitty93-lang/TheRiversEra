@@ -1,0 +1,74 @@
+{
+  "block_draws": 2,
+  "count_distribution": [
+    {
+      "first_target": 0,
+      "neither": 2,
+      "other_target": 0,
+      "probability": "2/27",
+      "source_given_counts": {
+        "A": "0",
+        "B": "1"
+      },
+      "unfilled": 0
+    },
+    {
+      "first_target": 0,
+      "neither": 1,
+      "other_target": 1,
+      "probability": "13/27",
+      "source_given_counts": {
+        "A": "5/13",
+        "B": "8/13"
+      },
+      "unfilled": 0
+    },
+    {
+      "first_target": 0,
+      "neither": 0,
+      "other_target": 2,
+      "probability": "2/27",
+      "source_given_counts": {
+        "A": "0",
+        "B": "1"
+      },
+      "unfilled": 0
+    },
+    {
+      "first_target": 1,
+      "neither": 1,
+      "other_target": 0,
+      "probability": "5/27",
+      "source_given_counts": {
+        "A": "1",
+        "B": "0"
+      },
+      "unfilled": 0
+    },
+    {
+      "first_target": 1,
+      "neither": 0,
+      "other_target": 1,
+      "probability": "5/27",
+      "source_given_counts": {
+        "A": "1",
+        "B": "0"
+      },
+      "unfilled": 0
+    }
+  ],
+  "expected_counts": {
+    "first_target": "10/27",
+    "neither": "22/27",
+    "other_target": "22/27",
+    "unfilled": "0"
+  },
+  "observed_event_probability_given_prior": "3/10",
+  "probability_any_other": "20/27",
+  "probability_unfilled": "0",
+  "source_posterior": {
+    "A": "5/9",
+    "B": "4/9"
+  },
+  "status": "ready"
+}

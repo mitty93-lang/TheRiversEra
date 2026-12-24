@@ -1,0 +1,1 @@
+{"urns":[{"id":"A","prior":"1/2","contents":{"red":3,"blue":1}},{"id":"B","prior":"1/2","contents":{"red":1,"blue":3}}],"observations":["red","green"]}

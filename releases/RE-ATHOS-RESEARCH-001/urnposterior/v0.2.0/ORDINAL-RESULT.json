@@ -1,0 +1,40 @@
+{
+  "arrived": "5/9",
+  "condition_probability": "3/10",
+  "distribution": [
+    {
+      "draw": 1,
+      "probability": "11/27",
+      "source_posterior": {
+        "A": "5/11",
+        "B": "6/11"
+      },
+      "state": "arrival"
+    },
+    {
+      "draw": 2,
+      "probability": "4/27",
+      "source_posterior": {
+        "A": "0",
+        "B": "1"
+      },
+      "state": "arrival"
+    },
+    {
+      "draw": null,
+      "probability": "4/9",
+      "source_posterior": {
+        "A": "5/6",
+        "B": "1/6"
+      },
+      "state": "insufficient"
+    }
+  ],
+  "horizon": 2,
+  "insufficient_inventory": "4/9",
+  "mean_draw_given_arrival": "19/15",
+  "ordinal": 1,
+  "pending_after_horizon": "0",
+  "schema": "athos.urn-ordinal-arrival.v1",
+  "status": "ready"
+}
