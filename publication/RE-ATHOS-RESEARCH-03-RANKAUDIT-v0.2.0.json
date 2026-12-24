@@ -1,0 +1,31 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-03-RANKAUDIT",
+  "parent_project_id": "RE-ATHOS-RESEARCH-03",
+  "name": "ATHOS RankAudit Concordance Workshop",
+  "version": "0.2.0",
+  "source": "releases/RE-ATHOS-RESEARCH-03-RANKAUDIT/v0.2.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-03-RANKAUDIT/ATHOS-RankAudit-Concordance-Workshop-v0.2.0.zip",
+  "project_page": "projects/rankaudit/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-03-RANKAUDIT/v0.2.0/README.md",
+  "evidence": "Complete local educational abstract paired ordinal mathematics workflow with exact midranks, original Spearman, Kendall tau-b, exhaustive pair classification, static rank-line HTML and two CSV views, JSON and exact replay. Ten native tests including 6,561 four-row ternary cases and 1,024 independent five-row binary reference cases; 18 manifest pins and deterministic rebuild.",
+  "tests": 10,
+  "artifact_commit": "be879778856408f7e95fc1f9eea72812c3d2ffab",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be879778856408f7e95fc1f9eea72812c3d2ffab/releases/RE-ATHOS-RESEARCH-03-RANKAUDIT/ATHOS-RankAudit-Concordance-Workshop-v0.2.0.zip",
+  "sha256": "17a1263af6e77bf68c58dae9c11a614f1c2ae177c2202c0796a14b098e3c454f",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/rankaudit.zip",
+  "type": "additive product upgrade",
+  "base_commit": "6be7abd525eb4cf9a7f86482256aa549b0d724e1",
+  "zip_bytes": 23934,
+  "embedded_checksums": 18,
+  "original_archive_sha256": "43b990bf5e8a159f451e0b3736b57b9e8ff87556028a7ace5c3cef59cb32b218",
+  "original_archive_blob": "f6829283abce0c8eedd1b74196d36fe37fa9dca5",
+  "packaged_four_row_cases": 6561,
+  "independent_five_row_cases": 1024,
+  "isolated_acceptance": {
+    "result": "Three abstract cases; original tied sample 4 concordant, 4 discordant, 1 tie each axis, rho=-5/38, exact squared 25/1444, tau-b=0. Reverse ordering both -1; constant first-axis undefined. Native study/verify, exact original bytes, deterministic rebuild.",
+    "scope": "Abstract educational mathematics only; no real person, high-stakes scoring, prediction or causal claim.",
+    "source_sha256": "93005acfbb7437af7d64a471bef5b38f3e435788b3050221e41ca39f898cc4a4"
+  }
+}

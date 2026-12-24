@@ -8207,6 +8207,25 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/quotaloom.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-03-RANKAUDIT",
+      "parent_project_id": "RE-ATHOS-RESEARCH-03",
+      "name": "ATHOS RankAudit Concordance Workshop",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-03-RANKAUDIT/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-03-RANKAUDIT/ATHOS-RankAudit-Concordance-Workshop-v0.2.0.zip",
+      "project_page": "projects/rankaudit/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-03-RANKAUDIT/v0.2.0/README.md",
+      "evidence": "Complete local educational abstract paired ordinal mathematics workflow with exact midranks, original Spearman, Kendall tau-b, exhaustive pair classification, static rank-line HTML and two CSV views, JSON and exact replay. Ten native tests including 6,561 four-row ternary cases and 1,024 independent five-row binary reference cases; 18 manifest pins and deterministic rebuild.",
+      "tests": 10,
+      "artifact_commit": "be879778856408f7e95fc1f9eea72812c3d2ffab",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be879778856408f7e95fc1f9eea72812c3d2ffab/releases/RE-ATHOS-RESEARCH-03-RANKAUDIT/ATHOS-RankAudit-Concordance-Workshop-v0.2.0.zip",
+      "sha256": "17a1263af6e77bf68c58dae9c11a614f1c2ae177c2202c0796a14b098e3c454f",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/rankaudit.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
