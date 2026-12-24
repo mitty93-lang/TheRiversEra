@@ -1,0 +1,1 @@
+{"confidence":"19/20","studies":[{"name":"synthetic-A","shots":{"X":[120,120],"Y":[120,120],"Z":[120,120]}},{"name":"synthetic-B","shots":{"X":[60,120],"Y":[60,120],"Z":[60,120]}},{"name":"unobserved","shots":{}}]}

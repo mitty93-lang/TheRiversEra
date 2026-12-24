@@ -1,0 +1,14 @@
+test_analytic (test_paulishot.ShotTests.test_analytic) ... ok
+test_data_contract (test_paulishot.ShotTests.test_data_contract) ... ok
+test_independent_joint_coverage (test_paulishot.ShotTests.test_independent_joint_coverage) ... ok
+test_cli (test_shot_workbook.FamilyTests.test_cli) ... ok
+test_exact_family_coverage (test_shot_workbook.FamilyTests.test_exact_family_coverage) ... ok
+test_inconsistent (test_shot_workbook.FamilyTests.test_inconsistent) ... ok
+test_invalid (test_shot_workbook.FamilyTests.test_invalid) ... ok
+test_no_observations (test_shot_workbook.FamilyTests.test_no_observations) ... ok
+test_order_interval (test_shot_workbook.FamilyTests.test_order_interval) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.218s
+
+OK
