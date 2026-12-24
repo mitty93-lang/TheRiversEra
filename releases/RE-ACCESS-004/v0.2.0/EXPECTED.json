@@ -1,0 +1,551 @@
+{
+  "after": {
+    "cadence_breaks": [
+      {
+        "elapsed_days": 1,
+        "from": "2020-01-01",
+        "omitted_grid_dates": null,
+        "to": "2020-01-02"
+      }
+    ],
+    "chart_type": "bar",
+    "data": [
+      {
+        "Length": "5",
+        "New": "10",
+        "Tally": "3",
+        "date": "2020-01-01"
+      },
+      {
+        "Length": "6",
+        "New": null,
+        "Tally": "0",
+        "date": "2020-01-02"
+      },
+      {
+        "Length": "9",
+        "New": "11",
+        "Tally": "4",
+        "date": "2020-01-04"
+      }
+    ],
+    "date_rows": 3,
+    "expected_step_days": 2,
+    "period": [
+      "2020-01-01",
+      "2020-01-04"
+    ],
+    "schema": "chartteller.description.v1",
+    "series": [
+      {
+        "endpoint_change": {
+          "delta": "1",
+          "direction": "up"
+        },
+        "first": {
+          "date": "2020-01-01",
+          "value": "3"
+        },
+        "largest_observed_adjacent_change": {
+          "delta": "4",
+          "from": "2020-01-02",
+          "to": "2020-01-04"
+        },
+        "last": {
+          "date": "2020-01-04",
+          "value": "4"
+        },
+        "maximum": {
+          "dates": [
+            "2020-01-04"
+          ],
+          "value": "4"
+        },
+        "minimum": {
+          "dates": [
+            "2020-01-02"
+          ],
+          "value": "0"
+        },
+        "missing_cells": 0,
+        "observed": 3,
+        "series": "Tally",
+        "unit": "tokens"
+      },
+      {
+        "endpoint_change": {
+          "delta": "4",
+          "direction": "up"
+        },
+        "first": {
+          "date": "2020-01-01",
+          "value": "5"
+        },
+        "largest_observed_adjacent_change": {
+          "delta": "3",
+          "from": "2020-01-02",
+          "to": "2020-01-04"
+        },
+        "last": {
+          "date": "2020-01-04",
+          "value": "9"
+        },
+        "maximum": {
+          "dates": [
+            "2020-01-04"
+          ],
+          "value": "9"
+        },
+        "minimum": {
+          "dates": [
+            "2020-01-01"
+          ],
+          "value": "5"
+        },
+        "missing_cells": 0,
+        "observed": 3,
+        "series": "Length",
+        "unit": "segments"
+      },
+      {
+        "endpoint_change": {
+          "delta": "1",
+          "direction": "up"
+        },
+        "first": {
+          "date": "2020-01-01",
+          "value": "10"
+        },
+        "last": {
+          "date": "2020-01-04",
+          "value": "11"
+        },
+        "maximum": {
+          "dates": [
+            "2020-01-04"
+          ],
+          "value": "11"
+        },
+        "minimum": {
+          "dates": [
+            "2020-01-01"
+          ],
+          "value": "10"
+        },
+        "missing_cells": 1,
+        "observed": 2,
+        "series": "New",
+        "unit": "tokens"
+      }
+    ],
+    "title": "Classroom chart B"
+  },
+  "before": {
+    "cadence_breaks": [],
+    "chart_type": "line",
+    "data": [
+      {
+        "Length": "5",
+        "Old": "7",
+        "Tally": "2",
+        "date": "2020-01-01"
+      },
+      {
+        "Length": "6",
+        "Old": null,
+        "Tally": null,
+        "date": "2020-01-02"
+      },
+      {
+        "Length": "8",
+        "Old": "9",
+        "Tally": "4",
+        "date": "2020-01-03"
+      }
+    ],
+    "date_rows": 3,
+    "expected_step_days": 1,
+    "period": [
+      "2020-01-01",
+      "2020-01-03"
+    ],
+    "schema": "chartteller.description.v1",
+    "series": [
+      {
+        "endpoint_change": {
+          "delta": "2",
+          "direction": "up"
+        },
+        "first": {
+          "date": "2020-01-01",
+          "value": "2"
+        },
+        "last": {
+          "date": "2020-01-03",
+          "value": "4"
+        },
+        "maximum": {
+          "dates": [
+            "2020-01-03"
+          ],
+          "value": "4"
+        },
+        "minimum": {
+          "dates": [
+            "2020-01-01"
+          ],
+          "value": "2"
+        },
+        "missing_cells": 1,
+        "observed": 2,
+        "series": "Tally",
+        "unit": "tokens"
+      },
+      {
+        "endpoint_change": {
+          "delta": "3",
+          "direction": "up"
+        },
+        "first": {
+          "date": "2020-01-01",
+          "value": "5"
+        },
+        "largest_observed_adjacent_change": {
+          "delta": "2",
+          "from": "2020-01-02",
+          "to": "2020-01-03"
+        },
+        "last": {
+          "date": "2020-01-03",
+          "value": "8"
+        },
+        "maximum": {
+          "dates": [
+            "2020-01-03"
+          ],
+          "value": "8"
+        },
+        "minimum": {
+          "dates": [
+            "2020-01-01"
+          ],
+          "value": "5"
+        },
+        "missing_cells": 0,
+        "observed": 3,
+        "series": "Length",
+        "unit": "marks"
+      },
+      {
+        "endpoint_change": {
+          "delta": "2",
+          "direction": "up"
+        },
+        "first": {
+          "date": "2020-01-01",
+          "value": "7"
+        },
+        "last": {
+          "date": "2020-01-03",
+          "value": "9"
+        },
+        "maximum": {
+          "dates": [
+            "2020-01-03"
+          ],
+          "value": "9"
+        },
+        "minimum": {
+          "dates": [
+            "2020-01-01"
+          ],
+          "value": "7"
+        },
+        "missing_cells": 1,
+        "observed": 2,
+        "series": "Old",
+        "unit": "tokens"
+      }
+    ],
+    "title": "Classroom chart A"
+  },
+  "case_aliases": [],
+  "cells": [
+    {
+      "after": {
+        "state": "observed",
+        "value": "5"
+      },
+      "after_unit": "segments",
+      "before": {
+        "state": "observed",
+        "value": "5"
+      },
+      "before_unit": "marks",
+      "date": "2020-01-01",
+      "delta": null,
+      "series": "Length",
+      "status": "unit-changed"
+    },
+    {
+      "after": {
+        "state": "observed",
+        "value": "10"
+      },
+      "after_unit": "tokens",
+      "before": {
+        "state": "absent-series",
+        "value": null
+      },
+      "before_unit": null,
+      "date": "2020-01-01",
+      "delta": null,
+      "series": "New",
+      "status": "absent-series-to-observed"
+    },
+    {
+      "after": {
+        "state": "absent-series",
+        "value": null
+      },
+      "after_unit": null,
+      "before": {
+        "state": "observed",
+        "value": "7"
+      },
+      "before_unit": "tokens",
+      "date": "2020-01-01",
+      "delta": null,
+      "series": "Old",
+      "status": "observed-to-absent-series"
+    },
+    {
+      "after": {
+        "state": "observed",
+        "value": "3"
+      },
+      "after_unit": "tokens",
+      "before": {
+        "state": "observed",
+        "value": "2"
+      },
+      "before_unit": "tokens",
+      "date": "2020-01-01",
+      "delta": "1",
+      "series": "Tally",
+      "status": "value-changed"
+    },
+    {
+      "after": {
+        "state": "observed",
+        "value": "6"
+      },
+      "after_unit": "segments",
+      "before": {
+        "state": "observed",
+        "value": "6"
+      },
+      "before_unit": "marks",
+      "date": "2020-01-02",
+      "delta": null,
+      "series": "Length",
+      "status": "unit-changed"
+    },
+    {
+      "after": {
+        "state": "missing",
+        "value": null
+      },
+      "after_unit": "tokens",
+      "before": {
+        "state": "absent-series",
+        "value": null
+      },
+      "before_unit": null,
+      "date": "2020-01-02",
+      "delta": null,
+      "series": "New",
+      "status": "absent-series-to-missing"
+    },
+    {
+      "after": {
+        "state": "absent-series",
+        "value": null
+      },
+      "after_unit": null,
+      "before": {
+        "state": "missing",
+        "value": null
+      },
+      "before_unit": "tokens",
+      "date": "2020-01-02",
+      "delta": null,
+      "series": "Old",
+      "status": "missing-to-absent-series"
+    },
+    {
+      "after": {
+        "state": "observed",
+        "value": "0"
+      },
+      "after_unit": "tokens",
+      "before": {
+        "state": "missing",
+        "value": null
+      },
+      "before_unit": "tokens",
+      "date": "2020-01-02",
+      "delta": null,
+      "series": "Tally",
+      "status": "missing-to-observed"
+    },
+    {
+      "after": {
+        "state": "absent-date",
+        "value": null
+      },
+      "after_unit": "segments",
+      "before": {
+        "state": "observed",
+        "value": "8"
+      },
+      "before_unit": "marks",
+      "date": "2020-01-03",
+      "delta": null,
+      "series": "Length",
+      "status": "observed-to-absent-date"
+    },
+    {
+      "after": {
+        "state": "absent-series",
+        "value": null
+      },
+      "after_unit": null,
+      "before": {
+        "state": "observed",
+        "value": "9"
+      },
+      "before_unit": "tokens",
+      "date": "2020-01-03",
+      "delta": null,
+      "series": "Old",
+      "status": "observed-to-absent-series"
+    },
+    {
+      "after": {
+        "state": "absent-date",
+        "value": null
+      },
+      "after_unit": "tokens",
+      "before": {
+        "state": "observed",
+        "value": "4"
+      },
+      "before_unit": "tokens",
+      "date": "2020-01-03",
+      "delta": null,
+      "series": "Tally",
+      "status": "observed-to-absent-date"
+    },
+    {
+      "after": {
+        "state": "observed",
+        "value": "9"
+      },
+      "after_unit": "segments",
+      "before": {
+        "state": "absent-date",
+        "value": null
+      },
+      "before_unit": "marks",
+      "date": "2020-01-04",
+      "delta": null,
+      "series": "Length",
+      "status": "absent-date-to-observed"
+    },
+    {
+      "after": {
+        "state": "observed",
+        "value": "11"
+      },
+      "after_unit": "tokens",
+      "before": {
+        "state": "absent-series",
+        "value": null
+      },
+      "before_unit": null,
+      "date": "2020-01-04",
+      "delta": null,
+      "series": "New",
+      "status": "absent-series-to-observed"
+    },
+    {
+      "after": {
+        "state": "observed",
+        "value": "4"
+      },
+      "after_unit": "tokens",
+      "before": {
+        "state": "absent-date",
+        "value": null
+      },
+      "before_unit": "tokens",
+      "date": "2020-01-04",
+      "delta": null,
+      "series": "Tally",
+      "status": "absent-date-to-observed"
+    }
+  ],
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "date_rows_added": [
+    "2020-01-04"
+  ],
+  "date_rows_removed": [
+    "2020-01-03"
+  ],
+  "input_sha256": {
+    "after-meta.json": "256ebb31118bf125d00f8728ce85fb1e6df66829f2220d0c54ce851b3752c81e",
+    "after.csv": "01eb7b1643598e389ad6f7d674699b5d8c7cf6ed87e3ca90406eec97114efc96",
+    "before-meta.json": "f3bd4967e379ccd9d44859f8ec4e1af942a0e82858ea32e22400be52026500e6",
+    "before.csv": "74b8ec3ef8e232d5314fd17d936997ed1929a3938868d93c8fdeba9ea48c76e2"
+  },
+  "metadata_changes": {
+    "chart_type": {
+      "after": "bar",
+      "before": "line"
+    },
+    "expected_step_days": {
+      "after": 2,
+      "before": 1
+    },
+    "title": {
+      "after": "Classroom chart B",
+      "before": "Classroom chart A"
+    }
+  },
+  "receipt_sha256": "5fb6fe1f932ecce8ed2b7737d8db55f7a753200472843819e24ebfff0c4996bf",
+  "schema": "chartteller.revision-review.v1",
+  "series_added": [
+    "New"
+  ],
+  "series_removed": [
+    "Old"
+  ],
+  "status_counts": {
+    "absent-date-to-observed": 2,
+    "absent-series-to-missing": 1,
+    "absent-series-to-observed": 2,
+    "missing-to-absent-series": 1,
+    "missing-to-observed": 1,
+    "observed-to-absent-date": 2,
+    "observed-to-absent-series": 2,
+    "unit-changed": 2,
+    "value-changed": 1
+  },
+  "units_changed": {
+    "Length": {
+      "after": "segments",
+      "before": "marks"
+    }
+  }
+}

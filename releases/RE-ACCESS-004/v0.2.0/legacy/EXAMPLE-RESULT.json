@@ -1,0 +1,114 @@
+{
+  "schema": "chartteller.description.v1",
+  "title": "Library sample dashboard",
+  "period": [
+    "2026-12-01",
+    "2026-12-05"
+  ],
+  "date_rows": 4,
+  "chart_type": "line",
+  "expected_step_days": 1,
+  "cadence_breaks": [
+    {
+      "from": "2026-12-02",
+      "to": "2026-12-04",
+      "elapsed_days": 2,
+      "omitted_grid_dates": 1
+    }
+  ],
+  "series": [
+    {
+      "series": "Visits",
+      "unit": "visits",
+      "observed": 4,
+      "missing_cells": 0,
+      "first": {
+        "date": "2026-12-01",
+        "value": "20"
+      },
+      "last": {
+        "date": "2026-12-05",
+        "value": "23"
+      },
+      "minimum": {
+        "value": "20",
+        "dates": [
+          "2026-12-01"
+        ]
+      },
+      "maximum": {
+        "value": "23",
+        "dates": [
+          "2026-12-02",
+          "2026-12-05"
+        ]
+      },
+      "endpoint_change": {
+        "delta": "3",
+        "direction": "up"
+      },
+      "largest_observed_adjacent_change": {
+        "delta": "3",
+        "from": "2026-12-01",
+        "to": "2026-12-02"
+      }
+    },
+    {
+      "series": "Reading time",
+      "unit": "minutes",
+      "observed": 3,
+      "missing_cells": 1,
+      "first": {
+        "date": "2026-12-01",
+        "value": "3.3"
+      },
+      "last": {
+        "date": "2026-12-05",
+        "value": "3.9"
+      },
+      "minimum": {
+        "value": "3.3",
+        "dates": [
+          "2026-12-01"
+        ]
+      },
+      "maximum": {
+        "value": "4.2",
+        "dates": [
+          "2026-12-04"
+        ]
+      },
+      "endpoint_change": {
+        "delta": "0.6",
+        "direction": "up"
+      },
+      "largest_observed_adjacent_change": {
+        "delta": "-0.3",
+        "from": "2026-12-04",
+        "to": "2026-12-05"
+      }
+    }
+  ],
+  "data": [
+    {
+      "date": "2026-12-01",
+      "Visits": "20",
+      "Reading time": "3.3"
+    },
+    {
+      "date": "2026-12-02",
+      "Visits": "23",
+      "Reading time": null
+    },
+    {
+      "date": "2026-12-04",
+      "Visits": "21",
+      "Reading time": "4.2"
+    },
+    {
+      "date": "2026-12-05",
+      "Visits": "23",
+      "Reading time": "3.9"
+    }
+  ]
+}

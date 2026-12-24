@@ -1,0 +1,28 @@
+test_alias_and_formula (test_review.Tests.test_alias_and_formula) ... ok
+test_cli (test_review.Tests.test_cli) ... ok
+test_example (test_review.Tests.test_example) ... ok
+test_invalid (test_review.Tests.test_invalid) ... ok
+test_literal_reference (test_review.Tests.test_literal_reference) ... ok
+test_unicode_formula_prefixes (test_review.Tests.test_unicode_formula_prefixes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.643s
+
+OK
+test_actual_cli_three_formats (test_chartteller.ChartTests.test_actual_cli_three_formats) ... ok
+test_avoids_interpolation_across_gap (test_chartteller.ChartTests.test_avoids_interpolation_across_gap) ... ok
+test_cadence_nonmultiple_and_unit_validation (test_chartteller.ChartTests.test_cadence_nonmultiple_and_unit_validation) ... ok
+test_decimal_math_exact (test_chartteller.ChartTests.test_decimal_math_exact) ... ok
+test_duplicate_and_non_increasing_dates (test_chartteller.ChartTests.test_duplicate_and_non_increasing_dates) ... ok
+test_example_matches_analytic_result (test_chartteller.ChartTests.test_example_matches_analytic_result) ... ok
+test_file_bound_and_duplicate_metadata (test_chartteller.ChartTests.test_file_bound_and_duplicate_metadata) ... ok
+test_html_semantics_and_missing_label (test_chartteller.ChartTests.test_html_semantics_and_missing_label) ... ok
+test_literal_markup_in_labels (test_chartteller.ChartTests.test_literal_markup_in_labels) ... ok
+test_non_finite_and_wrong_csv_width (test_chartteller.ChartTests.test_non_finite_and_wrong_csv_width) ... ok
+test_optional_chart_type_is_declared_not_inferred (test_chartteller.ChartTests.test_optional_chart_type_is_declared_not_inferred) ... ok
+test_zero_missing_ties_and_single_value (test_chartteller.ChartTests.test_zero_missing_ties_and_single_value) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.426s
+
+OK
