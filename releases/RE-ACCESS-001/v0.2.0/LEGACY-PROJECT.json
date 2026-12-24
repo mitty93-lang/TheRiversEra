@@ -1,0 +1,11 @@
+{
+  "id": "switchdraft",
+  "title": "SwitchDraft",
+  "version": "0.1.0",
+  "author": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "entrypoint": "python switchcode.py",
+  "test_command": "python -m unittest discover -v",
+  "test_count": 9,
+  "runtime_dependencies": []
+}

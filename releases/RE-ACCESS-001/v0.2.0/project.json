@@ -1,0 +1,15 @@
+{
+  "id": "switchdraft",
+  "title": "SwitchDraft",
+  "version": "0.2.0",
+  "author": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "entrypoint": "python switchdraft.py",
+  "test_command": "python -B -m unittest discover -v",
+  "test_count": 24,
+  "runtime_dependencies": [],
+  "optional_test_dependencies": [
+    "Node.js",
+    "Playwright and supported Chromium for separate graphical acceptance"
+  ]
+}

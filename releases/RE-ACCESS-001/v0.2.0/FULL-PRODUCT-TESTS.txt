@@ -1,0 +1,33 @@
+test_exact_embedded_script (test_browser_fixture.Test.test_exact_embedded_script) ... ok
+test_digit_cancel (test_switch_digits.DigitTest.test_digit_cancel) ... ok
+test_exhaustive_targets (test_switch_digits.DigitTest.test_exhaustive_targets) ... ok
+test_native_99_times_99 (test_switch_digits.DigitTest.test_native_99_times_99) ... ok
+test_review_cancel_and_eof (test_switch_digits.DigitTest.test_review_cancel_and_eof) ... ok
+test_cancelled_digit_is_not_edit (test_switch_history.HistoryTest.test_cancelled_digit_is_not_edit) ... ok
+test_independent_history_paths (test_switch_history.HistoryTest.test_independent_history_paths) ... ok
+test_native_undo_redo (test_switch_history.HistoryTest.test_native_undo_redo) ... ok
+test_native_save_resume (test_switch_resume.ResumeTest.test_native_save_resume) ... ok
+test_no_overwrite (test_switch_resume.ResumeTest.test_no_overwrite) ... ok
+test_cancel_does_not_approve (test_switchcode.Tests.test_cancel_does_not_approve) ... ok
+test_direct_approval_is_not_available (test_switchcode.Tests.test_direct_approval_is_not_available) ... ok
+test_operands_are_bounded (test_switchcode.Tests.test_operands_are_bounded) ... ok
+test_oversized_or_partial_input (test_switchcode.Tests.test_oversized_or_partial_input) ... ok
+test_real_cli_noninteractive (test_switchcode.Tests.test_real_cli_noninteractive) ... ok
+test_requires_second_action (test_switchcode.Tests.test_requires_second_action) ... ok
+test_switch_only (test_switchcode.Tests.test_switch_only) ... ok
+test_text_edit_canonical (test_switchcode.Tests.test_text_edit_canonical) ... ok
+test_untrusted_text_rejected (test_switchcode.Tests.test_untrusted_text_rejected) ... ok
+test_cancelled_digit_is_not_edit (test_switch_history.HistoryTest.test_cancelled_digit_is_not_edit) ... ok
+test_independent_history_paths (test_switch_history.HistoryTest.test_independent_history_paths) ... ok
+test_native_undo_redo (test_switch_history.HistoryTest.test_native_undo_redo) ... ok
+test_export_full_flow (test_switchdraft_product.Product.test_export_full_flow) ... ok
+test_invalid_no_output (test_switchdraft_product.Product.test_invalid_no_output) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.483s
+
+OK
+Synthetic DOM events compared with independent Python history: 5144
+Exhaustive switch-only target expressions: 30000 maximum events: 56
+Independent history sequence events: 2000
+Independent history sequence events: 2000

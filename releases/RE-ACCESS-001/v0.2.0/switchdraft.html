@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SwitchDraft | Accessible text drafting</title>
+<style>
+*{box-sizing:border-box}body{font:1.15rem system-ui,sans-serif;background:#101929;color:#f1f5fd;margin:0;padding:1.25rem}
+main{max-width:46rem;margin:auto}h1{font-size:2rem;margin:.6rem 0}p{line-height:1.5}.panel{padding:1.25rem;background:#1d2a40;border:2px solid #8fa5c3;border-radius:14px}
+output{display:block;font:2rem ui-monospace,monospace;margin:1rem 0;overflow-wrap:anywhere}#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.55rem;padding:0;list-style:none}li{padding:.65rem;border:2px solid #6e8198;border-radius:8px}
+li.current{border:3px solid #f9d765;color:#f9d765;font-weight:bold}li.current::before{content:"▶ ";}button{font:inherit;padding:.9rem;margin:.35rem .5rem .35rem 0;border:2px solid #b2c6df;border-radius:8px;background:#2d4865;color:white;min-height:48px}button:focus-visible,.panel:focus-visible,textarea:focus-visible{outline:4px solid #f9d765;outline-offset:4px}textarea{display:block;min-height:4rem;width:100%;font:1.5rem monospace}small{color:#becce0}#approved[hidden]{display:none}
+</style></head><body><main><h1>SwitchDraft</h1><p>Draft arithmetic text using two deliberate controls. No expression is executed.</p>
+<section class="panel" tabindex="0" id="panel" aria-label="Switch drafting controls" aria-describedby="help">
+<p id="help">Focus this panel, then use Enter to advance and Space to select. Or use the two buttons. Tab leaves the panel normally. Held keys are ignored.</p>
+<label for="draft">Current draft</label><output id="draft" aria-live="polite"></output>
+<p id="state" role="status" aria-live="polite"></p><ul id="choices" aria-label="Available actions"></ul>
+<button id="advance" type="button">Advance</button><button id="select" type="button">Select</button>
+<p id="history"></p></section>
+<section id="approved" hidden><h2>Approved text</h2><label for="result">Copy this text manually</label><textarea id="result" readonly></textarea></section>
+<p><button id="restart" type="button">New draft</button></p><small>Adam Joseph Rivers, CEO &amp; Founder, Synthicsoft Labs LLC. Local offline accessibility research.</small></main>
+<script>
+"use strict";
+const MAIN=["left tens","left ones","operator","right tens","right ones","review","reset","quit","undo last edit","redo edit"], DIGITS=[..."0123456789","cancel"], OPS=["+","-","*","cancel"], REVIEW=["return to editing","approve visible text"];
+const fresh=()=>({left:0,operator:"+",right:0});
+class Session{
+ constructor(){this.d=fresh();this.mode="main";this.index=0;this.field=null;this.undo=[];this.redo=[];this.result=null}
+ items(){return this.mode==="main"?MAIN:this.mode==="digit"?DIGITS:this.mode==="operator"?OPS:this.mode==="review"?REVIEW:[]}
+ code(){return this.d.left+" "+this.d.operator+" "+this.d.right}
+ event(advance){
+  let m=this.items();if(!m.length)return;
+  if(advance){this.index=(this.index+1)%m.length;return}
+  let item=m[this.index], before={...this.d};
+  if(this.mode==="main"){
+   if(item==="quit"){this.mode="quit";this.result=null}
+   else if(item==="reset"){this.d=fresh();this.index=0}
+   else if(item==="review"){this.mode="review";this.index=0}
+   else if(item==="undo last edit"){if(this.undo.length){this.redo.push({...this.d});this.d=this.undo.pop()}return}
+   else if(item==="redo edit"){if(this.redo.length){this.undo.push({...this.d});this.d=this.redo.pop()}return}
+   else if(item==="operator"){this.mode="operator";this.index=OPS.indexOf(this.d.operator)}
+   else{this.mode="digit";this.field=item;let [o,p]=item.split(" ");this.index=p==="tens"?Math.floor(this.d[o]/10):this.d[o]%10}
+  }else if(this.mode==="digit"){
+   if(item!=="cancel"){let [o,p]=this.field.split(" "),v=this.d[o],n=Number(item);this.d[o]=p==="tens"?10*n+v%10:Math.floor(v/10)*10+n}
+   this.mode="main";this.index=MAIN.indexOf(this.field);this.field=null
+  }else if(this.mode==="operator"){
+   if(item!=="cancel")this.d.operator=item;this.mode="main";this.index=MAIN.indexOf("operator")
+  }else if(item==="return to editing"){this.mode="main";this.index=MAIN.indexOf("review")}
+  else{this.mode="approved";this.result=this.code()}
+  if(JSON.stringify(before)!==JSON.stringify(this.d)){this.undo.push(before);this.undo=this.undo.slice(-64);this.redo=[]}
+ }
+}
+let session=new Session();const by=id=>document.getElementById(id);
+function render(){
+ by("draft").textContent=session.code();let items=session.items();
+ by("state").textContent=items.length?session.mode+": "+items[session.index]:(session.mode==="approved"?"Text approved":"Draft closed without approval");
+ by("choices").replaceChildren(...items.map((x,i)=>{let li=document.createElement("li");li.textContent=x;if(i===session.index){li.className="current";li.setAttribute("aria-current","true")}return li}));
+ by("history").textContent="Undo: "+session.undo.length+" | Redo: "+session.redo.length;
+ by("advance").disabled=by("select").disabled=!items.length;
+ by("approved").hidden=session.result===null;by("result").value=session.result??"";
+}
+function action(a){session.event(a);render()}
+by("panel").addEventListener("keydown",e=>{if(e.target!==by("panel")||!["Enter"," "].includes(e.key))return;e.preventDefault();if(!e.repeat)action(e.key==="Enter")});
+by("advance").addEventListener("click",()=>action(true));by("select").addEventListener("click",()=>action(false));
+by("restart").addEventListener("click",()=>{session=new Session();render();by("panel").focus()});render();
+</script></body></html>

@@ -1,0 +1,19 @@
+test_digit_cancel (test_switch_digits.DigitTest.test_digit_cancel) ... ok
+test_exhaustive_targets (test_switch_digits.DigitTest.test_exhaustive_targets) ... ok
+test_native_99_times_99 (test_switch_digits.DigitTest.test_native_99_times_99) ... ok
+test_review_cancel_and_eof (test_switch_digits.DigitTest.test_review_cancel_and_eof) ... ok
+test_cancel_does_not_approve (test_switchcode.Tests.test_cancel_does_not_approve) ... ok
+test_direct_approval_is_not_available (test_switchcode.Tests.test_direct_approval_is_not_available) ... ok
+test_operands_are_bounded (test_switchcode.Tests.test_operands_are_bounded) ... ok
+test_oversized_or_partial_input (test_switchcode.Tests.test_oversized_or_partial_input) ... ok
+test_real_cli_noninteractive (test_switchcode.Tests.test_real_cli_noninteractive) ... ok
+test_requires_second_action (test_switchcode.Tests.test_requires_second_action) ... ok
+test_switch_only (test_switchcode.Tests.test_switch_only) ... ok
+test_text_edit_canonical (test_switchcode.Tests.test_text_edit_canonical) ... ok
+test_untrusted_text_rejected (test_switchcode.Tests.test_untrusted_text_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.865s
+
+OK
+Exhaustive switch-only target expressions: 30000 maximum events: 56

@@ -1,0 +1,7 @@
+{
+  "events": 5144,
+  "randomized_events": 5000,
+  "approved_text": "98 * 7",
+  "all_states_match": true,
+  "native_browser": "not executed: installed Chromium binary missing"
+}
