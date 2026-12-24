@@ -1,5 +1,5 @@
 {
-  "project_id": "RE-ATHOS-RESEARCH-04",
+  "project_id": "RE-ATHOS-RESEARCH-04-NUMERICAL-METHODS",
   "name": "ATHOS Numerical Methods Workbook",
   "version": "0.2.0",
   "source": "releases/RE-ATHOS-RESEARCH-04/numerical-methods/v0.2.0",
@@ -29,5 +29,6 @@
   "manifest_entries": 16,
   "integrated_tests": 6,
   "original_tests": 13,
-  "scope": "Educational mathematics on supplied samples and analytic polynomial examples."
+  "scope": "Educational mathematics on supplied samples and analytic polynomial examples.",
+  "parent_project_id": "RE-ATHOS-RESEARCH-04"
 }

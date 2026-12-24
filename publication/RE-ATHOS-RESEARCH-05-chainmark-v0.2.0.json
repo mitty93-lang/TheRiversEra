@@ -1,5 +1,5 @@
 {
-  "project_id": "RE-ATHOS-RESEARCH-05",
+  "project_id": "RE-ATHOS-RESEARCH-05-CHAINMARK",
   "name": "ATHOS ChainMark Workbook",
   "version": "0.2.0",
   "source": "releases/RE-ATHOS-RESEARCH-05/chainmark/v0.2.0",
@@ -23,5 +23,6 @@
   "integrated_tests": 4,
   "original_tests": 6,
   "original_archive_sha256": "c8db79443c1f84ca785aa4369588a745dc6b08b8ebf6b0d8589edc50ae5d5fd7",
-  "scope": "Educational specified finite-state probability, no live forecasting or physical qualification."
+  "scope": "Educational specified finite-state probability, no live forecasting or physical qualification.",
+  "parent_project_id": "RE-ATHOS-RESEARCH-05"
 }
