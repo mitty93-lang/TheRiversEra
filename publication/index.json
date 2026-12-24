@@ -8672,6 +8672,66 @@
         "example_report_sha256": "05fe925d7e7a97077c4dcf0571a7682379484a1b6eb51e993198c39afdd893b2",
         "scope": "Invented decimal sequence education only. No climate forecast, physical inference or advice."
       }
+    },
+    {
+      "project_id": "RE-ARCHIVE-TONEGRID-001",
+      "parent_project_id": "RE-ARCHIVE-PGM-001",
+      "name": "ToneGrid Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-TONEGRID-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-TONEGRID-001/ToneGrid-Studio-v0.1.0.zip",
+      "project_page": "projects/tonegrid/README.md",
+      "version_page": "releases/RE-ARCHIVE-TONEGRID-001/v0.1.0/README.md",
+      "evidence": "Invented numeric-grid classroom comparison: frequency versus arrangement equality, changed cells, row/column and adjacent-difference sums. Eight native tests, 256 binary pairs, 180 additional depth/dimension cases and 38 independent coordinate cells. No actual image or recognition.",
+      "tests": 8,
+      "artifact_commit": "4b554ab959a0ac00e9b01b141f113502a4fd5efe",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b554ab959a0ac00e9b01b141f113502a4fd5efe/releases/RE-ARCHIVE-TONEGRID-001/ToneGrid-Studio-v0.1.0.zip",
+      "sha256": "d9368b98cfce8617b4cf891518e1ed8506521efa4939293c05d8d420fa4243cd",
+      "archive_bytes": 29423,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "fictional abstract educational mathematics",
+      "verification": {
+        "manifest_pins": 26,
+        "crc_entries": 27,
+        "native_tests": 8,
+        "binary_pairs": 256,
+        "depth_dimension_cases": 180,
+        "independent_coordinate_cells": 38,
+        "independent": "PASS",
+        "deterministic_rebuild": true,
+        "scope": "Fictional abstract classroom numerical exercise only."
+      }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-ZIGZAGENDS",
+      "parent_project_id": "RE-ATHOS-ZIGZAG-001",
+      "name": "ATHOS ZigzagEnds Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-ZIGZAGENDS/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-ZIGZAGENDS/ATHOS-ZigzagEnds-Studio-v0.1.0.zip",
+      "project_page": "projects/zigzagends/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-ZIGZAGENDS/v0.1.0/README.md",
+      "evidence": "Pure abstract alternating-permutation endpoint-conditioned matrix and lexicographic lesson, exact counts and conditional retrieval. Eight native tests, 408 endpoint cells, 3,486 conditional arrangements and 162 additional independent size-nine cells.",
+      "tests": 8,
+      "artifact_commit": "4b554ab959a0ac00e9b01b141f113502a4fd5efe",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b554ab959a0ac00e9b01b141f113502a4fd5efe/releases/RE-ATHOS-RESEARCH-001-ZIGZAGENDS/ATHOS-ZigzagEnds-Studio-v0.1.0.zip",
+      "sha256": "93c1ce10cdc2a990cba87ffe3da2aa5bbf73f04ba3f676b362d708697d639429",
+      "archive_bytes": 26906,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "fictional abstract educational mathematics",
+      "verification": {
+        "manifest_pins": 25,
+        "crc_entries": 26,
+        "native_tests": 8,
+        "endpoint_cells": 408,
+        "conditional_orders": 3486,
+        "additional_endpoint_cells": 162,
+        "independent": "PASS",
+        "deterministic_rebuild": true,
+        "scope": "Fictional abstract classroom numerical exercise only."
+      }
     }
   ]
 }

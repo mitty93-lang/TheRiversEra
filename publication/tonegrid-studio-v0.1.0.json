@@ -1,0 +1,30 @@
+{
+  "project_id": "RE-ARCHIVE-TONEGRID-001",
+  "parent_project_id": "RE-ARCHIVE-PGM-001",
+  "name": "ToneGrid Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ARCHIVE-TONEGRID-001/v0.1.0",
+  "archive": "releases/RE-ARCHIVE-TONEGRID-001/ToneGrid-Studio-v0.1.0.zip",
+  "project_page": "projects/tonegrid/README.md",
+  "version_page": "releases/RE-ARCHIVE-TONEGRID-001/v0.1.0/README.md",
+  "evidence": "Invented numeric-grid classroom comparison: frequency versus arrangement equality, changed cells, row/column and adjacent-difference sums. Eight native tests, 256 binary pairs, 180 additional depth/dimension cases and 38 independent coordinate cells. No actual image or recognition.",
+  "tests": 8,
+  "artifact_commit": "4b554ab959a0ac00e9b01b141f113502a4fd5efe",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b554ab959a0ac00e9b01b141f113502a4fd5efe/releases/RE-ARCHIVE-TONEGRID-001/ToneGrid-Studio-v0.1.0.zip",
+  "sha256": "d9368b98cfce8617b4cf891518e1ed8506521efa4939293c05d8d420fa4243cd",
+  "archive_bytes": 29423,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "fictional abstract educational mathematics",
+  "verification": {
+    "manifest_pins": 26,
+    "crc_entries": 27,
+    "native_tests": 8,
+    "binary_pairs": 256,
+    "depth_dimension_cases": 180,
+    "independent_coordinate_cells": 38,
+    "independent": "PASS",
+    "deterministic_rebuild": true,
+    "scope": "Fictional abstract classroom numerical exercise only."
+  }
+}
