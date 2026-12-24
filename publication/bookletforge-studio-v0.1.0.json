@@ -1,0 +1,31 @@
+{
+  "project_id": "RE-ARCHIVE-BOOKLETFORGE-001",
+  "parent_project_id": "RE-ARCHIVE-EPUB-001",
+  "name": "BookletForge Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ARCHIVE-BOOKLETFORGE-001/v0.1.0",
+  "archive": "releases/RE-ARCHIVE-BOOKLETFORGE-001/BookletForge-Studio-v0.1.0.zip",
+  "project_page": "projects/bookletforge/README.md",
+  "version_page": "releases/RE-ARCHIVE-BOOKLETFORGE-001/v0.1.0/README.md",
+  "evidence": "Offline fictional classroom text-only EPUB authoring with explicit chapter order, actual EPUB3 zip container, escaped chapter XHTML, table of contents and spine, exact source-pinned verification. Five native tests, 24 chapter order permutations and 96 parsed text comparisons; six additional independent builds and 18 parsed chapter comparisons.",
+  "tests": 5,
+  "artifact_commit": "df0b323c1332cc40b7af6499cc6a2bbb3c0f96fa",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df0b323c1332cc40b7af6499cc6a2bbb3c0f96fa/releases/RE-ARCHIVE-BOOKLETFORGE-001/BookletForge-Studio-v0.1.0.zip",
+  "sha256": "5b796fdd8f8ddf6599d42c07ab4a405ad40f0dc6bde5c54c3810005dcfa8cf2b",
+  "archive_bytes": 52248,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "fictional educational EPUB authoring",
+  "verification": {
+    "independent": "PASS",
+    "manifest_pins": 15,
+    "crc_entries": 16,
+    "chapter_order_cases": 24,
+    "parsed_chapter_checks": 96,
+    "independent_builds": 6,
+    "additional_parsed_chapters": 18,
+    "deterministic_rebuild": true,
+    "example_epub_sha256": "5d975c34b1b0ae3f0a42c9a10f9164be4f2bc45b6c72face0475b3016d43e747",
+    "scope": "Invented text, restricted offline profile, no external fetch/media or reader conformance claim."
+  }
+}

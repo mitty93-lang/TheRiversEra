@@ -1049,3 +1049,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ToneGrid Studio v0.1.0](releases/RE-ARCHIVE-TONEGRID-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b554ab959a0ac00e9b01b141f113502a4fd5efe/releases/RE-ARCHIVE-TONEGRID-001/ToneGrid-Studio-v0.1.0.zip) · SHA-256 d9368b98cfce8617b4cf891518e1ed8506521efa4939293c05d8d420fa4243cd.
 
 - [ATHOS ZigzagEnds Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-ZIGZAGENDS/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b554ab959a0ac00e9b01b141f113502a4fd5efe/releases/RE-ATHOS-RESEARCH-001-ZIGZAGENDS/ATHOS-ZigzagEnds-Studio-v0.1.0.zip) · SHA-256 93c1ce10cdc2a990cba87ffe3da2aa5bbf73f04ba3f676b362d708697d639429.
+
+- [BookletForge Studio v0.1.0](releases/RE-ARCHIVE-BOOKLETFORGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df0b323c1332cc40b7af6499cc6a2bbb3c0f96fa/releases/RE-ARCHIVE-BOOKLETFORGE-001/BookletForge-Studio-v0.1.0.zip) · SHA-256 5b796fdd8f8ddf6599d42c07ab4a405ad40f0dc6bde5c54c3810005dcfa8cf2b.
