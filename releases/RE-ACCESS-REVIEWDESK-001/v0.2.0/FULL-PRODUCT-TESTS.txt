@@ -1,0 +1,8 @@
+test_diff_and_unapproved_preservation (test_reviewdesk.Tests.test_diff_and_unapproved_preservation) ... ok
+test_forged_cross_target_and_stale_never_commit (test_reviewdesk.Tests.test_forged_cross_target_and_stale_never_commit) ... ok
+test_native_multi_document_flow (test_studio.Product.test_native_multi_document_flow) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.811s
+
+OK
