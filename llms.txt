@@ -1035,3 +1035,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS PolyAlgebra Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-POLYALGEBRA/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1974f4f0e84ac169e6d6f6723ff0b7be8f1913fd/releases/RE-ATHOS-RESEARCH-001-POLYALGEBRA/ATHOS-PolyAlgebra-Studio-v0.1.0.zip) · SHA-256 94b09a2abb3f5eb2f9a811cb74df1614236f2493d3464407a621835f49887ca1.
 
 - [ReadingChoice Studio v0.1.0](releases/RE-ACCESS-READINGCHOICE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1bdc69b3121d893aa08187f559f090b2a5e83136/releases/RE-ACCESS-READINGCHOICE-001/ReadingChoice-Studio-v0.1.0.zip) · SHA-256 ccfdb23c97f94b8ee2c94c145efd0fb994022057b4551ed5063c3b5fcc9cd817.
+
+- [TableTrail Studio v0.1.0](releases/RE-ACCESS-TABLETRAIL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a45459910d91617d677818f89699d50098b2ec18/releases/RE-ACCESS-TABLETRAIL-001/TableTrail-Studio-v0.1.0.zip) · SHA-256 98360a82225e71f8e1126201eb0cf2b4d41704c9cf5dc8660ff15c227b66924f.

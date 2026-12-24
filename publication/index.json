@@ -8507,6 +8507,40 @@
         "example_approved_sha256": "9c0b5c7cc6e2d5349c62954c70912386a7969c4f259a34a6d7a3a328464e43fb",
         "scope": "Fictional lesson content, no learner data, no evaluation of learner ability, no hardware or screen-reader conformance qualification."
       }
+    },
+    {
+      "project_id": "RE-ACCESS-TABLETRAIL-001",
+      "parent_project_id": "RE-ACCESS-004",
+      "related_project_ids": [
+        "RE-ACCESS-READINGCHOICE-001"
+      ],
+      "name": "TableTrail Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-TABLETRAIL-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-TABLETRAIL-001/TableTrail-Studio-v0.1.0.zip",
+      "project_page": "projects/tabletrail/README.md",
+      "version_page": "releases/RE-ACCESS-TABLETRAIL-001/v0.1.0/README.md",
+      "evidence": "Offline two-switch fictional table navigation and marking with exact same-unit comparisons, visible review, explicit approval, and digest-pinned replay. Five native tests, 3,120 reachable states, 5,200 independent transitions, 72 packaged and 10 additional pair comparisons passed.",
+      "tests": 5,
+      "artifact_commit": "a45459910d91617d677818f89699d50098b2ec18",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a45459910d91617d677818f89699d50098b2ec18/releases/RE-ACCESS-TABLETRAIL-001/TableTrail-Studio-v0.1.0.zip",
+      "sha256": "98360a82225e71f8e1126201eb0cf2b4d41704c9cf5dc8660ff15c227b66924f",
+      "archive_bytes": 136573,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "offline educational explicit-input accessibility research",
+      "verification": {
+        "independent": "PASS",
+        "manifest_pins": 19,
+        "crc_entries": 20,
+        "reachable_states": 3120,
+        "independent_transitions": 5200,
+        "packaged_pair_comparisons": 72,
+        "additional_pair_comparisons": 10,
+        "deterministic_rebuild": true,
+        "example_record_sha256": "9f3933f733844d2cb138324daf80353e203a1f4448065e217d70e3826f10c28c",
+        "scope": "Fictional table data and explicit keyboard input only, no hardware or accessibility conformance qualification."
+      }
     }
   ]
 }
