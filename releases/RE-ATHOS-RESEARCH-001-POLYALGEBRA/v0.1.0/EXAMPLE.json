@@ -1,0 +1,1 @@
+{"schema":"athos.polyalgebra.classroom.v1","cases":[{"id":"case-elevation","left":[0,1],"right":[0,"1/2",1],"cuts":["1/3","2/3"]},{"id":"case-difference","left":[0,1],"right":[1,0],"cuts":["1/2"]},{"id":"case-constant","left":["-2"],"right":[1,2,3],"cuts":[]}]}

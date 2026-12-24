@@ -1,0 +1,1 @@
+Source tests: 4/4 passed. Independent exact power-basis cases: 120; 4,200 partition sample identity comparisons; exact operation and integral comparisons. Example source and exact CLI report verified. No physical or external service qualification.
