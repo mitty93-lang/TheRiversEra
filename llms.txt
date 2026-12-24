@@ -1043,3 +1043,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [Chronology Studio v0.1.0](releases/RE-ARCHIVE-CHRONOLOGY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be19303bff8f5f7af03e77f4f9214f973f8ba605/releases/RE-ARCHIVE-CHRONOLOGY-001/Chronology-Studio-v0.1.0.zip) · SHA-256 88494b6b35e1bc2b31499163b508aef7ac7d6c1d0e3bca93f36c95981437aa01.
 
 - [ATHOS Ferrers Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-FERRERS/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07d6671711bf52ea94c96d7dd180e04f597ef49d/releases/RE-ATHOS-RESEARCH-001-FERRERS/ATHOS-Ferrers-Studio-v0.1.0.zip) · SHA-256 8bbf261781e44e93fee10e15b8fde0ddf4f5a6cab39c12cb90509c0bbca90a8e.
+
+- [SeasonPattern Studio v0.1.0](releases/RE-ENSO-SEASONPATTERN-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/23e4ce9146d68d0e6364ef8752cf51c2235502ef/releases/RE-ENSO-SEASONPATTERN-001/SeasonPattern-Studio-v0.1.0.zip) · SHA-256 d902c53c1d4f9757f7996b2c8e7de887ef3fe9a218947a04bed20e9c358ac52b.
