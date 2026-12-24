@@ -8000,6 +8000,27 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-QUANTUM-001/StateRelay-v0.1.0.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-04",
+      "name": "ATHOS Numerical Methods Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-04/numerical-methods/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-04/numerical-methods/ATHOS-Numerical-Methods-Workbook-v0.2.0.zip",
+      "project_page": "projects/athosresearch04/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-04/numerical-methods/v0.2.0/README.md",
+      "evidence": "Integrated educational exact sampled quadrature and analytical polynomial refinement studies; 6 integrated and 13 original component tests independently passed.",
+      "tests": 19,
+      "artifact_commit": "c7e21a2a86eb9521727eada025b522c2a0a78fe1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7e21a2a86eb9521727eada025b522c2a0a78fe1/releases/RE-ATHOS-RESEARCH-04/numerical-methods/ATHOS-Numerical-Methods-Workbook-v0.2.0.zip",
+      "sha256": "95a7c4f96520901fbd4acb77c4e23ca50fe9366a1397e538cd19ef81f8542fed",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_versions": [
+        "releases/RE-ATHOS-RESEARCH-04/v0.1.0/samplearea.zip",
+        "releases/RE-ATHOS-RESEARCH-04/v0.1.0/refineorder.zip"
+      ],
+      "type": "additive product upgrade"
     }
   ]
 }

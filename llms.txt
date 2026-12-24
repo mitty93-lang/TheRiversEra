@@ -1012,3 +1012,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS Covariance Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-02/covariance/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb724e06a624a68b5f23d199f5a9343558a66f1d/releases/RE-ATHOS-RESEARCH-02/covariance/ATHOS-Covariance-Workbook-v0.2.0.zip) — exact joint affine covariance and contrast mathematics.
 
 - [StateRelay Workbook v0.2.0](releases/RE-QUANTUM-001/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/97e6093e090870429bd95b5df353eb886aac6bc9/releases/RE-QUANTUM-001/StateRelay-Workbook-v0.2.0.zip) — educational isolated one-qubit mathematical simulations.
+
+- [ATHOS Numerical Methods Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-04/numerical-methods/v0.2.0/README.md): Exact sampled integration and analytic polynomial convergence. [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c7e21a2a86eb9521727eada025b522c2a0a78fe1/releases/RE-ATHOS-RESEARCH-04/numerical-methods/ATHOS-Numerical-Methods-Workbook-v0.2.0.zip).
