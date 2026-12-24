@@ -1,0 +1,1 @@
+Five integrated tests: independent 511 size-subset cases for n=0..8, 228,292 grouping memberships, profile formulas, lexicographic word membership, actual native CLI exact replay, altered report rejection and optimized entrypoint omission. Three unchanged native original tests. Golden report SHA256 198e3a01487b39f8bd63548c8b0a87213658500e290bbc30d16823e4abb6bf7d.

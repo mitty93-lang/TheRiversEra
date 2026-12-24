@@ -1,0 +1,1 @@
+{"schema":"athos.blockprofile.lesson.v1","cases":[{"id":"case-six","items":6,"allowed_sizes":[2,3],"requests":[{"profile":[3,3],"index":0},{"profile":[2,2,2],"index":14},{"profile":[2,2,2],"index":15},{"profile":[4,2],"index":0}]},{"id":"case-empty","items":0,"allowed_sizes":[],"requests":[{"profile":[],"index":0}]}]}

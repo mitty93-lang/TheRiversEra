@@ -1,0 +1,1 @@
+5/5 integrated native tests. 56 exact rational weight-third profiles and all 1,540 profile pairs; 9,240 independent axis probability comparisons and rational density/purity/trace-distance-squared/weight-TV checks. Exact examples, malformed input, actual CLI replay/repinned altered report rejection, exclusive output, optimized package omission guard.

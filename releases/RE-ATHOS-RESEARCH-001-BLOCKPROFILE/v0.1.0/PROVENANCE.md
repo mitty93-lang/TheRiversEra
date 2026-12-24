@@ -1,0 +1,6 @@
+Canonical The Rivers Era current publication index Git blob 505803a6d83e50fa478af4b201937f7232e0bfc0, 561 release records. Original ATHOS math catalogue and current Ferrers, CombIndex, InterpProof, ZigzagEnds and PolyAlgebra entries checked; new labeled group-size-profile worksheet is distinct from Ferrers unlabeled integer partition shapes and original block-count totals.
+
+Original parent RE-ATHOS-BELL-001 BlockWitness v0.1.0 public artifact commit 811875ee6667dbed345f82c8a34131aabbe4cf3e, original archive Git blob b914a21f6f592052a6baab21ffce16cd6c1de28b SHA256 99549b122af25bf429a83b9be300a5137e069106cd7a72a34888ec450899656e. Exact bytes fetched through canonical authorized read-only GitHub connector. All twelve original members preserved, native manifest SHA256 3d09f183fb57089a5f85f61bb7e690d67ce82be5caa1b44fec418b0d5d9df13a. Original blockwitness.py Git blob 9b47f92864a8b6e6656e5741f0d5fd170c85cc14, SHA256 ad07649b014db3836ff8f74ac505dd5a5bee0a94e8b911e6f48538068becff32.
+https://github.com/mitty93-lang/TheRiversEra/tree/811875ee6667dbed345f82c8a34131aabbe4cf3e/releases/RE-ATHOS-BELL-001/v0.1.0
+
+Historical MIT and notices unchanged, new first-party attribution SHA256 fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43. All examples invented abstract integer tiles.
