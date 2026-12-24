@@ -1,0 +1,26 @@
+{
+  "covariance_rank": 2,
+  "cross_terms": [
+    {
+      "inputs": [
+        "front_reading",
+        "rear_reading"
+      ],
+      "variance_exact": "-3/50"
+    }
+  ],
+  "cross_variance_exact": "-3/50",
+  "diagonal_terms": {
+    "front_reading": "1/25",
+    "rear_reading": "1/25"
+  },
+  "diagonal_variance_exact": "2/25",
+  "estimate_exact": "136/5",
+  "input_sha256": "7736e168cee7d62e9620a9e09262a06c4b70bc03dd4ffcdc52fa37b774714eb7",
+  "output_unit": "mm",
+  "schema": "athos.covariance-workbench.v1",
+  "standard_uncertainty": {
+    "decimal_approximation": "0.1414213562373095048801688724"
+  },
+  "variance_exact": "1/50"
+}

@@ -1,0 +1,9 @@
+{
+  "output_unit": "mm",
+  "offset": "0",
+  "inputs": [
+    {"name": "front_reading", "value": "42.3", "sensitivity": "1"},
+    {"name": "rear_reading", "value": "15.1", "sensitivity": "-1"}
+  ],
+  "covariance": [["0.04", "0.03"], ["0.03", "0.04"]]
+}

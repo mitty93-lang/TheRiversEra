@@ -1,0 +1,19 @@
+test_cli (test_covariance_workbook.Workbook.test_cli) ... ok
+test_independent_shocks (test_covariance_workbook.Workbook.test_independent_shocks) ... ok
+test_invalid_and_units (test_covariance_workbook.Workbook.test_invalid_and_units) ... ok
+test_sample (test_covariance_workbook.Workbook.test_sample) ... ok
+test_cli_snapshot_and_error (test_variance.Tests.test_cli_snapshot_and_error) ... ok
+test_identity_at_full_size (test_variance.Tests.test_identity_at_full_size) ... ok
+test_independent_enumeration (test_variance.Tests.test_independent_enumeration) ... ok
+test_pairwise_plausible_but_indefinite (test_variance.Tests.test_pairwise_plausible_but_indefinite) ... ok
+test_perfect_negative_correlation (test_variance.Tests.test_perfect_negative_correlation) ... ok
+test_perfect_positive_correlation (test_variance.Tests.test_perfect_positive_correlation) ... ok
+test_reference_example (test_variance.Tests.test_reference_example) ... ok
+test_schema_errors (test_variance.Tests.test_schema_errors) ... ok
+test_zero_pivot_nonzero_cross_rejected (test_variance.Tests.test_zero_pivot_nonzero_cross_rejected) ... ok
+test_zero_pivots (test_variance.Tests.test_zero_pivots) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.395s
+
+OK

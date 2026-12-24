@@ -1,0 +1,1 @@
+{"inputs":[{"name":"front_reading","value":"42.3"},{"name":"rear_reading","value":"15.1"}],"covariance":[["0.04","0.03"],["0.03","0.04"]],"outputs":[{"name":"difference","unit":"mm","offset":"0","sensitivity":["1","-1"]},{"name":"mean","unit":"mm","offset":"0","sensitivity":["0.5","0.5"]}],"contrasts":[{"name":"combination","weights":{"difference":"1","mean":"-1"}}]}

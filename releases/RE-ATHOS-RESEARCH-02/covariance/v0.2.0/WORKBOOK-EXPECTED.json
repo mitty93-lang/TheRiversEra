@@ -1,0 +1,91 @@
+{
+  "contrasts": [
+    {
+      "composed_sensitivity": [
+        "1/2",
+        "-3/2"
+      ],
+      "estimate_exact": "-3/2",
+      "name": "combination",
+      "standard_uncertainty": {
+        "decimal_approximation": "0.2345207879911714777282815057"
+      },
+      "unit": "mm",
+      "variance_exact": "11/200"
+    }
+  ],
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "input_covariance_rank": 2,
+  "input_sha256": "24d0e2e420252b01782469150570011ceb99e6a55aa47d77f3b8b868b26dfe02",
+  "output_covariance_exact": [
+    [
+      "1/50",
+      "0"
+    ],
+    [
+      "0",
+      "7/200"
+    ]
+  ],
+  "output_covariance_rank": 2,
+  "output_names": [
+    "difference",
+    "mean"
+  ],
+  "outputs": [
+    {
+      "covariance_rank": 2,
+      "cross_terms": [
+        {
+          "inputs": [
+            "front_reading",
+            "rear_reading"
+          ],
+          "variance_exact": "-3/50"
+        }
+      ],
+      "cross_variance_exact": "-3/50",
+      "diagonal_terms": {
+        "front_reading": "1/25",
+        "rear_reading": "1/25"
+      },
+      "diagonal_variance_exact": "2/25",
+      "estimate_exact": "136/5",
+      "name": "difference",
+      "output_unit": "mm",
+      "schema": "athos.covariance-workbench.v1",
+      "standard_uncertainty": {
+        "decimal_approximation": "0.1414213562373095048801688724"
+      },
+      "variance_exact": "1/50"
+    },
+    {
+      "covariance_rank": 2,
+      "cross_terms": [
+        {
+          "inputs": [
+            "front_reading",
+            "rear_reading"
+          ],
+          "variance_exact": "3/200"
+        }
+      ],
+      "cross_variance_exact": "3/200",
+      "diagonal_terms": {
+        "front_reading": "1/100",
+        "rear_reading": "1/100"
+      },
+      "diagonal_variance_exact": "1/50",
+      "estimate_exact": "287/10",
+      "name": "mean",
+      "output_unit": "mm",
+      "schema": "athos.covariance-workbench.v1",
+      "standard_uncertainty": {
+        "decimal_approximation": "0.1870828693386970692791874366"
+      },
+      "variance_exact": "7/200"
+    }
+  ],
+  "schema": "athos.covariance-workbook.v2",
+  "scope": "educational affine measurement arithmetic with supplied mathematical covariance; no instrument or physical qualification"
+}
