@@ -1041,3 +1041,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS InterpProof Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-INTERPPROOF/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc13134e967e897c98004af077d2c051528aaae5/releases/RE-ATHOS-RESEARCH-001-INTERPPROOF/ATHOS-InterpProof-Studio-v0.1.0.zip) · SHA-256 63d49690d3bf71c16e940f18a3760578c81d647dba0120f2dd938f3f7dec19c7.
 
 - [Chronology Studio v0.1.0](releases/RE-ARCHIVE-CHRONOLOGY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/be19303bff8f5f7af03e77f4f9214f973f8ba605/releases/RE-ARCHIVE-CHRONOLOGY-001/Chronology-Studio-v0.1.0.zip) · SHA-256 88494b6b35e1bc2b31499163b508aef7ac7d6c1d0e3bca93f36c95981437aa01.
+
+- [ATHOS Ferrers Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-FERRERS/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07d6671711bf52ea94c96d7dd180e04f597ef49d/releases/RE-ATHOS-RESEARCH-001-FERRERS/ATHOS-Ferrers-Studio-v0.1.0.zip) · SHA-256 8bbf261781e44e93fee10e15b8fde0ddf4f5a6cab39c12cb90509c0bbca90a8e.

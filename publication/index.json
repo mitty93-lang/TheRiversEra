@@ -8611,6 +8611,37 @@
         "example_report_sha256": "9452e7f8b734481d4d7056a9035ce1027d19803150ef7b70cf4f7cb80bfe7aa1",
         "scope": "Invented classroom collection only; no actual identities, authorship, priority or legal inference."
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-FERRERS",
+      "parent_project_id": "RE-ATHOS-PARTITIONS-001",
+      "name": "ATHOS Ferrers Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-FERRERS/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-FERRERS/ATHOS-Ferrers-Studio-v0.1.0.zip",
+      "project_page": "projects/ferrers/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-FERRERS/v0.1.0/README.md",
+      "evidence": "Abstract integer partition shape classroom worksheet: exact Ferrers diagrams, conjugation, Durfee square distribution and diagonal-hook bijection. Five integrated and three original native tests; 65,536 ordered compositions, 915 partitions, 68 rectangular lessons and 720 independent partition records.",
+      "tests": 8,
+      "artifact_commit": "07d6671711bf52ea94c96d7dd180e04f597ef49d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/07d6671711bf52ea94c96d7dd180e04f597ef49d/releases/RE-ATHOS-RESEARCH-001-FERRERS/ATHOS-Ferrers-Studio-v0.1.0.zip",
+      "sha256": "8bbf261781e44e93fee10e15b8fde0ddf4f5a6cab39c12cb90509c0bbca90a8e",
+      "archive_bytes": 26153,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "abstract educational mathematics",
+      "verification": {
+        "independent": "PASS",
+        "manifest_pins": 26,
+        "crc_entries": 27,
+        "ordered_compositions": 65536,
+        "packaged_partitions": 915,
+        "rectangle_lessons": 68,
+        "additional_partition_records": 720,
+        "deterministic_rebuild": true,
+        "example_report_sha256": "09b10bad70ad3adfa58e1caaf503acfa1d0515676b76802880707ec0f959b8db",
+        "scope": "Abstract classroom integer shapes and combinatorial identities only."
+      }
     }
   ]
 }
