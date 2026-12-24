@@ -1,0 +1,99 @@
+{
+  "common_calendar": {
+    "days": [
+      2,
+      4
+    ],
+    "scenario_trajectories": [
+      {
+        "energy_per_day_kwh": [
+          "1",
+          "19/10",
+          "19/10",
+          "14/5",
+          "14/5"
+        ],
+        "minimum_water_L": "12.4",
+        "name": "profile-A",
+        "power_ok": true,
+        "terminal_energy_kwh": "14/5",
+        "water_ok": true,
+        "water_per_day_L": [
+          "20.0",
+          "26.2",
+          "16.2",
+          "22.4",
+          "12.4"
+        ]
+      },
+      {
+        "energy_per_day_kwh": [
+          "14/5",
+          "76/45",
+          "3",
+          "17/9",
+          "3"
+        ],
+        "minimum_water_L": "12.4",
+        "name": "profile-B",
+        "power_ok": true,
+        "terminal_energy_kwh": "3",
+        "water_ok": true,
+        "water_per_day_L": [
+          "20.0",
+          "26.2",
+          "16.2",
+          "22.4",
+          "12.4"
+        ]
+      }
+    ]
+  },
+  "common_feasible_calendars": 6,
+  "scenario_reports": [
+    {
+      "joint_feasible_calendars": 6,
+      "name": "profile-A",
+      "native": {
+        "energy_per_day_kwh": [
+          "1",
+          "19/10",
+          "19/10",
+          "14/5",
+          "14/5"
+        ],
+        "feasible": true,
+        "minimum_water_L": "12.4",
+        "recycler_on_days": [
+          2,
+          4
+        ],
+        "terminal_energy_kwh": "14/5"
+      },
+      "power_feasible_calendars": 15,
+      "water_feasible_calendars": 17
+    },
+    {
+      "joint_feasible_calendars": 17,
+      "name": "profile-B",
+      "native": {
+        "energy_per_day_kwh": [
+          "14/5",
+          "76/45",
+          "3",
+          "17/9",
+          "3"
+        ],
+        "feasible": true,
+        "minimum_water_L": "12.4",
+        "recycler_on_days": [
+          2,
+          4
+        ],
+        "terminal_energy_kwh": "3"
+      },
+      "power_feasible_calendars": 32,
+      "water_feasible_calendars": 17
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "scenarios": [
+    {
+      "name": "profile-A",
+      "model": {
+        "water": {
+          "days": 5,
+          "crew": 1,
+          "per_crew": 10,
+          "potable_capacity": 60,
+          "initial_potable": 30,
+          "reserve": 8,
+          "waste_capacity": 25,
+          "initial_waste": 10,
+          "yield_fraction": "0.9",
+          "throughput": 18
+        },
+        "generation_kwh": [
+          2,
+          4,
+          2,
+          4,
+          2
+        ],
+        "base_kwh": 2,
+        "recycler_kwh": 1,
+        "capacity_kwh": 3,
+        "initial_kwh": 1,
+        "terminal_kwh": 1,
+        "charging_efficiency": "9/10",
+        "discharging_efficiency": "9/10"
+      }
+    },
+    {
+      "name": "profile-B",
+      "model": {
+        "water": {
+          "days": 5,
+          "crew": 1,
+          "per_crew": 10,
+          "potable_capacity": 60,
+          "initial_potable": 30,
+          "reserve": 8,
+          "waste_capacity": 25,
+          "initial_waste": 10,
+          "yield_fraction": "0.9",
+          "throughput": 18
+        },
+        "generation_kwh": [
+          4,
+          2,
+          4,
+          2,
+          4
+        ],
+        "base_kwh": 2,
+        "recycler_kwh": 1,
+        "capacity_kwh": 3,
+        "initial_kwh": 1,
+        "terminal_kwh": 1,
+        "charging_efficiency": "9/10",
+        "discharging_efficiency": "9/10"
+      }
+    }
+  ]
+}

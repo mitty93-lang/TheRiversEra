@@ -1,0 +1,11 @@
+test_cli (test_scenario_workbook.Cases.test_cli) ... ok
+test_independent_joint_reference (test_scenario_workbook.Cases.test_independent_joint_reference) ... ok
+test_infeasible (test_scenario_workbook.Cases.test_infeasible) ... ok
+test_invalid (test_scenario_workbook.Cases.test_invalid) ... ok
+test_single_matches_native (test_scenario_workbook.Cases.test_single_matches_native) ... ok
+test_full_binary_control_and_two_balances (test_waterenergy.Reference.test_full_binary_control_and_two_balances) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.411s
+
+OK
