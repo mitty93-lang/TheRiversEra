@@ -8188,6 +8188,25 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ARCHIVE-EPUB-001/FolioLinks-v0.1.0.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-03-QUOTALOOM",
+      "parent_project_id": "RE-ATHOS-RESEARCH-03",
+      "name": "ATHOS QuotaLoom Classroom Lab",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-03-QUOTALOOM/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-03-QUOTALOOM/ATHOS-QuotaLoom-Classroom-Lab-v0.2.0.zip",
+      "project_page": "projects/quotaloom/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-03-QUOTALOOM/v0.2.0/README.md",
+      "evidence": "Complete local educational abstract integer quota study over consecutive totals, exact rational error and cutoff ties, preserved native apportionment, static HTML and CSV plus JSON, exact replay. Twelve clean native tests, including 567 three-category integer-composition cases, and 560 separately independent four-category comparisons; 18 manifest hashes and deterministic rebuild.",
+      "tests": 12,
+      "artifact_commit": "3a2484906af9d35413dff83b005a58fedbb995ed",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3a2484906af9d35413dff83b005a58fedbb995ed/releases/RE-ATHOS-RESEARCH-03-QUOTALOOM/ATHOS-QuotaLoom-Classroom-Lab-v0.2.0.zip",
+      "sha256": "fe255e87ef6f38a166b27a091d0a54f09dce5f56a492c48e6fdfc78f7424fb73",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/quotaloom.zip",
+      "type": "additive product upgrade"
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-03-QUOTALOOM",
+  "parent_project_id": "RE-ATHOS-RESEARCH-03",
+  "name": "ATHOS QuotaLoom Classroom Lab",
+  "version": "0.2.0",
+  "source": "releases/RE-ATHOS-RESEARCH-03-QUOTALOOM/v0.2.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-03-QUOTALOOM/ATHOS-QuotaLoom-Classroom-Lab-v0.2.0.zip",
+  "project_page": "projects/quotaloom/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-03-QUOTALOOM/v0.2.0/README.md",
+  "evidence": "Complete local educational abstract integer quota study over consecutive totals, exact rational error and cutoff ties, preserved native apportionment, static HTML and CSV plus JSON, exact replay. Twelve clean native tests, including 567 three-category integer-composition cases, and 560 separately independent four-category comparisons; 18 manifest hashes and deterministic rebuild.",
+  "tests": 12,
+  "artifact_commit": "3a2484906af9d35413dff83b005a58fedbb995ed",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3a2484906af9d35413dff83b005a58fedbb995ed/releases/RE-ATHOS-RESEARCH-03-QUOTALOOM/ATHOS-QuotaLoom-Classroom-Lab-v0.2.0.zip",
+  "sha256": "fe255e87ef6f38a166b27a091d0a54f09dce5f56a492c48e6fdfc78f7424fb73",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/quotaloom.zip",
+  "type": "additive product upgrade",
+  "base_commit": "9302c63b75aa6878ee73e309ec1bdf1c6f04c070",
+  "zip_bytes": 22996,
+  "embedded_checksums": 18,
+  "original_archive_sha256": "a10cc56264de293c19d627c919549953d36f86d0f238a92a24ffe980e966baf8",
+  "original_archive_blob": "8a2aa12d91744a0ce38969ee09dae2c55d3cdbe7",
+  "independent_four_category_cases": 560,
+  "packaged_three_category_cases": 567,
+  "isolated_acceptance": {
+    "result": "Three abstract scenarios; 29 units 14/9/6 and known adjacent transition 4 to 5 with one decrease, exact study/replay, all 12 tests passed, original members exact, deterministic rebuild.",
+    "scope": "Abstract educational mathematics only; no physical, electoral, procurement or operational resource claim.",
+    "source_sha256": "1db96e5f5cb50288bc5a3f8098b059e54cf654b01682502a454385bbb2326317"
+  }
+}
