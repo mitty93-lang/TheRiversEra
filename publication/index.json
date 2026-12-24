@@ -8319,6 +8319,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-001/v0.1.0/tilecount.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ACCESS-002",
+      "name": "ContrastWeave Revision Review Workshop",
+      "version": "0.2.0",
+      "source": "releases/RE-ACCESS-002/v0.2.0",
+      "archive": "releases/RE-ACCESS-002/ContrastWeave-Revision-Review-Workshop-v0.2.0.zip",
+      "project_page": "projects/contrastweave/README.md",
+      "version_page": "releases/RE-ACCESS-002/v0.2.0/README.md",
+      "evidence": "Standalone educational retrospective color-token snapshot comparison, exact theme/pair identity, separately classified changed declarations, unrounded ratios and threshold transitions for unchanged declarations, static HTML/CSV/JSON, exact source replay. Fifteen native tests, 168 built-in Decimal-reference checks and 300 additional independent different-edition numerical comparisons; 22 manifest checks, deterministic rebuild and 10 exact original files preserved. No rendered-screen or accessibility conformance claim.",
+      "tests": 15,
+      "artifact_commit": "aca7d16d2b7826bf87dafc77ca5b2b8027d48dcf",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aca7d16d2b7826bf87dafc77ca5b2b8027d48dcf/releases/RE-ACCESS-002/ContrastWeave-Revision-Review-Workshop-v0.2.0.zip",
+      "sha256": "16a493e6260f5c875e715555761944bd2d93a2c41ac95a519afa6a5e23b97f0b",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ACCESS-002/ContrastWeave-v0.1.0.zip",
+      "type": "additive educational product upgrade"
     }
   ]
 }
