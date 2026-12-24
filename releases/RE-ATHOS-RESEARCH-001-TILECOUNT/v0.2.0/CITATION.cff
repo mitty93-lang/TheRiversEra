@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Credit Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC."
+title: "ATHOS TileCount Domino Puzzle Workshop"
+version: 0.2.0
+type: software
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+license-url: https://github.com/mitty93-lang/NULLIFY/blob/15fde816d4314370b74ec3b3bab9c890cae1742f/LICENSE-SYNTHICSOFT-ATTRIBUTION

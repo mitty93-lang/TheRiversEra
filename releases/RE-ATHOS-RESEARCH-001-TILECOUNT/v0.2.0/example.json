@@ -1,0 +1,6 @@
+{"cases":[
+ {"id":"case-square","board":["..",".."],"fixed":[]},
+ {"id":"case-fixed","board":["...","..."],"fixed":[[[0,0],[1,0]]]},
+ {"id":"case-unfillable","board":[".#","#."],"fixed":[]},
+ {"id":"case-empty","board":["##"],"fixed":[]}
+]}

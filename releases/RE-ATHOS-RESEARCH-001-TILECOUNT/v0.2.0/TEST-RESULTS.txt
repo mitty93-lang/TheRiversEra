@@ -1,0 +1,20 @@
+test_cli (test_workshop.Tests.test_cli) ... ok
+test_independent_reference (test_workshop.Tests.test_independent_reference) ... ok
+test_invalid (test_workshop.Tests.test_invalid) ... ok
+test_worked (test_workshop.Tests.test_worked) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.533s
+
+OK
+test_actual_cli (test_domino.Tests.test_actual_cli) ... ok
+test_exhaustive_blocked_3x3 (test_domino.Tests.test_exhaustive_blocked_3x3) ... ok
+test_invalid (test_domino.Tests.test_invalid) ... ok
+test_known_rectangle (test_domino.Tests.test_known_rectangle) ... ok
+test_odd_and_empty (test_domino.Tests.test_odd_and_empty) ... ok
+test_two_by_n_reference (test_domino.Tests.test_two_by_n_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.059s
+
+OK

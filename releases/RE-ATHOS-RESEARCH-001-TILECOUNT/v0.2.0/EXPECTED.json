@@ -1,0 +1,274 @@
+{
+  "cases": [
+    {
+      "board": [
+        "..",
+        ".."
+      ],
+      "cell_partition_identity": true,
+      "conditional_count": "2",
+      "fixed": [],
+      "fraction_satisfying_fixed": "1",
+      "id": "case-square",
+      "open_cells": 4,
+      "original_count": "2",
+      "remaining_placements": [
+        {
+          "cells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "classification": "optional",
+          "count": "1",
+          "orientation": "vertical",
+          "probability": "1/2"
+        },
+        {
+          "cells": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "classification": "optional",
+          "count": "1",
+          "orientation": "horizontal",
+          "probability": "1/2"
+        },
+        {
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "classification": "optional",
+          "count": "1",
+          "orientation": "vertical",
+          "probability": "1/2"
+        },
+        {
+          "cells": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "classification": "optional",
+          "count": "1",
+          "orientation": "horizontal",
+          "probability": "1/2"
+        }
+      ],
+      "residual_board": [
+        "..",
+        ".."
+      ],
+      "witness": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "board": [
+        "...",
+        "..."
+      ],
+      "cell_partition_identity": true,
+      "conditional_count": "2",
+      "fixed": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "fraction_satisfying_fixed": "2/3",
+      "id": "case-fixed",
+      "open_cells": 6,
+      "original_count": "3",
+      "remaining_placements": [
+        {
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "classification": "optional",
+          "count": "1",
+          "orientation": "vertical",
+          "probability": "1/2"
+        },
+        {
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "classification": "optional",
+          "count": "1",
+          "orientation": "horizontal",
+          "probability": "1/2"
+        },
+        {
+          "cells": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "classification": "optional",
+          "count": "1",
+          "orientation": "vertical",
+          "probability": "1/2"
+        },
+        {
+          "cells": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "classification": "optional",
+          "count": "1",
+          "orientation": "horizontal",
+          "probability": "1/2"
+        }
+      ],
+      "residual_board": [
+        "#..",
+        "#.."
+      ],
+      "witness": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "board": [
+        ".#",
+        "#."
+      ],
+      "cell_partition_identity": true,
+      "conditional_count": "0",
+      "fixed": [],
+      "fraction_satisfying_fixed": null,
+      "id": "case-unfillable",
+      "open_cells": 2,
+      "original_count": "0",
+      "remaining_placements": [],
+      "residual_board": [
+        ".#",
+        "#."
+      ],
+      "witness": null
+    },
+    {
+      "board": [
+        "##"
+      ],
+      "cell_partition_identity": true,
+      "conditional_count": "1",
+      "fixed": [],
+      "fraction_satisfying_fixed": "1",
+      "id": "case-empty",
+      "open_cells": 0,
+      "original_count": "1",
+      "remaining_placements": [],
+      "residual_board": [
+        "##"
+      ],
+      "witness": []
+    }
+  ],
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "schema": "athos.tilecount-workshop.v1",
+  "source_sha256": "a2f9fbba1fca580ddc9c7cdc12853945821176cf0e12454a91a372b92e3c8c11"
+}
