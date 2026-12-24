@@ -1,0 +1,8 @@
+test_fixture (test_foliolinks.FolioTests.test_fixture) ... ok
+test_invalid (test_foliolinks.FolioTests.test_invalid) ... ok
+test_order_independent (test_foliolinks.FolioTests.test_order_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.007s
+
+OK

@@ -1,0 +1,9 @@
+{
+  "package": "OPS/content.opf",
+  "manifest_resources": 4,
+  "reading_order": [
+    "Text/first.xhtml",
+    "Text/space chapter.xhtml",
+    "Text/last.xhtml"
+  ]
+}
