@@ -1,0 +1,1 @@
+{"schema":"athos.curvesplit.classroom.v1","cases":[{"id":"case-shape","points":[[0,0],[1,3],[3,1],[4,0]],"splits":["1/4","1/2","3/4"]},{"id":"case-constant","points":[[1,2],[1,2],[1,2],[1,2]],"splits":["1/3","2/3"]}]}

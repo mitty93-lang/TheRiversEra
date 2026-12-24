@@ -1,0 +1,708 @@
+{
+  "cases": [
+    {
+      "adjacent_endpoint_identity": true,
+      "id": "case-shape",
+      "original_coefficients": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "3"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "4",
+          "0"
+        ]
+      ],
+      "pieces": [
+        {
+          "coefficients": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1/4",
+              "3/4"
+            ],
+            [
+              "9/16",
+              "19/16"
+            ],
+            [
+              "29/32",
+              "45/32"
+            ]
+          ],
+          "index": 1,
+          "interval": [
+            "0",
+            "1/4"
+          ],
+          "samples": [
+            {
+              "global": "0",
+              "local": "0",
+              "match": true,
+              "original_value": [
+                "0",
+                "0"
+              ],
+              "piece_value": [
+                "0",
+                "0"
+              ]
+            },
+            {
+              "global": "1/16",
+              "local": "1/4",
+              "match": true,
+              "original_value": [
+                "407/2048",
+                "1035/2048"
+              ],
+              "piece_value": [
+                "407/2048",
+                "1035/2048"
+              ]
+            },
+            {
+              "global": "1/8",
+              "local": "1/2",
+              "match": true,
+              "original_value": [
+                "107/256",
+                "231/256"
+              ],
+              "piece_value": [
+                "107/256",
+                "231/256"
+              ]
+            },
+            {
+              "global": "3/16",
+              "local": "3/4",
+              "match": true,
+              "original_value": [
+                "1341/2048",
+                "2457/2048"
+              ],
+              "piece_value": [
+                "1341/2048",
+                "2457/2048"
+              ]
+            },
+            {
+              "global": "1/4",
+              "local": "1",
+              "match": true,
+              "original_value": [
+                "29/32",
+                "45/32"
+              ],
+              "piece_value": [
+                "29/32",
+                "45/32"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              "29/32",
+              "45/32"
+            ],
+            [
+              "5/4",
+              "13/8"
+            ],
+            [
+              "13/8",
+              "13/8"
+            ],
+            [
+              "2",
+              "3/2"
+            ]
+          ],
+          "index": 2,
+          "interval": [
+            "1/4",
+            "1/2"
+          ],
+          "samples": [
+            {
+              "global": "1/4",
+              "local": "0",
+              "match": true,
+              "original_value": [
+                "29/32",
+                "45/32"
+              ],
+              "piece_value": [
+                "29/32",
+                "45/32"
+              ]
+            },
+            {
+              "global": "5/16",
+              "local": "1/4",
+              "match": true,
+              "original_value": [
+                "2395/2048",
+                "3135/2048"
+              ],
+              "piece_value": [
+                "2395/2048",
+                "3135/2048"
+              ]
+            },
+            {
+              "global": "3/8",
+              "local": "1/2",
+              "match": true,
+              "original_value": [
+                "369/256",
+                "405/256"
+              ],
+              "piece_value": [
+                "369/256",
+                "405/256"
+              ]
+            },
+            {
+              "global": "7/16",
+              "local": "3/4",
+              "match": true,
+              "original_value": [
+                "3521/2048",
+                "3213/2048"
+              ],
+              "piece_value": [
+                "3521/2048",
+                "3213/2048"
+              ]
+            },
+            {
+              "global": "1/2",
+              "local": "1",
+              "match": true,
+              "original_value": [
+                "2",
+                "3/2"
+              ],
+              "piece_value": [
+                "2",
+                "3/2"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              "2",
+              "3/2"
+            ],
+            [
+              "19/8",
+              "11/8"
+            ],
+            [
+              "11/4",
+              "9/8"
+            ],
+            [
+              "99/32",
+              "27/32"
+            ]
+          ],
+          "index": 3,
+          "interval": [
+            "1/2",
+            "3/4"
+          ],
+          "samples": [
+            {
+              "global": "1/2",
+              "local": "0",
+              "match": true,
+              "original_value": [
+                "2",
+                "3/2"
+              ],
+              "piece_value": [
+                "2",
+                "3/2"
+              ]
+            },
+            {
+              "global": "9/16",
+              "local": "1/4",
+              "match": true,
+              "original_value": [
+                "4671/2048",
+                "2835/2048"
+              ],
+              "piece_value": [
+                "4671/2048",
+                "2835/2048"
+              ]
+            },
+            {
+              "global": "5/8",
+              "local": "1/2",
+              "match": true,
+              "original_value": [
+                "655/256",
+                "315/256"
+              ],
+              "piece_value": [
+                "655/256",
+                "315/256"
+              ]
+            },
+            {
+              "global": "11/16",
+              "local": "3/4",
+              "match": true,
+              "original_value": [
+                "5797/2048",
+                "2145/2048"
+              ],
+              "piece_value": [
+                "5797/2048",
+                "2145/2048"
+              ]
+            },
+            {
+              "global": "3/4",
+              "local": "1",
+              "match": true,
+              "original_value": [
+                "99/32",
+                "27/32"
+              ],
+              "piece_value": [
+                "99/32",
+                "27/32"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              "99/32",
+              "27/32"
+            ],
+            [
+              "55/16",
+              "9/16"
+            ],
+            [
+              "15/4",
+              "1/4"
+            ],
+            [
+              "4",
+              "0"
+            ]
+          ],
+          "index": 4,
+          "interval": [
+            "3/4",
+            "1"
+          ],
+          "samples": [
+            {
+              "global": "3/4",
+              "local": "0",
+              "match": true,
+              "original_value": [
+                "99/32",
+                "27/32"
+              ],
+              "piece_value": [
+                "99/32",
+                "27/32"
+              ]
+            },
+            {
+              "global": "13/16",
+              "local": "1/4",
+              "match": true,
+              "original_value": [
+                "6851/2048",
+                "1287/2048"
+              ],
+              "piece_value": [
+                "6851/2048",
+                "1287/2048"
+              ]
+            },
+            {
+              "global": "7/8",
+              "local": "1/2",
+              "match": true,
+              "original_value": [
+                "917/256",
+                "105/256"
+              ],
+              "piece_value": [
+                "917/256",
+                "105/256"
+              ]
+            },
+            {
+              "global": "15/16",
+              "local": "3/4",
+              "match": true,
+              "original_value": [
+                "7785/2048",
+                "405/2048"
+              ],
+              "piece_value": [
+                "7785/2048",
+                "405/2048"
+              ]
+            },
+            {
+              "global": "1",
+              "local": "1",
+              "match": true,
+              "original_value": [
+                "4",
+                "0"
+              ],
+              "piece_value": [
+                "4",
+                "0"
+              ]
+            }
+          ]
+        }
+      ],
+      "splits": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ]
+    },
+    {
+      "adjacent_endpoint_identity": true,
+      "id": "case-constant",
+      "original_coefficients": [
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "pieces": [
+        {
+          "coefficients": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "index": 1,
+          "interval": [
+            "0",
+            "1/3"
+          ],
+          "samples": [
+            {
+              "global": "0",
+              "local": "0",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "1/12",
+              "local": "1/4",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "1/6",
+              "local": "1/2",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "1/4",
+              "local": "3/4",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "1/3",
+              "local": "1",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "index": 2,
+          "interval": [
+            "1/3",
+            "2/3"
+          ],
+          "samples": [
+            {
+              "global": "1/3",
+              "local": "0",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "5/12",
+              "local": "1/4",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "1/2",
+              "local": "1/2",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "7/12",
+              "local": "3/4",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "2/3",
+              "local": "1",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "index": 3,
+          "interval": [
+            "2/3",
+            "1"
+          ],
+          "samples": [
+            {
+              "global": "2/3",
+              "local": "0",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "3/4",
+              "local": "1/4",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "5/6",
+              "local": "1/2",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "11/12",
+              "local": "3/4",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            },
+            {
+              "global": "1",
+              "local": "1",
+              "match": true,
+              "original_value": [
+                "1",
+                "2"
+              ],
+              "piece_value": [
+                "1",
+                "2"
+              ]
+            }
+          ]
+        }
+      ],
+      "splits": [
+        "1/3",
+        "2/3"
+      ]
+    }
+  ],
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "schema": "athos.curvesplit.report.v1",
+  "source_sha256": "252d427ed0d8a76a7eb9a0ced6999729f485db946af6c821e628ae76fbebae41"
+}

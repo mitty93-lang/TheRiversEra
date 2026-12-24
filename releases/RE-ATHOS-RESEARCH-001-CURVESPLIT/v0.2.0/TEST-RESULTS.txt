@@ -1,0 +1,20 @@
+test_bad (test_workshop.Tests.test_bad) ... ok
+test_cli (test_workshop.Tests.test_cli) ... ok
+test_exact_reference (test_workshop.Tests.test_exact_reference) ... ok
+test_example (test_workshop.Tests.test_example) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.622s
+
+OK
+test_enclosure (test_curve.Tests.test_enclosure) ... ok
+test_exact_cli (test_curve.Tests.test_exact_cli) ... ok
+test_independent_reference (test_curve.Tests.test_independent_reference) ... ok
+test_invalid (test_curve.Tests.test_invalid) ... ok
+test_reparameterization (test_curve.Tests.test_reparameterization) ... ok
+test_tangent (test_curve.Tests.test_tangent) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.054s
+
+OK
