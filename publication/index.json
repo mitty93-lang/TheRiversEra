@@ -8057,6 +8057,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-05/v0.1.0/chainmark.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-HABITAT-WATERENERGY-001",
+      "name": "WaterEnergy Scenario Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-HABITAT-WATERENERGY-001/v0.2.0",
+      "archive": "releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-Scenario-Workbook-v0.2.0.zip",
+      "project_page": "projects/waterenergy/README.md",
+      "version_page": "releases/RE-HABITAT-WATERENERGY-001/v0.2.0/README.md",
+      "evidence": "Joint fictional finite resource accounting and common-calendar comparison across profiles; five integrated and one legacy test passed, 256 calendar comparisons and 512 independent reference paths.",
+      "tests": 6,
+      "artifact_commit": "d3bbdf011dd38503403627cd36ac27f654bf7bf1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d3bbdf011dd38503403627cd36ac27f654bf7bf1/releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-Scenario-Workbook-v0.2.0.zip",
+      "sha256": "0b07e643d21cfa8d2c05935ca536eb87bbae1a72b4ff2ef6106dff3f473e29aa",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-v0.1.0.zip",
+      "type": "additive product upgrade"
     }
   ]
 }

@@ -1018,3 +1018,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [PauliShot Confidence Workbook v0.2.0](releases/RE-QUANTUM-SHOTS-001/v0.2.0/README.md): Educational joint confidence and exact pairwise intervals for synthetic Pauli counts. [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/69a0ec9e08919c724ea0def7191a1248ad1ce0a7/releases/RE-QUANTUM-SHOTS-001/PauliShot-Confidence-Workbook-v0.2.0.zip).
 
 - [ATHOS ChainMark Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-05/chainmark/v0.2.0/README.md): Educational exact finite-state occupancy and first-arrival distribution. [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1371cf0ff041c2a2682094505a9d9de64d121bca/releases/RE-ATHOS-RESEARCH-05/chainmark/ATHOS-ChainMark-Workbook-v0.2.0.zip).
+
+- [WaterEnergy Scenario Workbook v0.2.0](releases/RE-HABITAT-WATERENERGY-001/v0.2.0/README.md): Fictional joint resource-accounting scenarios and shared finite calendars. [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d3bbdf011dd38503403627cd36ac27f654bf7bf1/releases/RE-HABITAT-WATERENERGY-001/WaterEnergy-Scenario-Workbook-v0.2.0.zip).
