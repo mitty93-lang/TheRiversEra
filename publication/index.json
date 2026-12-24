@@ -8337,6 +8337,25 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ACCESS-002/ContrastWeave-v0.1.0.zip",
       "type": "additive educational product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-CURVESPLIT",
+      "parent_project_id": "RE-ATHOS-RESEARCH-001",
+      "name": "ATHOS CurveSplit Polynomial Identity Workshop",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-CURVESPLIT/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-CURVESPLIT/ATHOS-CurveSplit-Polynomial-Identity-Workshop-v0.2.0.zip",
+      "project_page": "projects/curvesplit/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-CURVESPLIT/v0.2.0/README.md",
+      "evidence": "Complete abstract classroom cubic Bernstein polynomial identity workshop: exact rational coefficients, multiple declared partition intervals, local/global parameter equality and adjacent endpoints, printable HTML/CSV/JSON and exact reproducible ZIP. Ten native tests, 1,080 packaged exact comparisons and 264 further independently computed local coefficient vectors, 20 manifest hashes, deterministic rebuild and eight original files unchanged. No physical application.",
+      "tests": 10,
+      "artifact_commit": "707aa8f3ba5accc5bc63a525a95c4aa0f3ab00cd",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/707aa8f3ba5accc5bc63a525a95c4aa0f3ab00cd/releases/RE-ATHOS-RESEARCH-001-CURVESPLIT/ATHOS-CurveSplit-Polynomial-Identity-Workshop-v0.2.0.zip",
+      "sha256": "d71add2b1d98cdb8df45021a695c1c60a0cbf76610caaa0cc993523f8ed728df",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-001/v0.1.0/curvesplit.zip",
+      "type": "additive abstract educational product upgrade"
     }
   ]
 }
