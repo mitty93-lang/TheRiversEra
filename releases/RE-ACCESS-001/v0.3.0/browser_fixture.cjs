@@ -1,0 +1,20 @@
+const fs=require('fs'),assert=require('assert/strict'),vm=require('vm'),{webcrypto,createHash}=require('crypto');
+const ids=new Map(),downloads=[],urls=new Map();
+class Element{constructor(id=''){this.id=id;this.value='';this.textContent='';this.hidden=false;this.disabled=false;this.children=[];this.events={};this.files=[]}setAttribute(k,v){this[k]=v}replaceChildren(...v){this.children=v}addEventListener(k,f){this.events[k]=f}focus(){this.focused=true}click(){if(this.href&&this.download){downloads.push({name:this.download,blob:urls.get(this.href)})}else if(!this.disabled)this.onclick?.()}}
+for(const m of fs.readFileSync(__dirname+'/textdraft.html','utf8').matchAll(/\bid="([^"]+)"/g))ids.set(m[1],new Element(m[1]));
+const document={getElementById:id=>ids.get(id),createElement:()=>new Element()};let count=0;
+const context=vm.createContext({document,window:{},structuredClone,TextEncoder,TextDecoder,crypto:webcrypto,Blob,confirm:()=>true,setTimeout,URL:{createObjectURL(blob){const url='blob:test/'+(++count);urls.set(url,blob);return url},revokeObjectURL(){}}});
+vm.runInContext(fs.readFileSync(__dirname+'/textdraft.js','utf8'),context);context.window.SwitchText=context.SwitchText;vm.runInContext(fs.readFileSync(__dirname+'/textdraft-ui.js','utf8'),context);
+const get=id=>ids.get(id),wait=()=>new Promise(r=>setTimeout(r,20)),sha=b=>createHash('sha256').update(b).digest('hex');
+function press(key,repeat=false,target=get('panel')){let prevent=false;get('panel').events.keydown({key,repeat,target,preventDefault(){prevent=true}});return prevent}
+function highlight(){return get('choices').children.find(n=>n.className==='current')?.textContent}
+function choose(item){let cap=50;while(highlight()!==item&&cap-->0)press('Enter');assert.equal(highlight(),item);press(' ')}
+(async()=>{assert(get('approved').hidden);assert.equal(highlight(),'letters a-i');press('Enter',true);assert.equal(highlight(),'letters a-i');assert.equal(press('Tab'),false);assert.equal(press('Enter',false,get('advance')),false);assert.equal(highlight(),'letters a-i');
+ choose('uppercase next');choose('letters a-i');choose('h');choose('letters a-i');choose('i');choose('newline');choose('letters j-r');choose('j');assert.equal(get('draft').textContent,'Hi\nj');choose('save draft');await wait();assert.equal(downloads.length,1);assert.equal(downloads[0].name,'switchdraft-checkpoint.json');const saved=Buffer.from(await downloads[0].blob.arrayBuffer()),pin=sha(saved);assert(get('checkpoint-pin').textContent.includes(pin));assert(get('approved').hidden);
+ // Open a distinct local source and restore the previous checkpoint with the exact pin.
+ const file=bytes=>({size:bytes.length,arrayBuffer:async()=>bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength)});
+ get('source').files=[file(Buffer.from('😀 original'))];await get('load-source').onclick();assert.equal(get('draft').textContent,'😀 original');
+ get('checkpoint').files=[file(saved)];get('pin').value='0'.repeat(64);await get('resume').onclick();assert.equal(get('draft').textContent,'😀 original');assert(get('notice').textContent.includes('pin mismatch'));get('pin').value=pin;await get('resume').onclick();assert.equal(get('draft').textContent,'Hi\nj');assert(get('approved').hidden);
+ choose('undo');assert.equal(get('draft').textContent,'Hi\n');choose('review');assert(get('approved').hidden);assert.equal(highlight(),'return to editing');choose('approve visible text');await wait();assert(!get('approved').hidden);assert.equal(get('result').value,'Hi\n');get('export').click();assert.equal(downloads.length,2);const body=Buffer.from(await downloads[1].blob.arrayBuffer());assert.equal(body.toString(),'Hi\n');assert(get('export-pin').textContent.includes(sha(body)));press(' ');assert.equal(downloads.length,2);
+ console.log('PASS actual browser scripts: focus/repeat/Tab, multiline drafting, exact pinned recovery, wrong pin preserves state, undo, explicit text approval/download bytes.');
+})().catch(e=>{console.error(e);process.exitCode=1});
