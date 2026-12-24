@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "assumptions": {
+    "capacity": 10,
+    "reserve": 2,
+    "initial": 2,
+    "charge_kw": 3,
+    "discharge_kw": 3,
+    "charge_eff": 0.9219544457292888,
+    "discharge_eff": 0.9219544457292888
+  },
+  "totals": {
+    "demand_kwh": 28.767123288,
+    "generation_kwh": 24.0,
+    "curtailed_kwh": 3.3227816872537534,
+    "unmet_kwh": 9.39148772216569,
+    "baseline_unmet_kwh": 16.767123288,
+    "conversion_loss_kwh": 1.3015827469119365,
+    "avoided_unmet_kwh": 7.37563556583431,
+    "final_stored_kwh": 2,
+    "balance_residual_kwh": 0.0,
+    "max_abs_interval_residual_kwh": 1.1102230246251565e-16
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "binding_lower": [
+    {
+      "after": "morning",
+      "constraint": "stored",
+      "direction": "minimum",
+      "initial_kwh": "3"
+    }
+  ],
+  "binding_upper": [
+    {
+      "after": "morning",
+      "constraint": "curtailed",
+      "direction": "maximum",
+      "initial_kwh": "137/40"
+    },
+    {
+      "after": "evening",
+      "constraint": "curtailed",
+      "direction": "maximum",
+      "initial_kwh": "137/40"
+    }
+  ],
+  "constraint_boundaries": [
+    {
+      "after": "morning",
+      "constraint": "unserved",
+      "direction": "minimum",
+      "initial_kwh": "1"
+    },
+    {
+      "after": "morning",
+      "constraint": "stored",
+      "direction": "minimum",
+      "initial_kwh": "3"
+    },
+    {
+      "after": "morning",
+      "constraint": "curtailed",
+      "direction": "maximum",
+      "initial_kwh": "137/40"
+    },
+    {
+      "after": "evening",
+      "constraint": "unserved",
+      "direction": "minimum",
+      "initial_kwh": "8/3"
+    },
+    {
+      "after": "evening",
+      "constraint": "stored",
+      "direction": "minimum",
+      "initial_kwh": "1"
+    },
+    {
+      "after": "evening",
+      "constraint": "curtailed",
+      "direction": "maximum",
+      "initial_kwh": "137/40"
+    }
+  ],
+  "individually_impossible": [],
+  "lower_kwh": "3",
+  "robust_initial_interval": [
+    "3",
+    "137/40"
+  ],
+  "schema": "homegrid.joint-deadline-budgets.v1",
+  "scope": "fictional ideal passive interval accounting; no equipment or control",
+  "status": "feasible",
+  "upper_kwh": "137/40"
+}

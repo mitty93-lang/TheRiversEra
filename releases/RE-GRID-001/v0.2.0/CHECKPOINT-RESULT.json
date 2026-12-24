@@ -1,0 +1,72 @@
+{
+  "best_range_trajectory": {
+    "binding_constraints": [
+      {
+        "after": "evening",
+        "constraint": "stored_energy",
+        "minimum_initial_kwh": "41/30"
+      }
+    ],
+    "constraint_boundaries": [
+      {
+        "after": "morning",
+        "constraint": "cumulative_unserved",
+        "minimum_initial_kwh": "1"
+      },
+      {
+        "after": "morning",
+        "constraint": "stored_energy",
+        "minimum_initial_kwh": "1"
+      },
+      {
+        "after": "evening",
+        "constraint": "cumulative_unserved",
+        "minimum_initial_kwh": "1"
+      },
+      {
+        "after": "evening",
+        "constraint": "stored_energy",
+        "minimum_initial_kwh": "41/30"
+      }
+    ],
+    "infeasible_constraints": [],
+    "minimum_initial_kwh": "41/30",
+    "status": "feasible"
+  },
+  "every_range_trajectory": {
+    "binding_constraints": [
+      {
+        "after": "evening",
+        "constraint": "stored_energy",
+        "minimum_initial_kwh": "67/18"
+      }
+    ],
+    "constraint_boundaries": [
+      {
+        "after": "morning",
+        "constraint": "cumulative_unserved",
+        "minimum_initial_kwh": "1"
+      },
+      {
+        "after": "morning",
+        "constraint": "stored_energy",
+        "minimum_initial_kwh": "2"
+      },
+      {
+        "after": "evening",
+        "constraint": "cumulative_unserved",
+        "minimum_initial_kwh": "8/3"
+      },
+      {
+        "after": "evening",
+        "constraint": "stored_energy",
+        "minimum_initial_kwh": "67/18"
+      }
+    ],
+    "infeasible_constraints": [],
+    "minimum_initial_kwh": "67/18",
+    "status": "feasible"
+  },
+  "schema": "homegrid.deadline-budget.v1",
+  "scope": "fictional ideal passive interval accounting, not equipment or control"
+}

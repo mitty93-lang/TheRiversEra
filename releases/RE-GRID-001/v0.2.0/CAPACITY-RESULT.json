@@ -1,0 +1,171 @@
+{
+  "alternatives": [
+    {
+      "binding_lower": [
+        {
+          "after": "morning",
+          "constraint": "unserved",
+          "direction": "minimum",
+          "initial_kwh": "1"
+        },
+        {
+          "after": "evening",
+          "constraint": "stored",
+          "direction": "minimum",
+          "initial_kwh": "1"
+        }
+      ],
+      "binding_upper": [],
+      "capacity_kwh": "2",
+      "individually_impossible": [
+        {
+          "after": "morning",
+          "constraint": "stored",
+          "direction": "minimum",
+          "initial_kwh": null
+        },
+        {
+          "after": "morning",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": null
+        },
+        {
+          "after": "evening",
+          "constraint": "unserved",
+          "direction": "minimum",
+          "initial_kwh": null
+        },
+        {
+          "after": "evening",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": null
+        }
+      ],
+      "robust_initial_interval": null,
+      "status": "infeasible"
+    },
+    {
+      "binding_lower": [
+        {
+          "after": "morning",
+          "constraint": "stored",
+          "direction": "minimum",
+          "initial_kwh": "3"
+        }
+      ],
+      "binding_upper": [
+        {
+          "after": "morning",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": "57/40"
+        },
+        {
+          "after": "evening",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": "57/40"
+        }
+      ],
+      "capacity_kwh": "3",
+      "individually_impossible": [],
+      "robust_initial_interval": null,
+      "status": "infeasible"
+    },
+    {
+      "binding_lower": [
+        {
+          "after": "morning",
+          "constraint": "stored",
+          "direction": "minimum",
+          "initial_kwh": "3"
+        }
+      ],
+      "binding_upper": [
+        {
+          "after": "morning",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": "97/40"
+        },
+        {
+          "after": "evening",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": "97/40"
+        }
+      ],
+      "capacity_kwh": "4",
+      "individually_impossible": [],
+      "robust_initial_interval": null,
+      "status": "infeasible"
+    },
+    {
+      "binding_lower": [
+        {
+          "after": "morning",
+          "constraint": "stored",
+          "direction": "minimum",
+          "initial_kwh": "3"
+        }
+      ],
+      "binding_upper": [
+        {
+          "after": "morning",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": "137/40"
+        },
+        {
+          "after": "evening",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": "137/40"
+        }
+      ],
+      "capacity_kwh": "5",
+      "individually_impossible": [],
+      "robust_initial_interval": [
+        "3",
+        "137/40"
+      ],
+      "status": "feasible"
+    },
+    {
+      "binding_lower": [
+        {
+          "after": "morning",
+          "constraint": "stored",
+          "direction": "minimum",
+          "initial_kwh": "3"
+        }
+      ],
+      "binding_upper": [
+        {
+          "after": "morning",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": "177/40"
+        },
+        {
+          "after": "evening",
+          "constraint": "curtailed",
+          "direction": "maximum",
+          "initial_kwh": "177/40"
+        }
+      ],
+      "capacity_kwh": "6",
+      "individually_impossible": [],
+      "robust_initial_interval": [
+        "3",
+        "177/40"
+      ],
+      "status": "feasible"
+    }
+  ],
+  "minimum_feasible_sampled_capacity_kwh": "5",
+  "schema": "homegrid.capacity-grid.v1",
+  "scope": "fictional passive worksheet; discrete supplied capacity alternatives only"
+}

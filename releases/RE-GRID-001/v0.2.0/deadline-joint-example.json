@@ -1,0 +1,45 @@
+{
+  "worksheet": {
+    "battery": {
+      "capacity": 5,
+      "reserve": 1,
+      "initial": 2,
+      "charge_kw": 2,
+      "discharge_kw": 2,
+      "charge_eff": 0.9,
+      "discharge_eff": 0.9
+    },
+    "intervals": [
+      {
+        "interval": "morning",
+        "hours": 1,
+        "demand_min_kwh": 0.5,
+        "demand_max_kwh": 1,
+        "generation_min_kwh": 1,
+        "generation_max_kwh": 3
+      },
+      {
+        "interval": "evening",
+        "hours": 1,
+        "demand_min_kwh": 2,
+        "demand_max_kwh": 3,
+        "generation_min_kwh": 0,
+        "generation_max_kwh": 0.5
+      }
+    ]
+  },
+  "checkpoints": [
+    {
+      "after": "morning",
+      "max_cumulative_unserved_kwh": 0,
+      "min_stored_kwh": 3,
+      "max_cumulative_curtailed_kwh": 0.75
+    },
+    {
+      "after": "evening",
+      "max_cumulative_unserved_kwh": 1.5,
+      "min_stored_kwh": 1,
+      "max_cumulative_curtailed_kwh": 0.75
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+test_independent_paths (test_capacity_grid.Test.test_independent_paths) ... ok
+test_invalid (test_capacity_grid.Test.test_invalid) ... ok
+test_invalid (test_checkpoints.Tests.test_invalid) ... ok
+test_joint_bounds (test_checkpoints.Tests.test_joint_bounds) ... ok
+test_independent_endpoint_paths (test_curtailment.Test.test_independent_endpoint_paths) ... ok
+test_invalid (test_curtailment.Test.test_invalid) ... ok
+test_conflicting_deadlines (test_deadline_joint.Test.test_conflicting_deadlines) ... ok
+test_independent_corner_paths (test_deadline_joint.Test.test_independent_corner_paths) ... ok
+test_invalid (test_deadline_joint.Test.test_invalid) ... ok
+test_endpoint_duration (test_duration.Tests.test_endpoint_duration) ... ok
+test_invalid (test_duration.Tests.test_invalid) ... ok
+test_ac_power_limits (test_homegrid.HomeGridTests.test_ac_power_limits) ... ok
+test_capacity_and_reserve (test_homegrid.HomeGridTests.test_capacity_and_reserve) ... ok
+test_cli_reports_errors (test_homegrid.HomeGridTests.test_cli_reports_errors) ... ok
+test_conservation (test_homegrid.HomeGridTests.test_conservation) ... ok
+test_documented_cli (test_homegrid.HomeGridTests.test_documented_cli) ... ok
+test_load_precedes_charge (test_homegrid.HomeGridTests.test_load_precedes_charge) ... ok
+test_no_storage_matches_baseline (test_homegrid.HomeGridTests.test_no_storage_matches_baseline) ... ok
+test_rejects_bad_inputs (test_homegrid.HomeGridTests.test_rejects_bad_inputs) ... ok
+test_actual_native_combined (test_homegrid_workbook.TestWorkbook.test_actual_native_combined) ... ok
+test_bad_input (test_homegrid_workbook.TestWorkbook.test_bad_input) ... ok
+test_entry_point_receipt (test_homegrid_workbook.TestWorkbook.test_entry_point_receipt) ... ok
+test_reversed_range_and_duplicate_scenario (test_homegrid_workbook.TestWorkbook.test_reversed_range_and_duplicate_scenario) ... ok
+test_bad_input (test_reserve_boundary.Tests.test_bad_input) ... ok
+test_finite_forward_search (test_reserve_boundary.Tests.test_finite_forward_search) ... ok
+test_conflict (test_scenario_capacity.Test.test_conflict) ... ok
+test_independent_multi_scenario_paths (test_scenario_capacity.Test.test_independent_multi_scenario_paths) ... ok
+test_independent_forward (test_shortfall.Tests.test_independent_forward) ... ok
+test_invalid (test_shortfall.Tests.test_invalid) ... ok
+test_exhaustive_endpoints (test_uncertainty.Test.test_exhaustive_endpoints) ... ok
+test_invalid (test_uncertainty.Test.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 9.965s
+
+OK
+Independent exact forward paths: 14080
+Independent joint deadline modes 32 forward endpoint paths 31488
+Independent interval endpoint trajectories: 23040
+Independent forward endpoint trajectories: 24192 feasible scenarios: 10
+Independent interval duration modes 64 forward endpoint paths 61952
+Independent forward cases 32 endpoint trajectories 16384
+Independent scenario trajectories: 22528
+Independent curve modes 32 forward endpoint paths 45056
+Independent rational scenario grids 32 endpoint trajectories 8192

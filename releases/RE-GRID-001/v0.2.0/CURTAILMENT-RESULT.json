@@ -1,0 +1,45 @@
+{
+  "all_trajectory_initial_interval": [
+    "8/3",
+    "137/40"
+  ],
+  "curtailment_high_corner": [
+    {
+      "curtailed_kwh": "1/2",
+      "final_kwh": "17/15",
+      "initial_kwh": "1"
+    },
+    {
+      "curtailed_kwh": "1/2",
+      "final_kwh": "10/3",
+      "initial_kwh": "16/5"
+    },
+    {
+      "curtailed_kwh": "5/2",
+      "final_kwh": "10/3",
+      "initial_kwh": "5"
+    }
+  ],
+  "curtailment_low_corner": [
+    {
+      "curtailed_kwh": "0",
+      "final_kwh": "1",
+      "initial_kwh": "1"
+    },
+    {
+      "curtailed_kwh": "0",
+      "final_kwh": "1",
+      "initial_kwh": "29/9"
+    },
+    {
+      "curtailed_kwh": "0",
+      "final_kwh": "25/9",
+      "initial_kwh": "5"
+    }
+  ],
+  "maximum_initial_for_worst_curtailment": "137/40",
+  "minimum_initial_for_worst_unserved": "8/3",
+  "schema": "homegrid.robust-curtailment.v1",
+  "scope": "fictional ideal passive interval accounting; no equipment or control",
+  "status": "feasible"
+}

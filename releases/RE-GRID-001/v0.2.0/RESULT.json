@@ -1,0 +1,47 @@
+{
+  "best_range_trajectory": {
+    "breakpoints": [
+      {
+        "final_kwh": "17/15",
+        "initial_kwh": "1",
+        "unserved_kwh": "0"
+      },
+      {
+        "final_kwh": "10/3",
+        "initial_kwh": "16/5",
+        "unserved_kwh": "0"
+      },
+      {
+        "final_kwh": "10/3",
+        "initial_kwh": "5",
+        "unserved_kwh": "0"
+      }
+    ],
+    "minimum_initial_kwh": "1",
+    "status": "feasible"
+  },
+  "budget_kwh": "3/2",
+  "every_range_trajectory": {
+    "breakpoints": [
+      {
+        "final_kwh": "1",
+        "initial_kwh": "1",
+        "unserved_kwh": "3"
+      },
+      {
+        "final_kwh": "1",
+        "initial_kwh": "29/9",
+        "unserved_kwh": "1"
+      },
+      {
+        "final_kwh": "25/9",
+        "initial_kwh": "5",
+        "unserved_kwh": "1"
+      }
+    ],
+    "minimum_initial_kwh": "8/3",
+    "status": "feasible"
+  },
+  "schema": "homegrid.shortfall-curve.v1",
+  "scope": "ideal fictional interval energy accounting; no equipment or control"
+}

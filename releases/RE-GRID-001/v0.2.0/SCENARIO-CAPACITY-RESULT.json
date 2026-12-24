@@ -1,0 +1,68 @@
+{
+  "alternatives": [
+    {
+      "capacity_kwh": "5",
+      "common_initial_interval": null,
+      "individually_infeasible": [],
+      "lower_scenarios": [
+        "second"
+      ],
+      "mutually_conflicting": true,
+      "scenario_feasible_count": 2,
+      "scenario_intervals": [
+        {
+          "interval": [
+            "3",
+            "137/40"
+          ],
+          "name": "first"
+        },
+        {
+          "interval": [
+            "4",
+            "91/20"
+          ],
+          "name": "second"
+        }
+      ],
+      "upper_scenarios": [
+        "first"
+      ]
+    },
+    {
+      "capacity_kwh": "6",
+      "common_initial_interval": [
+        "4",
+        "177/40"
+      ],
+      "individually_infeasible": [],
+      "lower_scenarios": [
+        "second"
+      ],
+      "mutually_conflicting": false,
+      "scenario_feasible_count": 2,
+      "scenario_intervals": [
+        {
+          "interval": [
+            "3",
+            "177/40"
+          ],
+          "name": "first"
+        },
+        {
+          "interval": [
+            "4",
+            "111/20"
+          ],
+          "name": "second"
+        }
+      ],
+      "upper_scenarios": [
+        "first"
+      ]
+    }
+  ],
+  "minimum_common_sampled_capacity": "6",
+  "schema": "homegrid.multi-scenario-capacity.v1",
+  "scope": "fictional independent scenario worksheets; shared starting model stock and sampled capacities only"
+}

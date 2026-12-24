@@ -1,0 +1,67 @@
+{
+  "best_range_trajectory": {
+    "irreducible_shortfall_hours": "0",
+    "irreducible_shortfall_intervals": 0,
+    "minimum_initial_kwh": "1",
+    "status": "feasible",
+    "step_curve": [
+      {
+        "initial_kwh": "1",
+        "shortfall_hours": "0",
+        "shortfall_intervals": 0
+      },
+      {
+        "initial_kwh": "5",
+        "shortfall_hours": "0",
+        "shortfall_intervals": 0
+      }
+    ],
+    "threshold_boundaries": [
+      {
+        "hours": "1",
+        "interval": "morning",
+        "minimum_initial_kwh": "1"
+      },
+      {
+        "hours": "1",
+        "interval": "evening",
+        "minimum_initial_kwh": "1"
+      }
+    ]
+  },
+  "every_range_trajectory": {
+    "irreducible_shortfall_hours": "1",
+    "irreducible_shortfall_intervals": 1,
+    "minimum_initial_kwh": null,
+    "status": "infeasible",
+    "step_curve": [
+      {
+        "initial_kwh": "1",
+        "shortfall_hours": "1",
+        "shortfall_intervals": 1
+      },
+      {
+        "initial_kwh": "5",
+        "shortfall_hours": "1",
+        "shortfall_intervals": 1
+      }
+    ],
+    "threshold_boundaries": [
+      {
+        "hours": "1",
+        "interval": "morning",
+        "minimum_initial_kwh": "1"
+      },
+      {
+        "hours": "1",
+        "interval": "evening",
+        "minimum_initial_kwh": null
+      }
+    ]
+  },
+  "interval_shortfall_threshold_kwh": "1/2",
+  "maximum_shortfall_hours": "0",
+  "maximum_shortfall_intervals": 0,
+  "schema": "homegrid.shortfall-duration.v1",
+  "scope": "ideal fictional interval accounting, whole interval duration counted if modeled shortfall exceeds threshold"
+}
