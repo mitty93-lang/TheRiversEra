@@ -1,0 +1,190 @@
+{
+  "column_basis": [
+    [
+      "1",
+      "1"
+    ],
+    [
+      "2",
+      "0"
+    ],
+    [
+      "3",
+      "1"
+    ]
+  ],
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "determinant": null,
+  "free_columns": [
+    1,
+    3
+  ],
+  "input_sha256": "a74002e1ffafe85e60e44feef1f6ac72ebb25ef732b43efc1c9a96cb41528f60",
+  "inverse": null,
+  "left_nullity": 1,
+  "left_nullspace": [
+    [
+      "-1",
+      "-1",
+      "1"
+    ]
+  ],
+  "matrix": [
+    [
+      "1",
+      "2",
+      "1",
+      "0"
+    ],
+    [
+      "2",
+      "4",
+      "0",
+      "1"
+    ],
+    [
+      "3",
+      "6",
+      "1",
+      "1"
+    ]
+  ],
+  "nullity": 2,
+  "nullspace": [
+    [
+      "-2",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "-1/2",
+      "0",
+      "1/2",
+      "1"
+    ]
+  ],
+  "pivot_columns": [
+    0,
+    2
+  ],
+  "rank": 2,
+  "row_basis": [
+    [
+      "1",
+      "2",
+      "0",
+      "1/2"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "-1/2"
+    ]
+  ],
+  "row_operations": [
+    {
+      "factor": "1",
+      "scale": 0
+    },
+    {
+      "add_to": 1,
+      "factor": "-2",
+      "from": 0
+    },
+    {
+      "add_to": 2,
+      "factor": "-3",
+      "from": 0
+    },
+    {
+      "factor": "-1/2",
+      "scale": 1
+    },
+    {
+      "add_to": 0,
+      "factor": "-1",
+      "from": 1
+    },
+    {
+      "add_to": 2,
+      "factor": "2",
+      "from": 1
+    }
+  ],
+  "row_transform": [
+    [
+      "0",
+      "1/2",
+      "0"
+    ],
+    [
+      "1",
+      "-1/2",
+      "0"
+    ],
+    [
+      "-1",
+      "-1",
+      "1"
+    ]
+  ],
+  "rref": [
+    [
+      "1",
+      "2",
+      "0",
+      "1/2"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "-1/2"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "schema": "athos.matrixrelations.workbook.v2",
+  "systems": [
+    {
+      "column": 0,
+      "homogeneous_basis": [
+        [
+          "-2",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1/2",
+          "0",
+          "1/2",
+          "1"
+        ]
+      ],
+      "particular": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "affine"
+    },
+    {
+      "column": 1,
+      "left_witness": [
+        "-1",
+        "-1",
+        "1"
+      ],
+      "status": "inconsistent",
+      "witness_dot_rhs": "-1"
+    }
+  ]
+}

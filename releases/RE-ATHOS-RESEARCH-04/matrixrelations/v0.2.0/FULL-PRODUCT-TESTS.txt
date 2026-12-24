@@ -1,0 +1,16 @@
+test_affine_and_inconsistent (test_matrix_workbook.Workbook.test_affine_and_inconsistent) ... ok
+test_bad (test_matrix_workbook.Workbook.test_bad) ... ok
+test_cli (test_matrix_workbook.Workbook.test_cli) ... ok
+test_exhaustive_exact (test_matrix_workbook.Workbook.test_exhaustive_exact) ... ok
+test_rectangular_and_zero (test_matrix_workbook.Workbook.test_rectangular_and_zero) ... ok
+test_all_ternary_2x3 (test_matrixlab.Tests.test_all_ternary_2x3) ... ok
+test_bad_shapes_or_entries (test_matrixlab.Tests.test_bad_shapes_or_entries) ... ok
+test_cli (test_matrixlab.Tests.test_cli) ... ok
+test_explicit_basis_independence (test_matrixlab.Tests.test_explicit_basis_independence) ... ok
+test_fractional_exact (test_matrixlab.Tests.test_fractional_exact) ... ok
+test_zero_tall_and_full_rank (test_matrixlab.Tests.test_zero_tall_and_full_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.292s
+
+OK
