@@ -7964,6 +7964,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ACCESS-001/SwitchDraft-v0.1.0.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-02",
+      "name": "ATHOS Covariance Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-02/covariance/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-02/covariance/ATHOS-Covariance-Workbook-v0.2.0.zip",
+      "project_page": "projects/athosresearch/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-02/covariance/v0.2.0/README.md",
+      "evidence": "Complete education-oriented exact affine measurement covariance and contrast workbench; 14 independent tests, 81 signed-shock reference cases.",
+      "tests": 14,
+      "artifact_commit": "fb724e06a624a68b5f23d199f5a9343558a66f1d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb724e06a624a68b5f23d199f5a9343558a66f1d/releases/RE-ATHOS-RESEARCH-02/covariance/ATHOS-Covariance-Workbook-v0.2.0.zip",
+      "sha256": "3eda6290c5165226012672310780c171f8c1d6d43897e3417d0353cb562a75ad",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-02/v0.1.0/covariance-workbench.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
