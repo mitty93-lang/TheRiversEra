@@ -1,0 +1,1 @@
+{"schema":"athos.ferrers.lesson.v1","cases":[{"id":"case-rectangle","total":5,"max_rows":2,"max_columns":4},{"id":"case-square","total":9,"max_rows":4,"max_columns":4},{"id":"case-empty","total":0,"max_rows":1,"max_columns":1}]}

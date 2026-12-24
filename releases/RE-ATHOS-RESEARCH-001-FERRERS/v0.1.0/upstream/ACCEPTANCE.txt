@@ -1,0 +1,1 @@
+NIST table and 170 independent multiplicity-vector counts; exact positive and duplicate-size rejection.
