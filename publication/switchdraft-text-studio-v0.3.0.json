@@ -1,0 +1,29 @@
+{
+  "project_id": "RE-ACCESS-001",
+  "name": "SwitchDraft Text Studio",
+  "version": "0.3.0",
+  "source": "releases/RE-ACCESS-001/v0.3.0",
+  "archive": "releases/RE-ACCESS-001/SwitchDraft-Text-Studio-v0.3.0.zip",
+  "project_page": "projects/switchdraft/README.md",
+  "version_page": "releases/RE-ACCESS-001/v0.3.0/README.md",
+  "evidence": "Two-switch multiline text composition with cursor navigation, anchor selection, replace/delete, undo/redo, digest-pinned draft recovery and explicit UTF-8 export. Nine native tests, 14,400 cross-runtime event comparisons, browser-script fixture and independent Unicode/tab CLI restore/review. Graphical browser and physical assistive hardware not qualified.",
+  "tests": 9,
+  "artifact_commit": "19ee737254e229366a1dbadfed4aadfd5049e0a0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/19ee737254e229366a1dbadfed4aadfd5049e0a0/releases/RE-ACCESS-001/SwitchDraft-Text-Studio-v0.3.0.zip",
+  "sha256": "c5b08ae2fbc55964a3fe2075880a7de61f54e739e23091aa01847d88325277ca",
+  "archive_bytes": 56736,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "prior_version": "releases/RE-ACCESS-001/SwitchDraft-v0.2.0.zip",
+  "type": "additive product upgrade",
+  "verification": {
+    "independent": "PASS offline CLI and browser-script DOM fixture",
+    "manifest_pins": 20,
+    "crc_entries": 21,
+    "deterministic_rebuild": true,
+    "cross_runtime_events": 14400,
+    "upstream_archive_sha256": "dba60d9be69442fcb3260c05249b2d6c0335cefe52cff5829b4d8275f3d3b97c",
+    "real_browser": "not executed; Chromium binary unavailable",
+    "scope": "Local explicit keyboard-input text drafting only; no neural sensing or execution of drafted commands."
+  }
+}
