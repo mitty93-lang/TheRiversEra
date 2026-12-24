@@ -1,0 +1,5 @@
+{"scenarios":[
+ {"id":"original-token-example","weights":{"design":5,"documentation":3,"testing":2},"start":29,"stop":30},
+ {"id":"decrease-demonstration","weights":{"alpha":5,"beta":3,"gamma":1},"start":4,"stop":5},
+ {"id":"equal-weights","weights":{"alpha":1,"beta":1,"gamma":1},"start":0,"stop":4}
+]}

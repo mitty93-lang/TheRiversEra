@@ -1,0 +1,36 @@
+{
+  "schema": "athos.quota-loom.v1",
+  "units": 29,
+  "total_weight": 10,
+  "tie_rule": "lexicographic_id",
+  "remainder_award_order": [
+    "testing",
+    "documentation"
+  ],
+  "rows": [
+    {
+      "id": "design",
+      "weight": 5,
+      "quota_exact": "29/2",
+      "floor": 14,
+      "extra": 0,
+      "units": 14
+    },
+    {
+      "id": "documentation",
+      "weight": 3,
+      "quota_exact": "87/10",
+      "floor": 8,
+      "extra": 1,
+      "units": 9
+    },
+    {
+      "id": "testing",
+      "weight": 2,
+      "quota_exact": "29/5",
+      "floor": 5,
+      "extra": 1,
+      "units": 6
+    }
+  ]
+}
