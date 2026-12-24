@@ -1,0 +1,15 @@
+test_bad_references_and_zero (test_boundcheck.Tests.test_bad_references_and_zero) ... ok
+test_cli (test_boundcheck.Tests.test_cli) ... ok
+test_corner_oracle (test_boundcheck.Tests.test_corner_oracle) ... ok
+test_dependency_inflation_is_explicit (test_boundcheck.Tests.test_dependency_inflation_is_explicit) ... ok
+test_exact_decimal (test_boundcheck.Tests.test_exact_decimal) ... ok
+test_precision_growth_guard (test_boundcheck.Tests.test_precision_growth_guard) ... ok
+test_full_journey (test_workshop.Workshop.test_full_journey) ... ok
+test_held (test_workshop.Workshop.test_held) ... ok
+test_independent_box_grid (test_workshop.Workshop.test_independent_box_grid) ... ok
+test_midpoint_nonzero_decimal (test_workshop.Workshop.test_midpoint_nonzero_decimal) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.441s
+
+OK

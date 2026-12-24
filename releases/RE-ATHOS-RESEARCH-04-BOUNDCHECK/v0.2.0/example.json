@@ -1,0 +1,1 @@
+{"inputs":{"width":["1.95","2.05"],"length":["3.8","4.2"],"ratio":["2","2"]},"steps":[{"name":"area","op":"multiply","left":"width","right":"length"},{"name":"half_area","op":"divide","left":"area","right":"ratio"}]}

@@ -1,0 +1,5 @@
+{"cases":[
+ {"id":"original-product","recipe":{"inputs":{"width":["1.95","2.05"],"length":["3.8","4.2"],"ratio":["2","2"]},"steps":[{"name":"area","op":"multiply","left":"width","right":"length"},{"name":"half_area","op":"divide","left":"area","right":"ratio"}]}},
+ {"id":"dependency","recipe":{"inputs":{"x":["1","2"]},"steps":[{"name":"difference","op":"subtract","left":"x","right":"x"}]}},
+ {"id":"square","recipe":{"inputs":{"x":["-2","2"]},"steps":[{"name":"square","op":"multiply","left":"x","right":"x"}]}}
+]}

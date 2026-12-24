@@ -1,0 +1,16 @@
+{
+  "input_sha256": "0f3e7435db09dffad61b945abd84d004e696632e7dfc8ccdf21e1449bc3dcd31",
+  "schema": "athos.bound-check.v1",
+  "steps": [
+    {
+      "lower": "741/100",
+      "name": "area",
+      "upper": "861/100"
+    },
+    {
+      "lower": "741/200",
+      "name": "half_area",
+      "upper": "861/200"
+    }
+  ]
+}
