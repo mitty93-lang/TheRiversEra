@@ -8095,6 +8095,25 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-v0.1.0.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-02-GRIDSURVEY",
+      "parent_project_id": "RE-ATHOS-RESEARCH-02",
+      "name": "GridSurvey Lab",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-02-GRIDSURVEY/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-02-GRIDSURVEY/GridSurvey-Lab-v0.2.0.zip",
+      "project_page": "projects/gridsurvey/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-02-GRIDSURVEY/v0.2.0/README.md",
+      "evidence": "Complete local classroom workflow with teacher-authored graph-coordinate exercises, printable polygon handouts, pseudonymous learner attempts, exact area/centroid feedback, persistent history and cohort CSV. Seven independent native tests, including 49 rectangle oracle cases; 22 payload hashes and deterministic rebuild.",
+      "tests": 7,
+      "artifact_commit": "540ee41bbd5561af7ec26faa70a88a6a073065a7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/540ee41bbd5561af7ec26faa70a88a6a073065a7/releases/RE-ATHOS-RESEARCH-02-GRIDSURVEY/GridSurvey-Lab-v0.2.0.zip",
+      "sha256": "1bb906422efdc42eca634c3d56d14ebe7ace95c94a538bb3902557530a8d626d",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-02/v0.1.0/gridsurvey.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
