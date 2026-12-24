@@ -1,0 +1,1 @@
+5/5 integrated tests, 3,120 reachable states / 5,200 independent transitions, 72 independent exact pair checks, native CLI and re-signed altered result rejection. Optimized packager omission regression.
