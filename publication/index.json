@@ -8410,6 +8410,39 @@
         "real_browser": "not executed; Chromium binary unavailable",
         "scope": "Local explicit keyboard-input text drafting only; no neural sensing or execution of drafted commands."
       }
+    },
+    {
+      "project_id": "RE-QUANTUM-MEASUREPATH-001",
+      "parent_project_id": "RE-QUANTUM-001",
+      "related_project_ids": [
+        "RE-QUANTUM-SHOTS-001"
+      ],
+      "name": "MeasurePath Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-QUANTUM-MEASUREPATH-001/v0.1.0",
+      "archive": "releases/RE-QUANTUM-MEASUREPATH-001/MeasurePath-Studio-v0.1.0.zip",
+      "project_page": "projects/measurepath/README.md",
+      "version_page": "releases/RE-QUANTUM-MEASUREPATH-001/v0.1.0/README.md",
+      "evidence": "Exact classroom one- and two-qubit sequential projective measurement records, conditioned and nonselective density matrices and an ordered comparison. Eight native tests, 1,536 packaged outcome references and 216 additional independent rational branch references passed. Offline ideal mathematical educational model only.",
+      "tests": 8,
+      "artifact_commit": "5e3f8915aefeb4086dce0c9b17f92075db4faf39",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/5e3f8915aefeb4086dce0c9b17f92075db4faf39/releases/RE-QUANTUM-MEASUREPATH-001/MeasurePath-Studio-v0.1.0.zip",
+      "sha256": "1c5d9ac2c62cae7f483216351f649dcc214ed4edc954cc36e98e2424afc3ef4c",
+      "archive_bytes": 78600,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "additive quantum information educational research",
+      "verification": {
+        "independent": "PASS",
+        "manifest_pins": 14,
+        "crc_entries": 15,
+        "deterministic_rebuild": true,
+        "packaged_statevector_scenarios": 192,
+        "packaged_branches": 1536,
+        "independent_bloch_cases": 54,
+        "independent_branches": 216,
+        "scope": "Finite offline abstract classroom mathematical state/projector only."
+      }
     }
   ]
 }
