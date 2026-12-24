@@ -1060,3 +1060,6 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 
 
 - [TextTable Studio v0.1.0](releases/RE-ARCHIVE-TEXTTABLE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ea23caaacf73c2359893d9ca8fdbe0a6c0bf311/releases/RE-ARCHIVE-TEXTTABLE-001/TextTable-Studio-v0.1.0.zip) · SHA-256 17d91eb727a45e5f7b127f86f1d8b5780f3fa845ba124bebf4d561a07b75f518.
+
+
+- [OutlineCraft Studio v0.1.0](releases/RE-A11Y-OUTLINECRAFT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c492a350ceea981a06decd831cfbe9de02c2d94/releases/RE-A11Y-OUTLINECRAFT-001/OutlineCraft-Studio-v0.1.0.zip) · SHA-256 cf8cab8eab7947593eca7f9378c051c7a56de5c380f7c17af2d8c483101de864.

@@ -556,3 +556,6 @@ See [research and evidence](research-method.md) for the acceptance standard.
 
 
 - [TextTable Studio v0.1.0](../releases/RE-ARCHIVE-TEXTTABLE-001/v0.1.0/README.md) Fictional classroom text-table authoring and verified UTF-8 CSV export, preserving literal permitted content, line endings, quotes and leading zeros. Nine integrated/original native tests, 1,000 reference cases and independent CLI verification; compatibility-prefix rejection and deterministic archive checks passed. No spreadsheet execution or real records.
+
+
+- [OutlineCraft Studio v0.1.0](../releases/RE-A11Y-OUTLINECRAFT-001/v0.1.0/README.md) Fictional classroom lesson authoring with explicit heading repair, static before/after HTML, corrected nested TOC and preserved literal title/paragraph text. Actual original OutlineProof structural audit; twelve native tests, 14 hierarchy references and independent actual nine-section HTML replay with 20 local links and nine ancestor checks. No real documents, external sites, browser/AT or WCAG conformance claim.
