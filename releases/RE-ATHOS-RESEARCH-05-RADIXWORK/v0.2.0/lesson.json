@@ -1,0 +1,7 @@
+{"cases":[
+ {"id":"original","fraction":"1/28","base":10,"max_digits":20},
+ {"id":"binary-quarter","fraction":"1/4","base":2,"max_digits":8},
+ {"id":"finite-third","fraction":"1/3","base":10,"max_digits":8},
+ {"id":"budget-seven","fraction":"-4/7","base":10,"max_digits":2},
+ {"id":"hex-half","fraction":"31/2","base":16,"max_digits":8}
+]}

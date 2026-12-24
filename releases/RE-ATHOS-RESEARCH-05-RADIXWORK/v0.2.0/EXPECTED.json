@@ -1,0 +1,12 @@
+{
+  "fraction": "1/28",
+  "base": 10,
+  "sign": "+",
+  "integer": "0",
+  "status": "repeating",
+  "prefix": "03",
+  "repeat": "571428",
+  "digits_generated": 8,
+  "tail_remainder": 16,
+  "tail_denominator": 28
+}
