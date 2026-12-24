@@ -1,0 +1,11 @@
+{
+  "max_z": "3/8",
+  "mean_pair_trace_distance_squared": "223/13824",
+  "mean_z": "7/48",
+  "min_z": "-1/12",
+  "schema": "staterelay.receiver-order-moments.v1",
+  "scope": "educational finite isolated qubit maps; uniform labeled ordering",
+  "second_moment_z": "185/3456",
+  "subsets": 8,
+  "variance_z": "223/6912"
+}

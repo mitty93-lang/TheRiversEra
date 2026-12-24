@@ -1,0 +1,15 @@
+{
+  "gamma": "1/4",
+  "ground_weight": "2/5",
+  "input_trace_distance_squared": "1",
+  "longitudinal_contribution": "9/25",
+  "output_trace_distance_squared": "63/100",
+  "ratio_squared": "63/100",
+  "ratio_squared_bounds": [
+    "9/16",
+    "3/4"
+  ],
+  "schema": "staterelay.receiver-contraction.v1",
+  "scope": "isolated one-qubit channel mathematics; no physical system or communications",
+  "transverse_contribution": "27/100"
+}

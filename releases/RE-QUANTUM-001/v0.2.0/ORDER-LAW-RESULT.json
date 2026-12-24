@@ -1,0 +1,37 @@
+{
+  "distinct_coordinates": 5,
+  "labeled_orders": 6,
+  "mean_z": "7/48",
+  "outcomes": [
+    {
+      "orders": 1,
+      "probability": "1/6",
+      "z": "-1/12"
+    },
+    {
+      "orders": 2,
+      "probability": "1/3",
+      "z": "0"
+    },
+    {
+      "orders": 1,
+      "probability": "1/6",
+      "z": "1/4"
+    },
+    {
+      "orders": 1,
+      "probability": "1/6",
+      "z": "1/3"
+    },
+    {
+      "orders": 1,
+      "probability": "1/6",
+      "z": "3/8"
+    }
+  ],
+  "probability_at_or_above": "1/2",
+  "schema": "staterelay.receiver-order-law.v1",
+  "scope": "isolated textbook qubit mathematical order permutations",
+  "threshold_z": "1/4",
+  "variance_z": "223/6912"
+}

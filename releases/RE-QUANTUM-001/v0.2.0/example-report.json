@@ -1,0 +1,93 @@
+{
+  "input_amplitudes": [
+    [
+      0.7071067811865475,
+      0.0
+    ],
+    [
+      0.0,
+      0.7071067811865475
+    ]
+  ],
+  "noise": 0.2,
+  "branches": [
+    {
+      "alice_bits": "00",
+      "probability": 0.2499999999999999,
+      "correction_order": [],
+      "ideal_bob_amplitudes": [
+        [
+          0.7071067811865475,
+          0.0
+        ],
+        [
+          0.0,
+          0.7071067811865475
+        ]
+      ],
+      "ideal_fidelity": 0.9999999999999996,
+      "noisy_fidelity": 0.8999999999999997
+    },
+    {
+      "alice_bits": "01",
+      "probability": 0.2499999999999999,
+      "correction_order": [
+        "X"
+      ],
+      "ideal_bob_amplitudes": [
+        [
+          0.7071067811865475,
+          0.0
+        ],
+        [
+          0.0,
+          0.7071067811865475
+        ]
+      ],
+      "ideal_fidelity": 0.9999999999999996,
+      "noisy_fidelity": 0.8999999999999997
+    },
+    {
+      "alice_bits": "10",
+      "probability": 0.2499999999999999,
+      "correction_order": [
+        "Z"
+      ],
+      "ideal_bob_amplitudes": [
+        [
+          0.7071067811865475,
+          0.0
+        ],
+        [
+          0.0,
+          0.7071067811865475
+        ]
+      ],
+      "ideal_fidelity": 0.9999999999999996,
+      "noisy_fidelity": 0.8999999999999997
+    },
+    {
+      "alice_bits": "11",
+      "probability": 0.2499999999999999,
+      "correction_order": [
+        "X",
+        "Z"
+      ],
+      "ideal_bob_amplitudes": [
+        [
+          0.7071067811865475,
+          0.0
+        ],
+        [
+          0.0,
+          0.7071067811865475
+        ]
+      ],
+      "ideal_fidelity": 0.9999999999999996,
+      "noisy_fidelity": 0.8999999999999997
+    }
+  ],
+  "classical_z_measure_prepare_fidelity": 0.49999999999999983,
+  "uniform_unknown_qubit_classical_limit": 0.6666666666666666,
+  "mean_channel_fidelity": 0.8999999999999992
+}

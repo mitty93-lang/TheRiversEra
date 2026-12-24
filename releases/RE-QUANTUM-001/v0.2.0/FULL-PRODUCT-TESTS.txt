@@ -1,0 +1,31 @@
+test_independent_sequence (test_receiver_composition.Tests.test_independent_sequence) ... ok
+test_invalid (test_receiver_composition.Tests.test_invalid) ... ok
+test_independent_kraus (test_receiver_contraction.Tests.test_independent_kraus) ... ok
+test_invalid (test_receiver_contraction.Tests.test_invalid) ... ok
+test_exact_exhaustive (test_receiver_order.Tests.test_exact_exhaustive) ... ok
+test_invalid_and_identity (test_receiver_order.Tests.test_invalid_and_identity) ... ok
+test_degenerate (test_receiver_order_law.Test.test_degenerate) ... ok
+test_independent_occupations (test_receiver_order_law.Test.test_independent_occupations) ... ok
+test_invalid (test_receiver_order_law.Test.test_invalid) ... ok
+test_empty (test_receiver_order_moments.Test.test_empty) ... ok
+test_independent_probability_permutations (test_receiver_order_moments.Test.test_independent_probability_permutations) ... ok
+test_single (test_receiver_order_moments.Test.test_single) ... ok
+test_all_branches_with_asymmetry_and_phase (test_staterelay.TeleportationTests.test_all_branches_with_asymmetry_and_phase) ... ok
+test_cli_json_and_helpful_error (test_staterelay.TeleportationTests.test_cli_json_and_helpful_error) ... ok
+test_noise_extremes_and_break_even (test_staterelay.TeleportationTests.test_noise_extremes_and_break_even) ... ok
+test_rejects_non_states_and_illegal_noise (test_staterelay.TeleportationTests.test_rejects_non_states_and_illegal_noise) ... ok
+test_z_baseline_six_axes_average (test_staterelay.TeleportationTests.test_z_baseline_six_axes_average) ... ok
+test_bad (test_staterelay_workbook.Workbook.test_bad) ... ok
+test_cli (test_staterelay_workbook.Workbook.test_cli) ... ok
+test_independent_order (test_staterelay_workbook.Workbook.test_independent_order) ... ok
+test_native_joined_report (test_staterelay_workbook.Workbook.test_native_joined_report) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 8.055s
+
+OK
+Independent three-channel Kraus sequence cases: 10368
+Independent Kraus density matrix cases: 11532
+Independent ordered channel scenarios: 1875 permutations: 45000
+Independent labeled permutations: 6984
+Independent labeled permutations: 10476

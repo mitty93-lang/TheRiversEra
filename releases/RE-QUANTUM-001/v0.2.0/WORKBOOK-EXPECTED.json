@@ -1,0 +1,202 @@
+{
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "input_sha256": "32be8bc7d4d7f30f373b480c9b719fac94195df2b71733526c94966c1b25ba8c",
+  "schema": "staterelay.workbook.v2",
+  "scope": "educational isolated mathematical simulations only; no physical devices or communication",
+  "separate_channel_study": {
+    "composition": {
+      "effective_gamma": "3/4",
+      "effective_ground_weight": "1/2",
+      "longitudinal_scale": "1/4",
+      "offset": "0",
+      "order_trace_distance_squared": "1/36",
+      "output_purity": "9/16",
+      "output_transverse_squared": "1/8",
+      "output_z": "0",
+      "pairwise_ratio_squared_bounds": [
+        "1/16",
+        "1/4"
+      ],
+      "reverse_order_z": "1/3",
+      "schema": "staterelay.receiver-composition.v1",
+      "scope": "isolated same-axis one-qubit mathematical channel composition",
+      "transverse_scale_squared": "1/4"
+    },
+    "effective_pair_contraction": {
+      "gamma": "3/4",
+      "ground_weight": "1/2",
+      "input_trace_distance_squared": "1/2",
+      "longitudinal_contribution": "0",
+      "output_trace_distance_squared": "1/8",
+      "ratio_squared": "1/4",
+      "ratio_squared_bounds": [
+        "1/16",
+        "1/4"
+      ],
+      "schema": "staterelay.receiver-contraction.v1",
+      "scope": "isolated one-qubit channel mathematics; no physical system or communications",
+      "transverse_contribution": "1/8"
+    },
+    "order_envelope": {
+      "common_transverse_scale_squared": "1/4",
+      "input_order_z": "0",
+      "max_order": [
+        1,
+        2,
+        0
+      ],
+      "max_order_trace_distance_squared": "121/2304",
+      "max_z": "3/8",
+      "min_order": [
+        0,
+        2,
+        1
+      ],
+      "min_z": "-1/12",
+      "schema": "staterelay.receiver-order-envelope.v1",
+      "scope": "isolated same-axis educational mathematical channel permutations",
+      "z_width": "11/24"
+    },
+    "order_moments": {
+      "max_z": "3/8",
+      "mean_pair_trace_distance_squared": "223/13824",
+      "mean_z": "7/48",
+      "min_z": "-1/12",
+      "schema": "staterelay.receiver-order-moments.v1",
+      "scope": "educational finite isolated qubit maps; uniform labeled ordering",
+      "second_moment_z": "185/3456",
+      "subsets": 8,
+      "variance_z": "223/6912"
+    },
+    "order_probability": {
+      "distinct_coordinates": 5,
+      "labeled_orders": 6,
+      "mean_z": "7/48",
+      "outcomes": [
+        {
+          "orders": 1,
+          "probability": "1/6",
+          "z": "-1/12"
+        },
+        {
+          "orders": 2,
+          "probability": "1/3",
+          "z": "0"
+        },
+        {
+          "orders": 1,
+          "probability": "1/6",
+          "z": "1/4"
+        },
+        {
+          "orders": 1,
+          "probability": "1/6",
+          "z": "1/3"
+        },
+        {
+          "orders": 1,
+          "probability": "1/6",
+          "z": "3/8"
+        }
+      ],
+      "probability_at_or_above": "1/2",
+      "schema": "staterelay.receiver-order-law.v1",
+      "scope": "isolated textbook qubit mathematical order permutations",
+      "threshold_z": "1/4",
+      "variance_z": "223/6912"
+    }
+  },
+  "teleportation_simulation": {
+    "branches": [
+      {
+        "alice_bits": "00",
+        "correction_order": [],
+        "ideal_bob_amplitudes": [
+          [
+            0.7071067811865475,
+            0.0
+          ],
+          [
+            0.0,
+            0.7071067811865475
+          ]
+        ],
+        "ideal_fidelity": 0.9999999999999996,
+        "noisy_fidelity": 0.8999999999999997,
+        "probability": 0.2499999999999999
+      },
+      {
+        "alice_bits": "01",
+        "correction_order": [
+          "X"
+        ],
+        "ideal_bob_amplitudes": [
+          [
+            0.7071067811865475,
+            0.0
+          ],
+          [
+            0.0,
+            0.7071067811865475
+          ]
+        ],
+        "ideal_fidelity": 0.9999999999999996,
+        "noisy_fidelity": 0.8999999999999997,
+        "probability": 0.2499999999999999
+      },
+      {
+        "alice_bits": "10",
+        "correction_order": [
+          "Z"
+        ],
+        "ideal_bob_amplitudes": [
+          [
+            0.7071067811865475,
+            0.0
+          ],
+          [
+            0.0,
+            0.7071067811865475
+          ]
+        ],
+        "ideal_fidelity": 0.9999999999999996,
+        "noisy_fidelity": 0.8999999999999997,
+        "probability": 0.2499999999999999
+      },
+      {
+        "alice_bits": "11",
+        "correction_order": [
+          "X",
+          "Z"
+        ],
+        "ideal_bob_amplitudes": [
+          [
+            0.7071067811865475,
+            0.0
+          ],
+          [
+            0.0,
+            0.7071067811865475
+          ]
+        ],
+        "ideal_fidelity": 0.9999999999999996,
+        "noisy_fidelity": 0.8999999999999997,
+        "probability": 0.2499999999999999
+      }
+    ],
+    "classical_z_measure_prepare_fidelity": 0.49999999999999983,
+    "input_amplitudes": [
+      [
+        0.7071067811865475,
+        0.0
+      ],
+      [
+        0.0,
+        0.7071067811865475
+      ]
+    ],
+    "mean_channel_fidelity": 0.8999999999999992,
+    "noise": 0.2,
+    "uniform_unknown_qubit_classical_limit": 0.6666666666666666
+  }
+}

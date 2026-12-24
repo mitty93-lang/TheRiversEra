@@ -1,0 +1,20 @@
+{
+  "common_transverse_scale_squared": "1/4",
+  "input_order_z": "0",
+  "max_order": [
+    1,
+    2,
+    0
+  ],
+  "max_order_trace_distance_squared": "121/2304",
+  "max_z": "3/8",
+  "min_order": [
+    0,
+    2,
+    1
+  ],
+  "min_z": "-1/12",
+  "schema": "staterelay.receiver-order-envelope.v1",
+  "scope": "isolated same-axis educational mathematical channel permutations",
+  "z_width": "11/24"
+}
