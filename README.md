@@ -1,6 +1,8 @@
 # The Rivers Era
 
-**Latest release:** [ATHOS MatrixRelations Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-04/matrixrelations/v0.2.0/README.md) Complete educational exact rational linear algebra workbook: certified reduction, bases, inverse and multi-RHS classroom worksheets; 11 independent tests passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/980bc9356d3a18f9fe18a94c4b7bf138ec906b8b/releases/RE-ATHOS-RESEARCH-04/matrixrelations/ATHOS-MatrixRelations-Workbook-v0.2.0.zip).
+**Latest release:** [SwitchDraft v0.2.0](releases/RE-ACCESS-001/v0.2.0/README.md) Complete terminal two-switch text editor with undo/redo, saved draft, pinned resume, explicit approval and export verification. 24 independent test executions passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3ab7f120c1106b133304104b0a7276198b50ad8/releases/RE-ACCESS-001/SwitchDraft-v0.2.0.zip).
+
+**Previous release:** [ATHOS MatrixRelations Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-04/matrixrelations/v0.2.0/README.md) Complete educational exact rational linear algebra workbook: certified reduction, bases, inverse and multi-RHS classroom worksheets; 11 independent tests passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/980bc9356d3a18f9fe18a94c4b7bf138ec906b8b/releases/RE-ATHOS-RESEARCH-04/matrixrelations/ATHOS-MatrixRelations-Workbook-v0.2.0.zip).
 
 **Previous release:** [HomeGrid Workbook v0.2.0](releases/RE-GRID-001/v0.2.0/README.md) Complete fictional household energy accounting casebook, eight native analyses per scenario, shared-capacity comparison and 31 independent tests. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4900f76118cd11a2f77344f353afde3e86235476/releases/RE-GRID-001/HomeGrid-Workbook-v0.2.0.zip).
 

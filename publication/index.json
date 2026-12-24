@@ -7946,6 +7946,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-04/v0.1.0/matrixrelations.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ACCESS-001",
+      "name": "SwitchDraft",
+      "version": "0.2.0",
+      "source": "releases/RE-ACCESS-001/v0.2.0",
+      "archive": "releases/RE-ACCESS-001/SwitchDraft-v0.2.0.zip",
+      "project_page": "projects/switchdraft/README.md",
+      "version_page": "releases/RE-ACCESS-001/v0.2.0/README.md",
+      "evidence": "Complete terminal two-switch editor, undo/redo, pin-bound save/resume, approved-text export and verification; 24 independent test executions and 30,000 expression cases. Graphical fixture only.",
+      "tests": 24,
+      "artifact_commit": "e3ab7f120c1106b133304104b0a7276198b50ad8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3ab7f120c1106b133304104b0a7276198b50ad8/releases/RE-ACCESS-001/SwitchDraft-v0.2.0.zip",
+      "sha256": "dba60d9be69442fcb3260c05249b2d6c0335cefe52cff5829b4d8275f3d3b97c",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ACCESS-001/SwitchDraft-v0.1.0.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
