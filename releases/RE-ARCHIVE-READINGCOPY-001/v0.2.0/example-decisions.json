@@ -1,0 +1,23 @@
+{
+  "decisions": [
+    {
+      "disposition": "include",
+      "id": "fictional-card-a"
+    },
+    {
+      "disposition": "omit",
+      "id": "fictional-card-b"
+    },
+    {
+      "disposition": "hold",
+      "id": "fictional-card-c"
+    },
+    {
+      "disposition": "hold",
+      "id": "fictional-card-d"
+    }
+  ],
+  "review_sha256": "f11808323d0143c97d493a3a867a5bdcaef256b12567ecd8b7dffde7b07401ed",
+  "schema": "archivecard.decisions.v1",
+  "source_sha256": "c6fbd4626ee35b3140c3a5ad96b397e64e2e681d52155fe2db3693dd8259a092"
+}

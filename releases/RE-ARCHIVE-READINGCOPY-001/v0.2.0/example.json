@@ -1,0 +1,6 @@
+{"schema":"archivecard.source.v1","collection":"fictional-library","window":["2024-02-29","2024-03-02"],"cards":[
+{"id":"fictional-card-a","title":"Invented story card A","date":"2024-02/2024-03","isbn":"0-306-40615-2"},
+{"id":"fictional-card-b","title":"Invented duplicate card B","date":"2024-02","isbn":"978-0-306-40615-7"},
+{"id":"fictional-card-c","title":"Invented malformed card C","date":"2023-02-29","isbn":"978-0-306-40615-8"},
+{"id":"fictional-card-d","title":"Invented outside card D","date":"2022","isbn":"978-0-11-000222-4"}
+]}

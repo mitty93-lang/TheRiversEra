@@ -1,0 +1,30 @@
+test_all_explicit_decisions (test_studio.Tests.test_all_explicit_decisions) ... ok
+test_cli (test_studio.Tests.test_cli) ... ok
+test_corrupt_approval (test_studio.Tests.test_corrupt_approval) ... ok
+test_date_reference (test_studio.Tests.test_date_reference) ... ok
+test_example (test_studio.Tests.test_example) ... ok
+test_optimized_packager_manifest_inventory (test_studio.Tests.test_optimized_packager_manifest_inventory) ... ok
+test_persistence (test_studio.Tests.test_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.363s
+
+OK
+test_independent_date_enumeration (test_archivewindow.Dates.test_independent_date_enumeration) ... ok
+test_invalid (test_archivewindow.Dates.test_invalid) ... ok
+test_loc_known (test_archivewindow.Dates.test_loc_known) ... ok
+test_uncertain_same_month (test_archivewindow.Dates.test_uncertain_same_month) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK
+test_cross_form_and_typo (test_bookidreview.ISBNTest.test_cross_form_and_typo) ... ok
+test_invalid (test_bookidreview.ISBNTest.test_invalid) ... ok
+test_published (test_bookidreview.ISBNTest.test_published) ... ok
+test_single_digit_perturbations (test_bookidreview.ISBNTest.test_single_digit_perturbations) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
