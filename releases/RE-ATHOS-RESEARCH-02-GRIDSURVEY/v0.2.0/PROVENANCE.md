@@ -1,0 +1,3 @@
+Original GridSurvey: https://github.com/mitty93-lang/TheRiversEra/blob/311259f83c93d3a4d231bbc05e1c6b27483be5a5/releases/RE-ATHOS-RESEARCH-02/v0.1.0/gridsurvey.zip
+Original blob b3d6d5f5c645105db5571825c6820939f8948a45; ZIP SHA256 20d20be0e2311f0d3a34a6b51c5384ec2ba9663f3ec637cdc8f3beb982d8ba87.
+Original native engine and tests retained unchanged. Original exact examples transformed into a classroom lesson by omitting recorded_area and copying it to the authored answer file. Second answer file corrects the fictional triangle reading. No real participant data. New work adds class/exercise/attempt persistence, diagram handout, learner feedback, cohort review export, and native workflow tests. Distinct from PlanarSheet calculations and document publishing.

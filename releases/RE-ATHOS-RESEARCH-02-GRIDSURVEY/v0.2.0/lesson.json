@@ -1,0 +1,47 @@
+{
+  "unit": "cm",
+  "unit_per_grid_step": "0.5",
+  "allowed_area_error": "0.05",
+  "outlines": [
+    {
+      "id": "square-cutout",
+      "integer_grid_audit": true,
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0"
+        ],
+        [
+          "4",
+          "4"
+        ],
+        [
+          "0",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "triangle-sample",
+      "integer_grid_audit": true,
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "0"
+        ],
+        [
+          "0",
+          "2"
+        ]
+      ]
+    }
+  ]
+}

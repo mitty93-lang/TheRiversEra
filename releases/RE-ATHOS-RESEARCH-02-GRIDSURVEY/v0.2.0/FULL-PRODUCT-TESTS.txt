@@ -1,0 +1,12 @@
+test_csv (test_gridsurvey.Checks.test_csv) ... ok
+test_inclusive_tolerance (test_gridsurvey.Checks.test_inclusive_tolerance) ... ok
+test_independent_geometry_oracle (test_gridsurvey.Checks.test_independent_geometry_oracle) ... ok
+test_no_self_intersection (test_gridsurvey.Checks.test_no_self_intersection) ... ok
+test_off_grid (test_gridsurvey.Checks.test_off_grid) ... ok
+test_results (test_gridsurvey.Checks.test_results) ... ok
+test_class_journey (test_lab.Lab.test_class_journey) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.281s
+
+OK
