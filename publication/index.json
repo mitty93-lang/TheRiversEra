@@ -8356,6 +8356,31 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-001/v0.1.0/curvesplit.zip",
       "type": "additive abstract educational product upgrade"
+    },
+    {
+      "project_id": "RE-ARCHIVE-READINGCOPY-001",
+      "parent_project_id": "RE-ARCHIVE-DATE-001",
+      "related_project_ids": [
+        "RE-ARCHIVE-ISBN-001"
+      ],
+      "name": "ArchiveCard Reading Copy Studio",
+      "version": "0.2.0",
+      "source": "releases/RE-ARCHIVE-READINGCOPY-001/v0.2.0",
+      "archive": "releases/RE-ARCHIVE-READINGCOPY-001/ArchiveCard-Reading-Copy-Studio-v0.2.0.zip",
+      "project_page": "projects/archivecard-reading-copy/README.md",
+      "version_page": "releases/RE-ARCHIVE-READINGCOPY-001/v0.2.0/README.md",
+      "evidence": "Fictional catalogue local workflow integrating exact ArchiveWindow and BookIDReview, explicit per-card decisions, selected reading-copy output and independent replay. 15 native tests, 7 independent optimized packaging holds, 75 date windows against 899 realizations and 200 ISBN checksum-pair comparisons. Original 24 source members preserved.",
+      "tests": 15,
+      "artifact_commit": "2616730acb076a681aeccd7e8bd24b8c72682adc",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2616730acb076a681aeccd7e8bd24b8c72682adc/releases/RE-ARCHIVE-READINGCOPY-001/ArchiveCard-Reading-Copy-Studio-v0.2.0.zip",
+      "sha256": "ba6546440b49bfe04b3f835608d98df0203d6fb6f3fc91cf52b9631d6029030c",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_versions": [
+        "releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip",
+        "releases/RE-ARCHIVE-ISBN-001/BookIDReview-v0.1.0.zip"
+      ],
+      "type": "additive fictional archive education product"
     }
   ]
 }
