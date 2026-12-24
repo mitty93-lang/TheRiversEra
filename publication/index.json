@@ -8443,6 +8443,41 @@
         "independent_branches": 216,
         "scope": "Finite offline abstract classroom mathematical state/projector only."
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-POLYALGEBRA",
+      "parent_project_id": "RE-ATHOS-RESEARCH-001",
+      "related_project_ids": [
+        "RE-ATHOS-RESEARCH-001-CURVESPLIT",
+        "RE-ATHOS-RESEARCH-03-SPANPROOF",
+        "RE-ATHOS-RESEARCH-04-BOUNDCHECK"
+      ],
+      "name": "ATHOS PolyAlgebra Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-POLYALGEBRA/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-POLYALGEBRA/ATHOS-PolyAlgebra-Studio-v0.1.0.zip",
+      "project_page": "projects/polyalgebra/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-POLYALGEBRA/v0.1.0/README.md",
+      "evidence": "Exact abstract classroom rational Bernstein polynomial equality, degree elevation, sum, difference, product and additive partition integrals with deterministic replay. Four native tests, 4,200 packaged partition samples and 576 independent exact local sample comparisons passed. Dimensionless educational math only.",
+      "tests": 4,
+      "artifact_commit": "1974f4f0e84ac169e6d6f6723ff0b7be8f1913fd",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1974f4f0e84ac169e6d6f6723ff0b7be8f1913fd/releases/RE-ATHOS-RESEARCH-001-POLYALGEBRA/ATHOS-PolyAlgebra-Studio-v0.1.0.zip",
+      "sha256": "94b09a2abb3f5eb2f9a811cb74df1614236f2493d3464407a621835f49887ca1",
+      "archive_bytes": 83371,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0 and preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "additive abstract educational mathematics",
+      "verification": {
+        "independent": "PASS",
+        "manifest_pins": 17,
+        "crc_entries": 18,
+        "deterministic_rebuild": true,
+        "packaged_reference_cases": 120,
+        "packaged_partition_samples": 4200,
+        "independent_cases": 16,
+        "independent_sample_comparisons": 576,
+        "scope": "Offline abstract classroom dimensionless polynomial identities and integration."
+      }
     }
   ]
 }
