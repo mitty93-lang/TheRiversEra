@@ -1,0 +1,22 @@
+test_cli (test_workshop.Tests.test_cli) ... ok
+test_fraction (test_workshop.Tests.test_fraction) ... ok
+test_invalid (test_workshop.Tests.test_invalid) ... ok
+test_reference (test_workshop.Tests.test_reference) ... ok
+test_utf8_contract (test_workshop.Tests.test_utf8_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.429s
+
+OK
+test_10k (test_spanproof.Tests.test_10k) ... ok
+test_cli (test_spanproof.Tests.test_cli) ... ok
+test_discrete_oracle (test_spanproof.Tests.test_discrete_oracle) ... ok
+test_empty (test_spanproof.Tests.test_empty) ... ok
+test_errors (test_spanproof.Tests.test_errors) ... ok
+test_fixture (test_spanproof.Tests.test_fixture) ... ok
+test_touching_not_overlapping (test_spanproof.Tests.test_touching_not_overlapping) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.118s
+
+OK

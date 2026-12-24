@@ -1,0 +1,267 @@
+{
+  "cases": [
+    {
+      "categories": {
+        "both": "1",
+        "left_only": "2",
+        "neither": "0",
+        "right_only": "1"
+      },
+      "depth_pair_lengths": {
+        "0,1": "1",
+        "1,0": "1",
+        "1,1": "1",
+        "2,0": "1"
+      },
+      "id": "case-partition",
+      "integer_scale": 1,
+      "intersection_over_union": "1/4",
+      "left_native": {
+        "clipped_spans": 0,
+        "covered_units": "3",
+        "gap_units": "1",
+        "outside_spans": 0,
+        "overlapping_units": "1",
+        "peak_concurrency": 2,
+        "segments": [
+          [
+            "0",
+            "1",
+            1
+          ],
+          [
+            "1",
+            "2",
+            2
+          ],
+          [
+            "2",
+            "3",
+            1
+          ],
+          [
+            "3",
+            "4",
+            0
+          ]
+        ]
+      },
+      "right_native": {
+        "clipped_spans": 0,
+        "covered_units": "2",
+        "gap_units": "2",
+        "outside_spans": 0,
+        "overlapping_units": "0",
+        "peak_concurrency": 1,
+        "segments": [
+          [
+            "0",
+            "2",
+            0
+          ],
+          [
+            "2",
+            "4",
+            1
+          ]
+        ]
+      },
+      "segments": [
+        {
+          "category": "left_only",
+          "hi": "1",
+          "left_depth": 1,
+          "lo": "0",
+          "right_depth": 0
+        },
+        {
+          "category": "left_only",
+          "hi": "2",
+          "left_depth": 2,
+          "lo": "1",
+          "right_depth": 0
+        },
+        {
+          "category": "both",
+          "hi": "3",
+          "left_depth": 1,
+          "lo": "2",
+          "right_depth": 1
+        },
+        {
+          "category": "right_only",
+          "hi": "4",
+          "left_depth": 0,
+          "lo": "3",
+          "right_depth": 1
+        }
+      ],
+      "symmetric_difference": "3",
+      "union_length": "4",
+      "window": [
+        "0",
+        "4"
+      ]
+    },
+    {
+      "categories": {
+        "both": "1/4",
+        "left_only": "3/4",
+        "neither": "1/2",
+        "right_only": "1/2"
+      },
+      "depth_pair_lengths": {
+        "0,0": "1/2",
+        "0,1": "1/2",
+        "1,0": "3/4",
+        "1,1": "1/4"
+      },
+      "id": "case-fractions",
+      "integer_scale": 4,
+      "intersection_over_union": "1/6",
+      "left_native": {
+        "clipped_spans": 1,
+        "covered_units": "1",
+        "gap_units": "1",
+        "outside_spans": 0,
+        "overlapping_units": "0",
+        "peak_concurrency": 1,
+        "segments": [
+          [
+            "-1/2",
+            "1/2",
+            1
+          ],
+          [
+            "1/2",
+            "3/2",
+            0
+          ]
+        ]
+      },
+      "right_native": {
+        "clipped_spans": 0,
+        "covered_units": "3/4",
+        "gap_units": "5/4",
+        "outside_spans": 1,
+        "overlapping_units": "0",
+        "peak_concurrency": 1,
+        "segments": [
+          [
+            "-1/2",
+            "1/4",
+            0
+          ],
+          [
+            "1/4",
+            "1",
+            1
+          ],
+          [
+            "1",
+            "3/2",
+            0
+          ]
+        ]
+      },
+      "segments": [
+        {
+          "category": "left_only",
+          "hi": "1/4",
+          "left_depth": 1,
+          "lo": "-1/2",
+          "right_depth": 0
+        },
+        {
+          "category": "both",
+          "hi": "1/2",
+          "left_depth": 1,
+          "lo": "1/4",
+          "right_depth": 1
+        },
+        {
+          "category": "right_only",
+          "hi": "1",
+          "left_depth": 0,
+          "lo": "1/2",
+          "right_depth": 1
+        },
+        {
+          "category": "neither",
+          "hi": "3/2",
+          "left_depth": 0,
+          "lo": "1",
+          "right_depth": 0
+        }
+      ],
+      "symmetric_difference": "5/4",
+      "union_length": "3/2",
+      "window": [
+        "-1/2",
+        "3/2"
+      ]
+    },
+    {
+      "categories": {
+        "both": "0",
+        "left_only": "0",
+        "neither": "1",
+        "right_only": "0"
+      },
+      "depth_pair_lengths": {
+        "0,0": "1"
+      },
+      "id": "case-empty",
+      "integer_scale": 1,
+      "intersection_over_union": null,
+      "left_native": {
+        "clipped_spans": 0,
+        "covered_units": "0",
+        "gap_units": "1",
+        "outside_spans": 0,
+        "overlapping_units": "0",
+        "peak_concurrency": 0,
+        "segments": [
+          [
+            "0",
+            "1",
+            0
+          ]
+        ]
+      },
+      "right_native": {
+        "clipped_spans": 0,
+        "covered_units": "0",
+        "gap_units": "1",
+        "outside_spans": 0,
+        "overlapping_units": "0",
+        "peak_concurrency": 0,
+        "segments": [
+          [
+            "0",
+            "1",
+            0
+          ]
+        ]
+      },
+      "segments": [
+        {
+          "category": "neither",
+          "hi": "1",
+          "left_depth": 0,
+          "lo": "0",
+          "right_depth": 0
+        }
+      ],
+      "symmetric_difference": "0",
+      "union_length": "0",
+      "window": [
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "schema": "athos.spanproof-workshop.v1",
+  "source_sha256": "81d7910d3f9c62c2db668d2865a9fa2bcc1e01c7301e60b8f4f644c5d149507a"
+}

@@ -1,0 +1,41 @@
+{
+  "clipped_spans": 2,
+  "covered_units": 55,
+  "gap_units": 5,
+  "input_sha256": "10f24d1fd6d24f209a14db1b3a4e0d77a30e74c07868ccc874b4b30a53e9239c",
+  "outside_spans": 1,
+  "overlapping_units": 5,
+  "peak_concurrency": 2,
+  "schema": "athos.spanproof.v1",
+  "segments": [
+    [
+      0,
+      5,
+      1
+    ],
+    [
+      5,
+      10,
+      2
+    ],
+    [
+      10,
+      20,
+      1
+    ],
+    [
+      20,
+      25,
+      0
+    ],
+    [
+      25,
+      60,
+      1
+    ]
+  ],
+  "window": [
+    0,
+    60
+  ]
+}
