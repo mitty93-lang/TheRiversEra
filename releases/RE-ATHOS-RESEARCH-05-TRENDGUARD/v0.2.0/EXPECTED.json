@@ -1,0 +1,19 @@
+{
+  "equal_position_pairs_skipped": 0,
+  "least_squares": {
+    "intercept": "-28/5",
+    "median_absolute_residual": "33/5",
+    "residual_mad": "33/5",
+    "residual_median": "0",
+    "slope": "43/5"
+  },
+  "median_slope": {
+    "intercept": "1",
+    "median_absolute_residual": "0",
+    "residual_mad": "0",
+    "residual_median": "0",
+    "slope": "2"
+  },
+  "pair_slopes": 10,
+  "sample_count": 5
+}

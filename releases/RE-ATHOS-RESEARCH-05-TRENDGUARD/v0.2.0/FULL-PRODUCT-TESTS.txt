@@ -1,0 +1,16 @@
+test_csv_newlines (test_studio.Studio.test_csv_newlines) ... ok
+test_exact_lines (test_studio.Studio.test_exact_lines) ... ok
+test_invalid (test_studio.Studio.test_invalid) ... ok
+test_native_complete (test_studio.Studio.test_native_complete) ... ok
+test_undefined (test_studio.Studio.test_undefined) ... ok
+test_actual_cli (test_trend.Tests.test_actual_cli) ... ok
+test_affine_shift (test_trend.Tests.test_affine_shift) ... ok
+test_bad_input (test_trend.Tests.test_bad_input) ... ok
+test_duplicate_x_and_permutation (test_trend.Tests.test_duplicate_x_and_permutation) ... ok
+test_exact_line_invariance (test_trend.Tests.test_exact_line_invariance) ... ok
+test_reference_outlier (test_trend.Tests.test_reference_outlier) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.597s
+
+OK
