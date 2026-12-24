@@ -1,0 +1,1 @@
+144 independent Counter-based histogram controls across eight maxvals; reference-derived 16-bit fixture and first-pixel whitespace boundary; invalid sample returns no partial JSON.

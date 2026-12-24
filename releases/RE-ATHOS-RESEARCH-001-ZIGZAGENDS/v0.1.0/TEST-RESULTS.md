@@ -1,0 +1,1 @@
+5 integrated tests: exhaustive independent permutations for n=1..8 and both directions, 408 matrix cells and 3,486 conditional retrievals, malformed input, exact report replay and repinned alteration rejection, optimized entrypoint omission. Original native 3 tests rerun in clean extraction. Golden report SHA256 2b30b489d6b8cadb5a5012f6909731f810768fc218658c898ebebf5e4ac071c7.

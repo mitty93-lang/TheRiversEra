@@ -1,0 +1,1 @@
+5/5 integrated and 3/3 unchanged original native tests. 256 independent binary 2×2 pair comparisons and 180 additional depth/dimension cases. Native exact frequency/histogram/neighbor results, actual CLI replay and repinned altered report rejection. Invalid input, exclusive output and optimized packaging omission guard passed.

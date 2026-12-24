@@ -1,0 +1,6 @@
+Canonical TheRiversEra current publication index Git blob ce148d8d5899e1475d1b8dbfdcc3050f48a8ba3c with 557 release entries; current research-tracks.md and related prior releases Ferrers, InterpProof, PolyAlgebra, CombIndex inspected. This is a new small classroom conditioned alternating-permutation endpoint worksheet, not a general partition or polynomial exercise.
+
+Original canonical parent RE-ATHOS-ZIGZAG-001 ZigzagWitness v0.1.0 artifact commit 8000f68f1052e6934f7fa9248a8ee42ce17413af, archive Git blob da5b48b520bf3db7e36dd87b6921bd9da0ffd9d1, SHA256 1813496cd9675ff1ee538b2fcdde000e4a02d05040c07110d26a3786c9ab5260. Exact archive fetched using canonical read-only GitHub connector; all twelve original members preserved unchanged, native manifest SHA256 9cdf370ba726fa0a8f7dc7c8339343e9a502969b74628735035fd8a0b2462aeb. Original zigzagwitness.py Git blob 8afed360b0dc4b6eb6ece508f087e21afa7badb6e SHA256 065f1969b44200fd624cb94df951bd97481b9fa3be710dbae8d7d7d43b498c0e.
+https://github.com/mitty93-lang/TheRiversEra/tree/8000f68f1052e6934f7fa9248a8ee42ce17413af/releases/RE-ATHOS-ZIGZAG-001/v0.1.0
+
+Historical MIT license and notice retained; new first-party canonical attribution SHA256 fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43. No real data.

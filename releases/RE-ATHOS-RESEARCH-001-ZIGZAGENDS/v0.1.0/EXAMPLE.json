@@ -1,0 +1,1 @@
+{"schema":"athos.zigzagends.lesson.v1","cases":[{"id":"case-five","size":5,"direction":"up","requests":[{"first":1,"last":3,"index":0},{"first":1,"last":3,"index":1},{"first":5,"last":1,"index":0}]},{"id":"case-one","size":1,"direction":"down","requests":[{"first":1,"last":1,"index":0},{"first":1,"last":1,"index":1}]}]}

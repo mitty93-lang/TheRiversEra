@@ -1,0 +1,22 @@
+{
+  "size": 6,
+  "direction": "up",
+  "total": 61,
+  "index": 30,
+  "by_first_value": [
+    16,
+    16,
+    14,
+    10,
+    5,
+    0
+  ],
+  "permutation": [
+    2,
+    6,
+    3,
+    5,
+    1,
+    4
+  ]
+}

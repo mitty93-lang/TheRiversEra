@@ -1,0 +1,1 @@
+{"schema":"rivers.tonegrid.lesson.v1","cases":[{"id":"case-arrangement","maxval":15,"left":[[0,0],[15,15]],"right":[[0,15],[0,15]]},{"id":"case-coarse","maxval":255,"left":[[1,2],[17,18]],"right":[[3,4],[19,20]]},{"id":"case-depth","maxval":65535,"left":[[0,65535],[256,32768]],"right":[[0,65535],[256,32768]]}]}
