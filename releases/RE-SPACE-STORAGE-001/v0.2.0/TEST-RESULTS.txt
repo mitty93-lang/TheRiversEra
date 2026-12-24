@@ -1,0 +1,9 @@
+test_cli (test_workbook.Tests.test_cli) ... ok
+test_example (test_workbook.Tests.test_example) ... ok
+test_invalid (test_workbook.Tests.test_invalid) ... ok
+test_reference (test_workbook.Tests.test_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.554s
+
+OK

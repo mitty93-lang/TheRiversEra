@@ -1,0 +1,186 @@
+{
+  "cases": [
+    {
+      "all_within": true,
+      "case": {
+        "credited_fraction": "1",
+        "initial": 0,
+        "label": "balanced",
+        "limit": 4
+      },
+      "ending_tokens": "0",
+      "flagged_turns": [],
+      "label": "balanced",
+      "returns_to_initial": true,
+      "turns": [
+        {
+          "credited": "6",
+          "end": "4",
+          "requested": 2,
+          "start": "0",
+          "status": "within",
+          "turn": 1
+        },
+        {
+          "credited": "0",
+          "end": "2",
+          "requested": 2,
+          "start": "4",
+          "status": "within",
+          "turn": 2
+        },
+        {
+          "credited": "0",
+          "end": "0",
+          "requested": 2,
+          "start": "2",
+          "status": "within",
+          "turn": 3
+        }
+      ],
+      "uncredited_tokens": "0"
+    },
+    {
+      "all_within": false,
+      "case": {
+        "credited_fraction": "1",
+        "initial": 0,
+        "label": "small-range",
+        "limit": 3
+      },
+      "ending_tokens": "0",
+      "flagged_turns": [
+        1
+      ],
+      "label": "small-range",
+      "returns_to_initial": true,
+      "turns": [
+        {
+          "credited": "6",
+          "end": "4",
+          "requested": 2,
+          "start": "0",
+          "status": "above-limit",
+          "turn": 1
+        },
+        {
+          "credited": "0",
+          "end": "2",
+          "requested": 2,
+          "start": "4",
+          "status": "within",
+          "turn": 2
+        },
+        {
+          "credited": "0",
+          "end": "0",
+          "requested": 2,
+          "start": "2",
+          "status": "within",
+          "turn": 3
+        }
+      ],
+      "uncredited_tokens": "0"
+    },
+    {
+      "all_within": false,
+      "case": {
+        "credited_fraction": "3/4",
+        "initial": 0,
+        "label": "partial-credit",
+        "limit": 4
+      },
+      "ending_tokens": "-3/2",
+      "flagged_turns": [
+        3
+      ],
+      "label": "partial-credit",
+      "returns_to_initial": false,
+      "turns": [
+        {
+          "credited": "9/2",
+          "end": "5/2",
+          "requested": 2,
+          "start": "0",
+          "status": "within",
+          "turn": 1
+        },
+        {
+          "credited": "0",
+          "end": "1/2",
+          "requested": 2,
+          "start": "5/2",
+          "status": "within",
+          "turn": 2
+        },
+        {
+          "credited": "0",
+          "end": "-3/2",
+          "requested": 2,
+          "start": "1/2",
+          "status": "below-zero",
+          "turn": 3
+        }
+      ],
+      "uncredited_tokens": "3/2"
+    },
+    {
+      "all_within": true,
+      "case": {
+        "credited_fraction": "1",
+        "initial": 2,
+        "label": "positive-start",
+        "limit": 6
+      },
+      "ending_tokens": "2",
+      "flagged_turns": [],
+      "label": "positive-start",
+      "returns_to_initial": true,
+      "turns": [
+        {
+          "credited": "6",
+          "end": "6",
+          "requested": 2,
+          "start": "2",
+          "status": "within",
+          "turn": 1
+        },
+        {
+          "credited": "0",
+          "end": "4",
+          "requested": 2,
+          "start": "6",
+          "status": "within",
+          "turn": 2
+        },
+        {
+          "credited": "0",
+          "end": "2",
+          "requested": 2,
+          "start": "4",
+          "status": "within",
+          "turn": 3
+        }
+      ],
+      "uncredited_tokens": "0"
+    }
+  ],
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "receipt_sha256": "9228f1283eca21671fccc65eafa1f0773efb3e96f6b37cfba6eb79094538d371",
+  "schema": "eclipsebuffer.classroom.report.v2",
+  "turns": [
+    {
+      "given": 6,
+      "requested": 2
+    },
+    {
+      "given": 0,
+      "requested": 2
+    },
+    {
+      "given": 0,
+      "requested": 2
+    }
+  ],
+  "worksheet_sha256": "cf238af0539ba73e8f9ce9393675f7d3203a5190afe9d3efbf4e860f5c706d63"
+}

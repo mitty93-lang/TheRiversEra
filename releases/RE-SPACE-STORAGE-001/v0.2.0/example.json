@@ -1,0 +1,10 @@
+{
+  "schema":"eclipsebuffer.classroom.v2",
+  "turns":[{"given":6,"requested":2},{"given":0,"requested":2},{"given":0,"requested":2}],
+  "cases":[
+    {"label":"balanced","initial":0,"limit":4,"credited_fraction":"1"},
+    {"label":"small-range","initial":0,"limit":3,"credited_fraction":"1"},
+    {"label":"partial-credit","initial":0,"limit":4,"credited_fraction":"3/4"},
+    {"label":"positive-start","initial":2,"limit":6,"credited_fraction":"1"}
+  ]
+}
