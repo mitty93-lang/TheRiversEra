@@ -1,0 +1,1 @@
+5/5 integrated native tests. 24 chapter order permutations and 96 independent parsed chapter text comparisons; exact navigation/spine, MIME and member set, escaped markup, deterministic bytes, native CLI replay/repinned altered output denial, malformed rejection, exclusive output and optimized omission guard. No graphical reader or full EPUB validator qualification.
