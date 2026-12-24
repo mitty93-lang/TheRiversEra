@@ -1,0 +1,30 @@
+{
+  "project_id": "RE-QUANTUM-ENSEMBLELENS-001",
+  "parent_project_id": "RE-QUANTUM-MEASUREPATH-001",
+  "name": "EnsembleLens Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-QUANTUM-ENSEMBLELENS-001/v0.1.0",
+  "archive": "releases/RE-QUANTUM-ENSEMBLELENS-001/EnsembleLens-Studio-v0.1.0.zip",
+  "project_page": "projects/ensemblelens/README.md",
+  "version_page": "releases/RE-QUANTUM-ENSEMBLELENS-001/v0.1.0/README.md",
+  "evidence": "Pure abstract one-qubit classroom ensemble comparison, exact density/purity/axis probabilities and named component weights versus state equality. Five native tests, 1,540 paired ensemble cases, 9,240 probability comparisons, 15 additional exact pair checks.",
+  "tests": 5,
+  "artifact_commit": "30bea89873551b5861c6fefb524dcdc335326145",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/30bea89873551b5861c6fefb524dcdc335326145/releases/RE-QUANTUM-ENSEMBLELENS-001/EnsembleLens-Studio-v0.1.0.zip",
+  "sha256": "18ca650dd0179faf11778277b4c36ea0c30c378dce161d19c0bfeb50144a1330",
+  "archive_bytes": 97323,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream notices and rights",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "abstract classroom mathematics",
+  "verification": {
+    "manifest_pins": 14,
+    "crc_entries": 15,
+    "native_tests": 5,
+    "ensemble_pairs": 1540,
+    "axis_checks": 9240,
+    "independent_pair_cases": 15,
+    "independent": "PASS",
+    "deterministic_rebuild": true,
+    "scope": "Pure fictional abstract classroom mathematical exercise, no physical operation or other applied claims."
+  }
+}

@@ -1053,3 +1053,7 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [BookletForge Studio v0.1.0](releases/RE-ARCHIVE-BOOKLETFORGE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df0b323c1332cc40b7af6499cc6a2bbb3c0f96fa/releases/RE-ARCHIVE-BOOKLETFORGE-001/BookletForge-Studio-v0.1.0.zip) · SHA-256 5b796fdd8f8ddf6599d42c07ab4a405ad40f0dc6bde5c54c3810005dcfa8cf2b.
 
 - [LegendPrint Studio v0.1.0](releases/RE-ACCESS-LEGENDPRINT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c339c94f927ab38227090e4cf5eb1417501d3890/releases/RE-ACCESS-LEGENDPRINT-001/LegendPrint-Studio-v0.1.0.zip) · SHA-256 496d9a4acca55a59dfa1cf77118f788176fd613aa56aa42c1f9264656ad6dcf3.
+
+- [EnsembleLens Studio v0.1.0](releases/RE-QUANTUM-ENSEMBLELENS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/30bea89873551b5861c6fefb524dcdc335326145/releases/RE-QUANTUM-ENSEMBLELENS-001/EnsembleLens-Studio-v0.1.0.zip) · SHA-256 18ca650dd0179faf11778277b4c36ea0c30c378dce161d19c0bfeb50144a1330.
+
+- [ATHOS BlockProfile Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-BLOCKPROFILE/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/30bea89873551b5861c6fefb524dcdc335326145/releases/RE-ATHOS-RESEARCH-001-BLOCKPROFILE/ATHOS-BlockProfile-Studio-v0.1.0.zip) · SHA-256 4b5ef7afea401fc1622fb01a1e0c808b8bc92a1996345b00ed6f56d1c5ab9cff.
