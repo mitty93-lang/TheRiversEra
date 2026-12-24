@@ -1,0 +1,22 @@
+{
+  "project_id": "RE-ACCESS-REVIEWDESK-001",
+  "name": "ReviewDesk Studio",
+  "version": "0.2.0",
+  "source": "releases/RE-ACCESS-REVIEWDESK-001/v0.2.0",
+  "archive": "releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-Studio-v0.2.0.zip",
+  "project_page": "projects/reviewdesk/README.md",
+  "version_page": "releases/RE-ACCESS-REVIEWDESK-001/v0.2.0/README.md",
+  "evidence": "Complete local multi-document revision lifecycle with guided two-switch review, persistent SQLite histories, explicit content-bound approvals, exact export and undo. 3 native tests including 20+ actual subprocess interactions; 21 manifest hashes and deterministic rebuild independently passed.",
+  "tests": 3,
+  "artifact_commit": "90b123777bf3df0936023488177344dbb00d88c2",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/90b123777bf3df0936023488177344dbb00d88c2/releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-Studio-v0.2.0.zip",
+  "sha256": "6bdf0d94f0ec4d5cbc5d692a66a0746ee2c5b3dd60e8fb8c55b2df0a4f2bad0b",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "prior_version": "releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-v0.1.0.zip",
+  "type": "additive product upgrade",
+  "bytes": 24011,
+  "manifest_entries": 21,
+  "independent_review": "PASS",
+  "scope": "Local plain UTF-8 document revision and guided terminal review only; content-binding digest is not authentication. No hardware qualification."
+}

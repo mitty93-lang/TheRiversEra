@@ -7,3 +7,8 @@ Run `python -I -B reviewdesk.py EXAMPLE.json` for a disposable fixture. Real com
 Independent tests cover escaped controls, Unicode, newline-only edits, unchanged unapproved text, tampering, cross-target substitution, successful commit, rejection after replay, and undo without revival. Malformed approval intent exits 2. W3C design context: https://www.w3.org/TR/WCAG22/#error-prevention-all . No accessibility conformance claim.
 
 Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+
+## ReviewDesk Studio v0.2.0
+
+Multi-document local revision application with guided two-switch review, persistent histories and exact export. [Documentation](../../releases/RE-ACCESS-REVIEWDESK-001/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/90b123777bf3df0936023488177344dbb00d88c2/releases/RE-ACCESS-REVIEWDESK-001/ReviewDesk-Studio-v0.2.0.zip).
