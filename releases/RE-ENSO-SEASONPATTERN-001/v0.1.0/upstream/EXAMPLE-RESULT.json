@@ -1,0 +1,24 @@
+{
+  "input_sha256": "2153c9ae0d1cfd5de5d2eb6e67be26fff3e41799eb14c1bf63d3f797c0b1edc6",
+  "season_count": 48,
+  "episodes": [
+    {
+      "kind": "warm",
+      "start": "1997 AMJ",
+      "end": "1998 MAM",
+      "seasons": 12,
+      "peak_c": "2.37",
+      "touches_start": false,
+      "touches_end": false
+    },
+    {
+      "kind": "cold",
+      "start": "1998 JJA",
+      "end": "1999 NDJ",
+      "seasons": 18,
+      "peak_c": "-1.53",
+      "touches_start": false,
+      "touches_end": true
+    }
+  ]
+}

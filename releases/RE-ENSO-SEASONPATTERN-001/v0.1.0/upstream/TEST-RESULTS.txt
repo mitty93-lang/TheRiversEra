@@ -1,0 +1,11 @@
+test_archived_event (test_seasonweave.Test.test_archived_event) ... ok
+test_boundary_4_vs_5 (test_seasonweave.Test.test_boundary_4_vs_5) ... ok
+test_cli (test_seasonweave.Test.test_cli) ... ok
+test_duplicate (test_seasonweave.Test.test_duplicate) ... ok
+test_independent_crosscheck (test_seasonweave.Test.test_independent_crosscheck) ... ok
+test_missing (test_seasonweave.Test.test_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.055s
+
+OK

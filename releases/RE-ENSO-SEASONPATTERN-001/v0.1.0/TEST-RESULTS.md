@@ -1,0 +1,1 @@
+5/5 native integrated tests and 6/6 unchanged original native tests. Independent 729 six-position sequences, 6,561 rule memberships and 39,366 cell comparisons; native baseline cross-check all 729, exact event spans and boundaries. CLI replay, repinned altered report rejection, malformed input, exclusive output and optimized package omission guard.
