@@ -1,0 +1,1 @@
+5/5 integrated native tests, 216 opaque swatches / 648 independent high-precision ratio comparisons, chosen ink and status validated, HTML literal text semantics and packet manifest checked, actual CLI replay/repinned changed packet and no-overwrite, malformed input/CSS injection, optimized package omission guard.
