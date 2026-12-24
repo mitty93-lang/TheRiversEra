@@ -7982,6 +7982,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-02/v0.1.0/covariance-workbench.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-QUANTUM-001",
+      "name": "StateRelay Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-QUANTUM-001/v0.2.0",
+      "archive": "releases/RE-QUANTUM-001/StateRelay-Workbook-v0.2.0.zip",
+      "project_page": "projects/staterelay/README.md",
+      "version_page": "releases/RE-QUANTUM-001/v0.2.0/README.md",
+      "evidence": "Complete educational isolated mathematical simulation workbook: original four textbook branches and separate exact channel composition, contraction, envelope, moments and probability analysis. 21 independent tests.",
+      "tests": 21,
+      "artifact_commit": "97e6093e090870429bd95b5df353eb886aac6bc9",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/97e6093e090870429bd95b5df353eb886aac6bc9/releases/RE-QUANTUM-001/StateRelay-Workbook-v0.2.0.zip",
+      "sha256": "d6ad293c40817df246143aaf7893c7764ebebd999298e37c502b22309cfe9f4a",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-QUANTUM-001/StateRelay-v0.1.0.zip",
+      "type": "additive product upgrade"
     }
   ]
 }

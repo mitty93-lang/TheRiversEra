@@ -1,6 +1,8 @@
 # The Rivers Era
 
-**Latest release:** [ATHOS Covariance Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-02/covariance/v0.2.0/README.md) Complete educational exact multi-output affine covariance and contrast workbench; 14 independent tests and 81 reference cases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb724e06a624a68b5f23d199f5a9343558a66f1d/releases/RE-ATHOS-RESEARCH-02/covariance/ATHOS-Covariance-Workbook-v0.2.0.zip).
+**Latest release:** [StateRelay Workbook v0.2.0](releases/RE-QUANTUM-001/v0.2.0/README.md) Complete textbook mathematical simulation and separate exact channel analysis, 21 independent tests. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/97e6093e090870429bd95b5df353eb886aac6bc9/releases/RE-QUANTUM-001/StateRelay-Workbook-v0.2.0.zip).
+
+**Previous release:** [ATHOS Covariance Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-02/covariance/v0.2.0/README.md) Complete educational exact multi-output affine covariance and contrast workbench; 14 independent tests and 81 reference cases. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/fb724e06a624a68b5f23d199f5a9343558a66f1d/releases/RE-ATHOS-RESEARCH-02/covariance/ATHOS-Covariance-Workbook-v0.2.0.zip).
 
 **Previous release:** [SwitchDraft v0.2.0](releases/RE-ACCESS-001/v0.2.0/README.md) Complete terminal two-switch text editor with undo/redo, saved draft, pinned resume, explicit approval and export verification. 24 independent test executions passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e3ab7f120c1106b133304104b0a7276198b50ad8/releases/RE-ACCESS-001/SwitchDraft-v0.2.0.zip).
 
