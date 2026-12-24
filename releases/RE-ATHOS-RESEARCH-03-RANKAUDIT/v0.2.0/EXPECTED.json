@@ -1,0 +1,22 @@
+{
+  "doubled_rank_dot": -5,
+  "doubled_rank_norms_squared": [
+    38,
+    38
+  ],
+  "input_sha256": "28fe22a5e131f0c932bf2901aa47034c7722dc46e8dbd2d0c7b12afd7859b1ab",
+  "pairs": 5,
+  "rho_squared_exact": "25/1444",
+  "schema": "athos.rank-audit.v1",
+  "spearman_rho": "-0.1315789473684210526315789",
+  "ties": {
+    "first": {
+      "groups": 1,
+      "observations": 2
+    },
+    "second": {
+      "groups": 1,
+      "observations": 2
+    }
+  }
+}

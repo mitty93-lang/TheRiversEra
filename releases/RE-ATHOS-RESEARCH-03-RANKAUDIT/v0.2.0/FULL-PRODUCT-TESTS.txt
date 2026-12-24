@@ -1,0 +1,15 @@
+test_cli (test_rankaudit.Tests.test_cli) ... ok
+test_midrank (test_rankaudit.Tests.test_midrank) ... ok
+test_monotonic_with_ties (test_rankaudit.Tests.test_monotonic_with_ties) ... ok
+test_reference_tied_oracle (test_rankaudit.Tests.test_reference_tied_oracle) ... ok
+test_undefined_bad_and_max (test_rankaudit.Tests.test_undefined_bad_and_max) ... ok
+test_untied_formula (test_rankaudit.Tests.test_untied_formula) ... ok
+test_bad (test_workshop.Workshop.test_bad) ... ok
+test_boundary (test_workshop.Workshop.test_boundary) ... ok
+test_complete (test_workshop.Workshop.test_complete) ... ok
+test_exhaustive_ties (test_workshop.Workshop.test_exhaustive_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.059s
+
+OK
