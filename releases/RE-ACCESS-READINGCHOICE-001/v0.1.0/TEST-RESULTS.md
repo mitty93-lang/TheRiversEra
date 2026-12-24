@@ -1,0 +1,1 @@
+4/4 native integrated tests passed. 512 reachable states and 896 independent menu transitions verified. Native approval/save/resume/EOF/no-overwrite and malformed input regressions passed. No physical hardware qualification.
