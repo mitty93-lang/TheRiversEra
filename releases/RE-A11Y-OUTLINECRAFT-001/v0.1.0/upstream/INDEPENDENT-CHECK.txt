@@ -1,0 +1,2 @@
+before: 1 native headings agree https://www.w3.org/WAI/demos/bad/before/news
+after: 11 native headings agree https://www.w3.org/WAI/demos/bad/after/news

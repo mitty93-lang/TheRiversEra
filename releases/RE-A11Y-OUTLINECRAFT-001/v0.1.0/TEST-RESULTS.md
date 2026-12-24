@@ -1,0 +1,1 @@
+5/5 integrated and 7/7 unchanged original native tests. 14 independent valid four-section hierarchy patterns / 56 content and ancestor checks, literal text preservation, actual native warning review, CLI replay/repinned altered packet refusal, malformed input, exclusive output and optimized omission guard.
