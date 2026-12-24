@@ -1,6 +1,8 @@
 # The Rivers Era
 
-**Latest release:** [ATHOS UrnPosterior Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-001/urnposterior/v0.2.0/README.md) Complete exact educational finite probability application with ten integrated operations, 28 independent tests, impossible-event handling and reproducible output. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d9031b9c123e2a796ee57f31c52bfeda4172e89f/releases/RE-ATHOS-RESEARCH-001/urnposterior/ATHOS-UrnPosterior-Workbook-v0.2.0.zip).
+**Latest release:** [HomeGrid Workbook v0.2.0](releases/RE-GRID-001/v0.2.0/README.md) Complete fictional household energy accounting casebook, eight native analyses per scenario, shared-capacity comparison and 31 independent tests. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4900f76118cd11a2f77344f353afde3e86235476/releases/RE-GRID-001/HomeGrid-Workbook-v0.2.0.zip).
+
+**Previous release:** [ATHOS UrnPosterior Workbook v0.2.0](releases/RE-ATHOS-RESEARCH-001/urnposterior/v0.2.0/README.md) Complete exact educational finite probability application with ten integrated operations, 28 independent tests, impossible-event handling and reproducible output. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d9031b9c123e2a796ee57f31c52bfeda4172e89f/releases/RE-ATHOS-RESEARCH-001/urnposterior/ATHOS-UrnPosterior-Workbook-v0.2.0.zip).
 
 
 **Previous release:** [HeatBuffer Workbook v0.2.0](releases/RE-THERM-001/v0.2.0/README.md) Complete educational thermal-energy accounting application with eight integrated numerical workflows, 31 independent tests and exact reproducible output. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/70b5c5caba4887a944d5b331b4cc958a2b11cfd8/releases/RE-THERM-001/HeatBuffer-Workbook-v0.2.0.zip).

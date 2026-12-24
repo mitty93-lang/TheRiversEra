@@ -12,3 +12,7 @@ In the example scenario, a 10 kWh battery with a 2 kWh reserve reduces modeled s
 Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
 [Download HomeGrid Replay v0.1.0 ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1fa8493adbf47c9fe876dd44ebcaf22c36b0391d/releases/RE-GRID-001/HomeGridReplay-v0.1.0.zip) · SHA-256 `cf377780866a8db6c7c6f62effd3900f09d41dd82f0099cefe46f84c8d14f01e`.
+
+## HomeGrid Workbook v0.2.0
+
+A complete local mathematical casebook with eight integrated analyses per scenario, original CSV replay, shared-capacity comparisons and 31 independently rerun tests. [Documentation](../../releases/RE-GRID-001/v0.2.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4900f76118cd11a2f77344f353afde3e86235476/releases/RE-GRID-001/HomeGrid-Workbook-v0.2.0.zip). SHA-256 `d77c43bed8b4a9c6f91bb6d2a8368e648f00db8eff70b6293be684a2676f3807`.

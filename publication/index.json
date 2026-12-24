@@ -7910,6 +7910,24 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-001/v0.1.0/urnposterior.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-GRID-001",
+      "name": "HomeGrid Workbook",
+      "version": "0.2.0",
+      "source": "releases/RE-GRID-001/v0.2.0",
+      "archive": "releases/RE-GRID-001/HomeGrid-Workbook-v0.2.0.zip",
+      "project_page": "projects/homegrid/README.md",
+      "version_page": "releases/RE-GRID-001/v0.2.0/README.md",
+      "evidence": "Complete fictional household energy casebook with eight native analyses per scenario and shared-capacity consistency checks; 31 independent tests passed.",
+      "tests": 31,
+      "artifact_commit": "4900f76118cd11a2f77344f353afde3e86235476",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4900f76118cd11a2f77344f353afde3e86235476/releases/RE-GRID-001/HomeGrid-Workbook-v0.2.0.zip",
+      "sha256": "d77c43bed8b4a9c6f91bb6d2a8368e648f00db8eff70b6293be684a2676f3807",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-GRID-001/HomeGridReplay-v0.1.0.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
