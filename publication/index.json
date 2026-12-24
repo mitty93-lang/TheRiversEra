@@ -8300,6 +8300,25 @@
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
       "prior_version": "releases/RE-ATHOS-RESEARCH-03/v0.1.0/spanproof.zip",
       "type": "additive product upgrade"
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-TILECOUNT",
+      "parent_project_id": "RE-ATHOS-RESEARCH-001",
+      "name": "ATHOS TileCount Domino Puzzle Workshop",
+      "version": "0.2.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-TILECOUNT/v0.2.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-TILECOUNT/ATHOS-TileCount-Domino-Puzzle-Workshop-v0.2.0.zip",
+      "project_page": "projects/tilecount/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-TILECOUNT/v0.2.0/README.md",
+      "evidence": "Complete classroom blocked-grid domino covering study: exact total and fixed-placement counts, residual placement marginal probabilities, cell partition identity, witness and deterministic JSON/CSV/static HTML evidence. Ten native tests, 2048 packaged reference cases and 207 additional independently enumerated exact-cover cases; 21 manifest hashes.",
+      "tests": 10,
+      "artifact_commit": "8f757dc1d937acc1e5a96c75ab5a6d9ab3cf30d4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8f757dc1d937acc1e5a96c75ab5a6d9ab3cf30d4/releases/RE-ATHOS-RESEARCH-001-TILECOUNT/ATHOS-TileCount-Domino-Puzzle-Workshop-v0.2.0.zip",
+      "sha256": "ffb6de25ee7683e7913b2d8fceb4067e35e52977bc32cc96cf47b3673f32f373",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_version": "releases/RE-ATHOS-RESEARCH-001/v0.1.0/tilecount.zip",
+      "type": "additive product upgrade"
     }
   ]
 }
