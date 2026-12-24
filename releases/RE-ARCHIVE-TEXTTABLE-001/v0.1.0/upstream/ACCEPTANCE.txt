@@ -1,0 +1,1 @@
+RFC 4180 sample adaptations; 64 independent CSV writer/reader cross-checks; 10 invalid byte streams; standalone CLI positive and failure.
