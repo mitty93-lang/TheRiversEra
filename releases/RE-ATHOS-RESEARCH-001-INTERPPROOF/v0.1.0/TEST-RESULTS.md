@@ -1,0 +1,1 @@
+5/5 native integrated tests. 150 independent reference cases, 900 direct Lagrange exact comparisons, 600 leave-one-out exact comparisons. Exact example and CLI replay/repinned tampering, exclusive output, malformed rejection, optimized package omission regression.
