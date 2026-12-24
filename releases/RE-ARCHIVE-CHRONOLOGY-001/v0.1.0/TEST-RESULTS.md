@@ -1,0 +1,1 @@
+5/5 native integrated tests, 256 ordered date precision pairs and 1,646,089 independent day assignments; all witness dates checked. Native CLI replay, repinned altered report rejection, exclusive output, malformed input and optimized packaging omission tests.
