@@ -8541,6 +8541,41 @@
         "example_record_sha256": "9f3933f733844d2cb138324daf80353e203a1f4448065e217d70e3826f10c28c",
         "scope": "Fictional table data and explicit keyboard input only, no hardware or accessibility conformance qualification."
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-INTERPPROOF",
+      "parent_project_id": "RE-ATHOS-RESEARCH-001",
+      "related_project_ids": [
+        "RE-ATHOS-RESEARCH-04",
+        "RE-ATHOS-RESEARCH-001-POLYALGEBRA"
+      ],
+      "name": "ATHOS InterpProof Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-INTERPPROOF/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-INTERPPROOF/ATHOS-InterpProof-Studio-v0.1.0.zip",
+      "project_page": "projects/interpproof/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-INTERPPROOF/v0.1.0/README.md",
+      "evidence": "Exact abstract classroom rational polynomial interpolation identity, additional-node comparison and leave-one-out reconstruction with independent matrix equality and direct Lagrange reference. Five native tests, 150 packaged rational cases, 900 interpolation and 600 leave-one-out comparisons, 24 separate exact CLI comparisons.",
+      "tests": 5,
+      "artifact_commit": "cc13134e967e897c98004af077d2c051528aaae5",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cc13134e967e897c98004af077d2c051528aaae5/releases/RE-ATHOS-RESEARCH-001-INTERPPROOF/ATHOS-InterpProof-Studio-v0.1.0.zip",
+      "sha256": "63d49690d3bf71c16e940f18a3760578c81d647dba0120f2dd938f3f7dec19c7",
+      "archive_bytes": 50125,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "abstract educational mathematics",
+      "verification": {
+        "independent": "PASS",
+        "manifest_pins": 16,
+        "crc_entries": 17,
+        "packaged_reference_cases": 150,
+        "interpolation_comparisons": 900,
+        "leave_one_out_comparisons": 600,
+        "additional_exact_comparisons": 24,
+        "deterministic_rebuild": true,
+        "example_report_sha256": "f6a3c0b4e792627010586a462dceb689bbb71ccb01d4e3f1ed93a6f0fd5df7ff",
+        "scope": "Abstract fictional rational classroom polynomial relationships only."
+      }
     }
   ]
 }
