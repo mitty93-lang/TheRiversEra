@@ -1,0 +1,32 @@
+{
+  "title": "One whole fraction strips",
+  "cases": [
+    {
+      "id": "card-1",
+      "fractions": [
+        "1/2",
+        "1/3"
+      ]
+    },
+    {
+      "id": "card-2",
+      "fractions": [
+        "2/4",
+        "3/6"
+      ]
+    },
+    {
+      "id": "card-3",
+      "fractions": [
+        "1/1",
+        "1/2"
+      ]
+    },
+    {
+      "id": "card-4",
+      "fractions": [
+        "0/3"
+      ]
+    }
+  ]
+}
