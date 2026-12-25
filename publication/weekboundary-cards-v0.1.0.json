@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ARCHIVE-WEEKBOUNDARY-001",
+  "parent_project_id": "RE-WEEK-001",
+  "name": "WeekBoundary Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ARCHIVE-WEEKBOUNDARY-001/v0.1.0",
+  "archive": "releases/RE-ARCHIVE-WEEKBOUNDARY-001/WeekBoundary-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/weekboundary/README.md",
+  "version_page": "releases/RE-ARCHIVE-WEEKBOUNDARY-001/v0.1.0/README.md",
+  "evidence": "Invented classroom ISO week-year boundaries, 52/53-week counts, bidirectional date rows and separate literal worksheet/key. Five native tests, 5,600 builder date labels and independent 2,800 additional boundary dates, 200 year counts and 400 endpoints; exact pure source fragments and original rights. No actual scheduling, records or network.",
+  "tests": 5,
+  "artifact_commit": "467d57912ee78d1bb7b7f7b015f7ef266b047dac",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/467d57912ee78d1bb7b7f7b015f7ef266b047dac/releases/RE-ARCHIVE-WEEKBOUNDARY-001/WeekBoundary-Cards-Studio-v0.1.0.zip",
+  "sha256": "8248902c0c550ff911d71dc6a1f22ed426f9e68dca2e565513b919b01345a64c",
+  "archive_bytes": 16340,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "educational calendar arithmetic",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 15,
+    "crc_entries": 16,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
