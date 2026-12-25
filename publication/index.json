@@ -10421,6 +10421,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-NEWTON-DIFFSTEP-001",
+      "parent_project_id": "RE-ATHOS-NEWTON-001",
+      "name": "ATHOS DiffStep Cards",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-NEWTON-DIFFSTEP-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-NEWTON-DIFFSTEP-001/ATHOS-DiffStep-Cards-v0.1.0.zip",
+      "project_page": "projects/diffstep/README.md",
+      "version_page": "releases/RE-ATHOS-NEWTON-DIFFSTEP-001/v0.1.0/README.md",
+      "evidence": "Fictional signed rows of paper numbers, first and second adjacent subtraction differences, restore source and first row using retained start values, endpoint reconciliation and empty versus all-zero flags. Separate literal worksheet and key. Four native tests, 19,530 builder rows and 9,840 independent arithmetic comparisons. Exact original pure subtraction and preserved rights; classroom arithmetic only.",
+      "tests": 4,
+      "artifact_commit": "c5e9473966daf789e392af827df6d881234a715b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c5e9473966daf789e392af827df6d881234a715b/releases/RE-ATHOS-NEWTON-DIFFSTEP-001/ATHOS-DiffStep-Cards-v0.1.0.zip",
+      "sha256": "1513f208f281fd0804389ea166f1fca59ec36cee8db9960fd033a196d84299b3",
+      "archive_bytes": 11870,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
