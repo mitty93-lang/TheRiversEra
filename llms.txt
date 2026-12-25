@@ -1122,3 +1122,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS MomentCards Studio v0.1.0](releases/RE-ATHOS-RESEARCH-02-MOMENTCARDS/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6458c21f72baf9a43682a04540d2d57e2d65add8/releases/RE-ATHOS-RESEARCH-02-MOMENTCARDS/ATHOS-MomentCards-Studio-v0.1.0.zip) · SHA-256 db66ba1e5b7d23a1786a0a05928470678a101fddd468b9f0697b16eb701fbe94.
 
 - [FrameFraction Cards Studio v0.1.0](releases/RE-ARCHIVE-FRAMEFRACTION-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/909c911fa8e0acfdaaedd3900cafe35359e39c1c/releases/RE-ARCHIVE-FRAMEFRACTION-001/FrameFraction-Cards-Studio-v0.1.0.zip) · SHA-256 ec57a15cb9c1f50421a2854a12e9c842f025a1d95c16c8e65102b9cee2293a6b.
+
+- [ATHOS ColorCount Cards v0.1.0](releases/RE-ATHOS-RESEARCH-001-COLORCOUNT/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7a864a10b8ccd3da8e8cf5c27b8dcc868f54ac2b/releases/RE-ATHOS-RESEARCH-001-COLORCOUNT/ATHOS-ColorCount-Cards-v0.1.0.zip) · SHA-256 081cb09229fc496dc2d91f52d96180b0cd986a797eb86a13862b00d53654f226.
