@@ -1,0 +1,1 @@
+Builder: five integrated and four original tests; 162 independent nested-enumeration signed/repeated tile examples and original 96 signed/6,144 tuples plus thirteen binomial cases. Example packet SHA256 954bb4c297696ef43adea5daa5326e653e1e173eb6319ab8c5f2d0f29b83d9e9. Shared cap before output, optimized root manifest guards. Separate independent qualification pending.

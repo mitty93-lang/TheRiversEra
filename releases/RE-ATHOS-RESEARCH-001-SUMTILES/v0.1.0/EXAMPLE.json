@@ -1,0 +1,1 @@
+{"schema":"athos.sumtiles.lesson.v1","title":"Invented labeled number tiles","piles":[{"id":"left","tiles":[{"id":"a","value":-1},{"id":"b","value":1},{"id":"c","value":1}]},{"id":"right","tiles":[{"id":"d","value":0},{"id":"e","value":2}]},{"id":"third","tiles":[{"id":"f","value":-1},{"id":"g","value":0}]}]}
