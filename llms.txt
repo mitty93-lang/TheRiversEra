@@ -1114,3 +1114,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS TreeSubset Cards v0.1.0](releases/RE-ATHOS-RESEARCH-001-TREESUBSET/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cfcffb735e9a3184b5f24da9fc43ed581c947cc5/releases/RE-ATHOS-RESEARCH-001-TREESUBSET/ATHOS-TreeSubset-Cards-v0.1.0.zip) · SHA-256 2ab9471f85778ab8fbc79c264106cebee288378077162867d52519687bc64ebe.
 
 - [WeightStatus Cards Studio v0.1.0](releases/RE-LEARN-WEIGHTSTATUS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74a638e5740231e9465f9497aa92d0d8fd6e8d6d/releases/RE-LEARN-WEIGHTSTATUS-001/WeightStatus-Cards-Studio-v0.1.0.zip) · SHA-256 88cc7c4e231aa42e5f96452605463dab553885ab26fa3e14f7939f188a9541a9.
+
+- [ATHOS BandEquation Cards v0.1.0](releases/RE-ATHOS-RESEARCH-001-BANDEQUATION/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9266e6e1b9f336cd31d3277f135c9e3501673d6d/releases/RE-ATHOS-RESEARCH-001-BANDEQUATION/ATHOS-BandEquation-Cards-v0.1.0.zip) · SHA-256 99e93ddf9d3f2df5a3f8c7a30272c98f0b9f186fc3f109d3e7bea093f035228d.

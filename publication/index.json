@@ -9485,6 +9485,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-BANDEQUATION",
+      "parent_project_id": "RE-ATHOS-TRIBAND-001",
+      "name": "ATHOS BandEquation Cards",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-BANDEQUATION/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-BANDEQUATION/ATHOS-BandEquation-Cards-v0.1.0.zip",
+      "project_page": "projects/bandequation/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-BANDEQUATION/v0.1.0/README.md",
+      "evidence": "Invented elementary 2\u20136 row rational substitution cards with authored candidate values, three signed products, exact row sum, difference and equality, separate literal worksheet/key. Four native tests, 1,440 builder dense arithmetic witnesses and 12 independent signed row comparisons; exact pure residual expression and original rights. No solver, inverse, optimization, ranking, applied equations or network.",
+      "tests": 4,
+      "artifact_commit": "9266e6e1b9f336cd31d3277f135c9e3501673d6d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9266e6e1b9f336cd31d3277f135c9e3501673d6d/releases/RE-ATHOS-RESEARCH-001-BANDEQUATION/ATHOS-BandEquation-Cards-v0.1.0.zip",
+      "sha256": "99e93ddf9d3f2df5a3f8c7a30272c98f0b9f186fc3f109d3e7bea093f035228d",
+      "archive_bytes": 13279,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
