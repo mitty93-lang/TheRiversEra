@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-001-EVENPAIR",
+  "parent_project_id": "RE-ATHOS-RESEARCH-001",
+  "name": "ATHOS EvenPair Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-001-EVENPAIR/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-001-EVENPAIR/ATHOS-EvenPair-Cards-v0.1.0.zip",
+  "project_page": "projects/evenpair/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-001-EVENPAIR/v0.1.0/README.md",
+  "evidence": "Fictional signed paper-number rows, even and odd sums for ordered left/right position pairs, four parity groups, reconciled totals and zero/repeated values; separate literal worksheet and key. Four native tests, 2,401 builder row cases and 15,625 independent signed row pairs. Exact original pure parity predicate and preserved rights; classroom arithmetic only.",
+  "tests": 4,
+  "artifact_commit": "82df543afb4e854be6ac02b593d58c4a211e00c0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/82df543afb4e854be6ac02b593d58c4a211e00c0/releases/RE-ATHOS-RESEARCH-001-EVENPAIR/ATHOS-EvenPair-Cards-v0.1.0.zip",
+  "sha256": "3146eeb7945bbe764b671bf2eadda43d823b261c185c447ab4407af336c0f56a",
+  "archive_bytes": 11816,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
