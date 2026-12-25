@@ -1,0 +1,1 @@
+{"schema":"rivers.centershift.lesson.v1","title":"Invented center and spread cards","cases":[{"id":"shift","values":[-2,1,4],"scale":1,"shift":3},{"id":"reverse","values":["-1/2",0,"3/2"],"scale":-2,"shift":"1/3"},{"id":"collapse","values":[2,3,5],"scale":0,"shift":2}]}

@@ -1,0 +1,2 @@
+# Builder qualification — 2026-12-25 UTC
+Five clean optimized tests: 1,125 invented list/scale/shift combinations, 2,250 before/after pairwise-variance reference summaries, exact means, centered values and sums; source fragment pin, literal worksheet/key and sample, malformed and exact CLI replay/cap checks. Example packet SHA b098a4134bc1015d3e9ee19a95374f1937b9aca8ac6866bb360341a66b04fbc2. Separate QA pending.

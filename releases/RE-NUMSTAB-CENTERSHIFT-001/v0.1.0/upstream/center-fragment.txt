@@ -1,0 +1,2 @@
+n=len(x);a=sum(x)/n;d=[t-a for t in x]
+    moments=sum(t*t for t in d);v=moments/(n-1)
