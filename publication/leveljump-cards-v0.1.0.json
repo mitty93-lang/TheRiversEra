@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-A11Y-LEVELJUMP-001",
+  "parent_project_id": "RE-A11Y-HEADINGS-001",
+  "name": "LevelJump Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-A11Y-LEVELJUMP-001/v0.1.0",
+  "archive": "releases/RE-A11Y-LEVELJUMP-001/LevelJump-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/leveljump/README.md",
+  "version_page": "releases/RE-A11Y-LEVELJUMP-001/v0.1.0/README.md",
+  "evidence": "Fictional ordered paper numbers 1\u20136, up-one/up-jump/same/down, literal omitted integers on upward jumps, omitted occurrence versus distinct count, net change and singleton, with separate literal worksheet/key. Four native tests, 7,776 builder sequence references and 3,888 independent step-classification witnesses. Exact original pure comparison and rights; no actual headings, documents, HTML, sequence repair, optimization, accessibility claim or actual data.",
+  "tests": 4,
+  "artifact_commit": "1249a34b653149956233a73f9210baa0692950b9",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1249a34b653149956233a73f9210baa0692950b9/releases/RE-A11Y-LEVELJUMP-001/LevelJump-Cards-Studio-v0.1.0.zip",
+  "sha256": "12d574902b32cc98669e3b4841995ba0ab84f15e03f96af39ff504a0e8781a81",
+  "archive_bytes": 11935,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "fictional classroom number sequence worksheet",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
