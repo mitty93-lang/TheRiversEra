@@ -1,0 +1,148 @@
+{
+  "project_id": "RE-HABITAT-001-DOMESTICWATER",
+  "parent_project_id": "RE-HABITAT-001",
+  "name": "DomesticWater Historical Ledger",
+  "version": "0.1.0",
+  "source": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0",
+  "archive": "releases/RE-HABITAT-001-DOMESTICWATER/DomesticWater-Historical-Ledger-v0.1.0.zip",
+  "project_page": "projects/domesticwater/README.md",
+  "version_page": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/README.md",
+  "evidence": "Historical USGS national domestic-water aggregates 2010–2015, six published rounded figures, exact symmetric two-factor accounting and transparent rounding sensitivity. Published totals 27.3→26.6 billion US gal/day; exact rounded difference −0.7; inferred per-capita decline. Four native tests, 256 builder algebra references and 16 rounding corner references, independent exact QA PASS. Official rendered search evidence, direct PDF bytes unavailable (HTTP 403), transcription only. Descriptive civilian aggregate accounting, no household/crew sizing, treatment, hardware, controls, design or forecast.",
+  "tests": 4,
+  "artifact_commit": "acdb65e0cda6618388d8d1a99f0da71499507730",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/acdb65e0cda6618388d8d1a99f0da71499507730/releases/RE-HABITAT-001-DOMESTICWATER/DomesticWater-Historical-Ledger-v0.1.0.zip",
+  "sha256": "8cb6271a1179672048747918e3370ac6b89f0541e068ff9512ce6b565c7eb8aa",
+  "archive_bytes": 20425,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT; factual USGS/NIST source data separately attributed",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "retrospective civilian historical aggregate accounting",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 15,
+    "crc_entries": 16,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  },
+  "receipt_schema": "synthicsoft.release-receipt.v1",
+  "previous_head": "7f54da88b8cc39c527100e74ef5bf38e177a9a3e",
+  "artifact_tree": "3fde0ed73c43059139f64d9a395a8cd8046b3735",
+  "publication_scope": "Exact independently reviewed candidate; only additive canonical version paths and catalogue metadata. No physical system qualification or forecast.",
+  "source_provenance": {
+    "historical_habitatwater_commit": "e5f01cd36a451f1ea697137dd631f165db7ef713",
+    "official_source": "https://pubs.usgs.gov/publication/cir1441",
+    "source_transcription_sha256": "456dd423474ec129a325b414c391091ad3939eba228fc3acb35ef6598be86157",
+    "direct_pdf_http": 403
+  },
+  "release_members": [
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/CITATION.cff",
+      "sha256": "e08a26780676266fdd46ec708089d4f4bfa88f0aa49fd5a0486f6f761dc5b82b",
+      "bytes": 341,
+      "git_blob": "6316753f6decc9ec8e1c181214e1e373a6f561a3"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/EXAMPLE-PACKET.zip",
+      "sha256": "8b762bb32cafd971bf98a5db28b29b3fe50e49171f93d0e6f3e7a14aa94bd4e1",
+      "bytes": 2342,
+      "git_blob": "3a8899b5e5fddc1675942a7cf9aa022745ffd3c6"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/EXPECTED.json",
+      "sha256": "b6809e86225049005d401e58ccbfc3213fe4f027695f907129e0b1fc1e7839a1",
+      "bytes": 3027,
+      "git_blob": "26d47369275430acca9255d43c61909e558483a0"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/LICENSE-SYNTHICSOFT-ATTRIBUTION",
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43",
+      "bytes": 2830,
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/NOTICE",
+      "sha256": "c3950fcb0c5ca4ee004ca626b2a74fb60a1da90d686af4dabecf1bdc5f96807c",
+      "bytes": 491,
+      "git_blob": "59f423c04d36d29987c125ff95b2c676befd3d25"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/PROVENANCE.md",
+      "sha256": "8548da0a54a0a750d0e9556f6c015ee106f790fc27d87c4cb54e671dfce96f6a",
+      "bytes": 3315,
+      "git_blob": "08edebc64e5a28100eebcba8410d3c8648ce5df1"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/README.md",
+      "sha256": "90a24543233d5109beb792390dadca2a6e52fc4ca4a58fa299aa94c623b9ddda",
+      "bytes": 7211,
+      "git_blob": "7ad01a44e4197b69aad32a15aa95a4217e2c7401"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/SHA256SUMS",
+      "sha256": "3ab111f17364409219ea0cc0a5356599352e4a50a58ad464a7795daf6429237c",
+      "bytes": 1241,
+      "git_blob": "862e8c6c692b50472d342ddfda6aebb2d9b86e6c"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/TEST-RESULTS.md",
+      "sha256": "0d782b57c3faaafd5339c9a7e910a02f074d91ecc2ff24cc78dd3540aaf9ff51",
+      "bytes": 530,
+      "git_blob": "d4119936e3e924b492b7575b10e3e3271056d36a"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/USGS-NATIONAL-2010-2015.json",
+      "sha256": "456dd423474ec129a325b414c391091ad3939eba228fc3acb35ef6598be86157",
+      "bytes": 1070,
+      "git_blob": "08a6b5b0f9f11da101f6bfa194e29d4fb96997c5"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/package.py",
+      "sha256": "2c47a996e264a7a05e34b53fbaee3ec0183d3d767988004d61a2b00569db7e06",
+      "bytes": 2597,
+      "git_blob": "c15d285a9eae6b3e2ce4df186ff81c82b81bcdc5"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/study.py",
+      "sha256": "cfaa767f62da277faef6cf0ab60559287cf250c208287c03ba80f5171a71021c",
+      "bytes": 6702,
+      "git_blob": "41463f13f68183e2212442c8bc009da6989e194d"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/test_study.py",
+      "sha256": "77a66859b7ddefb45f9c2cacb154cab8b269b9e6bb7dc552cda053a7cd446660",
+      "bytes": 3697,
+      "git_blob": "c761852eaf9d4bd798e7b838c88d9a388bd54a44"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/upstream/LICENSE",
+      "sha256": "e9e9f0854e484bf75a145eabc32c338c54b764276585300014eba9bb39ed46be",
+      "bytes": 1077,
+      "git_blob": "d7957e796b2d14a254aad7bc302babebe6be8646"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/upstream/NOTICE",
+      "sha256": "d314f77afab2ebc29c19890b959f450efc0150b53b923e9ae26a180a8b808411",
+      "bytes": 452,
+      "git_blob": "cea8edfcc31020e7d025ebee59fd9fd26874af1c"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/upstream/product-fragment.txt",
+      "sha256": "72096721ca62ea4d8e7dc7883139c12ac4b05034deda8cc5ca5b44441b840ea7",
+      "bytes": 28,
+      "git_blob": "0f7ab2322a01d981ff2b44b0631fb1eddbd6a1d4"
+    },
+    {
+      "path": "releases/RE-HABITAT-001-DOMESTICWATER/DomesticWater-Historical-Ledger-v0.1.0.zip",
+      "sha256": "8cb6271a1179672048747918e3370ac6b89f0541e068ff9512ce6b565c7eb8aa",
+      "bytes": 20425,
+      "git_blob": "412db07557942b6550502e4b3302e4d4f75ff663"
+    }
+  ],
+  "qa": {
+    "independent": "PASS",
+    "native_tests": 4,
+    "builder_reference_cases": 256,
+    "builder_rounding_corners": 16,
+    "strict_manifest": true,
+    "deterministic_rebuild": true
+  }
+}

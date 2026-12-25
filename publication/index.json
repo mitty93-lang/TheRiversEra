@@ -10603,6 +10603,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-HABITAT-001-DOMESTICWATER",
+      "parent_project_id": "RE-HABITAT-001",
+      "name": "DomesticWater Historical Ledger",
+      "version": "0.1.0",
+      "source": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0",
+      "archive": "releases/RE-HABITAT-001-DOMESTICWATER/DomesticWater-Historical-Ledger-v0.1.0.zip",
+      "project_page": "projects/domesticwater/README.md",
+      "version_page": "releases/RE-HABITAT-001-DOMESTICWATER/v0.1.0/README.md",
+      "evidence": "Historical USGS national domestic-water aggregates 2010–2015, six published rounded figures, exact symmetric two-factor accounting and transparent rounding sensitivity. Published totals 27.3→26.6 billion US gal/day; exact rounded difference −0.7; inferred per-capita decline. Four native tests, 256 builder algebra references and 16 rounding corner references, independent exact QA PASS. Official rendered search evidence, direct PDF bytes unavailable (HTTP 403), transcription only. Descriptive civilian aggregate accounting, no household/crew sizing, treatment, hardware, controls, design or forecast.",
+      "tests": 4,
+      "artifact_commit": "acdb65e0cda6618388d8d1a99f0da71499507730",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/acdb65e0cda6618388d8d1a99f0da71499507730/releases/RE-HABITAT-001-DOMESTICWATER/DomesticWater-Historical-Ledger-v0.1.0.zip",
+      "sha256": "8cb6271a1179672048747918e3370ac6b89f0541e068ff9512ce6b565c7eb8aa",
+      "archive_bytes": 20425,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT; factual USGS/NIST source data separately attributed",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "retrospective civilian historical aggregate accounting",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 15,
+        "crc_entries": 16,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
