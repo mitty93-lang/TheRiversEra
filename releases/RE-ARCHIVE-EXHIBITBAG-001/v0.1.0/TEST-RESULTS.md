@@ -1,0 +1,1 @@
+5/5 integrated and 3/3 unchanged original native tests. 216 independent fictional collections, exact payload/tag manifest and oxum checks, native restore/export and repinned altered archive refusal, malformed inputs, no overwrite, optimized package omission guard. Original canonical parent rebuilt exactly.
