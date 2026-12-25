@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-05-WHOLECHECK",
+  "parent_project_id": "RE-ATHOS-RESEARCH-05-CHAINMARK",
+  "name": "ATHOS WholeCheck Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-05-WHOLECHECK/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-05-WHOLECHECK/ATHOS-WholeCheck-Cards-v0.1.0.zip",
+  "project_page": "projects/wholecheck/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-05-WHOLECHECK/v0.1.0/README.md",
+  "evidence": "Fictional fractional number strips under, exactly equal to, or over one whole, exact totals and missing or excess quantity. Separate worksheet and key. Four native tests with assertions enabled and optimized, 20,439 independent arithmetic cases with assertions enabled. Exact pure fractional conversion and comparison expressions with preserved rights; classroom arithmetic only.",
+  "tests": 4,
+  "artifact_commit": "dbce08889881f54f5e8aaeff5cc6d4ccde60599f",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbce08889881f54f5e8aaeff5cc6d4ccde60599f/releases/RE-ATHOS-RESEARCH-05-WHOLECHECK/ATHOS-WholeCheck-Cards-v0.1.0.zip",
+  "sha256": "4aabb97d38dbdaef595423aea6aa825e1e9567d18fbe1d1bd8b853fe2f17bdbc",
+  "archive_bytes": 11967,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
