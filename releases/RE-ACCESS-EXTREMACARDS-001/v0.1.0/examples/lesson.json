@@ -1,0 +1,31 @@
+{
+  "title": "Find every tied number card",
+  "cases": [
+    {
+      "id": "card-1",
+      "row": [
+        3,
+        null,
+        -2,
+        3,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "card-2",
+      "row": [
+        null,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "card-3",
+      "row": [
+        null,
+        null
+      ]
+    }
+  ]
+}
