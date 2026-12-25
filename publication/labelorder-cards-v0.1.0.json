@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ARCHIVE-LABELORDER-001",
+  "parent_project_id": "RE-ARCHIVE-EPUB-001",
+  "name": "LabelOrder Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ARCHIVE-LABELORDER-001/v0.1.0",
+  "archive": "releases/RE-ARCHIVE-LABELORDER-001/LabelOrder-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/labelorder/README.md",
+  "version_page": "releases/RE-ARCHIVE-LABELORDER-001/v0.1.0/README.md",
+  "evidence": "Fictional paper symbol-to-color labels, ordered sequences with repeats, positional lookup, distinct labels and unused keys; separate literal worksheet and key. Four native tests and 11,520 independent finite mapping cases. Exact original pure list lookup/append expression and preserved rights; no actual archive, document, link or record processing.",
+  "tests": 4,
+  "artifact_commit": "a464738d27b19a0efecf8a9ce0edfe9a60d5327d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a464738d27b19a0efecf8a9ce0edfe9a60d5327d/releases/RE-ARCHIVE-LABELORDER-001/LabelOrder-Cards-Studio-v0.1.0.zip",
+  "sha256": "3fcf51bbd1eca53cfe3ee7de3b5165fbe9b36245082e1f4a69927fce6e0acb63",
+  "archive_bytes": 12025,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom symbols",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
