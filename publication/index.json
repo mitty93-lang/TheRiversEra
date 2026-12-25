@@ -9771,6 +9771,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-EDIT-LETTERPAIR-001",
+      "parent_project_id": "RE-EDIT-001",
+      "name": "LetterPair Cards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-EDIT-LETTERPAIR-001/v0.1.0",
+      "archive": "releases/RE-EDIT-LETTERPAIR-001/LetterPair-Cards-Studio-v0.1.0.zip",
+      "project_page": "projects/letterpair/README.md",
+      "version_page": "releases/RE-EDIT-LETTERPAIR-001/v0.1.0/README.md",
+      "evidence": "Fictional equal-length A/B/C paper strips, matching and unequal positions, exact matching fractions, count-versus-identity distinction, ordered nine-cell pair table; separate literal worksheet and key. Four native tests, 7,380 builder strip references and 66,420 table-cell comparisons, 2,187 independent strip pairs. Exact original pure conditional and rights; no edit optimization, real text or records, identification, model or network.",
+      "tests": 4,
+      "artifact_commit": "96b6e97f5aeb6ead94d3c444d75c864132f628b1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/96b6e97f5aeb6ead94d3c444d75c864132f628b1/releases/RE-EDIT-LETTERPAIR-001/LetterPair-Cards-Studio-v0.1.0.zip",
+      "sha256": "53cac4024f5f161ab3145e141ef5b3d0cab35a3340502b4bde1df940048ba36e",
+      "archive_bytes": 11975,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "classroom lexical notation",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
