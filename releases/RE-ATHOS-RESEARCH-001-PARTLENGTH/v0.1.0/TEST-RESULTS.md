@@ -1,0 +1,2 @@
+# Builder qualification — 2026-12-25 UTC
+5/5 Studio tests passed, including 228 independent Cartesian-product multiplicity histogram cases, invalid and replay checks, bound hold, example and literal plaintext checks. Original 3/3 tests include 170 independent original reference cases. Example packet SHA-256 b9b5b245eb6acbf5bdf7aef45411550adaa156ca204006f8f6652c5b547a2678. Independent release QA is separate.

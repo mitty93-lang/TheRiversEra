@@ -1,0 +1,1 @@
+{"schema":"athos.partlength.lesson.v1","title":"Invented integer-sum cards","cases":[{"id":"six","total":6,"parts":[1,2,3]},{"id":"eight","total":8,"parts":[2,3,5]},{"id":"empty","total":0,"parts":[2,7]},{"id":"impossible","total":3,"parts":[2,4]}]}
