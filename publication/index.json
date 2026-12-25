@@ -10551,6 +10551,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ROOT-UNITLEAD-001",
+      "parent_project_id": "RE-ROOT-001",
+      "name": "UnitLead Cards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ROOT-UNITLEAD-001/v0.1.0",
+      "archive": "releases/RE-ROOT-UNITLEAD-001/UnitLead-Cards-Studio-v0.1.0.zip",
+      "project_page": "projects/unitlead/README.md",
+      "version_page": "releases/RE-ROOT-UNITLEAD-001/v0.1.0/README.md",
+      "evidence": "Fictional signed number strips, positive magnitude versus signed leading divider, exact restoration, sign preservation or reversal, separate worksheet and key. Four native tests in both Python modes and 2,912 assertion-enabled independent arithmetic cases. Exact pure arithmetic expression and preserved rights; classroom arithmetic only.",
+      "tests": 4,
+      "artifact_commit": "c31be224264ba61181fbb98387fd04b2b15dddda",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c31be224264ba61181fbb98387fd04b2b15dddda/releases/RE-ROOT-UNITLEAD-001/UnitLead-Cards-Studio-v0.1.0.zip",
+      "sha256": "580a547e513e8ef86284100e4fa4256b3aef36ba0a521bf0be0ff4d11db2888d",
+      "archive_bytes": 12007,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
