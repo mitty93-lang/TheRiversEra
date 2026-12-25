@@ -1,0 +1,2 @@
+# Builder qualification — 2026-12-25 UTC
+Five clean optimized native tests: 120 independent lexical role/case reference combinations, exact native two fragment pins, fixed private/duplicate/invalid and parsed cases, literal learner/teacher outputs, malformed envelope and exact actual CLI replay/cap. Example packet SHA d326b462ff3388f41ffbe9ceb66e3b8e5e42eb632d8677f31a75d99b1de77a06. Separate QA pending.
