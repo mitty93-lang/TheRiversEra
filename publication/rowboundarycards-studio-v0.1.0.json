@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ARCHIVE-ROWBOUNDARYCARDS-001",
+  "parent_project_id": "RE-ARCHIVE-CSV-001",
+  "name": "RowBoundary Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ARCHIVE-ROWBOUNDARYCARDS-001/v0.1.0",
+  "archive": "releases/RE-ARCHIVE-ROWBOUNDARYCARDS-001/RowBoundary-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/rowboundarycards/README.md",
+  "version_page": "releases/RE-ARCHIVE-ROWBOUNDARYCARDS-001/v0.1.0/README.md",
+  "evidence": "Invented classroom quoted row encodings and logical-record versus physical-line boundary comparisons, inert JSON-string depiction and plain-text worksheet and answer. Five integrated and three original tests, 256 builder formatting/512 span witnesses and 80 separate manual comparisons. Literal escape notation corrected and replayed. No executable CSV export, actual records or network.",
+  "tests": 8,
+  "artifact_commit": "6db267c301a1e4dd15c2a5a20ef79397eb43a6f2",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6db267c301a1e4dd15c2a5a20ef79397eb43a6f2/releases/RE-ARCHIVE-ROWBOUNDARYCARDS-001/RowBoundary-Cards-Studio-v0.1.0.zip",
+  "sha256": "669d71d7d90f4104f0a151ab391a465fab85ee2ea497c4d73161f6fcb7df701b",
+  "archive_bytes": 28324,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "educational document formats",
+  "verification": {
+    "native_tests": 8,
+    "manifest_pins": 25,
+    "crc_entries": 26,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
