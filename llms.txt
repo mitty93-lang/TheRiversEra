@@ -1092,3 +1092,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [GrayStep Studio v0.1.0](releases/RE-ARCHIVE-GRAYSTEP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/00e1cf82def20d869f9acdac22c8441e02fa74c1/releases/RE-ARCHIVE-GRAYSTEP-001/GrayStep-Studio-v0.1.0.zip) · SHA-256 e8199f0dcb9cf23cb2277a56404aaf3998d8004895d553adc9de23ec032de261.
 
 - [ATHOS PolynomialNorms Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-POLYNOMIALNORMS/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f774e7e9b5790e43f90abbf2745d2cf80d796aef/releases/RE-ATHOS-RESEARCH-001-POLYNOMIALNORMS/ATHOS-PolynomialNorms-Studio-v0.1.0.zip) · SHA-256 d0a7c43d895893145b03e21e04b306a2e80948dd1db14cca9e8d38112c3b46b0.
+
+- [HeaderCards Studio v0.1.0](releases/RE-A11Y-HEADERCARDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/485be7aebfe93ae5e563d0d5c19feeca07f0c887/releases/RE-A11Y-HEADERCARDS-001/HeaderCards-Studio-v0.1.0.zip) · SHA-256 d5eb47a8b84b234acb6f96eff37653245d2939d8d497fefc74c101068b0475a1.

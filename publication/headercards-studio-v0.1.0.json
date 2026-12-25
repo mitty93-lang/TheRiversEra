@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-A11Y-HEADERCARDS-001",
+  "parent_project_id": "RE-TABLE-HEADERS-001",
+  "name": "HeaderCards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-A11Y-HEADERCARDS-001/v0.1.0",
+  "archive": "releases/RE-A11Y-HEADERCARDS-001/HeaderCards-Studio-v0.1.0.zip",
+  "project_page": "projects/headercards/README.md",
+  "version_page": "releases/RE-A11Y-HEADERCARDS-001/v0.1.0/README.md",
+  "evidence": "Fictional classroom before-and-after static rectangular-table worksheet with explicit row/column header relationships, original native structural findings and valid-but-unexpected header associations, separate answer report. Five integrated plus seven original tests, 248 builder and 648 independent parsed-cell relationships. No actual records, arbitrary markup, browser/assistive-technology certification or network.",
+  "tests": 12,
+  "artifact_commit": "485be7aebfe93ae5e563d0d5c19feeca07f0c887",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/485be7aebfe93ae5e563d0d5c19feeca07f0c887/releases/RE-A11Y-HEADERCARDS-001/HeaderCards-Studio-v0.1.0.zip",
+  "sha256": "d5eb47a8b84b234acb6f96eff37653245d2939d8d497fefc74c101068b0475a1",
+  "archive_bytes": 34434,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "educational text-only accessibility",
+  "verification": {
+    "native_tests": 12,
+    "manifest_pins": 27,
+    "crc_entries": 28,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
