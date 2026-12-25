@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-04-MEANSTRIP",
+  "parent_project_id": "RE-ATHOS-RESEARCH-04",
+  "name": "ATHOS MeanStrip Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-04-MEANSTRIP/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-04-MEANSTRIP/ATHOS-MeanStrip-Cards-v0.1.0.zip",
+  "project_page": "projects/meanstrip/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-04-MEANSTRIP/v0.1.0/README.md",
+  "evidence": "Fictional paper number cards with authored repeat counts, two signed numbers, exact pair mean, repeated sum and expanded roster mean; separate literal worksheet and key. Four native tests, 5,625 builder expanded references and 2,025 independent signed repeated-card cases. Exact two-line arithmetic fragment and original rights; no physical sampling, geometry, integration, optimization, actual records or network.",
+  "tests": 4,
+  "artifact_commit": "97486bb6100175017e1a9546cac0763bbf2be349",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/97486bb6100175017e1a9546cac0763bbf2be349/releases/RE-ATHOS-RESEARCH-04-MEANSTRIP/ATHOS-MeanStrip-Cards-v0.1.0.zip",
+  "sha256": "96cfbb897aea52c1a68036cda17152fd42ce7232646d2c3174b49b04f88f5951",
+  "archive_bytes": 12230,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
