@@ -1,0 +1,1 @@
+demand = c.per_crew * c.crew

@@ -1,0 +1,27 @@
+{
+  "domestic_definition": "Combined self-supplied domestic withdrawals and public-supply deliveries to residences; indoor and outdoor aggregate, not drinking-water requirements",
+  "domestic_printed_step_billion_us_gallons_per_day": "0.1",
+  "geography": "United States national aggregate as defined in USGS Circular 1441",
+  "observations": [
+    {
+      "domestic_billion_us_gallons_per_day": "27.3",
+      "population_million": "312.6",
+      "published_us_gallons_per_capita_day": "87",
+      "year": 2010
+    },
+    {
+      "domestic_billion_us_gallons_per_day": "26.6",
+      "population_million": "325.0",
+      "published_us_gallons_per_capita_day": "82",
+      "year": 2015
+    }
+  ],
+  "population_printed_step_million": "0.1",
+  "rate_printed_step_gpcd": "1",
+  "schema": "rivers.domesticwater.usgs-cir1441.v1",
+  "sources": {
+    "domestic_totals": "https://pubs.usgs.gov/circ/1441/circ1441.pdf#page=62",
+    "population": "https://pubs.usgs.gov/publication/cir1441",
+    "published_per_capita": "https://pubs.usgs.gov/circ/1441/circ1441.pdf#page=30"
+  }
+}

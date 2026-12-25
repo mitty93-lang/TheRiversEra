@@ -1,0 +1,102 @@
+{
+  "arithmetic_decomposition_billion_gal_day": {
+    "counterfactual_pop2010_rate2015": "207879/8125",
+    "counterfactual_pop2015_rate2010": "29575/1042",
+    "pop_first": "2821/2605",
+    "pop_second": "8246/8125",
+    "population_component": "8880291/8466250",
+    "rate_component": "-7403333/4233125",
+    "rate_first": "-27867/16250",
+    "rate_second": "-9289/5210",
+    "total_change": "-7/10"
+  },
+  "corner_component_observed_ranges": {
+    "population_component": [
+      "422031327/406382470",
+      "86097875/81275502"
+    ],
+    "rate_component": [
+      "-125801668/67729585",
+      "-333314964/203191235"
+    ],
+    "total_change": [
+      "-4/5",
+      "-3/5"
+    ]
+  },
+  "corner_count": 16,
+  "corner_scope": "endpoint combinations only, not statistical uncertainty or global bounds",
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "decline_robust_to_printed_rounding": true,
+  "implied_rate_change_pct": "-5308/845",
+  "liters_per_us_gallon": "473176473/125000000",
+  "rounding_rate_change_interval": [
+    "-78922000/13545917",
+    "-209106000/40638247"
+  ],
+  "rounding_total_change_interval": [
+    "-4/5",
+    "-3/5"
+  ],
+  "rows": [
+    {
+      "implied_gpcd": "45500/521",
+      "implied_liters_per_person_day": "43059059043/130250000",
+      "population_million": "1563/5",
+      "published_gpcd": "87",
+      "reported_interval_intersects_implied": true,
+      "reported_rate_rounding_interval": [
+        "173/2",
+        "175/2"
+      ],
+      "rounding_implied_rate_interval": [
+        "545000/6253",
+        "547000/6251"
+      ],
+      "rounding_population_interval": [
+        "6251/20",
+        "6253/20"
+      ],
+      "rounding_total_interval": [
+        "109/4",
+        "547/20"
+      ],
+      "total_billion_us_gal_day": "273/10",
+      "year": 2010
+    },
+    {
+      "implied_gpcd": "1064/13",
+      "implied_liters_per_person_day": "62932470909/203125000",
+      "population_million": "325",
+      "published_gpcd": "82",
+      "reported_interval_intersects_implied": true,
+      "reported_rate_rounding_interval": [
+        "163/2",
+        "165/2"
+      ],
+      "rounding_implied_rate_interval": [
+        "177000/2167",
+        "533000/6499"
+      ],
+      "rounding_population_interval": [
+        "6499/20",
+        "6501/20"
+      ],
+      "rounding_total_interval": [
+        "531/20",
+        "533/20"
+      ],
+      "total_billion_us_gal_day": "133/5",
+      "year": 2015
+    }
+  ],
+  "schema": "rivers.domesticwater.ledger.v1",
+  "scope": "Historical national residential aggregate accounting, not current forecast, individual requirement, causal attribution or physical design.",
+  "source": {
+    "domestic_totals": "https://pubs.usgs.gov/circ/1441/circ1441.pdf#page=62",
+    "population": "https://pubs.usgs.gov/publication/cir1441",
+    "published_per_capita": "https://pubs.usgs.gov/circ/1441/circ1441.pdf#page=30"
+  },
+  "source_sha256": "456dd423474ec129a325b414c391091ad3939eba228fc3acb35ef6598be86157",
+  "total_change_pct": "-100/39"
+}
