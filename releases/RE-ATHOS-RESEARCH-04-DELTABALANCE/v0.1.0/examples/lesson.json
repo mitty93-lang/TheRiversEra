@@ -1,0 +1,1 @@
+{"title":"Invented signed difference cards","cases":[{"id":"card-1","before":[1,0,-2,2],"after":[3,-2,-2,2]},{"id":"card-2","before":[-1,2,0],"after":[2,1,1]},{"id":"card-3","before":[-12,0,12],"after":[-12,0,12]}]}
