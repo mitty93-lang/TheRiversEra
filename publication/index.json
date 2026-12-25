@@ -9693,6 +9693,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-04-DELTABALANCE",
+      "parent_project_id": "RE-ATHOS-RESEARCH-04",
+      "name": "ATHOS DeltaBalance Cards",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-04-DELTABALANCE/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-04-DELTABALANCE/ATHOS-DeltaBalance-Cards-v0.1.0.zip",
+      "project_page": "projects/deltabalance/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-04-DELTABALANCE/v0.1.0/README.md",
+      "evidence": "Fictional signed 1–8 number-row cards, per-position subtraction and sign, positive and negative magnitude sums, signed and absolute total, exact mean, zero total versus unchanged; separate literal worksheet/key. Four native tests, 15,625 builder comparisons and 46,875 positions, 1,875 independent signed row comparisons. Exact elementary integer fragments and original rights; no statistical inference, randomization, real records, model, optimization or operational use.",
+      "tests": 4,
+      "artifact_commit": "ac3171d2c8ee1065350c7416e100524a84d49cc0",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ac3171d2c8ee1065350c7416e100524a84d49cc0/releases/RE-ATHOS-RESEARCH-04-DELTABALANCE/ATHOS-DeltaBalance-Cards-v0.1.0.zip",
+      "sha256": "2e6641022c5608301570d22c312092d60a8575dc694da0f7921a3635e1ae3f98",
+      "archive_bytes": 12827,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
