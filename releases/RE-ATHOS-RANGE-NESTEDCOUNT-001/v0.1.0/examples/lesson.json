@@ -1,0 +1,1 @@
+{"title":"Nested paper-card counting","cases":[{"id":"card-1","total_cards":5,"prefix_cards":3,"subset_size":2},{"id":"card-2","total_cards":4,"prefix_cards":1,"subset_size":2},{"id":"card-3","total_cards":0,"prefix_cards":0,"subset_size":0}]}
