@@ -1078,3 +1078,9 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 
 
 - [ATHOS MedianTrace Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-MEDIANTRACE/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4c35c5269067750b2de07a86f4db5249bc7e1ff3/releases/RE-ATHOS-RESEARCH-001-MEDIANTRACE/ATHOS-MedianTrace-Studio-v0.1.0.zip) · SHA-256 2c62bdbe071f2eb6893ec3c4481e8dd4f1e3453f409b6993a305508e1e8e572d.
+
+
+- [ATHOS FractionNeighbors Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-FRACTIONNEIGHBORS/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0abb618bc238512f3e572d49dd4e7ce1c5c8fe54/releases/RE-ATHOS-RESEARCH-001-FRACTIONNEIGHBORS/ATHOS-FractionNeighbors-Studio-v0.1.0.zip) · SHA-256 9a6579b2128c6cabf18e400d2f7d606153c78a242178f0128c66a41b95eae9df.
+
+
+- [CueFolio Studio v0.1.0](releases/RE-ACCESS-CUEFOLIO-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0abb618bc238512f3e572d49dd4e7ce1c5c8fe54/releases/RE-ACCESS-CUEFOLIO-001/CueFolio-Studio-v0.1.0.zip) · SHA-256 92737de5b3d67c9b9a4add99b9ff69e04afc21a5245159bfe511c41ac3b30634.

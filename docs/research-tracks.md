@@ -574,3 +574,9 @@ See [research and evidence](research-method.md) for the acceptance standard.
 
 
 - [ATHOS MedianTrace Studio v0.1.0](../releases/RE-ATHOS-RESEARCH-001-MEDIANTRACE/v0.1.0/README.md) Pure dimensionless classroom weighted number-line examples for absolute-deviation function values, one-sided slopes, linear portions and declared probes. Four integrated and three original native tests; 702 exact cases, 5,616 probe witnesses and 240 independent rational cases with 3,240 further probes. No applied optimization, physical, target or system claim.
+
+
+- [ATHOS FractionNeighbors Studio v0.1.0](../releases/RE-ATHOS-RESEARCH-001-FRACTIONNEIGHBORS/v0.1.0/README.md) Elementary bounded classroom fraction sequence and neighboring mediant worksheet (orders 1–40) with separate answer packet and exact replay. Four integrated plus three original tests, 40 independent literal consecutive sequences and 6,979 gap witnesses. Pure ordinary classroom arithmetic, no cryptographic, physical or operational application.
+
+
+- [CueFolio Studio v0.1.0](../releases/RE-ACCESS-CUEFOLIO-001/v0.1.0/README.md) Fictional text-only classroom caption rehearsal, authored word list and explicit before/after hypothetical timing/layout, original and revised VTT text and resolved/remaining/new findings. Five integrated and eleven original tests, 432 reference layouts and separate 160 fictional multi-cue cases. No recordings, media, actual transcript or audio generation.

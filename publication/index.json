@@ -9043,6 +9043,58 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-FRACTIONNEIGHBORS",
+      "parent_project_id": "RE-ATHOS-FAREY-001",
+      "name": "ATHOS FractionNeighbors Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-FRACTIONNEIGHBORS/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-FRACTIONNEIGHBORS/ATHOS-FractionNeighbors-Studio-v0.1.0.zip",
+      "project_page": "projects/fractionneighbors/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-FRACTIONNEIGHBORS/v0.1.0/README.md",
+      "evidence": "Elementary bounded classroom fraction sequence and neighboring mediant worksheet (orders 1–40) with separate answer packet and exact replay. Four integrated plus three original tests, 40 independent literal consecutive sequences and 6,979 gap witnesses. Pure ordinary classroom arithmetic, no cryptographic, physical or operational application.",
+      "tests": 7,
+      "artifact_commit": "0abb618bc238512f3e572d49dd4e7ce1c5c8fe54",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0abb618bc238512f3e572d49dd4e7ce1c5c8fe54/releases/RE-ATHOS-RESEARCH-001-FRACTIONNEIGHBORS/ATHOS-FractionNeighbors-Studio-v0.1.0.zip",
+      "sha256": "9a6579b2128c6cabf18e400d2f7d606153c78a242178f0128c66a41b95eae9df",
+      "archive_bytes": 27142,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 7,
+        "manifest_pins": 25,
+        "crc_entries": 26,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
+    },
+    {
+      "project_id": "RE-ACCESS-CUEFOLIO-001",
+      "parent_project_id": "RE-ACCESS-003",
+      "name": "CueFolio Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-CUEFOLIO-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-CUEFOLIO-001/CueFolio-Studio-v0.1.0.zip",
+      "project_page": "projects/cuefolio/README.md",
+      "version_page": "releases/RE-ACCESS-CUEFOLIO-001/v0.1.0/README.md",
+      "evidence": "Fictional text-only classroom caption rehearsal, authored word list and explicit before/after hypothetical timing/layout, original and revised VTT text and resolved/remaining/new findings. Five integrated and eleven original tests, 432 reference layouts and separate 160 fictional multi-cue cases. No recordings, media, actual transcript or audio generation.",
+      "tests": 16,
+      "artifact_commit": "0abb618bc238512f3e572d49dd4e7ce1c5c8fe54",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0abb618bc238512f3e572d49dd4e7ce1c5c8fe54/releases/RE-ACCESS-CUEFOLIO-001/CueFolio-Studio-v0.1.0.zip",
+      "sha256": "92737de5b3d67c9b9a4add99b9ff69e04afc21a5245159bfe511c41ac3b30634",
+      "archive_bytes": 22755,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "educational text-only accessibility",
+      "verification": {
+        "native_tests": 16,
+        "manifest_pins": 17,
+        "crc_entries": 18,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
