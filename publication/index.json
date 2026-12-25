@@ -9901,6 +9901,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-05-COMMONFACTOR",
+      "parent_project_id": "RE-ATHOS-RESEARCH-05",
+      "name": "ATHOS CommonFactor Cards",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/ATHOS-CommonFactor-Cards-v0.1.0.zip",
+      "project_page": "projects/commonfactor/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/v0.1.0/README.md",
+      "evidence": "Fictional signed integer pairs ±24, elementary common divisors and greatest common divisor where defined, both-zero and one-zero cases, reduced signed pair and literal worksheet/key. Four native tests, 2,401 builder signed integer pairs and 2,401 independent multiplication-factor references. Exact original pure arithmetic expression and rights; no geometric/physical/lattice calculation, cryptography, model, operations or real data.",
+      "tests": 4,
+      "artifact_commit": "9a717a981d8cb45549170b8b63f1d4a914215243",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9a717a981d8cb45549170b8b63f1d4a914215243/releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/ATHOS-CommonFactor-Cards-v0.1.0.zip",
+      "sha256": "9edcaaecfc224a8c0d8419967d6afe94eb7c199b207c128ff027fec96a620954",
+      "archive_bytes": 11953,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
