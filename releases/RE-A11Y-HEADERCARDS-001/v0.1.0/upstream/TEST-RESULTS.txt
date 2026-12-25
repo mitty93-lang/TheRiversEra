@@ -1,0 +1,12 @@
+test_empty_placeholder_and_occupied_icon (test_headermesh.TestMesh.test_empty_placeholder_and_occupied_icon) ... ok
+test_nested_heading_text_excluded (test_headermesh.TestMesh.test_nested_heading_text_excluded) ... ok
+test_no_cross_table (test_headermesh.TestMesh.test_no_cross_table) ... ok
+test_order_and_inline (test_headermesh.TestMesh.test_order_and_inline) ... ok
+test_repeat_duplicate_dangling_missing (test_headermesh.TestMesh.test_repeat_duplicate_dangling_missing) ... ok
+test_scope_not_classified (test_headermesh.TestMesh.test_scope_not_classified) ... ok
+test_self_reference (test_headermesh.TestMesh.test_self_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

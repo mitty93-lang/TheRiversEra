@@ -1,0 +1,1 @@
+Builder: 5 integrated +7 original tests. 31 explicit token-list scenarios and 248 independently parsed data-cell structural/contract comparisons. Example packet SHA256 6fa7d779b5305f49f69a06eb8be236ee3f91572ee702cd8da579a0c5421d0e28. Shared packet cap before output and root manifest optimized guard. Independent qualification pending.
