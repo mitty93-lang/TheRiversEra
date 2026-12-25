@@ -9225,6 +9225,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-SUMTILES",
+      "parent_project_id": "RE-ATHOS-CONVOLUTION-001",
+      "name": "ATHOS SumTiles Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-SUMTILES/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-SUMTILES/ATHOS-SumTiles-Studio-v0.1.0.zip",
+      "project_page": "projects/sumtiles/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-SUMTILES/v0.1.0/README.md",
+      "evidence": "Abstract classroom enumeration of labeled tile tuples and grouping by signed integer sum, exact fractional counts and arithmetic worksheets with separate answer key. Five integrated and four original tests, 162 builder nested references and 648 independent tuple witnesses over 27 invented examples. No random selection, wagering, real data, physical or applied optimization.",
+      "tests": 9,
+      "artifact_commit": "0fbaf8448750dade16ffba5bdfaf7db21cddb161",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0fbaf8448750dade16ffba5bdfaf7db21cddb161/releases/RE-ATHOS-RESEARCH-001-SUMTILES/ATHOS-SumTiles-Studio-v0.1.0.zip",
+      "sha256": "30cb5012f96ba8d3472534f7fe5a833b5dd5fd1c0dba9c31a304a3c96032309c",
+      "archive_bytes": 27992,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 9,
+        "manifest_pins": 25,
+        "crc_entries": 26,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
