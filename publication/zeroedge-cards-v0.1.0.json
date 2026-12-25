@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ROOT-ZEROEDGE-001",
+  "parent_project_id": "RE-ROOT-001",
+  "name": "ZeroEdge Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ROOT-ZEROEDGE-001/v0.1.0",
+  "archive": "releases/RE-ROOT-ZEROEDGE-001/ZeroEdge-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/zeroedge/README.md",
+  "version_page": "releases/RE-ROOT-ZEROEDGE-001/v0.1.0/README.md",
+  "evidence": "Fictional signed paper-number rows, copied left/right/both-edge zero trims, retained interior zeros and positions, original input preservation and all-zero overlap counts. Separate literal worksheet and key. Four native tests, 19,530 builder cases and 9,840 independent rows. Exact original pure list trim function and preserved rights; classroom arithmetic only.",
+  "tests": 4,
+  "artifact_commit": "2768094ed06dc538fa1b626f981ba9ecc9b3e703",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2768094ed06dc538fa1b626f981ba9ecc9b3e703/releases/RE-ROOT-ZEROEDGE-001/ZeroEdge-Cards-Studio-v0.1.0.zip",
+  "sha256": "6f52e2318e1dc727b119e8cff4895adc91c23ab46251d03d016a6c719c11867b",
+  "archive_bytes": 11924,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
