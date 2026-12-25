@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RANGE-NESTEDCOUNT-001",
+  "parent_project_id": "RE-ATHOS-RANGE-001",
+  "name": "ATHOS NestedCount Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RANGE-NESTEDCOUNT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-RANGE-NESTEDCOUNT-001/ATHOS-NestedCount-Cards-v0.1.0.zip",
+  "project_page": "projects/nestedcount/README.md",
+  "version_page": "releases/RE-ATHOS-RANGE-NESTEDCOUNT-001/v0.1.0/README.md",
+  "evidence": "Fictional numbered paper rosters with authored prefixes and subset sizes, exact inside and outside counts, fraction of subsets wholly inside, and empty subset convention; separate literal worksheet and key. Four native tests, 506 independently checked toy count cases and 20,481 builder subset references. Exact original pure count expression and preserved rights; classroom counting only.",
+  "tests": 4,
+  "artifact_commit": "e857319b74a7f98941b0fc02fe63fe3b16429483",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e857319b74a7f98941b0fc02fe63fe3b16429483/releases/RE-ATHOS-RANGE-NESTEDCOUNT-001/ATHOS-NestedCount-Cards-v0.1.0.zip",
+  "sha256": "0777a3468a4d9fcd777ec9b481edd4f850e573535efbecc6c77799786f5562d9",
+  "archive_bytes": 11841,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
