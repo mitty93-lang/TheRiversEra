@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-04-GAPRATIO",
+  "parent_project_id": "RE-ATHOS-RESEARCH-04",
+  "name": "ATHOS GapRatio Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-04-GAPRATIO/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-04-GAPRATIO/ATHOS-GapRatio-Cards-v0.1.0.zip",
+  "project_page": "projects/gapratio/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-04-GAPRATIO/v0.1.0/README.md",
+  "evidence": "Fictional signed target and two paper number cards ±12, exact subtraction, magnitudes, right-to-left quotient, zero denominator and zero numerator distinction and equal gap versus equal value, separate literal worksheets and keys. Four native tests, 15,625 builder triples and 2,197 independent exact rational references covering all zero cases. Exact original pure quotient assignment and rights; no actual data, refinement, error control, model, optimization or network.",
+  "tests": 4,
+  "artifact_commit": "d88d1494b91bc42c91b752669e29433ee1d2a6b4",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d88d1494b91bc42c91b752669e29433ee1d2a6b4/releases/RE-ATHOS-RESEARCH-04-GAPRATIO/ATHOS-GapRatio-Cards-v0.1.0.zip",
+  "sha256": "cd3e8955fc3250d6398fa67bb4fe69232d99580bf0f3b18d7087bfbe7cc892ab",
+  "archive_bytes": 11879,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
