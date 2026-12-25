@@ -1158,3 +1158,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS SquareSplit Cards v0.1.0](releases/RE-ATHOS-VARPART-SQUARESPLIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2e44b68fc322e46a11ec18aa7995c7b969aa8906/releases/RE-ATHOS-VARPART-SQUARESPLIT-001/ATHOS-SquareSplit-Cards-v0.1.0.zip) · SHA-256 6f043c20dc9dafbaf6df1c9bdef98c710693a7e0e83453ff69ec81787dfbabc3.
 
 - [RoundBand Cards Studio v0.1.0](releases/RE-DATE-ROUNDBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/665d424082841a99edc689de21b5e75c5eaed733/releases/RE-DATE-ROUNDBAND-001/RoundBand-Cards-Studio-v0.1.0.zip) · SHA-256 f8cc7be8542649c56374e7b373383e1474cd94a01139c864a4e762378b16b17e.
+
+- [ATHOS ScaleSubtract Cards v0.1.0](releases/RE-ATHOS-BASIS-SCALESUBTRACT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a253a7b132f5756512f1a07eae4ebb0c586214f0/releases/RE-ATHOS-BASIS-SCALESUBTRACT-001/ATHOS-ScaleSubtract-Cards-v0.1.0.zip) · SHA-256 9e45c2afa571b2a8b972593f2d31d5e17397b4b9df02919f290115657d42888d.

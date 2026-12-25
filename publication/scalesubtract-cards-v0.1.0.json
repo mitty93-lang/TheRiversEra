@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-BASIS-SCALESUBTRACT-001",
+  "parent_project_id": "RE-ATHOS-BASIS-001",
+  "name": "ATHOS ScaleSubtract Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-BASIS-SCALESUBTRACT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-BASIS-SCALESUBTRACT-001/ATHOS-ScaleSubtract-Cards-v0.1.0.zip",
+  "project_page": "projects/scalesubtract/README.md",
+  "version_page": "releases/RE-ATHOS-BASIS-SCALESUBTRACT-001/v0.1.0/README.md",
+  "evidence": "Fictional equal paper-number rows and authored multipliers, signed products and subtractions, add-back reconstruction, total identity, unchanged versus zero slots; separate literal worksheet/key. Four native tests, 109,375 builder arithmetic cases and 3,500 independent signed-row references. Exact original pure arithmetic assignment and preserved rights; no basis construction, solver, fitting, model, optimization or actual data.",
+  "tests": 4,
+  "artifact_commit": "a253a7b132f5756512f1a07eae4ebb0c586214f0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a253a7b132f5756512f1a07eae4ebb0c586214f0/releases/RE-ATHOS-BASIS-SCALESUBTRACT-001/ATHOS-ScaleSubtract-Cards-v0.1.0.zip",
+  "sha256": "9e45c2afa571b2a8b972593f2d31d5e17397b4b9df02919f290115657d42888d",
+  "archive_bytes": 11862,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
