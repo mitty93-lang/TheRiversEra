@@ -1,0 +1,2 @@
+    frames=data//align
+                frames=frames,duration_seconds_exact=str(Fraction(frames,rate)),
