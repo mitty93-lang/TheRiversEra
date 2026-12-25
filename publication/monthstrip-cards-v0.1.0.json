@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-CALENDAR-MONTHSTRIP-001",
+  "parent_project_id": "RE-CLIMATE-CALENDAR-001",
+  "name": "MonthStrip Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-CALENDAR-MONTHSTRIP-001/v0.1.0",
+  "archive": "releases/RE-CALENDAR-MONTHSTRIP-001/MonthStrip-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/monthstrip/README.md",
+  "version_page": "releases/RE-CALENDAR-MONTHSTRIP-001/v0.1.0/README.md",
+  "evidence": "Invented twelve-group paper strips with three authored length conventions, valid group/slot, exact ordinal and remaining count, null invalid position and valid-only comparisons; separate literal worksheet/key. Four native tests, 372 exhaustive group/slot pairs and 1,116 independent position comparisons. Exact original pure length tuple and prefix sum, preserved rights; no actual dates, calendar interpretation, climate data, scheduling or model.",
+  "tests": 4,
+  "artifact_commit": "053facf64f89079e7826500018883c2d76e14a2e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/053facf64f89079e7826500018883c2d76e14a2e/releases/RE-CALENDAR-MONTHSTRIP-001/MonthStrip-Cards-Studio-v0.1.0.zip",
+  "sha256": "8aaaab6989504321ba315ca09c57e753e263e60b14ceda650f0c6bb6f632964b",
+  "archive_bytes": 12385,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "fictional classroom group-slot worksheet",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}

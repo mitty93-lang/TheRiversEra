@@ -1164,3 +1164,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [FractionBlend Cards Studio v0.1.0](releases/RE-LEARN-FRACTIONBLEND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7c11facba24b64c9839544b3762a20fea18df59a/releases/RE-LEARN-FRACTIONBLEND-001/FractionBlend-Cards-Studio-v0.1.0.zip) · SHA-256 6bdfe1dc80a5e8c4ea32b2c3d12b525b42362e50930b6e0f38bbae05796eb87f.
 
 - [ATHOS DivideChain Cards v0.1.0](releases/RE-ATHOS-RESEARCH-04-DIVIDECHAIN/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c101a793f139dd20a445f97f579c16645f5c108/releases/RE-ATHOS-RESEARCH-04-DIVIDECHAIN/ATHOS-DivideChain-Cards-v0.1.0.zip) · SHA-256 879c8ee7f1be80701873fbd0c2eb706bb32451a5876393097faeb6c01e6d2a6a.
+
+- [MonthStrip Cards Studio v0.1.0](releases/RE-CALENDAR-MONTHSTRIP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/053facf64f89079e7826500018883c2d76e14a2e/releases/RE-CALENDAR-MONTHSTRIP-001/MonthStrip-Cards-Studio-v0.1.0.zip) · SHA-256 8aaaab6989504321ba315ca09c57e753e263e60b14ceda650f0c6bb6f632964b.
