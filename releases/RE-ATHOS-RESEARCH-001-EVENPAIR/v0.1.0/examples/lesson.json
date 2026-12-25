@@ -1,0 +1,1 @@
+{"title":"Even and odd paper-card pairs","cases":[{"id":"card-1","left":[0,-1,2],"right":[2,3]},{"id":"card-2","left":[-1,3],"right":[1,-3]},{"id":"card-3","left":[0],"right":[-1]}]}
