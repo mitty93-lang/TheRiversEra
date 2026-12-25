@@ -9251,6 +9251,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ARCHIVE-NORMALIZATIONCARDS-001",
+      "parent_project_id": "RE-UNICODE-NFC-001",
+      "name": "NormalizationCards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-NORMALIZATIONCARDS-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-NORMALIZATIONCARDS-001/NormalizationCards-Studio-v0.1.0.zip",
+      "project_page": "projects/normalizationcards/README.md",
+      "version_page": "releases/RE-ARCHIVE-NORMALIZATIONCARDS-001/v0.1.0/README.md",
+      "evidence": "Fictional classroom Unicode canonical composition and text-card code point, byte-count and all-pair classification worksheets with separate answers. Five integrated and six original tests, 55 builder and 105 independent pair witnesses. NFC teaching only; no identity comparison, spoofing, actual path actions or real data.",
+      "tests": 11,
+      "artifact_commit": "3191738323291d5ec31de60f271b1d2910d1654e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3191738323291d5ec31de60f271b1d2910d1654e/releases/RE-ARCHIVE-NORMALIZATIONCARDS-001/NormalizationCards-Studio-v0.1.0.zip",
+      "sha256": "f547359c41f871c145ccb8e5225aab5c7b3bfa7664e9f8cc18fb949e193ebef2",
+      "archive_bytes": 31051,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT and Unicode terms",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "educational text composition",
+      "verification": {
+        "native_tests": 11,
+        "manifest_pins": 28,
+        "crc_entries": 29,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
