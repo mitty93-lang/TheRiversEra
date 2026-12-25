@@ -1,0 +1,6 @@
+# HexPlace source provenance
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+- Canonical parent RE-ACCESS-002 ContrastWeave v0.1.0 exact commit 1aa7289553418f7bf06d814f01be572edf28bf0b, canonical index declares ZIP SHA256 819785c0ab23005d3da02ea148c49bcf92200d6699fc0501d205924a43eb3860; whole ZIP intentionally not downloaded. Immutable source and rights independently matched original manifest SHA256 6892ebb60c495df3e36ab50adb18a39de8e23ce2d8cf5e62d54bad1b0f19e6a4.
+- Original contrastweave.py SHA256 9111b75defcf295d9dec4fc948fecae6f1441b7c43e6179a9952644eaa81cd05. Only exact pure numerical expression int(s[i:i+2],16) retained in generic wrapper two(s,i), called only on exactly two invented classroom digits, index0. No color, rendering, contrast, vision, accessibility claim, byte stream, binary file encoding, crypto/security, network, actual data or entire original program.
+- Excerpt SHA256 848d096cdb3d1d62e3390b19eaae5f27967fec142a1989487ea4995245110c89; selected manifest 0f49dc73494d24c3a4ccc4afe39e8b9fbfdf40b5519438a58aeefd7ed17ab92e; original MIT LICENSE and NOTICE intact, canonical attribution grant included.
+- Historical ContrastWeave unchanged. New toy two-digit place-value arithmetic worksheet.
