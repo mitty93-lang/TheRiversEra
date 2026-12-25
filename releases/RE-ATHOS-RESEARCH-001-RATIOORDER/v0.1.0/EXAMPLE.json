@@ -1,0 +1,1 @@
+{"schema":"athos.ratioorder.lesson.v1","title":"Invented four-slot ratio order","cases":[{"id":"generic","points":[0,1,2,3]},{"id":"harmonic","points":[0,1,2,"inf"]},{"id":"fractions","points":["-1/2",0,"1/3",2]}]}

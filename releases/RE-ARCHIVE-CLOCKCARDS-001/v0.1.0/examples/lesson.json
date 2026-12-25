@@ -1,0 +1,1 @@
+{"title":"Fictional clock notation match","cards":[{"id":"a","text":"2000-01-02T00:30:00.1+01:00"},{"id":"b","text":"2000-01-01T23:30:00.100Z"},{"id":"c","text":"2000-01-01T23:30:00.100000000000000001-00:00"},{"id":"d","text":"2000-01-01T22:30:00.1-01:00"}],"questions":[{"left":"a","right":"b"},{"left":"a","right":"c"},{"left":"c","right":"d"},{"left":"b","right":"d"}]}

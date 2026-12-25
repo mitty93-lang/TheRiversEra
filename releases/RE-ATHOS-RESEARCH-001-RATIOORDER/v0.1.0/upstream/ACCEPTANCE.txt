@@ -1,0 +1,1 @@
+200 independently generated fractional-linear transformations, exact infinity and repeated-point checks.

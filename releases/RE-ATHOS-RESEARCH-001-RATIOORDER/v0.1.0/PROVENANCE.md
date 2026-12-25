@@ -1,0 +1,5 @@
+Canonical TheRiversEra release index 572 entries, Git blob 684782a244d6dd495e165842919d61dba9f1ae16. Exact original CrossRatioWitness RE-ATHOS-CROSSRATIO-001 artifact commit ba5dac26171cbf4d28161f44345ec71b193105b6, published ZIP SHA256 7520d3cf7a6b015442ecdb9bfa098c2b49462e3d3d18e384f2b44375d9131fd7, blob 0f772caf9a1e63071f880d51c113c57ed7f0ee8e. https://github.com/mitty93-lang/TheRiversEra/tree/ba5dac26171cbf4d28161f44345ec71b193105b6/releases/RE-ATHOS-CROSSRATIO-001
+All12 original source/manifest members and exact ZIP retained; original MIT and notice exact. Canonical additional first-party attribution SHA256 fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43.
+Distinct classroom worksheet for exhaustive symbolic slot permutation/equal-ratio arithmetic rather than original two-quartet comparison or fitting any transform; separate learner worksheet and answer key. No real coordinate data, physical, cryptographic or operational use.
+
+Revision 2: regular-file and non-symlink root manifest guard; no mathematical/source/license change.
