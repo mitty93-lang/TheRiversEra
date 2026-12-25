@@ -1,0 +1,1 @@
+{"schema":"rivers.bookcode.lesson.v1","cases":[{"id":"case-one","mask":"123456789?"},{"id":"case-two","mask":"978123456789?"},{"id":"case-ambiguity","mask":"978?23456789?"},{"id":"case-ten","mask":"1234?6789?"}]}

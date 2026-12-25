@@ -1,0 +1,3008 @@
+{
+  "partitions": [
+    {
+      "groups": {
+        "g-0": [
+          "tile-76",
+          "tile-38",
+          "tile-55",
+          "tile-73",
+          "tile-25"
+        ],
+        "g-1": [
+          "tile-80",
+          "tile-13",
+          "tile-83",
+          "tile-51",
+          "tile-8"
+        ],
+        "g-10": [
+          "tile-27",
+          "tile-66",
+          "tile-19",
+          "tile-65",
+          "tile-16"
+        ],
+        "g-11": [
+          "tile-32",
+          "tile-43",
+          "tile-20",
+          "tile-67",
+          "tile-85"
+        ],
+        "g-12": [
+          "tile-46",
+          "tile-37",
+          "tile-75",
+          "tile-68",
+          "tile-99"
+        ],
+        "g-13": [
+          "tile-34",
+          "tile-59",
+          "tile-31",
+          "tile-12",
+          "tile-90"
+        ],
+        "g-14": [
+          "tile-94",
+          "tile-36",
+          "tile-23",
+          "tile-82",
+          "tile-98"
+        ],
+        "g-15": [
+          "tile-77",
+          "tile-95",
+          "tile-44",
+          "tile-0",
+          "tile-58"
+        ],
+        "g-16": [
+          "tile-52",
+          "tile-92",
+          "tile-93",
+          "tile-9",
+          "tile-87"
+        ],
+        "g-17": [
+          "tile-79",
+          "tile-71",
+          "tile-54",
+          "tile-91",
+          "tile-69"
+        ],
+        "g-18": [
+          "tile-81",
+          "tile-63",
+          "tile-78",
+          "tile-45",
+          "tile-18"
+        ],
+        "g-19": [
+          "tile-88",
+          "tile-49",
+          "tile-72",
+          "tile-29",
+          "tile-56"
+        ],
+        "g-2": [
+          "tile-28",
+          "tile-4",
+          "tile-2",
+          "tile-26",
+          "tile-70"
+        ],
+        "g-3": [
+          "tile-21",
+          "tile-6",
+          "tile-60",
+          "tile-86",
+          "tile-89"
+        ],
+        "g-4": [
+          "tile-50",
+          "tile-53",
+          "tile-10",
+          "tile-48",
+          "tile-64"
+        ],
+        "g-5": [
+          "tile-15",
+          "tile-84",
+          "tile-33",
+          "tile-11",
+          "tile-3"
+        ],
+        "g-6": [
+          "tile-97",
+          "tile-61",
+          "tile-14",
+          "tile-5",
+          "tile-41"
+        ],
+        "g-7": [
+          "tile-42",
+          "tile-74",
+          "tile-35",
+          "tile-22",
+          "tile-39"
+        ],
+        "g-8": [
+          "tile-7",
+          "tile-47",
+          "tile-57",
+          "tile-1",
+          "tile-24"
+        ],
+        "g-9": [
+          "tile-17",
+          "tile-40",
+          "tile-96",
+          "tile-62",
+          "tile-30"
+        ]
+      },
+      "id": "case-0"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-53",
+          "tile-46",
+          "tile-98",
+          "tile-1",
+          "tile-54"
+        ],
+        "g-1": [
+          "tile-79",
+          "tile-74",
+          "tile-78",
+          "tile-64",
+          "tile-50"
+        ],
+        "g-10": [
+          "tile-7",
+          "tile-5",
+          "tile-67",
+          "tile-80",
+          "tile-6"
+        ],
+        "g-11": [
+          "tile-49",
+          "tile-81",
+          "tile-41",
+          "tile-8",
+          "tile-25"
+        ],
+        "g-12": [
+          "tile-61",
+          "tile-57",
+          "tile-48",
+          "tile-86",
+          "tile-43"
+        ],
+        "g-13": [
+          "tile-66",
+          "tile-36",
+          "tile-70",
+          "tile-12",
+          "tile-17"
+        ],
+        "g-14": [
+          "tile-62",
+          "tile-42",
+          "tile-19",
+          "tile-9",
+          "tile-22"
+        ],
+        "g-15": [
+          "tile-18",
+          "tile-27",
+          "tile-35",
+          "tile-13",
+          "tile-85"
+        ],
+        "g-16": [
+          "tile-0",
+          "tile-91",
+          "tile-52",
+          "tile-11",
+          "tile-31"
+        ],
+        "g-17": [
+          "tile-30",
+          "tile-82",
+          "tile-28",
+          "tile-38",
+          "tile-40"
+        ],
+        "g-18": [
+          "tile-37",
+          "tile-97",
+          "tile-45",
+          "tile-63",
+          "tile-65"
+        ],
+        "g-19": [
+          "tile-93",
+          "tile-24",
+          "tile-21",
+          "tile-94",
+          "tile-68"
+        ],
+        "g-2": [
+          "tile-99",
+          "tile-95",
+          "tile-29",
+          "tile-58",
+          "tile-90"
+        ],
+        "g-3": [
+          "tile-83",
+          "tile-4",
+          "tile-23",
+          "tile-16",
+          "tile-32"
+        ],
+        "g-4": [
+          "tile-39",
+          "tile-76",
+          "tile-77",
+          "tile-14",
+          "tile-71"
+        ],
+        "g-5": [
+          "tile-33",
+          "tile-34",
+          "tile-20",
+          "tile-96",
+          "tile-51"
+        ],
+        "g-6": [
+          "tile-60",
+          "tile-88",
+          "tile-92",
+          "tile-59",
+          "tile-56"
+        ],
+        "g-7": [
+          "tile-10",
+          "tile-72",
+          "tile-47",
+          "tile-2",
+          "tile-44"
+        ],
+        "g-8": [
+          "tile-26",
+          "tile-84",
+          "tile-3",
+          "tile-55",
+          "tile-69"
+        ],
+        "g-9": [
+          "tile-89",
+          "tile-87",
+          "tile-73",
+          "tile-75",
+          "tile-15"
+        ]
+      },
+      "id": "case-1"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-66",
+          "tile-91",
+          "tile-11",
+          "tile-23",
+          "tile-22"
+        ],
+        "g-1": [
+          "tile-96",
+          "tile-85",
+          "tile-64",
+          "tile-27",
+          "tile-87"
+        ],
+        "g-10": [
+          "tile-18",
+          "tile-16",
+          "tile-7",
+          "tile-72",
+          "tile-54"
+        ],
+        "g-11": [
+          "tile-37",
+          "tile-67",
+          "tile-45",
+          "tile-9",
+          "tile-26"
+        ],
+        "g-12": [
+          "tile-35",
+          "tile-12",
+          "tile-61",
+          "tile-48",
+          "tile-34"
+        ],
+        "g-13": [
+          "tile-38",
+          "tile-44",
+          "tile-70",
+          "tile-77",
+          "tile-60"
+        ],
+        "g-14": [
+          "tile-49",
+          "tile-1",
+          "tile-92",
+          "tile-13",
+          "tile-88"
+        ],
+        "g-15": [
+          "tile-89",
+          "tile-57",
+          "tile-43",
+          "tile-41",
+          "tile-58"
+        ],
+        "g-16": [
+          "tile-94",
+          "tile-73",
+          "tile-2",
+          "tile-71",
+          "tile-28"
+        ],
+        "g-17": [
+          "tile-80",
+          "tile-56",
+          "tile-15",
+          "tile-46",
+          "tile-78"
+        ],
+        "g-18": [
+          "tile-25",
+          "tile-97",
+          "tile-90",
+          "tile-59",
+          "tile-14"
+        ],
+        "g-19": [
+          "tile-8",
+          "tile-21",
+          "tile-24",
+          "tile-19",
+          "tile-31"
+        ],
+        "g-2": [
+          "tile-42",
+          "tile-10",
+          "tile-86",
+          "tile-81",
+          "tile-5"
+        ],
+        "g-3": [
+          "tile-52",
+          "tile-69",
+          "tile-20",
+          "tile-47",
+          "tile-75"
+        ],
+        "g-4": [
+          "tile-30",
+          "tile-4",
+          "tile-6",
+          "tile-33",
+          "tile-17"
+        ],
+        "g-5": [
+          "tile-74",
+          "tile-98",
+          "tile-84",
+          "tile-79",
+          "tile-40"
+        ],
+        "g-6": [
+          "tile-32",
+          "tile-83",
+          "tile-62",
+          "tile-55",
+          "tile-36"
+        ],
+        "g-7": [
+          "tile-39",
+          "tile-63",
+          "tile-99",
+          "tile-29",
+          "tile-93"
+        ],
+        "g-8": [
+          "tile-76",
+          "tile-50",
+          "tile-53",
+          "tile-3",
+          "tile-65"
+        ],
+        "g-9": [
+          "tile-0",
+          "tile-95",
+          "tile-51",
+          "tile-82",
+          "tile-68"
+        ]
+      },
+      "id": "case-2"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-61",
+          "tile-5",
+          "tile-59",
+          "tile-82",
+          "tile-86"
+        ],
+        "g-1": [
+          "tile-99",
+          "tile-15",
+          "tile-7",
+          "tile-33",
+          "tile-75"
+        ],
+        "g-10": [
+          "tile-1",
+          "tile-6",
+          "tile-2",
+          "tile-55",
+          "tile-39"
+        ],
+        "g-11": [
+          "tile-12",
+          "tile-90",
+          "tile-74",
+          "tile-42",
+          "tile-89"
+        ],
+        "g-12": [
+          "tile-97",
+          "tile-49",
+          "tile-70",
+          "tile-60",
+          "tile-40"
+        ],
+        "g-13": [
+          "tile-43",
+          "tile-32",
+          "tile-11",
+          "tile-22",
+          "tile-47"
+        ],
+        "g-14": [
+          "tile-36",
+          "tile-53",
+          "tile-56",
+          "tile-35",
+          "tile-76"
+        ],
+        "g-15": [
+          "tile-0",
+          "tile-57",
+          "tile-37",
+          "tile-18",
+          "tile-17"
+        ],
+        "g-16": [
+          "tile-51",
+          "tile-52",
+          "tile-69",
+          "tile-87",
+          "tile-29"
+        ],
+        "g-17": [
+          "tile-45",
+          "tile-64",
+          "tile-34",
+          "tile-80",
+          "tile-81"
+        ],
+        "g-18": [
+          "tile-62",
+          "tile-91",
+          "tile-3",
+          "tile-19",
+          "tile-41"
+        ],
+        "g-19": [
+          "tile-66",
+          "tile-68",
+          "tile-67",
+          "tile-83",
+          "tile-27"
+        ],
+        "g-2": [
+          "tile-94",
+          "tile-30",
+          "tile-38",
+          "tile-54",
+          "tile-25"
+        ],
+        "g-3": [
+          "tile-73",
+          "tile-96",
+          "tile-95",
+          "tile-92",
+          "tile-31"
+        ],
+        "g-4": [
+          "tile-21",
+          "tile-28",
+          "tile-14",
+          "tile-8",
+          "tile-72"
+        ],
+        "g-5": [
+          "tile-23",
+          "tile-88",
+          "tile-65",
+          "tile-63",
+          "tile-4"
+        ],
+        "g-6": [
+          "tile-77",
+          "tile-58",
+          "tile-48",
+          "tile-13",
+          "tile-98"
+        ],
+        "g-7": [
+          "tile-84",
+          "tile-16",
+          "tile-26",
+          "tile-44",
+          "tile-46"
+        ],
+        "g-8": [
+          "tile-78",
+          "tile-71",
+          "tile-85",
+          "tile-24",
+          "tile-50"
+        ],
+        "g-9": [
+          "tile-79",
+          "tile-20",
+          "tile-10",
+          "tile-9",
+          "tile-93"
+        ]
+      },
+      "id": "case-3"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-50",
+          "tile-93",
+          "tile-2",
+          "tile-31",
+          "tile-22"
+        ],
+        "g-1": [
+          "tile-51",
+          "tile-8",
+          "tile-15",
+          "tile-56",
+          "tile-97"
+        ],
+        "g-10": [
+          "tile-1",
+          "tile-71",
+          "tile-81",
+          "tile-61",
+          "tile-26"
+        ],
+        "g-11": [
+          "tile-58",
+          "tile-55",
+          "tile-67",
+          "tile-82",
+          "tile-72"
+        ],
+        "g-12": [
+          "tile-19",
+          "tile-60",
+          "tile-39",
+          "tile-54",
+          "tile-16"
+        ],
+        "g-13": [
+          "tile-88",
+          "tile-89",
+          "tile-0",
+          "tile-10",
+          "tile-47"
+        ],
+        "g-14": [
+          "tile-63",
+          "tile-95",
+          "tile-92",
+          "tile-18",
+          "tile-44"
+        ],
+        "g-15": [
+          "tile-84",
+          "tile-99",
+          "tile-85",
+          "tile-68",
+          "tile-40"
+        ],
+        "g-16": [
+          "tile-38",
+          "tile-80",
+          "tile-52",
+          "tile-90",
+          "tile-6"
+        ],
+        "g-17": [
+          "tile-74",
+          "tile-17",
+          "tile-70",
+          "tile-41",
+          "tile-42"
+        ],
+        "g-18": [
+          "tile-30",
+          "tile-96",
+          "tile-21",
+          "tile-65",
+          "tile-34"
+        ],
+        "g-19": [
+          "tile-91",
+          "tile-46",
+          "tile-13",
+          "tile-53",
+          "tile-76"
+        ],
+        "g-2": [
+          "tile-69",
+          "tile-87",
+          "tile-35",
+          "tile-33",
+          "tile-12"
+        ],
+        "g-3": [
+          "tile-11",
+          "tile-98",
+          "tile-3",
+          "tile-83",
+          "tile-24"
+        ],
+        "g-4": [
+          "tile-75",
+          "tile-77",
+          "tile-78",
+          "tile-14",
+          "tile-4"
+        ],
+        "g-5": [
+          "tile-28",
+          "tile-43",
+          "tile-59",
+          "tile-66",
+          "tile-23"
+        ],
+        "g-6": [
+          "tile-57",
+          "tile-64",
+          "tile-48",
+          "tile-32",
+          "tile-49"
+        ],
+        "g-7": [
+          "tile-20",
+          "tile-45",
+          "tile-25",
+          "tile-94",
+          "tile-73"
+        ],
+        "g-8": [
+          "tile-86",
+          "tile-29",
+          "tile-36",
+          "tile-37",
+          "tile-79"
+        ],
+        "g-9": [
+          "tile-5",
+          "tile-7",
+          "tile-27",
+          "tile-62",
+          "tile-9"
+        ]
+      },
+      "id": "case-4"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-84",
+          "tile-35",
+          "tile-61",
+          "tile-42",
+          "tile-20"
+        ],
+        "g-1": [
+          "tile-95",
+          "tile-97",
+          "tile-12",
+          "tile-94",
+          "tile-1"
+        ],
+        "g-10": [
+          "tile-90",
+          "tile-64",
+          "tile-11",
+          "tile-39",
+          "tile-79"
+        ],
+        "g-11": [
+          "tile-6",
+          "tile-22",
+          "tile-98",
+          "tile-72",
+          "tile-76"
+        ],
+        "g-12": [
+          "tile-3",
+          "tile-33",
+          "tile-29",
+          "tile-66",
+          "tile-40"
+        ],
+        "g-13": [
+          "tile-89",
+          "tile-55",
+          "tile-43",
+          "tile-75",
+          "tile-96"
+        ],
+        "g-14": [
+          "tile-83",
+          "tile-86",
+          "tile-54",
+          "tile-88",
+          "tile-50"
+        ],
+        "g-15": [
+          "tile-74",
+          "tile-59",
+          "tile-71",
+          "tile-85",
+          "tile-19"
+        ],
+        "g-16": [
+          "tile-57",
+          "tile-49",
+          "tile-2",
+          "tile-77",
+          "tile-46"
+        ],
+        "g-17": [
+          "tile-45",
+          "tile-8",
+          "tile-92",
+          "tile-62",
+          "tile-80"
+        ],
+        "g-18": [
+          "tile-17",
+          "tile-91",
+          "tile-63",
+          "tile-21",
+          "tile-13"
+        ],
+        "g-19": [
+          "tile-0",
+          "tile-31",
+          "tile-38",
+          "tile-36",
+          "tile-56"
+        ],
+        "g-2": [
+          "tile-41",
+          "tile-69",
+          "tile-4",
+          "tile-81",
+          "tile-15"
+        ],
+        "g-3": [
+          "tile-27",
+          "tile-78",
+          "tile-10",
+          "tile-73",
+          "tile-23"
+        ],
+        "g-4": [
+          "tile-37",
+          "tile-9",
+          "tile-51",
+          "tile-52",
+          "tile-34"
+        ],
+        "g-5": [
+          "tile-5",
+          "tile-65",
+          "tile-25",
+          "tile-48",
+          "tile-68"
+        ],
+        "g-6": [
+          "tile-82",
+          "tile-53",
+          "tile-58",
+          "tile-67",
+          "tile-28"
+        ],
+        "g-7": [
+          "tile-60",
+          "tile-32",
+          "tile-93",
+          "tile-30",
+          "tile-26"
+        ],
+        "g-8": [
+          "tile-24",
+          "tile-16",
+          "tile-47",
+          "tile-87",
+          "tile-7"
+        ],
+        "g-9": [
+          "tile-70",
+          "tile-18",
+          "tile-14",
+          "tile-99",
+          "tile-44"
+        ]
+      },
+      "id": "case-5"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-51",
+          "tile-52",
+          "tile-82",
+          "tile-64",
+          "tile-49"
+        ],
+        "g-1": [
+          "tile-21",
+          "tile-44",
+          "tile-13",
+          "tile-58",
+          "tile-53"
+        ],
+        "g-10": [
+          "tile-37",
+          "tile-2",
+          "tile-60",
+          "tile-99",
+          "tile-69"
+        ],
+        "g-11": [
+          "tile-35",
+          "tile-80",
+          "tile-39",
+          "tile-85",
+          "tile-23"
+        ],
+        "g-12": [
+          "tile-71",
+          "tile-26",
+          "tile-12",
+          "tile-14",
+          "tile-81"
+        ],
+        "g-13": [
+          "tile-95",
+          "tile-43",
+          "tile-62",
+          "tile-45",
+          "tile-91"
+        ],
+        "g-14": [
+          "tile-36",
+          "tile-68",
+          "tile-18",
+          "tile-73",
+          "tile-16"
+        ],
+        "g-15": [
+          "tile-90",
+          "tile-66",
+          "tile-67",
+          "tile-25",
+          "tile-42"
+        ],
+        "g-16": [
+          "tile-84",
+          "tile-94",
+          "tile-9",
+          "tile-59",
+          "tile-4"
+        ],
+        "g-17": [
+          "tile-6",
+          "tile-0",
+          "tile-32",
+          "tile-79",
+          "tile-27"
+        ],
+        "g-18": [
+          "tile-61",
+          "tile-17",
+          "tile-29",
+          "tile-22",
+          "tile-3"
+        ],
+        "g-19": [
+          "tile-54",
+          "tile-83",
+          "tile-93",
+          "tile-50",
+          "tile-92"
+        ],
+        "g-2": [
+          "tile-40",
+          "tile-41",
+          "tile-20",
+          "tile-19",
+          "tile-98"
+        ],
+        "g-3": [
+          "tile-8",
+          "tile-7",
+          "tile-15",
+          "tile-65",
+          "tile-76"
+        ],
+        "g-4": [
+          "tile-5",
+          "tile-1",
+          "tile-88",
+          "tile-86",
+          "tile-78"
+        ],
+        "g-5": [
+          "tile-34",
+          "tile-55",
+          "tile-87",
+          "tile-74",
+          "tile-63"
+        ],
+        "g-6": [
+          "tile-97",
+          "tile-38",
+          "tile-96",
+          "tile-24",
+          "tile-10"
+        ],
+        "g-7": [
+          "tile-30",
+          "tile-77",
+          "tile-70",
+          "tile-31",
+          "tile-28"
+        ],
+        "g-8": [
+          "tile-72",
+          "tile-11",
+          "tile-75",
+          "tile-56",
+          "tile-46"
+        ],
+        "g-9": [
+          "tile-57",
+          "tile-48",
+          "tile-89",
+          "tile-33",
+          "tile-47"
+        ]
+      },
+      "id": "case-6"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-5",
+          "tile-15",
+          "tile-12",
+          "tile-63",
+          "tile-6"
+        ],
+        "g-1": [
+          "tile-85",
+          "tile-87",
+          "tile-51",
+          "tile-95",
+          "tile-30"
+        ],
+        "g-10": [
+          "tile-32",
+          "tile-2",
+          "tile-8",
+          "tile-69",
+          "tile-88"
+        ],
+        "g-11": [
+          "tile-49",
+          "tile-75",
+          "tile-24",
+          "tile-42",
+          "tile-39"
+        ],
+        "g-12": [
+          "tile-84",
+          "tile-98",
+          "tile-14",
+          "tile-3",
+          "tile-17"
+        ],
+        "g-13": [
+          "tile-20",
+          "tile-33",
+          "tile-53",
+          "tile-68",
+          "tile-40"
+        ],
+        "g-14": [
+          "tile-0",
+          "tile-66",
+          "tile-21",
+          "tile-93",
+          "tile-67"
+        ],
+        "g-15": [
+          "tile-27",
+          "tile-91",
+          "tile-83",
+          "tile-46",
+          "tile-4"
+        ],
+        "g-16": [
+          "tile-55",
+          "tile-7",
+          "tile-45",
+          "tile-52",
+          "tile-25"
+        ],
+        "g-17": [
+          "tile-89",
+          "tile-28",
+          "tile-38",
+          "tile-97",
+          "tile-18"
+        ],
+        "g-18": [
+          "tile-72",
+          "tile-86",
+          "tile-60",
+          "tile-58",
+          "tile-1"
+        ],
+        "g-19": [
+          "tile-43",
+          "tile-37",
+          "tile-82",
+          "tile-59",
+          "tile-64"
+        ],
+        "g-2": [
+          "tile-29",
+          "tile-50",
+          "tile-70",
+          "tile-94",
+          "tile-9"
+        ],
+        "g-3": [
+          "tile-31",
+          "tile-23",
+          "tile-44",
+          "tile-19",
+          "tile-57"
+        ],
+        "g-4": [
+          "tile-92",
+          "tile-36",
+          "tile-99",
+          "tile-10",
+          "tile-78"
+        ],
+        "g-5": [
+          "tile-79",
+          "tile-26",
+          "tile-77",
+          "tile-90",
+          "tile-11"
+        ],
+        "g-6": [
+          "tile-96",
+          "tile-74",
+          "tile-56",
+          "tile-13",
+          "tile-61"
+        ],
+        "g-7": [
+          "tile-76",
+          "tile-34",
+          "tile-65",
+          "tile-48",
+          "tile-16"
+        ],
+        "g-8": [
+          "tile-71",
+          "tile-35",
+          "tile-73",
+          "tile-22",
+          "tile-41"
+        ],
+        "g-9": [
+          "tile-54",
+          "tile-80",
+          "tile-62",
+          "tile-47",
+          "tile-81"
+        ]
+      },
+      "id": "case-7"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-93",
+          "tile-50",
+          "tile-65",
+          "tile-3",
+          "tile-37"
+        ],
+        "g-1": [
+          "tile-15",
+          "tile-41",
+          "tile-79",
+          "tile-13",
+          "tile-53"
+        ],
+        "g-10": [
+          "tile-88",
+          "tile-75",
+          "tile-57",
+          "tile-92",
+          "tile-2"
+        ],
+        "g-11": [
+          "tile-96",
+          "tile-68",
+          "tile-5",
+          "tile-94",
+          "tile-30"
+        ],
+        "g-12": [
+          "tile-36",
+          "tile-84",
+          "tile-9",
+          "tile-28",
+          "tile-42"
+        ],
+        "g-13": [
+          "tile-6",
+          "tile-40",
+          "tile-27",
+          "tile-43",
+          "tile-86"
+        ],
+        "g-14": [
+          "tile-77",
+          "tile-71",
+          "tile-70",
+          "tile-78",
+          "tile-85"
+        ],
+        "g-15": [
+          "tile-72",
+          "tile-45",
+          "tile-31",
+          "tile-35",
+          "tile-49"
+        ],
+        "g-16": [
+          "tile-33",
+          "tile-55",
+          "tile-20",
+          "tile-22",
+          "tile-62"
+        ],
+        "g-17": [
+          "tile-63",
+          "tile-12",
+          "tile-81",
+          "tile-19",
+          "tile-69"
+        ],
+        "g-18": [
+          "tile-32",
+          "tile-59",
+          "tile-90",
+          "tile-8",
+          "tile-83"
+        ],
+        "g-19": [
+          "tile-26",
+          "tile-0",
+          "tile-51",
+          "tile-44",
+          "tile-4"
+        ],
+        "g-2": [
+          "tile-66",
+          "tile-38",
+          "tile-39",
+          "tile-14",
+          "tile-61"
+        ],
+        "g-3": [
+          "tile-80",
+          "tile-67",
+          "tile-98",
+          "tile-73",
+          "tile-58"
+        ],
+        "g-4": [
+          "tile-24",
+          "tile-74",
+          "tile-47",
+          "tile-29",
+          "tile-25"
+        ],
+        "g-5": [
+          "tile-54",
+          "tile-10",
+          "tile-46",
+          "tile-17",
+          "tile-48"
+        ],
+        "g-6": [
+          "tile-56",
+          "tile-52",
+          "tile-82",
+          "tile-97",
+          "tile-91"
+        ],
+        "g-7": [
+          "tile-87",
+          "tile-18",
+          "tile-21",
+          "tile-89",
+          "tile-76"
+        ],
+        "g-8": [
+          "tile-1",
+          "tile-64",
+          "tile-11",
+          "tile-16",
+          "tile-60"
+        ],
+        "g-9": [
+          "tile-95",
+          "tile-99",
+          "tile-34",
+          "tile-7",
+          "tile-23"
+        ]
+      },
+      "id": "case-8"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-0",
+          "tile-75",
+          "tile-16",
+          "tile-92",
+          "tile-43"
+        ],
+        "g-1": [
+          "tile-21",
+          "tile-22",
+          "tile-68",
+          "tile-56",
+          "tile-58"
+        ],
+        "g-10": [
+          "tile-96",
+          "tile-81",
+          "tile-88",
+          "tile-57",
+          "tile-27"
+        ],
+        "g-11": [
+          "tile-74",
+          "tile-64",
+          "tile-95",
+          "tile-78",
+          "tile-38"
+        ],
+        "g-12": [
+          "tile-63",
+          "tile-24",
+          "tile-59",
+          "tile-28",
+          "tile-77"
+        ],
+        "g-13": [
+          "tile-50",
+          "tile-23",
+          "tile-97",
+          "tile-42",
+          "tile-4"
+        ],
+        "g-14": [
+          "tile-83",
+          "tile-76",
+          "tile-33",
+          "tile-48",
+          "tile-53"
+        ],
+        "g-15": [
+          "tile-60",
+          "tile-49",
+          "tile-69",
+          "tile-11",
+          "tile-94"
+        ],
+        "g-16": [
+          "tile-47",
+          "tile-51",
+          "tile-18",
+          "tile-65",
+          "tile-29"
+        ],
+        "g-17": [
+          "tile-26",
+          "tile-80",
+          "tile-41",
+          "tile-6",
+          "tile-20"
+        ],
+        "g-18": [
+          "tile-2",
+          "tile-9",
+          "tile-79",
+          "tile-25",
+          "tile-85"
+        ],
+        "g-19": [
+          "tile-5",
+          "tile-89",
+          "tile-87",
+          "tile-30",
+          "tile-37"
+        ],
+        "g-2": [
+          "tile-40",
+          "tile-82",
+          "tile-93",
+          "tile-32",
+          "tile-31"
+        ],
+        "g-3": [
+          "tile-90",
+          "tile-7",
+          "tile-35",
+          "tile-52",
+          "tile-34"
+        ],
+        "g-4": [
+          "tile-17",
+          "tile-45",
+          "tile-72",
+          "tile-86",
+          "tile-10"
+        ],
+        "g-5": [
+          "tile-14",
+          "tile-55",
+          "tile-61",
+          "tile-39",
+          "tile-3"
+        ],
+        "g-6": [
+          "tile-70",
+          "tile-99",
+          "tile-71",
+          "tile-84",
+          "tile-15"
+        ],
+        "g-7": [
+          "tile-91",
+          "tile-12",
+          "tile-66",
+          "tile-8",
+          "tile-98"
+        ],
+        "g-8": [
+          "tile-36",
+          "tile-44",
+          "tile-73",
+          "tile-46",
+          "tile-67"
+        ],
+        "g-9": [
+          "tile-1",
+          "tile-19",
+          "tile-54",
+          "tile-62",
+          "tile-13"
+        ]
+      },
+      "id": "case-9"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-53",
+          "tile-28",
+          "tile-92",
+          "tile-79",
+          "tile-73"
+        ],
+        "g-1": [
+          "tile-46",
+          "tile-3",
+          "tile-2",
+          "tile-87",
+          "tile-8"
+        ],
+        "g-10": [
+          "tile-63",
+          "tile-4",
+          "tile-52",
+          "tile-83",
+          "tile-41"
+        ],
+        "g-11": [
+          "tile-99",
+          "tile-19",
+          "tile-37",
+          "tile-62",
+          "tile-57"
+        ],
+        "g-12": [
+          "tile-7",
+          "tile-85",
+          "tile-96",
+          "tile-30",
+          "tile-16"
+        ],
+        "g-13": [
+          "tile-74",
+          "tile-45",
+          "tile-1",
+          "tile-34",
+          "tile-25"
+        ],
+        "g-14": [
+          "tile-69",
+          "tile-12",
+          "tile-40",
+          "tile-55",
+          "tile-75"
+        ],
+        "g-15": [
+          "tile-38",
+          "tile-39",
+          "tile-76",
+          "tile-70",
+          "tile-54"
+        ],
+        "g-16": [
+          "tile-77",
+          "tile-94",
+          "tile-50",
+          "tile-51",
+          "tile-6"
+        ],
+        "g-17": [
+          "tile-27",
+          "tile-21",
+          "tile-5",
+          "tile-14",
+          "tile-20"
+        ],
+        "g-18": [
+          "tile-47",
+          "tile-72",
+          "tile-22",
+          "tile-81",
+          "tile-49"
+        ],
+        "g-19": [
+          "tile-58",
+          "tile-65",
+          "tile-17",
+          "tile-61",
+          "tile-98"
+        ],
+        "g-2": [
+          "tile-29",
+          "tile-67",
+          "tile-86",
+          "tile-35",
+          "tile-42"
+        ],
+        "g-3": [
+          "tile-13",
+          "tile-97",
+          "tile-26",
+          "tile-78",
+          "tile-59"
+        ],
+        "g-4": [
+          "tile-88",
+          "tile-9",
+          "tile-95",
+          "tile-36",
+          "tile-64"
+        ],
+        "g-5": [
+          "tile-15",
+          "tile-31",
+          "tile-48",
+          "tile-44",
+          "tile-23"
+        ],
+        "g-6": [
+          "tile-24",
+          "tile-93",
+          "tile-56",
+          "tile-11",
+          "tile-18"
+        ],
+        "g-7": [
+          "tile-0",
+          "tile-68",
+          "tile-43",
+          "tile-84",
+          "tile-89"
+        ],
+        "g-8": [
+          "tile-71",
+          "tile-32",
+          "tile-90",
+          "tile-33",
+          "tile-91"
+        ],
+        "g-9": [
+          "tile-66",
+          "tile-80",
+          "tile-60",
+          "tile-10",
+          "tile-82"
+        ]
+      },
+      "id": "case-10"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-80",
+          "tile-21",
+          "tile-0",
+          "tile-78",
+          "tile-63"
+        ],
+        "g-1": [
+          "tile-53",
+          "tile-30",
+          "tile-84",
+          "tile-57",
+          "tile-92"
+        ],
+        "g-10": [
+          "tile-71",
+          "tile-55",
+          "tile-82",
+          "tile-15",
+          "tile-42"
+        ],
+        "g-11": [
+          "tile-19",
+          "tile-96",
+          "tile-17",
+          "tile-59",
+          "tile-81"
+        ],
+        "g-12": [
+          "tile-20",
+          "tile-35",
+          "tile-29",
+          "tile-33",
+          "tile-77"
+        ],
+        "g-13": [
+          "tile-34",
+          "tile-60",
+          "tile-37",
+          "tile-74",
+          "tile-32"
+        ],
+        "g-14": [
+          "tile-76",
+          "tile-79",
+          "tile-39",
+          "tile-27",
+          "tile-25"
+        ],
+        "g-15": [
+          "tile-88",
+          "tile-14",
+          "tile-40",
+          "tile-43",
+          "tile-5"
+        ],
+        "g-16": [
+          "tile-2",
+          "tile-69",
+          "tile-99",
+          "tile-65",
+          "tile-54"
+        ],
+        "g-17": [
+          "tile-1",
+          "tile-85",
+          "tile-16",
+          "tile-10",
+          "tile-72"
+        ],
+        "g-18": [
+          "tile-23",
+          "tile-13",
+          "tile-41",
+          "tile-22",
+          "tile-61"
+        ],
+        "g-19": [
+          "tile-49",
+          "tile-66",
+          "tile-97",
+          "tile-50",
+          "tile-9"
+        ],
+        "g-2": [
+          "tile-3",
+          "tile-89",
+          "tile-4",
+          "tile-6",
+          "tile-24"
+        ],
+        "g-3": [
+          "tile-62",
+          "tile-12",
+          "tile-46",
+          "tile-7",
+          "tile-70"
+        ],
+        "g-4": [
+          "tile-93",
+          "tile-91",
+          "tile-90",
+          "tile-86",
+          "tile-64"
+        ],
+        "g-5": [
+          "tile-51",
+          "tile-28",
+          "tile-11",
+          "tile-95",
+          "tile-45"
+        ],
+        "g-6": [
+          "tile-36",
+          "tile-56",
+          "tile-44",
+          "tile-18",
+          "tile-52"
+        ],
+        "g-7": [
+          "tile-58",
+          "tile-94",
+          "tile-75",
+          "tile-26",
+          "tile-73"
+        ],
+        "g-8": [
+          "tile-87",
+          "tile-67",
+          "tile-83",
+          "tile-98",
+          "tile-31"
+        ],
+        "g-9": [
+          "tile-48",
+          "tile-8",
+          "tile-47",
+          "tile-68",
+          "tile-38"
+        ]
+      },
+      "id": "case-11"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-55",
+          "tile-12",
+          "tile-98",
+          "tile-25",
+          "tile-22"
+        ],
+        "g-1": [
+          "tile-17",
+          "tile-43",
+          "tile-28",
+          "tile-70",
+          "tile-19"
+        ],
+        "g-10": [
+          "tile-14",
+          "tile-64",
+          "tile-24",
+          "tile-72",
+          "tile-54"
+        ],
+        "g-11": [
+          "tile-52",
+          "tile-78",
+          "tile-75",
+          "tile-84",
+          "tile-82"
+        ],
+        "g-12": [
+          "tile-61",
+          "tile-65",
+          "tile-0",
+          "tile-88",
+          "tile-16"
+        ],
+        "g-13": [
+          "tile-44",
+          "tile-93",
+          "tile-37",
+          "tile-9",
+          "tile-11"
+        ],
+        "g-14": [
+          "tile-90",
+          "tile-38",
+          "tile-66",
+          "tile-69",
+          "tile-86"
+        ],
+        "g-15": [
+          "tile-68",
+          "tile-30",
+          "tile-40",
+          "tile-94",
+          "tile-49"
+        ],
+        "g-16": [
+          "tile-57",
+          "tile-79",
+          "tile-15",
+          "tile-23",
+          "tile-56"
+        ],
+        "g-17": [
+          "tile-63",
+          "tile-45",
+          "tile-48",
+          "tile-96",
+          "tile-29"
+        ],
+        "g-18": [
+          "tile-62",
+          "tile-10",
+          "tile-13",
+          "tile-2",
+          "tile-31"
+        ],
+        "g-19": [
+          "tile-76",
+          "tile-73",
+          "tile-47",
+          "tile-91",
+          "tile-80"
+        ],
+        "g-2": [
+          "tile-97",
+          "tile-4",
+          "tile-89",
+          "tile-53",
+          "tile-5"
+        ],
+        "g-3": [
+          "tile-46",
+          "tile-74",
+          "tile-99",
+          "tile-95",
+          "tile-41"
+        ],
+        "g-4": [
+          "tile-85",
+          "tile-33",
+          "tile-51",
+          "tile-81",
+          "tile-50"
+        ],
+        "g-5": [
+          "tile-1",
+          "tile-39",
+          "tile-3",
+          "tile-32",
+          "tile-18"
+        ],
+        "g-6": [
+          "tile-92",
+          "tile-42",
+          "tile-8",
+          "tile-77",
+          "tile-60"
+        ],
+        "g-7": [
+          "tile-83",
+          "tile-34",
+          "tile-67",
+          "tile-87",
+          "tile-21"
+        ],
+        "g-8": [
+          "tile-58",
+          "tile-26",
+          "tile-7",
+          "tile-59",
+          "tile-6"
+        ],
+        "g-9": [
+          "tile-71",
+          "tile-20",
+          "tile-36",
+          "tile-27",
+          "tile-35"
+        ]
+      },
+      "id": "case-12"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-56",
+          "tile-54",
+          "tile-65",
+          "tile-71",
+          "tile-97"
+        ],
+        "g-1": [
+          "tile-63",
+          "tile-92",
+          "tile-26",
+          "tile-5",
+          "tile-9"
+        ],
+        "g-10": [
+          "tile-42",
+          "tile-69",
+          "tile-70",
+          "tile-28",
+          "tile-52"
+        ],
+        "g-11": [
+          "tile-48",
+          "tile-53",
+          "tile-94",
+          "tile-81",
+          "tile-49"
+        ],
+        "g-12": [
+          "tile-77",
+          "tile-18",
+          "tile-3",
+          "tile-31",
+          "tile-39"
+        ],
+        "g-13": [
+          "tile-80",
+          "tile-12",
+          "tile-22",
+          "tile-25",
+          "tile-17"
+        ],
+        "g-14": [
+          "tile-90",
+          "tile-58",
+          "tile-72",
+          "tile-32",
+          "tile-95"
+        ],
+        "g-15": [
+          "tile-24",
+          "tile-20",
+          "tile-82",
+          "tile-64",
+          "tile-19"
+        ],
+        "g-16": [
+          "tile-14",
+          "tile-23",
+          "tile-57",
+          "tile-13",
+          "tile-76"
+        ],
+        "g-17": [
+          "tile-79",
+          "tile-85",
+          "tile-84",
+          "tile-41",
+          "tile-59"
+        ],
+        "g-18": [
+          "tile-1",
+          "tile-83",
+          "tile-74",
+          "tile-88",
+          "tile-47"
+        ],
+        "g-19": [
+          "tile-45",
+          "tile-89",
+          "tile-34",
+          "tile-86",
+          "tile-33"
+        ],
+        "g-2": [
+          "tile-66",
+          "tile-46",
+          "tile-62",
+          "tile-10",
+          "tile-67"
+        ],
+        "g-3": [
+          "tile-98",
+          "tile-36",
+          "tile-16",
+          "tile-0",
+          "tile-75"
+        ],
+        "g-4": [
+          "tile-51",
+          "tile-50",
+          "tile-73",
+          "tile-40",
+          "tile-91"
+        ],
+        "g-5": [
+          "tile-30",
+          "tile-78",
+          "tile-21",
+          "tile-8",
+          "tile-2"
+        ],
+        "g-6": [
+          "tile-27",
+          "tile-11",
+          "tile-60",
+          "tile-61",
+          "tile-4"
+        ],
+        "g-7": [
+          "tile-38",
+          "tile-6",
+          "tile-99",
+          "tile-35",
+          "tile-43"
+        ],
+        "g-8": [
+          "tile-55",
+          "tile-15",
+          "tile-7",
+          "tile-29",
+          "tile-44"
+        ],
+        "g-9": [
+          "tile-37",
+          "tile-96",
+          "tile-68",
+          "tile-93",
+          "tile-87"
+        ]
+      },
+      "id": "case-13"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-2",
+          "tile-4",
+          "tile-1",
+          "tile-70",
+          "tile-22"
+        ],
+        "g-1": [
+          "tile-68",
+          "tile-79",
+          "tile-99",
+          "tile-7",
+          "tile-15"
+        ],
+        "g-10": [
+          "tile-3",
+          "tile-21",
+          "tile-12",
+          "tile-59",
+          "tile-0"
+        ],
+        "g-11": [
+          "tile-28",
+          "tile-32",
+          "tile-27",
+          "tile-39",
+          "tile-30"
+        ],
+        "g-12": [
+          "tile-69",
+          "tile-23",
+          "tile-85",
+          "tile-34",
+          "tile-86"
+        ],
+        "g-13": [
+          "tile-72",
+          "tile-40",
+          "tile-41",
+          "tile-52",
+          "tile-76"
+        ],
+        "g-14": [
+          "tile-78",
+          "tile-14",
+          "tile-93",
+          "tile-55",
+          "tile-89"
+        ],
+        "g-15": [
+          "tile-37",
+          "tile-11",
+          "tile-16",
+          "tile-29",
+          "tile-25"
+        ],
+        "g-16": [
+          "tile-63",
+          "tile-24",
+          "tile-13",
+          "tile-45",
+          "tile-26"
+        ],
+        "g-17": [
+          "tile-84",
+          "tile-48",
+          "tile-44",
+          "tile-66",
+          "tile-61"
+        ],
+        "g-18": [
+          "tile-81",
+          "tile-50",
+          "tile-87",
+          "tile-5",
+          "tile-97"
+        ],
+        "g-19": [
+          "tile-57",
+          "tile-65",
+          "tile-46",
+          "tile-56",
+          "tile-17"
+        ],
+        "g-2": [
+          "tile-51",
+          "tile-58",
+          "tile-6",
+          "tile-54",
+          "tile-36"
+        ],
+        "g-3": [
+          "tile-92",
+          "tile-38",
+          "tile-20",
+          "tile-96",
+          "tile-33"
+        ],
+        "g-4": [
+          "tile-98",
+          "tile-95",
+          "tile-35",
+          "tile-43",
+          "tile-77"
+        ],
+        "g-5": [
+          "tile-31",
+          "tile-53",
+          "tile-83",
+          "tile-75",
+          "tile-88"
+        ],
+        "g-6": [
+          "tile-47",
+          "tile-74",
+          "tile-10",
+          "tile-8",
+          "tile-80"
+        ],
+        "g-7": [
+          "tile-94",
+          "tile-73",
+          "tile-91",
+          "tile-18",
+          "tile-82"
+        ],
+        "g-8": [
+          "tile-60",
+          "tile-19",
+          "tile-9",
+          "tile-90",
+          "tile-49"
+        ],
+        "g-9": [
+          "tile-42",
+          "tile-64",
+          "tile-71",
+          "tile-62",
+          "tile-67"
+        ]
+      },
+      "id": "case-14"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-68",
+          "tile-95",
+          "tile-26",
+          "tile-66",
+          "tile-38"
+        ],
+        "g-1": [
+          "tile-13",
+          "tile-10",
+          "tile-70",
+          "tile-34",
+          "tile-19"
+        ],
+        "g-10": [
+          "tile-87",
+          "tile-94",
+          "tile-5",
+          "tile-90",
+          "tile-74"
+        ],
+        "g-11": [
+          "tile-69",
+          "tile-84",
+          "tile-88",
+          "tile-1",
+          "tile-50"
+        ],
+        "g-12": [
+          "tile-53",
+          "tile-37",
+          "tile-28",
+          "tile-51",
+          "tile-72"
+        ],
+        "g-13": [
+          "tile-89",
+          "tile-14",
+          "tile-92",
+          "tile-49",
+          "tile-16"
+        ],
+        "g-14": [
+          "tile-40",
+          "tile-23",
+          "tile-7",
+          "tile-8",
+          "tile-31"
+        ],
+        "g-15": [
+          "tile-63",
+          "tile-43",
+          "tile-3",
+          "tile-78",
+          "tile-73"
+        ],
+        "g-16": [
+          "tile-18",
+          "tile-75",
+          "tile-44",
+          "tile-11",
+          "tile-20"
+        ],
+        "g-17": [
+          "tile-45",
+          "tile-65",
+          "tile-48",
+          "tile-32",
+          "tile-98"
+        ],
+        "g-18": [
+          "tile-6",
+          "tile-99",
+          "tile-85",
+          "tile-79",
+          "tile-86"
+        ],
+        "g-19": [
+          "tile-9",
+          "tile-71",
+          "tile-81",
+          "tile-64",
+          "tile-77"
+        ],
+        "g-2": [
+          "tile-83",
+          "tile-80",
+          "tile-54",
+          "tile-61",
+          "tile-0"
+        ],
+        "g-3": [
+          "tile-60",
+          "tile-56",
+          "tile-42",
+          "tile-58",
+          "tile-22"
+        ],
+        "g-4": [
+          "tile-21",
+          "tile-12",
+          "tile-35",
+          "tile-59",
+          "tile-36"
+        ],
+        "g-5": [
+          "tile-4",
+          "tile-47",
+          "tile-82",
+          "tile-2",
+          "tile-24"
+        ],
+        "g-6": [
+          "tile-67",
+          "tile-29",
+          "tile-39",
+          "tile-57",
+          "tile-55"
+        ],
+        "g-7": [
+          "tile-41",
+          "tile-27",
+          "tile-62",
+          "tile-96",
+          "tile-15"
+        ],
+        "g-8": [
+          "tile-17",
+          "tile-91",
+          "tile-93",
+          "tile-33",
+          "tile-25"
+        ],
+        "g-9": [
+          "tile-76",
+          "tile-30",
+          "tile-46",
+          "tile-97",
+          "tile-52"
+        ]
+      },
+      "id": "case-15"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-56",
+          "tile-65",
+          "tile-50",
+          "tile-47",
+          "tile-24"
+        ],
+        "g-1": [
+          "tile-78",
+          "tile-14",
+          "tile-46",
+          "tile-91",
+          "tile-27"
+        ],
+        "g-10": [
+          "tile-59",
+          "tile-0",
+          "tile-17",
+          "tile-34",
+          "tile-10"
+        ],
+        "g-11": [
+          "tile-19",
+          "tile-60",
+          "tile-41",
+          "tile-44",
+          "tile-69"
+        ],
+        "g-12": [
+          "tile-39",
+          "tile-25",
+          "tile-76",
+          "tile-38",
+          "tile-99"
+        ],
+        "g-13": [
+          "tile-94",
+          "tile-6",
+          "tile-22",
+          "tile-79",
+          "tile-28"
+        ],
+        "g-14": [
+          "tile-29",
+          "tile-73",
+          "tile-70",
+          "tile-95",
+          "tile-2"
+        ],
+        "g-15": [
+          "tile-12",
+          "tile-1",
+          "tile-11",
+          "tile-16",
+          "tile-37"
+        ],
+        "g-16": [
+          "tile-77",
+          "tile-52",
+          "tile-7",
+          "tile-57",
+          "tile-35"
+        ],
+        "g-17": [
+          "tile-63",
+          "tile-64",
+          "tile-88",
+          "tile-72",
+          "tile-20"
+        ],
+        "g-18": [
+          "tile-86",
+          "tile-90",
+          "tile-32",
+          "tile-80",
+          "tile-33"
+        ],
+        "g-19": [
+          "tile-58",
+          "tile-89",
+          "tile-21",
+          "tile-61",
+          "tile-8"
+        ],
+        "g-2": [
+          "tile-4",
+          "tile-98",
+          "tile-67",
+          "tile-66",
+          "tile-5"
+        ],
+        "g-3": [
+          "tile-62",
+          "tile-92",
+          "tile-93",
+          "tile-74",
+          "tile-42"
+        ],
+        "g-4": [
+          "tile-97",
+          "tile-23",
+          "tile-75",
+          "tile-45",
+          "tile-51"
+        ],
+        "g-5": [
+          "tile-26",
+          "tile-85",
+          "tile-84",
+          "tile-48",
+          "tile-71"
+        ],
+        "g-6": [
+          "tile-15",
+          "tile-82",
+          "tile-43",
+          "tile-81",
+          "tile-13"
+        ],
+        "g-7": [
+          "tile-3",
+          "tile-83",
+          "tile-87",
+          "tile-9",
+          "tile-31"
+        ],
+        "g-8": [
+          "tile-55",
+          "tile-30",
+          "tile-53",
+          "tile-49",
+          "tile-68"
+        ],
+        "g-9": [
+          "tile-18",
+          "tile-54",
+          "tile-40",
+          "tile-96",
+          "tile-36"
+        ]
+      },
+      "id": "case-16"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-40",
+          "tile-86",
+          "tile-77",
+          "tile-55",
+          "tile-98"
+        ],
+        "g-1": [
+          "tile-52",
+          "tile-24",
+          "tile-11",
+          "tile-71",
+          "tile-53"
+        ],
+        "g-10": [
+          "tile-18",
+          "tile-35",
+          "tile-90",
+          "tile-3",
+          "tile-29"
+        ],
+        "g-11": [
+          "tile-51",
+          "tile-33",
+          "tile-46",
+          "tile-78",
+          "tile-28"
+        ],
+        "g-12": [
+          "tile-30",
+          "tile-5",
+          "tile-38",
+          "tile-23",
+          "tile-41"
+        ],
+        "g-13": [
+          "tile-20",
+          "tile-79",
+          "tile-47",
+          "tile-21",
+          "tile-42"
+        ],
+        "g-14": [
+          "tile-61",
+          "tile-85",
+          "tile-69",
+          "tile-72",
+          "tile-39"
+        ],
+        "g-15": [
+          "tile-2",
+          "tile-64",
+          "tile-9",
+          "tile-1",
+          "tile-45"
+        ],
+        "g-16": [
+          "tile-83",
+          "tile-95",
+          "tile-97",
+          "tile-43",
+          "tile-0"
+        ],
+        "g-17": [
+          "tile-92",
+          "tile-22",
+          "tile-96",
+          "tile-10",
+          "tile-70"
+        ],
+        "g-18": [
+          "tile-37",
+          "tile-63",
+          "tile-48",
+          "tile-56",
+          "tile-58"
+        ],
+        "g-19": [
+          "tile-59",
+          "tile-68",
+          "tile-54",
+          "tile-75",
+          "tile-57"
+        ],
+        "g-2": [
+          "tile-99",
+          "tile-62",
+          "tile-31",
+          "tile-66",
+          "tile-17"
+        ],
+        "g-3": [
+          "tile-89",
+          "tile-26",
+          "tile-65",
+          "tile-19",
+          "tile-88"
+        ],
+        "g-4": [
+          "tile-81",
+          "tile-12",
+          "tile-94",
+          "tile-49",
+          "tile-27"
+        ],
+        "g-5": [
+          "tile-76",
+          "tile-36",
+          "tile-14",
+          "tile-80",
+          "tile-4"
+        ],
+        "g-6": [
+          "tile-32",
+          "tile-73",
+          "tile-13",
+          "tile-6",
+          "tile-25"
+        ],
+        "g-7": [
+          "tile-84",
+          "tile-16",
+          "tile-91",
+          "tile-87",
+          "tile-60"
+        ],
+        "g-8": [
+          "tile-93",
+          "tile-34",
+          "tile-50",
+          "tile-7",
+          "tile-82"
+        ],
+        "g-9": [
+          "tile-44",
+          "tile-8",
+          "tile-74",
+          "tile-67",
+          "tile-15"
+        ]
+      },
+      "id": "case-17"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-44",
+          "tile-72",
+          "tile-17",
+          "tile-81",
+          "tile-61"
+        ],
+        "g-1": [
+          "tile-90",
+          "tile-16",
+          "tile-66",
+          "tile-84",
+          "tile-74"
+        ],
+        "g-10": [
+          "tile-57",
+          "tile-80",
+          "tile-73",
+          "tile-2",
+          "tile-67"
+        ],
+        "g-11": [
+          "tile-29",
+          "tile-56",
+          "tile-85",
+          "tile-99",
+          "tile-7"
+        ],
+        "g-12": [
+          "tile-53",
+          "tile-37",
+          "tile-70",
+          "tile-19",
+          "tile-87"
+        ],
+        "g-13": [
+          "tile-43",
+          "tile-55",
+          "tile-21",
+          "tile-22",
+          "tile-38"
+        ],
+        "g-14": [
+          "tile-27",
+          "tile-65",
+          "tile-50",
+          "tile-63",
+          "tile-36"
+        ],
+        "g-15": [
+          "tile-5",
+          "tile-0",
+          "tile-34",
+          "tile-79",
+          "tile-51"
+        ],
+        "g-16": [
+          "tile-33",
+          "tile-91",
+          "tile-32",
+          "tile-11",
+          "tile-3"
+        ],
+        "g-17": [
+          "tile-46",
+          "tile-42",
+          "tile-93",
+          "tile-86",
+          "tile-95"
+        ],
+        "g-18": [
+          "tile-89",
+          "tile-23",
+          "tile-39",
+          "tile-98",
+          "tile-1"
+        ],
+        "g-19": [
+          "tile-68",
+          "tile-28",
+          "tile-26",
+          "tile-88",
+          "tile-24"
+        ],
+        "g-2": [
+          "tile-52",
+          "tile-12",
+          "tile-13",
+          "tile-20",
+          "tile-4"
+        ],
+        "g-3": [
+          "tile-49",
+          "tile-96",
+          "tile-69",
+          "tile-75",
+          "tile-60"
+        ],
+        "g-4": [
+          "tile-30",
+          "tile-48",
+          "tile-58",
+          "tile-45",
+          "tile-8"
+        ],
+        "g-5": [
+          "tile-14",
+          "tile-18",
+          "tile-97",
+          "tile-25",
+          "tile-59"
+        ],
+        "g-6": [
+          "tile-41",
+          "tile-35",
+          "tile-6",
+          "tile-10",
+          "tile-54"
+        ],
+        "g-7": [
+          "tile-76",
+          "tile-31",
+          "tile-83",
+          "tile-15",
+          "tile-40"
+        ],
+        "g-8": [
+          "tile-9",
+          "tile-71",
+          "tile-92",
+          "tile-77",
+          "tile-47"
+        ],
+        "g-9": [
+          "tile-94",
+          "tile-64",
+          "tile-78",
+          "tile-82",
+          "tile-62"
+        ]
+      },
+      "id": "case-18"
+    },
+    {
+      "groups": {
+        "g-0": [
+          "tile-30",
+          "tile-47",
+          "tile-31",
+          "tile-77",
+          "tile-88"
+        ],
+        "g-1": [
+          "tile-1",
+          "tile-60",
+          "tile-15",
+          "tile-28",
+          "tile-62"
+        ],
+        "g-10": [
+          "tile-32",
+          "tile-9",
+          "tile-24",
+          "tile-63",
+          "tile-19"
+        ],
+        "g-11": [
+          "tile-53",
+          "tile-50",
+          "tile-93",
+          "tile-94",
+          "tile-48"
+        ],
+        "g-12": [
+          "tile-92",
+          "tile-90",
+          "tile-37",
+          "tile-11",
+          "tile-44"
+        ],
+        "g-13": [
+          "tile-18",
+          "tile-52",
+          "tile-67",
+          "tile-75",
+          "tile-76"
+        ],
+        "g-14": [
+          "tile-66",
+          "tile-72",
+          "tile-55",
+          "tile-33",
+          "tile-8"
+        ],
+        "g-15": [
+          "tile-91",
+          "tile-20",
+          "tile-85",
+          "tile-99",
+          "tile-41"
+        ],
+        "g-16": [
+          "tile-25",
+          "tile-17",
+          "tile-26",
+          "tile-96",
+          "tile-79"
+        ],
+        "g-17": [
+          "tile-95",
+          "tile-64",
+          "tile-46",
+          "tile-61",
+          "tile-2"
+        ],
+        "g-18": [
+          "tile-3",
+          "tile-14",
+          "tile-40",
+          "tile-13",
+          "tile-49"
+        ],
+        "g-19": [
+          "tile-82",
+          "tile-42",
+          "tile-71",
+          "tile-65",
+          "tile-39"
+        ],
+        "g-2": [
+          "tile-43",
+          "tile-6",
+          "tile-80",
+          "tile-54",
+          "tile-51"
+        ],
+        "g-3": [
+          "tile-4",
+          "tile-5",
+          "tile-73",
+          "tile-58",
+          "tile-98"
+        ],
+        "g-4": [
+          "tile-70",
+          "tile-68",
+          "tile-45",
+          "tile-57",
+          "tile-10"
+        ],
+        "g-5": [
+          "tile-78",
+          "tile-34",
+          "tile-59",
+          "tile-81",
+          "tile-7"
+        ],
+        "g-6": [
+          "tile-38",
+          "tile-56",
+          "tile-84",
+          "tile-0",
+          "tile-74"
+        ],
+        "g-7": [
+          "tile-35",
+          "tile-69",
+          "tile-87",
+          "tile-21",
+          "tile-27"
+        ],
+        "g-8": [
+          "tile-22",
+          "tile-29",
+          "tile-83",
+          "tile-12",
+          "tile-86"
+        ],
+        "g-9": [
+          "tile-89",
+          "tile-97",
+          "tile-23",
+          "tile-36",
+          "tile-16"
+        ]
+      },
+      "id": "case-19"
+    }
+  ],
+  "schema": "athos.partitiontiles.lesson.v1",
+  "tiles": {
+    "tile-0": "1/50756424886784666",
+    "tile-1": "1/60967975875071529",
+    "tile-10": "1/29447243466978473",
+    "tile-11": "1/10260806200318541",
+    "tile-12": "1/29407017890150413",
+    "tile-13": "1/37462531784328732",
+    "tile-14": "1/63312760722784970",
+    "tile-15": "1/41265811939613816",
+    "tile-16": "1/31958020796290371",
+    "tile-17": "1/50106398163753530",
+    "tile-18": "1/94133243127072925",
+    "tile-19": "1/37111590368065466",
+    "tile-2": "1/57259311034454892",
+    "tile-20": "1/13985969206999146",
+    "tile-21": "1/59011288873217654",
+    "tile-22": "1/64289619050313185",
+    "tile-23": "1/96075271260693078",
+    "tile-24": "1/69988719490085873",
+    "tile-25": "1/67052339636041003",
+    "tile-26": "1/21044319287889670",
+    "tile-27": "1/79382137036650463",
+    "tile-28": "1/89245853046428663",
+    "tile-29": "1/36164203689834761",
+    "tile-3": "1/86434351841203149",
+    "tile-30": "1/83505926622476841",
+    "tile-31": "1/43747211029492404",
+    "tile-32": "1/69009027447182488",
+    "tile-33": "1/66943545642799441",
+    "tile-34": "1/66764851453603394",
+    "tile-35": "1/13601726714037890",
+    "tile-36": "1/20434988052503891",
+    "tile-37": "1/61370907115784207",
+    "tile-38": "1/73349109435452539",
+    "tile-39": "1/48633253392462880",
+    "tile-4": "1/34739824936721057",
+    "tile-40": "1/13727572213240061",
+    "tile-41": "1/79158063499640045",
+    "tile-42": "1/40508913383300938",
+    "tile-43": "1/22422297023991026",
+    "tile-44": "1/84396378512829737",
+    "tile-45": "1/17113167056166981",
+    "tile-46": "1/40704696742940841",
+    "tile-47": "1/88917437072144843",
+    "tile-48": "1/27639907859709542",
+    "tile-49": "1/12436710996998313",
+    "tile-5": "1/59206124839186839",
+    "tile-50": "1/35441659639316901",
+    "tile-51": "1/59918749650101093",
+    "tile-52": "1/51921433458741128",
+    "tile-53": "1/87550743093543144",
+    "tile-54": "1/28775900826446403",
+    "tile-55": "1/84232825376654775",
+    "tile-56": "1/53694601517281008",
+    "tile-57": "1/11971771171577954",
+    "tile-58": "1/23070154169621486",
+    "tile-59": "1/98166579641339740",
+    "tile-6": "1/74973407771293927",
+    "tile-60": "1/41026507410583814",
+    "tile-61": "1/84581703919213189",
+    "tile-62": "1/87555129732419985",
+    "tile-63": "1/10113675778679973",
+    "tile-64": "1/84660276064659206",
+    "tile-65": "1/95028841073915965",
+    "tile-66": "1/20433685525476686",
+    "tile-67": "1/54270286097294894",
+    "tile-68": "1/48223967205827264",
+    "tile-69": "1/28368809387596393",
+    "tile-7": "1/11504898383387609",
+    "tile-70": "1/46303719575309681",
+    "tile-71": "1/71733690375960019",
+    "tile-72": "1/34282216287775537",
+    "tile-73": "1/26875059210892923",
+    "tile-74": "1/72074887208535316",
+    "tile-75": "1/13391987892663306",
+    "tile-76": "1/81460378626677604",
+    "tile-77": "1/96832245758571525",
+    "tile-78": "1/67992375189985786",
+    "tile-79": "1/94264333263178816",
+    "tile-8": "1/76619591517506209",
+    "tile-80": "1/59425208795301078",
+    "tile-81": "1/86951233872906448",
+    "tile-82": "1/29704998060499891",
+    "tile-83": "1/31886130106387529",
+    "tile-84": "1/11893917773274701",
+    "tile-85": "1/84955075349580232",
+    "tile-86": "1/64759518147954776",
+    "tile-87": "1/67317168875876287",
+    "tile-88": "1/75968913384612228",
+    "tile-89": "1/89562411363291891",
+    "tile-9": "1/63322224094650977",
+    "tile-90": "1/81565739168007836",
+    "tile-91": "1/67619907591572660",
+    "tile-92": "1/24552765246641827",
+    "tile-93": "1/89976599492314292",
+    "tile-94": "1/16177377722175658",
+    "tile-95": "1/17871922412583280",
+    "tile-96": "1/11343066452330071",
+    "tile-97": "1/93389048615002794",
+    "tile-98": "1/18266020419075819",
+    "tile-99": "1/81688557868706457"
+  },
+  "title": "Invented stress"
+}

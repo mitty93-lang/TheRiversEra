@@ -1,0 +1,1 @@
+{"schema":"athos.partitiontiles.lesson.v1","title":"Invented number tiles","tiles":{"a":1,"b":2,"c":3,"d":4},"partitions":[{"id":"adjacent","groups":{"left":["a","b"],"right":["c","d"]}},{"id":"crossed","groups":{"left":["a","d"],"right":["b","c"]}},{"id":"single","groups":{"one":["a"],"other":["b","c","d"]}}]}

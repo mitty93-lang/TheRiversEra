@@ -1,0 +1,1 @@
+5/5 integrated and 4/4 unchanged original native tests. 275 independent literal weighted checksum mask comparisons plus one explicit impossible interior mask, exact worksheet/key native replay, malformed input and optimized omission guard.
