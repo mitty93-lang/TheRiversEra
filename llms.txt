@@ -1148,3 +1148,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [FieldCards Classroom Studio v0.1.0](releases/RE-CITE-FIELDCARDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/693c3c97b87241ff37bd8df70bdd7eef3ce16cc2/releases/RE-CITE-FIELDCARDS-001/FieldCards-Classroom-Studio-v0.1.0.zip) · SHA-256 ba3b4207b23d92b7b922b5f302b0cb77fe12eb1181be543b9c3f5bd0f2b7286e.
 
 - [ATHOS CommonFactor Cards v0.1.0](releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9a717a981d8cb45549170b8b63f1d4a914215243/releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/ATHOS-CommonFactor-Cards-v0.1.0.zip) · SHA-256 9edcaaecfc224a8c0d8419967d6afe94eb7c199b207c128ff027fec96a620954.
+
+- [GlyphRows Cards Studio v0.1.0](releases/RE-ACCESS-GLYPHROWS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a335eee3e950bd83e5084c4c859b269ce8dd9cd2/releases/RE-ACCESS-GLYPHROWS-001/GlyphRows-Cards-Studio-v0.1.0.zip) · SHA-256 434226d729b03664df2727d9c413b630756e8b20f6815bed1394152b816bed32.

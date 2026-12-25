@@ -9927,6 +9927,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ACCESS-GLYPHROWS-001",
+      "parent_project_id": "RE-ACCESS-003",
+      "name": "GlyphRows Cards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ACCESS-GLYPHROWS-001/v0.1.0",
+      "archive": "releases/RE-ACCESS-GLYPHROWS-001/GlyphRows-Cards-Studio-v0.1.0.zip",
+      "project_page": "projects/glyphrows/README.md",
+      "version_page": "releases/RE-ACCESS-GLYPHROWS-001/v0.1.0/README.md",
+      "evidence": "Fictional fixed symbol rows, codepoint and UTF-8 byte counts, exact totals/maxima and all ties, no-row versus empty-row distinction, original raw strings retained; separate literal worksheet/key. Four native tests, 4,096 builder four-row comparisons/16,384 individual witnesses, 7,300 independent Unicode count references. Exact original pure max-length assignment and rights; no glyph rendering/recognition, actual caption/audio/media, timing, actual text or data.",
+      "tests": 4,
+      "artifact_commit": "a335eee3e950bd83e5084c4c859b269ce8dd9cd2",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a335eee3e950bd83e5084c4c859b269ce8dd9cd2/releases/RE-ACCESS-GLYPHROWS-001/GlyphRows-Cards-Studio-v0.1.0.zip",
+      "sha256": "434226d729b03664df2727d9c413b630756e8b20f6815bed1394152b816bed32",
+      "archive_bytes": 12018,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "classroom lexical notation",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
