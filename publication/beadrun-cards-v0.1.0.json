@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-001-BEADRUN",
+  "parent_project_id": "RE-ATHOS-RESEARCH-001",
+  "name": "ATHOS BeadRun Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-001-BEADRUN/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-001-BEADRUN/ATHOS-BeadRun-Cards-v0.1.0.zip",
+  "project_page": "projects/beadrun/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-001-BEADRUN/v0.1.0/README.md",
+  "evidence": "Fictional authored 1–12 R/B bead rows, consecutive run endpoints and lengths, per-color maxima and counts, and signed count differences. Separate literal worksheet/key. Five native tests, 8,190 individual and 256 paired builder references, plus 512 independent paired references. Exact pure increment and maximum fragments, original rights; no probability, actual trials, optimization, real records or network.",
+  "tests": 5,
+  "artifact_commit": "c858a38cedf52852933748341763450c35109625",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c858a38cedf52852933748341763450c35109625/releases/RE-ATHOS-RESEARCH-001-BEADRUN/ATHOS-BeadRun-Cards-v0.1.0.zip",
+  "sha256": "eb5d3fe587de2b8cb5bcb1757912a4b1d0a80920bd3413556c9f0acbc7df9536",
+  "archive_bytes": 12931,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
