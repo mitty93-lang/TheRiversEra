@@ -1100,3 +1100,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [NormalizationCards Studio v0.1.0](releases/RE-ARCHIVE-NORMALIZATIONCARDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3191738323291d5ec31de60f271b1d2910d1654e/releases/RE-ARCHIVE-NORMALIZATIONCARDS-001/NormalizationCards-Studio-v0.1.0.zip) · SHA-256 f547359c41f871c145ccb8e5225aab5c7b3bfa7664e9f8cc18fb949e193ebef2.
 
 - [ATHOS RootCards Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-ROOTCARDS/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4e9f7e1603e3da244ba0fb00972de44a07825697/releases/RE-ATHOS-RESEARCH-001-ROOTCARDS/ATHOS-RootCards-Studio-v0.1.0.zip) · SHA-256 c67f2230c06fbe645b900725ff6d1905fb74cd925ed9acfa0687277202971514.
+
+- [PercentileCards Studio v0.1.0](releases/RE-QUANT-PERCENTILECARDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/285251186a96087ddf4e0d82b1115c8702d479d8/releases/RE-QUANT-PERCENTILECARDS-001/PercentileCards-Studio-v0.1.0.zip) · SHA-256 8c824752290261134d39b6675cabeeebf6790b7f3d53455ea140ab5c0049d04e.
