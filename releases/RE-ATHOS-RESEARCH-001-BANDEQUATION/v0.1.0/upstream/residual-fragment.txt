@@ -1,0 +1,1 @@
+    residual=max(abs(b[i]*x[i]+(l[i-1]*x[i-1] if i else 0)+(u[i]*x[i+1] if i<M-1 else 0)-y[i]) for i in range(M))
