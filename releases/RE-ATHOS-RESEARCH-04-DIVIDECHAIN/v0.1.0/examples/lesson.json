@@ -1,0 +1,1 @@
+{"title":"Two signed divisions of paper numbers","cases":[{"id":"card-1","values":[2,5,-1],"first_divisor":-2,"second_divisor":3},{"id":"card-2","values":[3,0,-5],"first_divisor":-1,"second_divisor":-1},{"id":"card-3","values":[0,0],"first_divisor":2,"second_divisor":2}]}
