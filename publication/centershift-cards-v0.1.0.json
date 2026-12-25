@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-NUMSTAB-CENTERSHIFT-001",
+  "parent_project_id": "RE-NUMSTAB-001",
+  "name": "CenterShift Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-NUMSTAB-CENTERSHIFT-001/v0.1.0",
+  "archive": "releases/RE-NUMSTAB-CENTERSHIFT-001/CenterShift-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/centershift/README.md",
+  "version_page": "releases/RE-NUMSTAB-CENTERSHIFT-001/v0.1.0/README.md",
+  "evidence": "Invented rational classroom affine transformation lists: means, centered deviations, sum of squares and sample variance before and after stated scale/shift, including negative and zero scale; separate literal worksheet and key. Five native tests, 1,125 builder combinations/2,250 independently computed references and 972 separate statistics comparisons. Exact pure center/variance arithmetic and original rights; no actual measurements, fitting, optimization or network.",
+  "tests": 5,
+  "artifact_commit": "c8e4fb1325877dd67936f66a313cb7c963884242",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c8e4fb1325877dd67936f66a313cb7c963884242/releases/RE-NUMSTAB-CENTERSHIFT-001/CenterShift-Cards-Studio-v0.1.0.zip",
+  "sha256": "cb4fa58e29bbb19729f0b3f7201779d771bfa48e12665cb849219705be53beb7",
+  "archive_bytes": 15950,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 15,
+    "crc_entries": 16,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
