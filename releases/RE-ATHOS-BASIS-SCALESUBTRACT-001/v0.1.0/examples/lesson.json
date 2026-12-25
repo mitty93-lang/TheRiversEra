@@ -1,0 +1,1 @@
+{"title":"Scaled number-card subtraction","cases":[{"id":"card-1","left":[1,2,-3],"right":[-1,0,2],"multiplier":2},{"id":"card-2","left":[1,2],"right":[-3,4],"multiplier":0},{"id":"card-3","left":[-2,4],"right":[1,-2],"multiplier":-2}]}
