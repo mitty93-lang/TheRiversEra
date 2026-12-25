@@ -1069,3 +1069,9 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 
 
 - [ExhibitBag Studio v0.1.0](releases/RE-ARCHIVE-EXHIBITBAG-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6ec5fd991bd458b6f1c23cd525d9aa7e55b718ce/releases/RE-ARCHIVE-EXHIBITBAG-001/ExhibitBag-Studio-v0.1.0.zip) · SHA-256 4dce727a321783e8b96028787e7662e6daf45a9ea098c047a5b2b01ca9af49a5.
+
+
+- [ATHOS PartitionTiles Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-PARTITIONTILES/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35d3529df0001e0ecbc0f9c1a18373a795e3ae62/releases/RE-ATHOS-RESEARCH-001-PARTITIONTILES/ATHOS-PartitionTiles-Studio-v0.1.0.zip) · SHA-256 4f0c275388ccfae1673a8afe1fac6816faa39e919036be6e62493c3bac8efc34.
+
+
+- [BookCode Studio v0.1.0](releases/RE-ARCHIVE-BOOKCODE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35d3529df0001e0ecbc0f9c1a18373a795e3ae62/releases/RE-ARCHIVE-BOOKCODE-001/BookCode-Studio-v0.1.0.zip) · SHA-256 64dcb1b2e6740dc9ce0edbb3c0a4906995a4c89905c57e7f5bb6c1a582ce101b.

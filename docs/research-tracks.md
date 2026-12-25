@@ -565,3 +565,9 @@ See [research and evidence](research-method.md) for the acceptance standard.
 
 
 - [ExhibitBag Studio v0.1.0](../releases/RE-ARCHIVE-EXHIBITBAG-001/v0.1.0/README.md) Fictional archival authoring with a bounded BagIt text archive and exact trusted-source replay restoration of declared exhibits. Eight original/integrated tests, 216 independent fictional collections, separate exact Unicode restoration and altered-inventory rejection, deterministic package. No arbitrary extraction or real records.
+
+
+- [ATHOS PartitionTiles Studio v0.1.0](../releases/RE-ATHOS-RESEARCH-001-PARTITIONTILES/v0.1.0/README.md) Fictional dimensionless classroom comparison of authored partitions over the same numerical tiles, exact within/between contributions and invariant total and mean. Five integrated and two original synthetic tests; 1,134 rational partition cases, 150 independent examples, shared output bound and prior 1.9 MB replay regression verified. No physical, real group, optimization or inference claim.
+
+
+- [BookCode Studio v0.1.0](../releases/RE-ARCHIVE-BOOKCODE-001/v0.1.0/README.md) Fictional masked placeholder digit teaching, exact checksum replacement tuples, separate worksheet and answer-key outputs with replay. Five integrated and four original tests; 275 weighted references and 1,722 independent assignments. No actual registry, lookup or completed/catalogued identifiers.

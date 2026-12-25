@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-001-PARTITIONTILES",
+  "parent_project_id": "RE-ATHOS-VARPART-001",
+  "name": "ATHOS PartitionTiles Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-001-PARTITIONTILES/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-001-PARTITIONTILES/ATHOS-PartitionTiles-Studio-v0.1.0.zip",
+  "project_page": "projects/partitiontiles/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-001-PARTITIONTILES/v0.1.0/README.md",
+  "evidence": "Fictional dimensionless classroom comparison of authored partitions over the same numerical tiles, exact within/between contributions and invariant total and mean. Five integrated and two original synthetic tests; 1,134 rational partition cases, 150 independent examples, shared output bound and prior 1.9 MB replay regression verified. No physical, real group, optimization or inference claim.",
+  "tests": 7,
+  "artifact_commit": "35d3529df0001e0ecbc0f9c1a18373a795e3ae62",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35d3529df0001e0ecbc0f9c1a18373a795e3ae62/releases/RE-ATHOS-RESEARCH-001-PARTITIONTILES/ATHOS-PartitionTiles-Studio-v0.1.0.zip",
+  "sha256": "4f0c275388ccfae1673a8afe1fac6816faa39e919036be6e62493c3bac8efc34",
+  "archive_bytes": 23654,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "abstract classroom mathematics",
+  "verification": {
+    "native_tests": 7,
+    "manifest_pins": 17,
+    "crc_entries": 18,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
