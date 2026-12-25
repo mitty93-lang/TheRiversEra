@@ -1,0 +1,55 @@
+{
+  "project_id": "RE-GRID-SOLARSEASON-001",
+  "parent_project_id": "RE-GRID-001",
+  "name": "SolarSeason Ledger",
+  "version": "0.1.0",
+  "source": "releases/RE-GRID-SOLARSEASON-001/v0.1.0",
+  "archive": "releases/RE-GRID-SOLARSEASON-001/SolarSeason-Ledger-v0.1.0.zip",
+  "project_page": "projects/solarseason/README.md",
+  "version_page": "releases/RE-GRID-SOLARSEASON-001/v0.1.0/README.md",
+  "evidence": "Retrospective 2024 U.S. EIA utility-scale PV monthly aggregate factors, arbitrary one-kW normalization and fixed hypothetical AC energy accounting, 70/90% stated assumptions and 82% historical fleet reference, residential retail aggregate context only. Exact 36 month/rate conservation cases, 15 pure arithmetic boundaries, four native tests in normal and optimized modes; no physical test, sizing, scheduling or operational control.",
+  "tests": 4,
+  "artifact_commit": "e05c630111739ad8368d2114a791156dea1c4b03",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e05c630111739ad8368d2114a791156dea1c4b03/releases/RE-GRID-SOLARSEASON-001/SolarSeason-Ledger-v0.1.0.zip",
+  "sha256": "20b15fe172216fe0e430ee7f19c1f0707c1f084477079ef7c7e7bd1ec898c23e",
+  "archive_bytes": 17199,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT; U.S. EIA factual public-domain data separately attributed",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "retrospective civilian aggregate reference accounting",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 12,
+    "crc_entries": 13,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  },
+  "base_commit": "f0462255bfefb336d32e156695fd0e2b6ebe7c8f",
+  "artifact_tree": "c8c8d2075f2f90222591f105c4ad92451d9efbc3",
+  "parent_source": {
+    "commit": "1fa8493adbf47c9fe876dd44ebcaf22c36b0391d",
+    "git_blob": "2170cf38ed71b439e8e2072483867724b5010872",
+    "sha256": "fad5789ecb5cc432c0567ed4c86f923b1f4800e074106e78aa0021169200cbda",
+    "selected_manifest_sha256": "0f62cbcb164ad10da2584ff753b73681352f47cd53deecec7f32492fa909396f",
+    "scope": "Pure original conservation expression only; no simulator or device control."
+  },
+  "primary_data": {
+    "table": "EIA Electric Power Annual Table 4.8.B",
+    "url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_08_b.html",
+    "edition": "2026-10-21",
+    "data_year": 2024,
+    "selected_csv_sha256": "e98b15128e364ed56dca10169301c8cfc67c23b58dbccf253d9f68f08079789c",
+    "builder_observed_raw_html_sha256": "427ea9b33fba097f6247c3ba4d903176213a74de4174c3faac37ba8a374797c8",
+    "builder_observed_raw_html_bytes": 129781,
+    "independent_primary_data_verification": "All 12 historical published monthly capacities and factors independently verified; raw HTML byte hash builder-reported only, not independently hashed."
+  },
+  "acceptance": {
+    "hours": 8784,
+    "normalized_reference_kwh": "2044.44",
+    "exact_residual": "0 across all 36 month/rate cases",
+    "analysis_cases": 36,
+    "pure_boundaries": 15,
+    "study_archive_sha256": "23e8f8637e3e51369dae7c56b8f4a7e53ded0d70b7bfaee73195a5a6f75f4a17",
+    "study_archive_bytes": 5703,
+    "qualification": "Independent PASS exact original source/rights, primary observations, historical fleet 82% and retail 865 context, four tests normal/optimized, separate date-difference conservation calculations, actual CLI, manifest guards, byte-identical rebuild. No physical test."
+  }
+}
