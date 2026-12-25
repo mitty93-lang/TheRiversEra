@@ -1,0 +1,6 @@
+# LabelOrder source provenance
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+- Canonical parent RE-ARCHIVE-EPUB-001 FolioLinks v0.1.0 exact commit80a885d4d83685a133afb01d0944e315f5dae320; canonical index declares ZIP4e80f35ec1e183e253df0f4fe0aa8ab72709aeb942b4a0b0167c9a98f867f020; whole ZIP intentionally not fetched. Exact immutable source and rights verified against original manifest SHA256 501eaff28c14568132cc8701478d2fd0e15fa2e63f6eace4a9a2385ccde758e5.
+- Original foliolinks.py SHA256 bbeb34de8dd6940fef2a11c85cfbc6077c76a7822c9d0d9f818dc40608474ea4. Only exact pure list append with fixed mapping lookup order.append(items[i]) retained in append_label(order,items,i), on fresh toy local list and controlled fictional labels. No archive, URI/path resolving, document, EPUB, links, routing, data access, optimization or original entire program.
+- Excerpt SHA256 ae564332b22435bdc7a73fa5dd0b87847c818137de52b089e68b1cde73d4f6d2; selected manifest 06e62875b65d5941dcc61bf0be4923a507157eae8c5229bbb97a88ec2f5bac04; original MIT LICENSE and NOTICE retained exactly, canonical attribution grant included.
+- Historical FolioLinks unchanged; new classroom fixed-symbol mapping exercise only.
