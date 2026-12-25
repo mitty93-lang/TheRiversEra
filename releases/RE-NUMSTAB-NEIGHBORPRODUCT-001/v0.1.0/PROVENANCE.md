@@ -1,0 +1,6 @@
+# NeighborProduct source provenance
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+- Canonical parent RE-NUMSTAB-001 SpreadProof v0.1.0 exact commit126a6dcf1d3e18b426ae756ab8a457126c25d0d4; canonical index declares ZIP SHA256 7807aa9d2c7aa1ae78d621918ea780d6b7077f0786b5acf985fcfbcb6d51abde; whole ZIP not fetched because historical samples may be measurement records. Source/rights obtained from immutable commit and verified against manifest SHA256 3452541da5c0053611f1f6d31f84bdb56cf6b30a43ae7040f8b17f02675f046e.
+- Original spreadproof.py SHA256 19f23c640a9c3bb0cfd9141422ee5d497eb6ab47ec7abcc9ded720c0a9a9e8d9. Only exact pure sum expression sum(x*y for x,y in zip(d,d[1:])) wrapped in neighboring_total(d); integer rows from invented paper cards only. No actual measurements, centering/variance, autocorrelation, data audit, model, prediction, optimization or full parent program included.
+- Excerpt SHA256 6fe3a74cc0329ce84308c7021561d6a8e9eb6f17d89a87289dfac20cf30c9087; selected manifest a2b1ca1c60131fc493d7f246ce4309dd035bef60a23ee50ac79fd4c542555591; original MIT LICENSE and NOTICE exactly retained, canonical attribution grant included.
+- Historical SpreadProof unchanged. New fictional paper-card order arithmetic only.
