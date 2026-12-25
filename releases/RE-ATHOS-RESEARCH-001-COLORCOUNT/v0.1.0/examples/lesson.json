@@ -1,0 +1,1 @@
+{"title":"Invented colored combination cards","cases":[{"id":"card-1","colors":{"red":2,"blue":2,"green":1},"subset_size":2},{"id":"card-2","colors":{"red":0,"blue":3,"green":2},"subset_size":3},{"id":"card-3","colors":{"red":1,"blue":1,"green":1},"subset_size":0}]}

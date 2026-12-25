@@ -1,0 +1,3 @@
+ low=max(0,s-(n-k));high=min(k,s)
+ z=comb(n,s)
+ all_knots=[(x,comb(k,x)*comb(n-k,s-x))for x in range(low,high+1)]
