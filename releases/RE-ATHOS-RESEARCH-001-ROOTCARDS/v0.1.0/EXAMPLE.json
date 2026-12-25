@@ -1,0 +1,1 @@
+{"schema":"athos.rootcards.lesson.v1","title":"Invented rational factor cards","factors":[{"root":-1,"multiplicity":2},{"root":0,"multiplicity":1},{"root":"3/2","multiplicity":3}],"intervals":[{"id":"wide","bounds":[-2,2]},{"id":"one-edge","bounds":[-1,1]},{"id":"both-edges","bounds":[0,"3/2"]},{"id":"empty","bounds":[2,3]}]}

@@ -1,0 +1,1 @@
+200 independently factored inputs and exact cubic positive/endpoint rejection.

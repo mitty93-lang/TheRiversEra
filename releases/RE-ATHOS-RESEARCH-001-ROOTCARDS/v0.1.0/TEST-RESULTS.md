@@ -1,0 +1,1 @@
+Builder: five integrated +three original tests. 630 exact factor/interval cases and 1,890 independent literal polynomial evaluations. Original 200 factor counts. Example packet SHA256 f6e96fff5b4aea398e0840644bb876a4637576660616109088917f6b070360f5. Shared cap before output, optimized root manifest protections. Independent qualification pending.
