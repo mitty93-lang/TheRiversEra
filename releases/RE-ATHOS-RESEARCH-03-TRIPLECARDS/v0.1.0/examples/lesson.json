@@ -1,0 +1,1 @@
+{"title":"Three-slot number cards","cases":[{"id":"card-1","left":[1,-2,3],"right":[-1,2,-3]},{"id":"card-2","left":[2,4,-1],"right":[2,4,-1]},{"id":"card-3","left":[1,2,3],"right":[-1,0,2]}]}
