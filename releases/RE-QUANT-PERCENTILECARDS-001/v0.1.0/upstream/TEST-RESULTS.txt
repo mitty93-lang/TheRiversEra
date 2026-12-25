@@ -1,0 +1,11 @@
+test_cli (test_quantilebench.Tests.test_cli) ... ok
+test_endpoints_single_repeated (test_quantilebench.Tests.test_endpoints_single_repeated) ... ok
+test_illustrative (test_quantilebench.Tests.test_illustrative) ... ok
+test_reject_bad (test_quantilebench.Tests.test_reject_bad) ... ok
+test_type7_against_standard_library (test_quantilebench.Tests.test_type7_against_standard_library) ... ok
+test_type8_plotting_positions (test_quantilebench.Tests.test_type8_plotting_positions) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.045s
+
+OK

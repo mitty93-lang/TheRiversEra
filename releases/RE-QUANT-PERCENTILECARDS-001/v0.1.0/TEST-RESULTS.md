@@ -1,0 +1,1 @@
+Builder: five integrated +six original tests. Independent 120 sequences with seven declared fractions and 2,520 exact method references; example packet SHA256 dba525886d66af8365190c1f9f575d83c627b6f05f4bb3bf62eadc61d6eccc8d. Shared cap and optimized root manifest guards. Independent qualification pending.
