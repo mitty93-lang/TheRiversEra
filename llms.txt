@@ -1150,3 +1150,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS CommonFactor Cards v0.1.0](releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9a717a981d8cb45549170b8b63f1d4a914215243/releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/ATHOS-CommonFactor-Cards-v0.1.0.zip) · SHA-256 9edcaaecfc224a8c0d8419967d6afe94eb7c199b207c128ff027fec96a620954.
 
 - [GlyphRows Cards Studio v0.1.0](releases/RE-ACCESS-GLYPHROWS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a335eee3e950bd83e5084c4c859b269ce8dd9cd2/releases/RE-ACCESS-GLYPHROWS-001/GlyphRows-Cards-Studio-v0.1.0.zip) · SHA-256 434226d729b03664df2727d9c413b630756e8b20f6815bed1394152b816bed32.
+
+- [ATHOS SignedDivide Cards v0.1.0](releases/RE-ATHOS-RESEARCH-05-SIGNEDDIVIDE/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d9aa3f0fbdf2f8ff7fea75abc8b3ac919eab81f1/releases/RE-ATHOS-RESEARCH-05-SIGNEDDIVIDE/ATHOS-SignedDivide-Cards-v0.1.0.zip) · SHA-256 d2df4d65d6b9eee30d9492333ae9c3b548a1186a11ccdc8e6f5b40e8d0ef4b5a.

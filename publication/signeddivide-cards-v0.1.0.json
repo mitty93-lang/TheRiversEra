@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-05-SIGNEDDIVIDE",
+  "parent_project_id": "RE-ATHOS-RESEARCH-05",
+  "name": "ATHOS SignedDivide Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-05-SIGNEDDIVIDE/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-05-SIGNEDDIVIDE/ATHOS-SignedDivide-Cards-v0.1.0.zip",
+  "project_page": "projects/signeddivide/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-05-SIGNEDDIVIDE/v0.1.0/README.md",
+  "evidence": "Fictional signed numerators \u00b148 and positive denominators 1\u201312; floor and toward-zero whole values, nonnegative versus signed remainders, exact rational reconstruction and equality flags, separate literal worksheet/key. Four native tests and 1,164 independent repeated-subtraction references. Exact original pure arithmetic and preserved rights; no actual data, models or operational use.",
+  "tests": 4,
+  "artifact_commit": "d9aa3f0fbdf2f8ff7fea75abc8b3ac919eab81f1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/d9aa3f0fbdf2f8ff7fea75abc8b3ac919eab81f1/releases/RE-ATHOS-RESEARCH-05-SIGNEDDIVIDE/ATHOS-SignedDivide-Cards-v0.1.0.zip",
+  "sha256": "d2df4d65d6b9eee30d9492333ae9c3b548a1186a11ccdc8e6f5b40e8d0ef4b5a",
+  "archive_bytes": 11802,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
