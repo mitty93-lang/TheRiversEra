@@ -1138,3 +1138,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS MeanStrip Cards v0.1.0](releases/RE-ATHOS-RESEARCH-04-MEANSTRIP/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/97486bb6100175017e1a9546cac0763bbf2be349/releases/RE-ATHOS-RESEARCH-04-MEANSTRIP/ATHOS-MeanStrip-Cards-v0.1.0.zip) · SHA-256 96cfbb897aea52c1a68036cda17152fd42ce7232646d2c3174b49b04f88f5951.
 
 - [LetterPair Cards Studio v0.1.0](releases/RE-EDIT-LETTERPAIR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/96b6e97f5aeb6ead94d3c444d75c864132f628b1/releases/RE-EDIT-LETTERPAIR-001/LetterPair-Cards-Studio-v0.1.0.zip) · SHA-256 53cac4024f5f161ab3145e141ef5b3d0cab35a3340502b4bde1df940048ba36e.
+
+- [ATHOS TripleCards Studio v0.1.0](releases/RE-ATHOS-RESEARCH-03-TRIPLECARDS/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/165363fce300511bd0a6cf23e3ffed5e0dbb2963/releases/RE-ATHOS-RESEARCH-03-TRIPLECARDS/ATHOS-TripleCards-Studio-v0.1.0.zip) · SHA-256 95e73d0a2525d5cdd7f974cc8a61b43859155e05b36fa990f633f087282a9b3f.

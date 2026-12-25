@@ -9797,6 +9797,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-03-TRIPLECARDS",
+      "parent_project_id": "RE-ATHOS-RESEARCH-03",
+      "name": "ATHOS TripleCards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-03-TRIPLECARDS/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-03-TRIPLECARDS/ATHOS-TripleCards-Studio-v0.1.0.zip",
+      "project_page": "projects/triplecards/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-03-TRIPLECARDS/v0.1.0/README.md",
+      "evidence": "Fictional signed three-slot integer cards ±9, sum and difference, reversal, zero slots and equality flags, separate literal worksheet and key. Four native tests, 15,625 builder triple pairs and 46,875 position witnesses, 625 independent signed triple pairs. Exact pure tuple arithmetic expression and original rights; no parser, dimensions, units, physical or operational formulas, actual records, optimization or network.",
+      "tests": 4,
+      "artifact_commit": "165363fce300511bd0a6cf23e3ffed5e0dbb2963",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/165363fce300511bd0a6cf23e3ffed5e0dbb2963/releases/RE-ATHOS-RESEARCH-03-TRIPLECARDS/ATHOS-TripleCards-Studio-v0.1.0.zip",
+      "sha256": "95e73d0a2525d5cdd7f974cc8a61b43859155e05b36fa990f633f087282a9b3f",
+      "archive_bytes": 11999,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
