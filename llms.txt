@@ -1162,3 +1162,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS ScaleSubtract Cards v0.1.0](releases/RE-ATHOS-BASIS-SCALESUBTRACT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a253a7b132f5756512f1a07eae4ebb0c586214f0/releases/RE-ATHOS-BASIS-SCALESUBTRACT-001/ATHOS-ScaleSubtract-Cards-v0.1.0.zip) · SHA-256 9e45c2afa571b2a8b972593f2d31d5e17397b4b9df02919f290115657d42888d.
 
 - [FractionBlend Cards Studio v0.1.0](releases/RE-LEARN-FRACTIONBLEND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7c11facba24b64c9839544b3762a20fea18df59a/releases/RE-LEARN-FRACTIONBLEND-001/FractionBlend-Cards-Studio-v0.1.0.zip) · SHA-256 6bdfe1dc80a5e8c4ea32b2c3d12b525b42362e50930b6e0f38bbae05796eb87f.
+
+- [ATHOS DivideChain Cards v0.1.0](releases/RE-ATHOS-RESEARCH-04-DIVIDECHAIN/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c101a793f139dd20a445f97f579c16645f5c108/releases/RE-ATHOS-RESEARCH-04-DIVIDECHAIN/ATHOS-DivideChain-Cards-v0.1.0.zip) · SHA-256 879c8ee7f1be80701873fbd0c2eb706bb32451a5876393097faeb6c01e6d2a6a.

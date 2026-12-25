@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-04-DIVIDECHAIN",
+  "parent_project_id": "RE-ATHOS-RESEARCH-04",
+  "name": "ATHOS DivideChain Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-04-DIVIDECHAIN/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-04-DIVIDECHAIN/ATHOS-DivideChain-Cards-v0.1.0.zip",
+  "project_page": "projects/dividechain/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-04-DIVIDECHAIN/v0.1.0/README.md",
+  "evidence": "Fictional signed paper-number rows and two authored nonzero signed divisors, exact chained fractions, product divisor and reversed order, multiply-back and total identities; separate literal worksheet/key. Four native tests, 18,000 builder references and 4,500 independent signed fraction comparisons. Exact original pure single-row arithmetic and preserved rights; no matrix solver, actual data, model or optimization.",
+  "tests": 4,
+  "artifact_commit": "9c101a793f139dd20a445f97f579c16645f5c108",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9c101a793f139dd20a445f97f579c16645f5c108/releases/RE-ATHOS-RESEARCH-04-DIVIDECHAIN/ATHOS-DivideChain-Cards-v0.1.0.zip",
+  "sha256": "879c8ee7f1be80701873fbd0c2eb706bb32451a5876393097faeb6c01e6d2a6a",
+  "archive_bytes": 12006,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
