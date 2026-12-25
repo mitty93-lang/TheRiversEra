@@ -9667,6 +9667,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-FRACTION-SHARECARDS-001",
+      "parent_project_id": "RE-FRACTION-001",
+      "name": "ShareCards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-FRACTION-SHARECARDS-001/v0.1.0",
+      "archive": "releases/RE-FRACTION-SHARECARDS-001/ShareCards-Studio-v0.1.0.zip",
+      "project_page": "projects/sharecards/README.md",
+      "version_page": "releases/RE-FRACTION-SHARECARDS-001/v0.1.0/README.md",
+      "evidence": "Fictional count-card rows with exact part-to-whole fractions and signed differences, cross-products and separate equal-total, equal-count and equal-proportion flags; literal worksheet/key. Four native tests, 3,969 builder paired rows and 11,907 position references, plus 764 independent paired rows and 3,056 position witnesses. Exact pure rational share expression and original rights; no physical/chemical program, applied allocation, optimization, actual records or network.",
+      "tests": 4,
+      "artifact_commit": "9450de0253c82b11739c3c16b5e95d7420a68ee4",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9450de0253c82b11739c3c16b5e95d7420a68ee4/releases/RE-FRACTION-SHARECARDS-001/ShareCards-Studio-v0.1.0.zip",
+      "sha256": "1236c6c8a08962ee69f9a6676a0f9ab523d0a44710976083082c218caad1a889",
+      "archive_bytes": 12557,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }

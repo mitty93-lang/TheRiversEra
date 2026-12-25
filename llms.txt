@@ -1128,3 +1128,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [TagShape Cards Studio v0.1.0](releases/RE-LANGTAG-TAGSHAPE-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0510e2163f5e96b042bb6b177618f9bb74915505/releases/RE-LANGTAG-TAGSHAPE-001/TagShape-Cards-Studio-v0.1.0.zip) · SHA-256 92f3720e32b158a4c14a39d9ca4c71da39b6e65353a3b7278c87ddf56a9f08bf.
 
 - [ATHOS BeadRun Cards v0.1.0](releases/RE-ATHOS-RESEARCH-001-BEADRUN/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c858a38cedf52852933748341763450c35109625/releases/RE-ATHOS-RESEARCH-001-BEADRUN/ATHOS-BeadRun-Cards-v0.1.0.zip) · SHA-256 eb5d3fe587de2b8cb5bcb1757912a4b1d0a80920bd3413556c9f0acbc7df9536.
+
+- [ShareCards Studio v0.1.0](releases/RE-FRACTION-SHARECARDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9450de0253c82b11739c3c16b5e95d7420a68ee4/releases/RE-FRACTION-SHARECARDS-001/ShareCards-Studio-v0.1.0.zip) · SHA-256 1236c6c8a08962ee69f9a6676a0f9ab523d0a44710976083082c218caad1a889.
