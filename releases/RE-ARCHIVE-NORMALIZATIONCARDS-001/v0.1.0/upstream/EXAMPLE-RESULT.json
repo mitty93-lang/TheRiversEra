@@ -1,0 +1,65 @@
+{
+  "unicode_version": "15.0.0",
+  "sha256": "45d9b978f4a34386aedfd01df2c81080e8db8c3fddd105e706a2aa1c01d8f71d",
+  "count": 6,
+  "normalized_changes": 3,
+  "canonical_collisions": [
+    {
+      "nfc": "\u00c5.txt",
+      "entries": [
+        {
+          "row": 1,
+          "name": "\u00c5.txt",
+          "changed": false
+        },
+        {
+          "row": 2,
+          "name": "A\u030a.txt",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "nfc": "\u00e9.txt",
+      "entries": [
+        {
+          "row": 3,
+          "name": "\u00e9.txt",
+          "changed": false
+        },
+        {
+          "row": 4,
+          "name": "e\u0301.txt",
+          "changed": true
+        },
+        {
+          "row": 5,
+          "name": "e\u0301.txt",
+          "changed": true
+        }
+      ]
+    }
+  ],
+  "exact_duplicate_groups": [
+    {
+      "nfc": "\u00e9.txt",
+      "entries": [
+        {
+          "row": 3,
+          "name": "\u00e9.txt",
+          "changed": false
+        },
+        {
+          "row": 4,
+          "name": "e\u0301.txt",
+          "changed": true
+        },
+        {
+          "row": 5,
+          "name": "e\u0301.txt",
+          "changed": true
+        }
+      ]
+    }
+  ]
+}

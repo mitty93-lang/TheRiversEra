@@ -1,0 +1,1 @@
+Builder: five integrated +six original tests, 11 independent literal NFC examples and all55 pair comparisons, original selected 15 Unicode vectors. Example packet SHA256 d2786427fd90e5762925b3d6cb8f19a6d28643350d87ebd502abcaa540e8cf66. Shared cap before output and optimized root manifest guards. Separate independent qualification pending.
