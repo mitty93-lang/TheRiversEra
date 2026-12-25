@@ -1140,3 +1140,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [LetterPair Cards Studio v0.1.0](releases/RE-EDIT-LETTERPAIR-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/96b6e97f5aeb6ead94d3c444d75c864132f628b1/releases/RE-EDIT-LETTERPAIR-001/LetterPair-Cards-Studio-v0.1.0.zip) · SHA-256 53cac4024f5f161ab3145e141ef5b3d0cab35a3340502b4bde1df940048ba36e.
 
 - [ATHOS TripleCards Studio v0.1.0](releases/RE-ATHOS-RESEARCH-03-TRIPLECARDS/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/165363fce300511bd0a6cf23e3ffed5e0dbb2963/releases/RE-ATHOS-RESEARCH-03-TRIPLECARDS/ATHOS-TripleCards-Studio-v0.1.0.zip) · SHA-256 95e73d0a2525d5cdd7f974cc8a61b43859155e05b36fa990f633f087282a9b3f.
+
+- [FourFill Cards Studio v0.1.0](releases/RE-LAYOUT-FOURFILL-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1a6d21822bd917424dd8b8eccd2ebf7ab3d35b18/releases/RE-LAYOUT-FOURFILL-001/FourFill-Cards-Studio-v0.1.0.zip) · SHA-256 6c302343cbe878f0eb77fe220e67969f68dac77f72250b2bb9c62f299fd86425.

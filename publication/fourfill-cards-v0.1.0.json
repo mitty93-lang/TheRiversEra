@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-LAYOUT-FOURFILL-001",
+  "parent_project_id": "RE-LAYOUT-001",
+  "name": "FourFill Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-LAYOUT-FOURFILL-001/v0.1.0",
+  "archive": "releases/RE-LAYOUT-FOURFILL-001/FourFill-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/fourfill/README.md",
+  "version_page": "releases/RE-LAYOUT-FOURFILL-001/v0.1.0/README.md",
+  "evidence": "Fictional four-slot token cards, authored integer counts 0–32, group and empty-slot counts, equality versus equal group count, separate versus summed counts, explicit zero and no-last-group cases. Four native tests, 1,089 builder count pairs/3,267 direct references and 1,089 independent explicit slot comparisons. Exact pure original arithmetic expression and rights; no physical layout, packing search, optimization, printing, document processing, actual records or network.",
+  "tests": 4,
+  "artifact_commit": "1a6d21822bd917424dd8b8eccd2ebf7ab3d35b18",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1a6d21822bd917424dd8b8eccd2ebf7ab3d35b18/releases/RE-LAYOUT-FOURFILL-001/FourFill-Cards-Studio-v0.1.0.zip",
+  "sha256": "6c302343cbe878f0eb77fe220e67969f68dac77f72250b2bb9c62f299fd86425",
+  "archive_bytes": 11898,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
