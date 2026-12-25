@@ -1,0 +1,6 @@
+# CountSquare source provenance
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+- Canonical parent RE-ECO-001 EcoCount v0.1.0 exact commit851adf2cee78f191b57a778b47f393d566dc9729; canonical declared ZIP SHA256 639263aef844a9774321e792e504fd56be8f5a3ca21c1b3c26b84d5f29b6ce36; whole ZIP not fetched because original examples may contain observation-shaped records. Immutable source/rights matched original manifest SHA256 4d139a70e9f95cd76c55745c15398e3f6ad3b3a4afa833a9fd00ee59dfadba97.
+- Original ecocount.py SHA256 e0dba288019679f04dde357265c656cd061041c6b4cf19824ca7bb93487f8d19. Only pure assignment simpson=sum(k*k*copies for k,copies in freq.items()) in square_sum(freq); caller frequency counts from authored small paper integers. No diversity/ecological computation, probability, rarefaction, sampling, actual records, model, optimization or whole parent included.
+- Excerpt SHA256 28d5d3afbcf4ae748324ad5eab97c67c2b252e6c13e8e736d328e6540782b757; selected manifest 55edc2c5f1e381384002365e09ac8e2337bfa23dc6273f239b0f22354505c513; original MIT LICENSE and NOTICE exactly retained; canonical attribution grant included.
+- Historical EcoCount unchanged. New elementary algebra identity worksheet only.
