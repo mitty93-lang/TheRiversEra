@@ -1110,3 +1110,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS TriangleArea Cards v0.1.0](releases/RE-ATHOS-RESEARCH-001-TRIANGLEAREA/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/67fdfd5558ea386b2769961e06e674c102f1a1e2/releases/RE-ATHOS-RESEARCH-001-TRIANGLEAREA/ATHOS-TriangleArea-Cards-v0.1.0.zip) · SHA-256 5b89d819f106b0cc69c0de4fea6aa1d71b06b2d36942096a478e23d1b228be39.
 
 - [WeekBoundary Cards Studio v0.1.0](releases/RE-ARCHIVE-WEEKBOUNDARY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/467d57912ee78d1bb7b7f7b015f7ef266b047dac/releases/RE-ARCHIVE-WEEKBOUNDARY-001/WeekBoundary-Cards-Studio-v0.1.0.zip) · SHA-256 8248902c0c550ff911d71dc6a1f22ed426f9e68dca2e565513b919b01345a64c.
+
+- [ATHOS TreeSubset Cards v0.1.0](releases/RE-ATHOS-RESEARCH-001-TREESUBSET/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cfcffb735e9a3184b5f24da9fc43ed581c947cc5/releases/RE-ATHOS-RESEARCH-001-TREESUBSET/ATHOS-TreeSubset-Cards-v0.1.0.zip) · SHA-256 2ab9471f85778ab8fbc79c264106cebee288378077162867d52519687bc64ebe.
