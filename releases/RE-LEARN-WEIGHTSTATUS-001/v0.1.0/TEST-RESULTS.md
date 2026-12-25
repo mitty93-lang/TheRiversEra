@@ -1,0 +1,2 @@
+# Builder qualification 2026-12-25 UTC
+Five optimized native tests: 384 independent grouped arithmetic convention cases, 5,760 exact group-field witnesses plus 384 total percentages, exact native excerpt and AST pins, example and answer-free worksheet, invalid and actual CLI exact packet replay. Example packet SHA84e6df933b51c3272cdec0a104f3ba7ea438884f37e2b868f4ded52fd16a0ba5. Separate independent QA pending.
