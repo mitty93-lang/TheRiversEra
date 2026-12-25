@@ -1112,3 +1112,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [WeekBoundary Cards Studio v0.1.0](releases/RE-ARCHIVE-WEEKBOUNDARY-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/467d57912ee78d1bb7b7f7b015f7ef266b047dac/releases/RE-ARCHIVE-WEEKBOUNDARY-001/WeekBoundary-Cards-Studio-v0.1.0.zip) · SHA-256 8248902c0c550ff911d71dc6a1f22ed426f9e68dca2e565513b919b01345a64c.
 
 - [ATHOS TreeSubset Cards v0.1.0](releases/RE-ATHOS-RESEARCH-001-TREESUBSET/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cfcffb735e9a3184b5f24da9fc43ed581c947cc5/releases/RE-ATHOS-RESEARCH-001-TREESUBSET/ATHOS-TreeSubset-Cards-v0.1.0.zip) · SHA-256 2ab9471f85778ab8fbc79c264106cebee288378077162867d52519687bc64ebe.
+
+- [WeightStatus Cards Studio v0.1.0](releases/RE-LEARN-WEIGHTSTATUS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74a638e5740231e9465f9497aa92d0d8fd6e8d6d/releases/RE-LEARN-WEIGHTSTATUS-001/WeightStatus-Cards-Studio-v0.1.0.zip) · SHA-256 88cc7c4e231aa42e5f96452605463dab553885ab26fa3e14f7939f188a9541a9.

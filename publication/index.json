@@ -9459,6 +9459,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-LEARN-WEIGHTSTATUS-001",
+      "parent_project_id": "RE-LEARN-002",
+      "name": "WeightStatus Cards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-LEARN-WEIGHTSTATUS-001/v0.1.0",
+      "archive": "releases/RE-LEARN-WEIGHTSTATUS-001/WeightStatus-Cards-Studio-v0.1.0.zip",
+      "project_page": "projects/weightstatus/README.md",
+      "version_page": "releases/RE-LEARN-WEIGHTSTATUS-001/v0.1.0/README.md",
+      "evidence": "Invented classroom group number cards, exact weighted rational contributions, blank-omitted versus blank-as-zero treatment and renormalized active denominator, separate literal worksheet and key. Five native tests, 384 builder convention cases, 5,760 grouped field witnesses and 1,536 separate weighted rational cases. Exact pure source fragments and original rights; no actual student/grade records, target solver, inference, optimization or network.",
+      "tests": 5,
+      "artifact_commit": "74a638e5740231e9465f9497aa92d0d8fd6e8d6d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74a638e5740231e9465f9497aa92d0d8fd6e8d6d/releases/RE-LEARN-WEIGHTSTATUS-001/WeightStatus-Cards-Studio-v0.1.0.zip",
+      "sha256": "88cc7c4e231aa42e5f96452605463dab553885ab26fa3e14f7939f188a9541a9",
+      "archive_bytes": 17081,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 5,
+        "manifest_pins": 15,
+        "crc_entries": 16,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
