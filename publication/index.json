@@ -9095,6 +9095,58 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-RATIOORDER",
+      "parent_project_id": "RE-ATHOS-CROSSRATIO-001",
+      "name": "ATHOS RatioOrder Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-RATIOORDER/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-RATIOORDER/ATHOS-RatioOrder-Studio-v0.1.0.zip",
+      "project_page": "projects/ratioorder/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-RATIOORDER/v0.1.0/README.md",
+      "evidence": "Elementary abstract ordered rational quartet and equal-ratio grouping worksheet with 24 orders, six generic values and separate answer key. Five integrated plus three original tests, 3,024 builder and 840 separate direct rational comparisons, manifest path regression and exact rebuild. No applied geometry, cryptography or actual records.",
+      "tests": 8,
+      "artifact_commit": "40511e7ac2e141ce9694c2b35284a5843a3113d3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/40511e7ac2e141ce9694c2b35284a5843a3113d3/releases/RE-ATHOS-RESEARCH-001-RATIOORDER/ATHOS-RatioOrder-Studio-v0.1.0.zip",
+      "sha256": "3f1b169b6a604036bd613a30fc35d23141678e236a47c20589bc1b5a9316ae80",
+      "archive_bytes": 26789,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 8,
+        "manifest_pins": 25,
+        "crc_entries": 26,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
+    },
+    {
+      "project_id": "RE-ARCHIVE-CLOCKCARDS-001",
+      "parent_project_id": "RE-ARCHIVE-OFFSET-001",
+      "name": "ClockCards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-CLOCKCARDS-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-CLOCKCARDS-001/ClockCards-Studio-v0.1.0.zip",
+      "project_page": "projects/clockcards/README.md",
+      "version_page": "releases/RE-ARCHIVE-CLOCKCARDS-001/v0.1.0/README.md",
+      "evidence": "Invented January 2000 classroom offset notation matching, exact UTC equivalence groups and signed rational differences, separate learner worksheet and answer key. Five integrated plus four original tests, 144 builder and 120 independent arithmetic comparisons, exact rebuild. No actual logs, tracking or event attribution.",
+      "tests": 9,
+      "artifact_commit": "40511e7ac2e141ce9694c2b35284a5843a3113d3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/40511e7ac2e141ce9694c2b35284a5843a3113d3/releases/RE-ARCHIVE-CLOCKCARDS-001/ClockCards-Studio-v0.1.0.zip",
+      "sha256": "c8dac3a0ef22a99af9ba68be9391f74b214f807366f44399ab8690ce10aa850e",
+      "archive_bytes": 19074,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom clock mathematics",
+      "verification": {
+        "native_tests": 9,
+        "manifest_pins": 19,
+        "crc_entries": 20,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }

@@ -580,3 +580,7 @@ See [research and evidence](research-method.md) for the acceptance standard.
 
 
 - [CueFolio Studio v0.1.0](../releases/RE-ACCESS-CUEFOLIO-001/v0.1.0/README.md) Fictional text-only classroom caption rehearsal, authored word list and explicit before/after hypothetical timing/layout, original and revised VTT text and resolved/remaining/new findings. Five integrated and eleven original tests, 432 reference layouts and separate 160 fictional multi-cue cases. No recordings, media, actual transcript or audio generation.
+
+- [ATHOS RatioOrder Studio v0.1.0](../releases/RE-ATHOS-RESEARCH-001-RATIOORDER/v0.1.0/README.md) Elementary abstract ordered rational quartet and equal-ratio grouping worksheet with 24 orders, six generic values and separate answer key. Five integrated plus three original tests, 3,024 builder and 840 separate direct rational comparisons, manifest path regression and exact rebuild. No applied geometry, cryptography or actual records.
+
+- [ClockCards Studio v0.1.0](../releases/RE-ARCHIVE-CLOCKCARDS-001/v0.1.0/README.md) Invented January 2000 classroom offset notation matching, exact UTC equivalence groups and signed rational differences, separate learner worksheet and answer key. Five integrated plus four original tests, 144 builder and 120 independent arithmetic comparisons, exact rebuild. No actual logs, tracking or event attribution.
