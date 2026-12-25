@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ACCESS-EXTREMACARDS-001",
+  "parent_project_id": "RE-ACCESS-004",
+  "name": "ExtremaCards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ACCESS-EXTREMACARDS-001/v0.1.0",
+  "archive": "releases/RE-ACCESS-EXTREMACARDS-001/ExtremaCards-Studio-v0.1.0.zip",
+  "project_page": "projects/extremacards/README.md",
+  "version_page": "releases/RE-ACCESS-EXTREMACARDS-001/v0.1.0/README.md",
+  "evidence": "Fictional signed number strips, explicit blanks versus zero, all minimum and maximum ties at original one-based positions, spread and all-blank undefined extrema. Separate worksheet and key. Four native tests and 87,380 independent arithmetic comparisons with assertions enabled. Exact pure source comprehension and preserved rights; classroom arithmetic only.",
+  "tests": 4,
+  "artifact_commit": "7aa3edf756f09e0be640fcb4307ae640db881fba",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7aa3edf756f09e0be640fcb4307ae640db881fba/releases/RE-ACCESS-EXTREMACARDS-001/ExtremaCards-Studio-v0.1.0.zip",
+  "sha256": "b33d054e5bb7bc11117ff2b59d079b29c27aec810fd2df648c1afc416cc6d995",
+  "archive_bytes": 11952,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
