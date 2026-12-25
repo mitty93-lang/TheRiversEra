@@ -1,0 +1,8 @@
+test_independent_writer_reader (test_rowdocket.RowTests.test_independent_writer_reader) ... ok
+test_invalid (test_rowdocket.RowTests.test_invalid) ... ok
+test_primary_examples (test_rowdocket.RowTests.test_primary_examples) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

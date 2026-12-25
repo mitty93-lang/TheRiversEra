@@ -1,0 +1,1 @@
+{"schema":"rivers.rowboundarycards.lesson.v1","title":"Invented row boundary cards","cases":[{"id":"mixed","rows":[["cloud","tiny, comma"],["star","two\r\nlines"],["","quote \"sample\""]],"final_crlf":true},{"id":"one","rows":[[""],["maple\r\nseed"],[""]],"final_crlf":false}]}
