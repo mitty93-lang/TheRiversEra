@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-VARPART-SQUARESPLIT-001",
+  "parent_project_id": "RE-ATHOS-VARPART-001",
+  "name": "ATHOS SquareSplit Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-VARPART-SQUARESPLIT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-VARPART-SQUARESPLIT-001/ATHOS-SquareSplit-Cards-v0.1.0.zip",
+  "project_page": "projects/squaresplit/README.md",
+  "version_page": "releases/RE-ATHOS-VARPART-SQUARESPLIT-001/v0.1.0/README.md",
+  "evidence": "Fictional two signed paper-number rows with exact local squared gaps, row-size-weighted squared mean offsets and direct total, equality and zero flags, separate literal worksheet/key. Four native tests, 24,025 builder algebra references and 3,125 independent asymmetric pairwise references. Exact original pure arithmetic and preserved rights; no actual data, statistical inference, model, optimization or physical application.",
+  "tests": 4,
+  "artifact_commit": "2e44b68fc322e46a11ec18aa7995c7b969aa8906",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2e44b68fc322e46a11ec18aa7995c7b969aa8906/releases/RE-ATHOS-VARPART-SQUARESPLIT-001/ATHOS-SquareSplit-Cards-v0.1.0.zip",
+  "sha256": "6f043c20dc9dafbaf6df1c9bdef98c710693a7e0e83453ff69ec81787dfbabc3",
+  "archive_bytes": 11955,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
