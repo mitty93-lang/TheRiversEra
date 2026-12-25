@@ -1,0 +1,1 @@
+{"title":"Three invented field cards","cases":[{"id":"card-1","left":{"heading":"alpha","kind":"red","label":"café"},"right":{"heading":" ALPHA ","kind":"blue","label":null}},{"id":"card-2","left":{"heading":"cafe\u0301","kind":"red blue","label":"beta"},"right":{"heading":"CAFÉ","kind":"RED\t BLUE","label":"BETA"}}]}
