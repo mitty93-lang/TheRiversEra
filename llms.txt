@@ -1156,3 +1156,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [LevelJump Cards Studio v0.1.0](releases/RE-A11Y-LEVELJUMP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1249a34b653149956233a73f9210baa0692950b9/releases/RE-A11Y-LEVELJUMP-001/LevelJump-Cards-Studio-v0.1.0.zip) · SHA-256 12d574902b32cc98669e3b4841995ba0ab84f15e03f96af39ff504a0e8781a81.
 
 - [ATHOS SquareSplit Cards v0.1.0](releases/RE-ATHOS-VARPART-SQUARESPLIT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2e44b68fc322e46a11ec18aa7995c7b969aa8906/releases/RE-ATHOS-VARPART-SQUARESPLIT-001/ATHOS-SquareSplit-Cards-v0.1.0.zip) · SHA-256 6f043c20dc9dafbaf6df1c9bdef98c710693a7e0e83453ff69ec81787dfbabc3.
+
+- [RoundBand Cards Studio v0.1.0](releases/RE-DATE-ROUNDBAND-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/665d424082841a99edc689de21b5e75c5eaed733/releases/RE-DATE-ROUNDBAND-001/RoundBand-Cards-Studio-v0.1.0.zip) · SHA-256 f8cc7be8542649c56374e7b373383e1474cd94a01139c864a4e762378b16b17e.
