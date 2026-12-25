@@ -1088,3 +1088,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ATHOS RatioOrder Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-RATIOORDER/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/40511e7ac2e141ce9694c2b35284a5843a3113d3/releases/RE-ATHOS-RESEARCH-001-RATIOORDER/ATHOS-RatioOrder-Studio-v0.1.0.zip) · SHA-256 3f1b169b6a604036bd613a30fc35d23141678e236a47c20589bc1b5a9316ae80.
 
 - [ClockCards Studio v0.1.0](releases/RE-ARCHIVE-CLOCKCARDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/40511e7ac2e141ce9694c2b35284a5843a3113d3/releases/RE-ARCHIVE-CLOCKCARDS-001/ClockCards-Studio-v0.1.0.zip) · SHA-256 c8dac3a0ef22a99af9ba68be9391f74b214f807366f44399ab8690ce10aa850e.
+
+- [GrayStep Studio v0.1.0](releases/RE-ARCHIVE-GRAYSTEP-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/00e1cf82def20d869f9acdac22c8441e02fa74c1/releases/RE-ARCHIVE-GRAYSTEP-001/GrayStep-Studio-v0.1.0.zip) · SHA-256 e8199f0dcb9cf23cb2277a56404aaf3998d8004895d553adc9de23ec032de261.

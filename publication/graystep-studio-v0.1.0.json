@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ARCHIVE-GRAYSTEP-001",
+  "parent_project_id": "RE-ARCHIVE-PGM-001",
+  "name": "GrayStep Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ARCHIVE-GRAYSTEP-001/v0.1.0",
+  "archive": "releases/RE-ARCHIVE-GRAYSTEP-001/GrayStep-Studio-v0.1.0.zip",
+  "project_page": "projects/graystep/README.md",
+  "version_page": "releases/RE-ARCHIVE-GRAYSTEP-001/v0.1.0/README.md",
+  "evidence": "Invented small classroom numerical grids, exact floor and half-up rational rounding at explicit target maxima, worksheet and answer key, synthetic PGM data with exact replay. Five integrated and three original tests, 9,200 builder reference comparisons and 72 separate arithmetic/byte witnesses. No real images, recognition or models.",
+  "tests": 8,
+  "artifact_commit": "00e1cf82def20d869f9acdac22c8441e02fa74c1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/00e1cf82def20d869f9acdac22c8441e02fa74c1/releases/RE-ARCHIVE-GRAYSTEP-001/GrayStep-Studio-v0.1.0.zip",
+  "sha256": "e8199f0dcb9cf23cb2277a56404aaf3998d8004895d553adc9de23ec032de261",
+  "archive_bytes": 19087,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom arithmetic",
+  "verification": {
+    "native_tests": 8,
+    "manifest_pins": 19,
+    "crc_entries": 20,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
