@@ -559,3 +559,9 @@ See [research and evidence](research-method.md) for the acceptance standard.
 
 
 - [OutlineCraft Studio v0.1.0](../releases/RE-A11Y-OUTLINECRAFT-001/v0.1.0/README.md) Fictional classroom lesson authoring with explicit heading repair, static before/after HTML, corrected nested TOC and preserved literal title/paragraph text. Actual original OutlineProof structural audit; twelve native tests, 14 hierarchy references and independent actual nine-section HTML replay with 20 local links and nine ancestor checks. No real documents, external sites, browser/AT or WCAG conformance claim.
+
+
+- [ATHOS CircleChord Studio v0.1.0](../releases/RE-ATHOS-RESEARCH-001-CIRCLECHORD/v0.1.0/README.md) Exact abstract classroom circle-chord geometry: midpoint, squared distances, perpendicularity, diameter and equal-length worksheet, deterministic CLI replay. Four integrated and three original tests; 1,575 exact chord results, 2,430 original triples, 180 separate rational chord witnesses. Pure dimensionless classroom mathematics only.
+
+
+- [ExhibitBag Studio v0.1.0](../releases/RE-ARCHIVE-EXHIBITBAG-001/v0.1.0/README.md) Fictional archival authoring with a bounded BagIt text archive and exact trusted-source replay restoration of declared exhibits. Eight original/integrated tests, 216 independent fictional collections, separate exact Unicode restoration and altered-inventory rejection, deterministic package. No arbitrary extraction or real records.

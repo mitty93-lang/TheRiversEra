@@ -8909,6 +8909,60 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-001-CIRCLECHORD",
+      "parent_project_id": "RE-ATHOS-CIRCLE-001",
+      "name": "ATHOS CircleChord Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-001-CIRCLECHORD/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-001-CIRCLECHORD/ATHOS-CircleChord-Studio-v0.1.0.zip",
+      "project_page": "projects/circlechord/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-001-CIRCLECHORD/v0.1.0/README.md",
+      "evidence": "Exact abstract classroom circle-chord geometry: midpoint, squared distances, perpendicularity, diameter and equal-length worksheet, deterministic CLI replay. Four integrated and three original tests; 1,575 exact chord results, 2,430 original triples, 180 separate rational chord witnesses. Pure dimensionless classroom mathematics only.",
+      "tests": 7,
+      "artifact_commit": "0d2631bce2f9f26d9d0bee5975a539dd496fdaea",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d2631bce2f9f26d9d0bee5975a539dd496fdaea/releases/RE-ATHOS-RESEARCH-001-CIRCLECHORD/ATHOS-CircleChord-Studio-v0.1.0.zip",
+      "sha256": "51da8d7541be3d3a80ca890b1dfd7f8f7cfdc39826b62589eaf3d1e77a8a15e5",
+      "archive_bytes": 26545,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "abstract classroom mathematics",
+      "verification": {
+        "native_tests": 7,
+        "manifest_pins": 25,
+        "crc_entries": 26,
+        "independent_chords": 180,
+        "deterministic_rebuild": true,
+        "independent": "PASS"
+      }
+    },
+    {
+      "project_id": "RE-ARCHIVE-EXHIBITBAG-001",
+      "parent_project_id": "RE-ARCHIVE-BAG-001",
+      "name": "ExhibitBag Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ARCHIVE-EXHIBITBAG-001/v0.1.0",
+      "archive": "releases/RE-ARCHIVE-EXHIBITBAG-001/ExhibitBag-Studio-v0.1.0.zip",
+      "project_page": "projects/exhibitbag/README.md",
+      "version_page": "releases/RE-ARCHIVE-EXHIBITBAG-001/v0.1.0/README.md",
+      "evidence": "Fictional archival authoring with a bounded BagIt text archive and exact trusted-source replay restoration of declared exhibits. Eight original/integrated tests, 216 independent fictional collections, separate exact Unicode restoration and altered-inventory rejection, deterministic package. No arbitrary extraction or real records.",
+      "tests": 8,
+      "artifact_commit": "6ec5fd991bd458b6f1c23cd525d9aa7e55b718ce",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6ec5fd991bd458b6f1c23cd525d9aa7e55b718ce/releases/RE-ARCHIVE-EXHIBITBAG-001/ExhibitBag-Studio-v0.1.0.zip",
+      "sha256": "4dce727a321783e8b96028787e7662e6daf45a9ea098c047a5b2b01ca9af49a5",
+      "archive_bytes": 29917,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "educational archival authoring",
+      "verification": {
+        "native_tests": 8,
+        "manifest_pins": 25,
+        "crc_entries": 26,
+        "reference_collections": 216,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }

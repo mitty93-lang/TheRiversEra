@@ -1063,3 +1063,9 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 
 
 - [OutlineCraft Studio v0.1.0](releases/RE-A11Y-OUTLINECRAFT-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c492a350ceea981a06decd831cfbe9de02c2d94/releases/RE-A11Y-OUTLINECRAFT-001/OutlineCraft-Studio-v0.1.0.zip) · SHA-256 cf8cab8eab7947593eca7f9378c051c7a56de5c380f7c17af2d8c483101de864.
+
+
+- [ATHOS CircleChord Studio v0.1.0](releases/RE-ATHOS-RESEARCH-001-CIRCLECHORD/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0d2631bce2f9f26d9d0bee5975a539dd496fdaea/releases/RE-ATHOS-RESEARCH-001-CIRCLECHORD/ATHOS-CircleChord-Studio-v0.1.0.zip) · SHA-256 51da8d7541be3d3a80ca890b1dfd7f8f7cfdc39826b62589eaf3d1e77a8a15e5.
+
+
+- [ExhibitBag Studio v0.1.0](releases/RE-ARCHIVE-EXHIBITBAG-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6ec5fd991bd458b6f1c23cd525d9aa7e55b718ce/releases/RE-ARCHIVE-EXHIBITBAG-001/ExhibitBag-Studio-v0.1.0.zip) · SHA-256 4dce727a321783e8b96028787e7662e6daf45a9ea098c047a5b2b01ca9af49a5.
