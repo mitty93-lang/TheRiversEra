@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-001-PARTLENGTH",
+  "parent_project_id": "RE-ATHOS-PARTITIONS-001",
+  "name": "ATHOS PartLength Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-001-PARTLENGTH/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-001-PARTLENGTH/ATHOS-PartLength-Studio-v0.1.0.zip",
+  "project_page": "projects/partlength/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-001-PARTLENGTH/v0.1.0/README.md",
+  "evidence": "Abstract unordered classroom summand count by length in repeated and distinct modes, independent exact finite multiplicity profiles, separate plain worksheet and key. Five integrated and three original tests, 228 builder and 210 separate exact profiles. No cryptography, applied optimization, real or physical data or operations.",
+  "tests": 8,
+  "artifact_commit": "efec68f01bde8ade0e28f8a911858d9a39092b58",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/efec68f01bde8ade0e28f8a911858d9a39092b58/releases/RE-ATHOS-RESEARCH-001-PARTLENGTH/ATHOS-PartLength-Studio-v0.1.0.zip",
+  "sha256": "4e0f7e47e0cc5979fa1035c008add5ef35f8b370eac5aa3767a8ea3f43a4b5fb",
+  "archive_bytes": 25229,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 8,
+    "manifest_pins": 25,
+    "crc_entries": 26,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
