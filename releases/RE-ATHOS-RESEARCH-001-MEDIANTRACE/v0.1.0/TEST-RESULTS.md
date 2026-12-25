@@ -1,0 +1,1 @@
+Builder verification: 4 integrated + 3 original tests; 702 independent symbolic cases and 5,616 probe direct-loss and one-sided slope checks, 250 original seeded references. Example packet SHA256 0f6cf16c4e8bb00a590ce26226feb6d6724a745dc9c465444849411757795d49. Shared packet cap before output. Independent release qualification pending.

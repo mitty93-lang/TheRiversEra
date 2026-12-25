@@ -1,0 +1,1 @@
+{"schema":"athos.mediantrace.lesson.v1","title":"Invented number-line tiles","tiles":[{"id":"a","value":0,"weight":1},{"id":"b","value":4,"weight":1},{"id":"c","value":6,"weight":2},{"id":"zero","value":100,"weight":0}],"probes":[-2,0,2,4,5,6,8,100]}
