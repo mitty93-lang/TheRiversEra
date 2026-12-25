@@ -1,0 +1,1 @@
+Builder: 4 integrated + 3 original tests. All 40 literal consecutive-order fraction sequences and every gap insertion checked. Original independent 52 complete sequences and 840 interval queries. Example packet SHA256 7f957ed0d8ad4b6adfdd4beb980eb7cb67aab197b252ee70f9806c744e5846c6. Shared 8 MiB packet limit before output. Independent release qualification pending.
