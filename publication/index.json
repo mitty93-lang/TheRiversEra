@@ -10395,6 +10395,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ECO-COUNTSQUARE-001",
+      "parent_project_id": "RE-ECO-001",
+      "name": "CountSquare Cards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ECO-COUNTSQUARE-001/v0.1.0",
+      "archive": "releases/RE-ECO-COUNTSQUARE-001/CountSquare-Cards-Studio-v0.1.0.zip",
+      "project_page": "projects/countsquare/README.md",
+      "version_page": "releases/RE-ECO-COUNTSQUARE-001/v0.1.0/README.md",
+      "evidence": "Fictional signed paper-number rows, frequency-weighted sum of squares versus square of sum, distinct-position pair products and doubled cross-term identity, equality and all-zero flags; separate literal worksheet and key. Four native tests, 3,905 builder rows and 9,840 independent arithmetic cases. Exact original pure expression and preserved rights; classroom algebra only.",
+      "tests": 4,
+      "artifact_commit": "97a55cb32725513945972c6da05906d0c60bd510",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/97a55cb32725513945972c6da05906d0c60bd510/releases/RE-ECO-COUNTSQUARE-001/CountSquare-Cards-Studio-v0.1.0.zip",
+      "sha256": "101faf1bebe6821cb219722f72ef49fdfd5dd09a3ac27b8e91e7fdc9c3f1b393",
+      "archive_bytes": 11956,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
