@@ -1,0 +1,28 @@
+{
+  "project_id": "RE-ATHOS-RESEARCH-001-MEDIANTRACE",
+  "parent_project_id": "RE-ATHOS-MEDIAN-001",
+  "name": "ATHOS MedianTrace Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RESEARCH-001-MEDIANTRACE/v0.1.0",
+  "archive": "releases/RE-ATHOS-RESEARCH-001-MEDIANTRACE/ATHOS-MedianTrace-Studio-v0.1.0.zip",
+  "project_page": "projects/mediantrace/README.md",
+  "version_page": "releases/RE-ATHOS-RESEARCH-001-MEDIANTRACE/v0.1.0/README.md",
+  "evidence": "Pure dimensionless classroom weighted number-line examples for absolute-deviation function values, one-sided slopes, linear portions and declared probes. Four integrated and three original native tests; 702 exact cases, 5,616 probe witnesses and 240 independent rational cases with 3,240 further probes. No applied optimization, physical, target or system claim.",
+  "tests": 7,
+  "artifact_commit": "4c35c5269067750b2de07a86f4db5249bc7e1ff3",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4c35c5269067750b2de07a86f4db5249bc7e1ff3/releases/RE-ATHOS-RESEARCH-001-MEDIANTRACE/ATHOS-MedianTrace-Studio-v0.1.0.zip",
+  "sha256": "2c62bdbe071f2eb6893ec3c4481e8dd4f1e3453f409b6993a305508e1e8e572d",
+  "archive_bytes": 26502,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "abstract classroom mathematics",
+  "verification": {
+    "native_tests": 7,
+    "manifest_pins": 25,
+    "crc_entries": 26,
+    "independent_cases": 240,
+    "independent_probes": 3240,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}

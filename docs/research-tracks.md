@@ -571,3 +571,6 @@ See [research and evidence](research-method.md) for the acceptance standard.
 
 
 - [BookCode Studio v0.1.0](../releases/RE-ARCHIVE-BOOKCODE-001/v0.1.0/README.md) Fictional masked placeholder digit teaching, exact checksum replacement tuples, separate worksheet and answer-key outputs with replay. Five integrated and four original tests; 275 weighted references and 1,722 independent assignments. No actual registry, lookup or completed/catalogued identifiers.
+
+
+- [ATHOS MedianTrace Studio v0.1.0](../releases/RE-ATHOS-RESEARCH-001-MEDIANTRACE/v0.1.0/README.md) Pure dimensionless classroom weighted number-line examples for absolute-deviation function values, one-sided slopes, linear portions and declared probes. Four integrated and three original native tests; 702 exact cases, 5,616 probe witnesses and 240 independent rational cases with 3,240 further probes. No applied optimization, physical, target or system claim.
