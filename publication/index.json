@@ -10369,6 +10369,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-STURM-SIGNSKIP-001",
+      "parent_project_id": "RE-ATHOS-STURM-001",
+      "name": "ATHOS SignSkip Cards",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-STURM-SIGNSKIP-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-STURM-SIGNSKIP-001/ATHOS-SignSkip-Cards-v0.1.0.zip",
+      "project_page": "projects/signskip/README.md",
+      "version_page": "releases/RE-ATHOS-STURM-SIGNSKIP-001/v0.1.0/README.md",
+      "evidence": "Fictional paper signs plus, zero and minus; raw neighboring symbol changes versus nonzero sign flips, original paired positions, intervening zeros and all-zero/singleton distinctions. Separate literal worksheet and key. Four native tests, 9,840 builder rows and 59,049 independent length-ten rows. Exact original pure sign-count expression and preserved rights; elementary classroom arithmetic only.",
+      "tests": 4,
+      "artifact_commit": "864107f1408dd42a621855962924227a331f47ea",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/864107f1408dd42a621855962924227a331f47ea/releases/RE-ATHOS-STURM-SIGNSKIP-001/ATHOS-SignSkip-Cards-v0.1.0.zip",
+      "sha256": "1e659b33d75dba2380b46358419c561be45a5c4b245cfe0370bddc9368d6514e",
+      "archive_bytes": 11934,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
