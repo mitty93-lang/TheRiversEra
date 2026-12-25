@@ -1,0 +1,2 @@
+# Builder qualification — 2026-12-25 UTC
+Five optimized native tests: 400 years across full Gregorian calendar cycle, 5600 independent date/week label witnesses, 400 count/800 endpoints, 71 53-week years. Exact pure excerpt AST/inventory and hashes, example and answer-free worksheet, malformed/bounds and actual CLI build/verify. Example packet SHA9656ba952f978ef2f94592d982077e6caa65907042c4fecfd13964bd555e884d. Separate independent qualification pending.
