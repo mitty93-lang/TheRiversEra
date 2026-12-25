@@ -1,0 +1,37 @@
+{
+  "capacity_factors": {
+    "publisher": "U.S. Energy Information Administration",
+    "table": "Electric Power Annual Table 4.8.B, Capacity Factors for Utility Scale Generators Primarily Using Non-Fossil Fuels",
+    "release_date": "2026-10-21",
+    "data_year": 2024,
+    "year_rows_final": true,
+    "url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_08_b.html",
+    "earlier_2024_edition_locator": "https://www.eia.gov/electricity/annual/pdf/epa.pdf#page=81",
+    "retrieved": "2026-12-25",
+    "html_bytes": 129781,
+    "html_sha256": "427ea9b33fba097f6247c3ba4d903176213a74de4174c3faac37ba8a374797c8",
+    "selected_data_sha256": "e98b15128e364ed56dca10169301c8cfc67c23b58dbccf253d9f68f08079789c",
+    "method": "Manual table transcription and independent direct HTML table parsing, exact twelve matching selected cells/associated monthly capacities. Current annual release with 2025 data includes final 2024 rows."
+  },
+  "round_trip_reference": {
+    "publisher": "U.S. Energy Information Administration",
+    "publication_date": "2021-02-12",
+    "data_year": 2019,
+    "value_percent": 82,
+    "metric": "average monthly round-trip efficiency of U.S. utility-scale battery fleet in 2019",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=46756"
+  },
+  "retail_context": {
+    "publisher": "U.S. Energy Information Administration",
+    "publication_date": "2025-05-12",
+    "data_year": 2024,
+    "monthly_kwh_per_residential_customer": 865,
+    "metric": "aggregate U.S. residential retail electricity consumption per customer per month",
+    "url": "https://www.eia.gov/TODAYinEnergy/detail.php?id=65244",
+    "use": "context only; not load profile or model input"
+  },
+  "rights": {
+    "url": "https://www.eia.gov/about/copyrights_reuse.php",
+    "status": "Selected EIA factual government public-domain data, attributed; no third-party figures, graphics or articles reproduced."
+  }
+}
