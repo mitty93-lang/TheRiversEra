@@ -9537,6 +9537,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-ATHOS-RESEARCH-02-MOMENTCARDS",
+      "parent_project_id": "RE-ATHOS-RESEARCH-02",
+      "name": "ATHOS MomentCards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-ATHOS-RESEARCH-02-MOMENTCARDS/v0.1.0",
+      "archive": "releases/RE-ATHOS-RESEARCH-02-MOMENTCARDS/ATHOS-MomentCards-Studio-v0.1.0.zip",
+      "project_page": "projects/momentcards/README.md",
+      "version_page": "releases/RE-ATHOS-RESEARCH-02-MOMENTCARDS/v0.1.0/README.md",
+      "evidence": "Invented complete two-row classroom number cards, 2\u20138 positions, exact per-position multiplication by 1, i and i\u00b2, signed sums and differences, separate literal worksheet/key. Four native tests, 6,561 builder arithmetic comparisons and 135 separate product/delta assertions. Exact isolated pure controls expression, original rights; no missing-number reconstruction, actual data validation or security process, applied use or network.",
+      "tests": 4,
+      "artifact_commit": "6458c21f72baf9a43682a04540d2d57e2d65add8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6458c21f72baf9a43682a04540d2d57e2d65add8/releases/RE-ATHOS-RESEARCH-02-MOMENTCARDS/ATHOS-MomentCards-Studio-v0.1.0.zip",
+      "sha256": "db66ba1e5b7d23a1786a0a05928470678a101fddd468b9f0697b16eb701fbe94",
+      "archive_bytes": 12624,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
