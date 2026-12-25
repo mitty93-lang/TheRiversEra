@@ -1132,3 +1132,5 @@ Public research and engineering from Adam Joseph Rivers, CEO & Founder, Synthics
 - [ShareCards Studio v0.1.0](releases/RE-FRACTION-SHARECARDS-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9450de0253c82b11739c3c16b5e95d7420a68ee4/releases/RE-FRACTION-SHARECARDS-001/ShareCards-Studio-v0.1.0.zip) · SHA-256 1236c6c8a08962ee69f9a6676a0f9ab523d0a44710976083082c218caad1a889.
 
 - [ATHOS DeltaBalance Cards v0.1.0](releases/RE-ATHOS-RESEARCH-04-DELTABALANCE/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ac3171d2c8ee1065350c7416e100524a84d49cc0/releases/RE-ATHOS-RESEARCH-04-DELTABALANCE/ATHOS-DeltaBalance-Cards-v0.1.0.zip) · SHA-256 2e6641022c5608301570d22c312092d60a8575dc694da0f7921a3635e1ae3f98.
+
+- [DecimalView Cards Studio v0.1.0](releases/RE-SURVEY-DECIMALVIEW-001/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/593d06c64f2e995be860acc00818739e565a90d2/releases/RE-SURVEY-DECIMALVIEW-001/DecimalView-Cards-Studio-v0.1.0.zip) · SHA-256 5e550fb64094e911fd6f431c5f4c51e9817ef24d61a7f2f62fe999be48fd3189.

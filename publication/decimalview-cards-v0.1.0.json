@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-SURVEY-DECIMALVIEW-001",
+  "parent_project_id": "RE-SURVEY-UNITS-001",
+  "name": "DecimalView Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-SURVEY-DECIMALVIEW-001/v0.1.0",
+  "archive": "releases/RE-SURVEY-DECIMALVIEW-001/DecimalView-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/decimalview/README.md",
+  "version_page": "releases/RE-SURVEY-DECIMALVIEW-001/v0.1.0/README.md",
+  "evidence": "Invented rational fraction pairs with 2/4/12 decimal-place ties-to-even displays, signed rounding differences, exact versus displayed numerical and literal equality, tiny values and signed zero cases; separate worksheet/key. Five native tests, 1,836 builder exact references and 984 independent high-precision rounding witnesses. Exact pure display helper and original rights; no surveying units/constants, actual data, finance, optimization or network.",
+  "tests": 5,
+  "artifact_commit": "593d06c64f2e995be860acc00818739e565a90d2",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/593d06c64f2e995be860acc00818739e565a90d2/releases/RE-SURVEY-DECIMALVIEW-001/DecimalView-Cards-Studio-v0.1.0.zip",
+  "sha256": "5e550fb64094e911fd6f431c5f4c51e9817ef24d61a7f2f62fe999be48fd3189",
+  "archive_bytes": 13187,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
