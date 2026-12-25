@@ -1,0 +1,6 @@
+# FractionBlend source provenance
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+- Canonical RE-LEARN-002 GradeLens v0.1.0 exact commit 9232b1a47b1dbcaec4aa2d667552c4c040ad0293. Canonical index declares archive SHA256 ccb7448d70f129459b8abb997dc23a712e5d62480cdd311a54f0b4113a045632; whole archive intentionally not fetched because examples contain gradebook-shaped data. Exact immutable source rights verified against original manifest SHA256 cb2b95b37e17f6d578b60b8cf8ab7aa199400fc9de664029760548281fe3fa7b.
+- Original gradelens.py SHA256 dd67efbbc494f58a31c121bf2d2b7712ec77fe53a4abadeca26ce5e58e7936bf. Only pure original arithmetic expression w*got/possible wrapped in term(w,got,possible). Caller uses toy paper fraction numerators/denominators and copy counts, no grading/student, outcome prediction, target score, optimization, actual records or original whole program.
+- Excerpt SHA256 61d9b68df7724c5fbf16bfcbceccee7bd0f7ddbd13ed1fdda80134e71ddf4ff0; selected manifest f7efc72ab40eedb8f0b40822384f1052ed3108260082b1dc425c87de77c62f1f; original MIT LICENSE and NOTICE retained exactly, canonical attribution grant included.
+- Historical original unchanged. New fictional bounded fraction-card classroom exercise.
