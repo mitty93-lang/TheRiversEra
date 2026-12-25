@@ -1,0 +1,6 @@
+# MonthStrip source provenance
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+- Canonical RE-CLIMATE-CALENDAR-001 ModelCalendarAudit v0.1.0 exact commit 0ad6f19cef330ccb2a9a2f86a4c14031e4a5b98c; canonical index declares archive SHA256 478beb2d83b917dd83bdd8c1b3ebe3e9d783ee8cdcdbd30a3246e641817c81a0; whole ZIP not downloaded because potentially contains original observation-shaped examples. Exact immutable source and rights verified against original manifest SHA256 a3cfbc58fc4a2534996f439c8d63b3646384d5fba4c513b49ed0757c3ca8ce3e.
+- Original modelcalendaraudit.py SHA256 84cc31f7a6f3e4e37c85216e558b716ea80c88dec202f865bd0a4a18d48081ec. Only COMMON literal tuple and pure sum(months[:b-1]) prefix-sum expression wrapped. The other two paper patterns are authored from simple tuple conventions (uniform30 and second group29), not a calendar application.
+- Excerpt SHA256 bfd9b942ecb0bd98fdde9d9c67702639380a5c06400d381843d6f0940036be69; selected manifest befe1439589f497f6b979eb0eea25a19d159b4bcca720a705292b524b4ee211f; original MIT LICENSE and NOTICE exactly retained; canonical attribution grant included.
+- No year/date, actual climate/data/model, timestamps, coordinate decoding, scheduling or full original program. Historical parent unchanged. New fictional numbered strip classroom exercise only.
