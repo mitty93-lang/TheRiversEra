@@ -10291,6 +10291,32 @@
         "independent": "PASS",
         "deterministic_rebuild": true
       }
+    },
+    {
+      "project_id": "RE-NUMSTAB-NEIGHBORPRODUCT-001",
+      "parent_project_id": "RE-NUMSTAB-001",
+      "name": "NeighborProduct Cards Studio",
+      "version": "0.1.0",
+      "source": "releases/RE-NUMSTAB-NEIGHBORPRODUCT-001/v0.1.0",
+      "archive": "releases/RE-NUMSTAB-NEIGHBORPRODUCT-001/NeighborProduct-Cards-Studio-v0.1.0.zip",
+      "project_page": "projects/neighborproduct/README.md",
+      "version_page": "releases/RE-NUMSTAB-NEIGHBORPRODUCT-001/v0.1.0/README.md",
+      "evidence": "Fictional signed paper-number row pairs, adjacent products and sums, sign counts, reversal and same-multiset versus same-order comparisons; separate literal worksheet and key. Four native tests, 15,625 builder row pairs and 7,380 independent comparisons. Exact original pure arithmetic expression and preserved rights; classroom arithmetic only.",
+      "tests": 4,
+      "artifact_commit": "edf3a7b3c64723d3b351745e3473399c72797c14",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/edf3a7b3c64723d3b351745e3473399c72797c14/releases/RE-NUMSTAB-NEIGHBORPRODUCT-001/NeighborProduct-Cards-Studio-v0.1.0.zip",
+      "sha256": "3a682f3920256a87650abbe481d256810df334b927cd17dddde20452eb753799",
+      "archive_bytes": 12017,
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "type": "elementary classroom mathematics",
+      "verification": {
+        "native_tests": 4,
+        "manifest_pins": 11,
+        "crc_entries": 12,
+        "independent": "PASS",
+        "deterministic_rebuild": true
+      }
     }
   ]
 }
