@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ACCESS-HEXPLACE-001",
+  "parent_project_id": "RE-ACCESS-002",
+  "name": "HexPlace Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-ACCESS-HEXPLACE-001/v0.1.0",
+  "archive": "releases/RE-ACCESS-HEXPLACE-001/HexPlace-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/hexplace/README.md",
+  "version_page": "releases/RE-ACCESS-HEXPLACE-001/v0.1.0/README.md",
+  "evidence": "Fictional two-symbol uppercase hexadecimal paper cards with place contributions, decimal value, swapped digits, reversal difference and leading zeros; separate literal worksheet and key. Four native tests, 256 independently checked cards and 512 numeric references. Exact original pure arithmetic expression and preserved rights; classroom mathematics only.",
+  "tests": 4,
+  "artifact_commit": "ae76c1db0ebbdb8b7423cc2a220c6a7745ed60aa",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ae76c1db0ebbdb8b7423cc2a220c6a7745ed60aa/releases/RE-ACCESS-HEXPLACE-001/HexPlace-Cards-Studio-v0.1.0.zip",
+  "sha256": "59901add0a8e8d0cd758e4f26d4618ded45cf571757cf72826ebb2229ddc3a94",
+  "archive_bytes": 11711,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
