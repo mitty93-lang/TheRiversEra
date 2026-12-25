@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-ATHOS-RANGE-ADJACENTMEAN-001",
+  "parent_project_id": "RE-ATHOS-RANGE-001",
+  "name": "ATHOS AdjacentMean Cards",
+  "version": "0.1.0",
+  "source": "releases/RE-ATHOS-RANGE-ADJACENTMEAN-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-RANGE-ADJACENTMEAN-001/ATHOS-AdjacentMean-Cards-v0.1.0.zip",
+  "project_page": "projects/adjacentmean/README.md",
+  "version_page": "releases/RE-ATHOS-RANGE-ADJACENTMEAN-001/v0.1.0/README.md",
+  "evidence": "Fictional signed paper-number rows, single-pass adjacent pair means, reverse order, endpoint-sum identity and source mean versus adjacent mean, singleton undefined adjacent mean; separate literal worksheet and key. Four native tests, 19,530 builder references and 9,840 independent signed row comparisons. Exact original pure arithmetic and preserved rights; classroom arithmetic only.",
+  "tests": 4,
+  "artifact_commit": "dbf9fc6f19f4db7e12047b1c050c2a5816c1ab61",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dbf9fc6f19f4db7e12047b1c050c2a5816c1ab61/releases/RE-ATHOS-RANGE-ADJACENTMEAN-001/ATHOS-AdjacentMean-Cards-v0.1.0.zip",
+  "sha256": "4d22db0a0ae3a6bdd66b1ffe69fc3c21071c03948a6d7ca8b38722482b2843c9",
+  "archive_bytes": 11891,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "elementary classroom mathematics",
+  "verification": {
+    "native_tests": 4,
+    "manifest_pins": 11,
+    "crc_entries": 12,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
