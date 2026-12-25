@@ -1,0 +1,1 @@
+Builder native tests: 4/4 new and 3/3 exact parent. Rational independent reference: 75 circles and 1,575 chords; original 2,430 defining triples. Example packet SHA256 32234e9e192bc59052d257f3300b0e49de86070f518670b889cb0907672762de. Exact parent source manifest verified. Independent release qualification pending.

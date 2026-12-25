@@ -1,0 +1,1 @@
+Hypotenuse midpoint and 2430 independently constructed rational circle triples; exact invalid CLI check.

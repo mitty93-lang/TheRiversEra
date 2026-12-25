@@ -1,0 +1,1 @@
+{"schema":"athos.circlechord.lesson.v1","title":"Circle chord classroom","points":[[5,0],[0,5],[-5,0]],"chords":[{"id":"diameter","endpoints":[[5,0],[-5,0]]},{"id":"upper","endpoints":[[3,4],[-3,4]]},{"id":"lower","endpoints":[[3,-4],[-3,-4]]},{"id":"quarter","endpoints":[[5,0],[0,5]]}]}
