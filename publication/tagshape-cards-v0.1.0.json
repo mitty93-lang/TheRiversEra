@@ -1,0 +1,26 @@
+{
+  "project_id": "RE-LANGTAG-TAGSHAPE-001",
+  "parent_project_id": "RE-LANGTAG-AUDIT-001",
+  "name": "TagShape Cards Studio",
+  "version": "0.1.0",
+  "source": "releases/RE-LANGTAG-TAGSHAPE-001/v0.1.0",
+  "archive": "releases/RE-LANGTAG-TAGSHAPE-001/TagShape-Cards-Studio-v0.1.0.zip",
+  "project_page": "projects/tagshape/README.md",
+  "version_page": "releases/RE-LANGTAG-TAGSHAPE-001/v0.1.0/README.md",
+  "evidence": "Fictional tag-shape classroom notation with lexical roles and casing, duplicate and private-prefix examples, and separate literal worksheets and keys. Five native tests, 120 builder lexical comparisons and 114 independent shape/casing witnesses. Exact isolated lexical fragments and original rights; no actual language, registry validity, translation, production metadata or network.",
+  "tests": 5,
+  "artifact_commit": "0510e2163f5e96b042bb6b177618f9bb74915505",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0510e2163f5e96b042bb6b177618f9bb74915505/releases/RE-LANGTAG-TAGSHAPE-001/TagShape-Cards-Studio-v0.1.0.zip",
+  "sha256": "92f3720e32b158a4c14a39d9ca4c71da39b6e65353a3b7278c87ddf56a9f08bf",
+  "archive_bytes": 16386,
+  "license": "LicenseRef-NULLIFY-Attribution-1.0; preserved upstream MIT",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "type": "classroom lexical notation",
+  "verification": {
+    "native_tests": 5,
+    "manifest_pins": 15,
+    "crc_entries": 16,
+    "independent": "PASS",
+    "deterministic_rebuild": true
+  }
+}
