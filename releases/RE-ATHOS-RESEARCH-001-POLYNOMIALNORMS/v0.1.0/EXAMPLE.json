@@ -1,0 +1,1 @@
+{"schema":"athos.polynomialnorms.lesson.v1","title":"Invented polynomial basis arithmetic","interval":[0,1],"polynomials":[{"id":"square","coefficients":[0,0,1]},{"id":"linear","coefficients":[1,2]},{"id":"zero","coefficients":[0]}]}
