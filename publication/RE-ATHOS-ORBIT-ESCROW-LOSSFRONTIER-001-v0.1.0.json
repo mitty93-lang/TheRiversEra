@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFRONTIER-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossFrontier",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFRONTIER-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFRONTIER-001/OrbitEscrowLossFrontier-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossfrontier/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFRONTIER-001/v0.1.0/README.md",
+  "evidence": "List every nondominated pair of quote costs with a concrete upgrade plan for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "bfe48b7b423f6f0de0e78237255efa8aca984ab0",
+  "sha256": "c856670c7f0ea7537c33cd68d0b14a81cf616a84420db740e2661fd77cecf8b3",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFRONTIER-001/OrbitEscrowLossFrontier-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 141430
+}

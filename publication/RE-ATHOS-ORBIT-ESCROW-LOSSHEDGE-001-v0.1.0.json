@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSHEDGE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossHedge",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSHEDGE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSHEDGE-001/OrbitEscrowLossHedge-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlosshedge/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSHEDGE-001/v0.1.0/README.md",
+  "evidence": "Choose a single capacity plan minimizing worst-case cost across two price quotes while meeting an exact success target for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "bfe48b7b423f6f0de0e78237255efa8aca984ab0",
+  "sha256": "24e992fe25dfb05249a17e4ae7d136cb8bd71dd0c89d418d21e95e11ba6987b0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSHEDGE-001/OrbitEscrowLossHedge-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 131297
+}

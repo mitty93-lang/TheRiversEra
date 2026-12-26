@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSRECHECK-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossRecheck",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSRECHECK-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSRECHECK-001/OrbitEscrowLossRecheck-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossrecheck/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSRECHECK-001/v0.1.0/README.md",
+  "evidence": "Decide when a second noisy report is worth its fee for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "bfe48b7b423f6f0de0e78237255efa8aca984ab0",
+  "sha256": "36c00de5d0df555f6a1388bb943c6b55219534410c578935ce6c537dca68ff2c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRECHECK-001/OrbitEscrowLossRecheck-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 254925
+}

@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSWEIGHTS-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossWeights",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSWEIGHTS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSWEIGHTS-001/OrbitEscrowLossWeights-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossweights/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSWEIGHTS-001/v0.1.0/README.md",
+  "evidence": "Find the exact quote weights that select each feasible cost tradeoff for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "bfe48b7b423f6f0de0e78237255efa8aca984ab0",
+  "sha256": "2a0145c5655d69f7d248439f5edcd082ec2888af12f3f47eac68d7dff4730316",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSWEIGHTS-001/OrbitEscrowLossWeights-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 148241
+}

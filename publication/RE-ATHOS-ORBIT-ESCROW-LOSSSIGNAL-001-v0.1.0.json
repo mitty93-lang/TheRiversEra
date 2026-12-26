@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSSIGNAL-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossSignal",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSIGNAL-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSIGNAL-001/OrbitEscrowLossSignal-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlosssignal/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSIGNAL-001/v0.1.0/README.md",
+  "evidence": "Choose reserve completion rounds when only the higher-weight quote is known and measure the value of that information.",
+  "tests": 4,
+  "artifact_commit": "bfe48b7b423f6f0de0e78237255efa8aca984ab0",
+  "sha256": "a7ff3821c7c89b9520727ed83f08e06caf76cca4950e4478b008577268364ccd",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSIGNAL-001/OrbitEscrowLossSignal-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 178228
+}

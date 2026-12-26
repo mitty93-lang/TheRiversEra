@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSACCURACY-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossAccuracy",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSACCURACY-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSACCURACY-001/OrbitEscrowLossAccuracy-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossaccuracy/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSACCURACY-001/v0.1.0/README.md",
+  "evidence": "Find the exact signal accuracies at which to switch plans for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "bfe48b7b423f6f0de0e78237255efa8aca984ab0",
+  "sha256": "fc01ab43da8c38c788c785db3db26df51e41b6fb579e5c6941cb31e348621b8d",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSACCURACY-001/OrbitEscrowLossAccuracy-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 201561
+}

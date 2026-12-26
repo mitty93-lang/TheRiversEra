@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSREGRET-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossRegret",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSREGRET-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSREGRET-001/OrbitEscrowLossRegret-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossregret/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSREGRET-001/v0.1.0/README.md",
+  "evidence": "Minimize the largest extra cost relative to each quote’s own optimal capacity plan for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "bfe48b7b423f6f0de0e78237255efa8aca984ab0",
+  "sha256": "b2086a22672cda8a7aaa5df2c2f001eab781d64d5bebe502968f87d6ce39c019",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSREGRET-001/OrbitEscrowLossRegret-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 134617
+}

@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSVALUE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossValue",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSVALUE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSVALUE-001/OrbitEscrowLossValue-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossvalue/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSVALUE-001/v0.1.0/README.md",
+  "evidence": "Measure the expected savings from waiting for the quote weight before choosing reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "bfe48b7b423f6f0de0e78237255efa8aca984ab0",
+  "sha256": "2667e46488677582f195a6437f32f45d2be5e19b4bf82d3aae39be02653abcf1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSVALUE-001/OrbitEscrowLossValue-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 165883
+}
