@@ -1,6 +1,6 @@
 # BagDocket v0.1.0
 
-Before accepting a dataset handoff, check every listed file against its SHA-256 manifest and compare the observed byte/file count with the sender’s Payload-Oxum. The report contains counts and no payload content. Reads the BagIt ZIP in place and does not extract or fetch files.
+Before accepting a dataset handoff, check every listed file against its SHA-256 manifest and compare the observed byte/file count with the sender’s Payload-Oxum. The report contains counts and no payload content. Reads the existing BagIt ZIP in place, using local read-only verification.
 
     python -I -B bagdocket.py EXAMPLE.zip
 

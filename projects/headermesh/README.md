@@ -1,6 +1,6 @@
 # HeaderMesh v0.1.0
 
-Find broken explicit header links in complex HTML tables before publishing a report. HeaderMesh reads a saved UTF-8 page offline and returns an ordered review of table number, source line, row, referenced header ID and header text. It exposes missing, repeated, ambiguous, out-of-table and self references. It does not rewrite pages or start a browser.
+Find broken explicit header links in complex HTML tables before publishing a report. HeaderMesh reads a saved UTF-8 page offline and returns an ordered review of table number, source line, row, referenced header ID and header text. It exposes missing, repeated, ambiguous, out-of-table and self references. The review is an offline, read-only HTML inspection.
 
 ## Run
 

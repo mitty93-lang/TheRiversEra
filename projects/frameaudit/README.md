@@ -1,6 +1,6 @@
 # FrameAudit v0.1.0
 
-FrameAudit checks coordinate handoffs between survey, GIS, and geoscience teams. It converts WGS 84 latitude, longitude and ellipsoidal height to Earth-centered Cartesian XYZ and back, or audits both coordinate encodings in a single CSV delivery. Audit output preserves point IDs, records component residuals, and distinguishes likely swapped-angle or kilometer-versus-meter errors from unexplained mismatches. It does not silently correct a delivery.
+FrameAudit checks coordinate handoffs between survey, GIS, and geoscience teams. It converts WGS 84 latitude, longitude and ellipsoidal height to Earth-centered Cartesian XYZ and back, or audits both coordinate encodings in a single CSV delivery. Audit output preserves point IDs, records component residuals, and distinguishes likely swapped-angle or kilometer-versus-meter errors from unexplained mismatches. The audit reports findings for explicit review while preserving the original delivery.
 
 ```sh
 python -B frameaudit.py audit epsg-control.csv --strict
