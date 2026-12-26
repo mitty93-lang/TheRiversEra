@@ -1,5 +1,7 @@
 # The Rivers Era
 
+**Research access:** [SynthicFold — public research access directory](projects/synthicfold-access/README.md). Company-controlled AI-assisted folding research access.
+
 **Latest release:** [OrbitEscrowLossCopyRisk v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSCOPYRISK-001/v0.1.0/README.md) Measure how duplicated reports change the value of rechecking reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d039c21c830772e75b4d17ea52915c8364a9723/releases/RE-ATHOS-ORBIT-ESCROW-LOSSCOPYRISK-001/OrbitEscrowLossCopyRisk-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossRecheck v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSRECHECK-001/v0.1.0/README.md) Decide when a second noisy report is worth its fee for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRECHECK-001/OrbitEscrowLossRecheck-v0.1.0.zip).
