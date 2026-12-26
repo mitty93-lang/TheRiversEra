@@ -1,20 +1,5 @@
 # The Rivers Era
 
-## SynthicFold — AI-native protein folding research access
-
-**Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**
-
-SynthicFold is our company-controlled geometric folding research programme, with free research access as its public goal. Protein structures help scientists understand how living systems work, how molecules interact and how changes in structure relate to disease. Making computational research more accessible can support education, biomedical discovery and collaboration for researchers who lack large institutional budgets.
-
-**Usage:** Researchers can follow the official research-access directory, select approved studies when the live endpoint becomes available, submit research requests, and receive reviewed results through the access layer.
-
-**Implementation:** The company retains the original computation, solver, model parameters and private research assets. A controlled study queue and reviewed-result interface provide research access without distributing the proprietary technology. The access gateway has passed 13 automated tests and a full HTTP lifecycle using a synthetic workflow fixture.
-
-**Public benefit:** Accessible research tools can help universities, students and smaller research teams participate in structural biology and medical discovery research. The programme is designed to widen access to computational research and support collaboration across the scientific community.
-
-[Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
-
-
 **Latest release:** [OrbitEscrowLossCopyRisk v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSCOPYRISK-001/v0.1.0/README.md) Measure how duplicated reports change the value of rechecking reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d039c21c830772e75b4d17ea52915c8364a9723/releases/RE-ATHOS-ORBIT-ESCROW-LOSSCOPYRISK-001/OrbitEscrowLossCopyRisk-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossRecheck v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSRECHECK-001/v0.1.0/README.md) Decide when a second noisy report is worth its fee for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfe48b7b423f6f0de0e78237255efa8aca984ab0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRECHECK-001/OrbitEscrowLossRecheck-v0.1.0.zip).
@@ -725,7 +710,7 @@ SynthicFold is our company-controlled geometric folding research programme, with
 
 **Previous release:** [BellRepeat v0.1.0](releases/RE-QUANTUM-REPEAT-001/v0.1.0/README.md) Measures how persistent classical communication errors change the benefit of repeating teleportation correction bits. Three copies reach 0.9063 average fidelity under persistence versus 0.9546 with independent errors; independently verified by path enumeration and binomial controls. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/358a32fc15a0baf4172a0962fa8b8c11d286fa0a/releases/RE-QUANTUM-REPEAT-001/BellRepeat-v0.1.0.zip).
 
-[Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json)
+[Project directory](#project-directory) · [Research roadmap](docs/research-tracks.md) · [Full release history and checksums](publication/index.json) · [SynthicFold research access](#synthicfold--ai-native-protein-folding-research-access)
 
 ![The Rivers Era: Applied research and engineering](assets/rivers-era.svg)
 
@@ -738,6 +723,20 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 - [Supporting tools and ATHOS methods](docs/research-tracks.md#supporting-research-inventory) — reusable tooling and independent mathematics retain their versions, evidence, and downloads; they are separate from programme milestones.
 
 A programme milestone must answer a stated research question and advance an existing track with a verified model, comparison against an independent baseline, or experimentally supported feasibility finding. The chronological directory below records all published work.
+
+## SynthicFold — AI-native protein folding research access
+
+**Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC**
+
+SynthicFold is our company-controlled geometric folding research programme, with free research access as its public goal. Protein structures help scientists understand how living systems work, how molecules interact and how changes in structure relate to disease. Making computational research more accessible can support education, biomedical discovery and collaboration for researchers who lack large institutional budgets.
+
+**Usage:** Researchers can follow the official research-access directory, select approved studies when the live endpoint becomes available, submit research requests, and receive reviewed results through the access layer.
+
+**Implementation:** The company retains the original computation, solver, model parameters and private research assets. A controlled study queue and reviewed-result interface provide research access without distributing the proprietary technology. The access gateway has passed 13 automated tests and a full HTTP lifecycle using a synthetic workflow fixture.
+
+**Public benefit:** Accessible research tools can help universities, students and smaller research teams participate in structural biology and medical discovery research. The programme is designed to widen access to computational research and support collaboration across the scientific community.
+
+[Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
 
