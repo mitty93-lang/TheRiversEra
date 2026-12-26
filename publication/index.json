@@ -10853,6 +10853,22 @@
       "sha256": "afc5501228327350f462cdd1f9781bb4560b95fe63699b16c95e35a9821ab82a",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d039c21c830772e75b4d17ea52915c8364a9723/releases/RE-ATHOS-ORBIT-ESCROW-LOSSCOPYRISK-001/OrbitEscrowLossCopyRisk-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossSecondOpinion",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/OrbitEscrowLossSecondOpinion-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlosssecondopinion/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/v0.1.0/README.md",
+      "evidence": "Price a second opinion with different accuracy, cost and possible copying for reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "df0bd0f9e67ae8ffdd10fd46f39f66463e23cac4",
+      "sha256": "2f129caaca4ef62d8ded001cba1de1e071404142b152bb58a290c7d8dfd7ed37",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df0bd0f9e67ae8ffdd10fd46f39f66463e23cac4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/OrbitEscrowLossSecondOpinion-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
