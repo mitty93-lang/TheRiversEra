@@ -1,6 +1,6 @@
 # BookCode Studio
 
-Fictional masked placeholder digit teaching, exact checksum replacement tuples, separate worksheet and answer-key outputs with replay. Five integrated and four original tests; 275 weighted references and 1,722 independent assignments. No actual registry, lookup or completed/catalogued identifiers.
+Synthetic masked placeholder digit teaching, exact checksum replacement tuples, separate worksheet and answer-key outputs with replay. Five integrated and four original tests; 275 weighted references and 1,722 independent assignments. No actual registry, lookup or completed/catalogued identifiers.
 
 [Complete documentation](../../releases/RE-ARCHIVE-BOOKCODE-001/v0.1.0/README.md) · [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/35d3529df0001e0ecbc0f9c1a18373a795e3ae62/releases/RE-ARCHIVE-BOOKCODE-001/BookCode-Studio-v0.1.0.zip) · [Receipt](../../publication/bookcode-studio-v0.1.0.json).
 

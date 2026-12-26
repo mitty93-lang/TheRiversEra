@@ -1,6 +1,6 @@
 # TextTable Studio
 
-Educational text-table exchange authoring under RE-ARCHIVE-CSV-001. Fictional classroom text-table authoring and verified UTF-8 CSV export, preserving literal permitted content, line endings, quotes and leading zeros. Nine integrated/original native tests, 1,000 reference cases and independent CLI verification; compatibility-prefix rejection and deterministic archive checks passed. No spreadsheet execution or real records.
+Educational text-table exchange authoring under RE-ARCHIVE-CSV-001. Synthetic classroom text-table authoring and verified UTF-8 CSV export, preserving literal permitted content, line endings, quotes and leading zeros. Nine integrated/original native tests, 1,000 reference cases and independent CLI verification; compatibility-prefix rejection and deterministic archive checks passed. No spreadsheet execution or real records.
 
 [Complete version documentation](../../releases/RE-ARCHIVE-TEXTTABLE-001/v0.1.0/README.md) · [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7ea23caaacf73c2359893d9ca8fdbe0a6c0bf311/releases/RE-ARCHIVE-TEXTTABLE-001/TextTable-Studio-v0.1.0.zip) · [Release receipt](../../publication/texttable-studio-v0.1.0.json).
 

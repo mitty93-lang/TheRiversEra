@@ -1,6 +1,6 @@
 # ATHOS CommonFactor Cards
 
-Fictional signed integer pairs ±24, elementary common divisors and greatest common divisor where defined, both-zero and one-zero cases, reduced signed pair and literal worksheet/key. Four native tests, 2,401 builder signed integer pairs and 2,401 independent multiplication-factor references. Exact original pure arithmetic expression and rights; no geometric/physical/lattice calculation, cryptography, model, operations or real data.
+Synthetic signed integer pairs ±24, elementary common divisors and greatest common divisor where defined, both-zero and one-zero cases, reduced signed pair and literal worksheet/key. Four native tests, 2,401 builder signed integer pairs and 2,401 independent multiplication-factor references. Exact original pure arithmetic expression and rights; no geometric/physical/lattice calculation, cryptography, model, operations or real data.
 
 - [Current version and quickstart](../../releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/v0.1.0/README.md)
 - [Verified ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9a717a981d8cb45549170b8b63f1d4a914215243/releases/RE-ATHOS-RESEARCH-05-COMMONFACTOR/ATHOS-CommonFactor-Cards-v0.1.0.zip)

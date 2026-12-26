@@ -1,6 +1,6 @@
 # OutlineCraft Studio
 
-Fictional classroom lesson authoring with explicit heading repair, static before/after HTML, corrected nested TOC and preserved literal title/paragraph text. Actual original OutlineProof structural audit; twelve native tests, 14 hierarchy references and independent actual nine-section HTML replay with 20 local links and nine ancestor checks. No real documents, external sites, browser/AT or WCAG conformance claim.
+Synthetic classroom lesson authoring with explicit heading repair, static before/after HTML, corrected nested TOC and preserved literal title/paragraph text. Actual original OutlineProof structural audit; twelve native tests, 14 hierarchy references and independent actual nine-section HTML replay with 20 local links and nine ancestor checks. No real documents, external sites, browser/AT or WCAG conformance claim.
 
 [Complete version documentation](../../releases/RE-A11Y-OUTLINECRAFT-001/v0.1.0/README.md) · [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c492a350ceea981a06decd831cfbe9de02c2d94/releases/RE-A11Y-OUTLINECRAFT-001/OutlineCraft-Studio-v0.1.0.zip) · [Release receipt](../../publication/outlinecraft-studio-v0.1.0.json).
 

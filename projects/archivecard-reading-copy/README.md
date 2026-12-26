@@ -2,7 +2,7 @@
 
 Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
-Fictional archive catalogue education: review exact date-only bounds and saved ISBN check digits, explicitly choose card dispositions, approve and reproduce a selected reading copy. Original ArchiveWindow and BookIDReview remain independently available. Offline, local and fictional only.
+Synthetic archive catalogue education: review exact date-only bounds and saved ISBN check digits, explicitly choose card dispositions, approve and reproduce a selected reading copy. Original ArchiveWindow and BookIDReview remain independently available. Offline, local and synthetic only.
 
 ## v0.2.0
 

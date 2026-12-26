@@ -1,6 +1,6 @@
 # PercentileCards Studio
 
-Fictional classroom signed/tied numerical lists, exact fractional rank and interpolation steps across three methods, separate literal worksheet and answer. Five integrated and six original tests, 2,520 builder method witnesses and 3,240 separate exact comparisons; no real data, selection, financial or applied optimization.
+Synthetic classroom signed/tied numerical lists, exact fractional rank and interpolation steps across three methods, separate literal worksheet and answer. Five integrated and six original tests, 2,520 builder method witnesses and 3,240 separate exact comparisons; no real data, selection, financial or applied optimization.
 
 - [Current version and quickstart](../../releases/RE-QUANT-PERCENTILECARDS-001/v0.1.0/README.md)
 - [Verified ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/285251186a96087ddf4e0d82b1115c8702d479d8/releases/RE-QUANT-PERCENTILECARDS-001/PercentileCards-Studio-v0.1.0.zip)

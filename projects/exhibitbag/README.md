@@ -1,6 +1,6 @@
 # ExhibitBag Studio
 
-Fictional archival authoring with a bounded BagIt text archive and exact trusted-source replay restoration of declared exhibits. Eight original/integrated tests, 216 independent fictional collections, separate exact Unicode restoration and altered-inventory rejection, deterministic package. No arbitrary extraction or real records.
+Synthetic archival authoring with a bounded BagIt text archive and exact trusted-source replay restoration of declared exhibits. Eight original/integrated tests, 216 independent synthetic collections, separate exact Unicode restoration and altered-inventory rejection, deterministic package. No arbitrary extraction or real records.
 
 [Complete documentation](../../releases/RE-ARCHIVE-EXHIBITBAG-001/v0.1.0/README.md) · [Immutable ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6ec5fd991bd458b6f1c23cd525d9aa7e55b718ce/releases/RE-ARCHIVE-EXHIBITBAG-001/ExhibitBag-Studio-v0.1.0.zip) · [Receipt](../../publication/exhibitbag-studio-v0.1.0.json).
 

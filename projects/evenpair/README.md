@@ -1,6 +1,6 @@
 # ATHOS EvenPair Cards
 
-Fictional signed paper-number rows, even and odd sums for ordered left/right position pairs, four parity groups, reconciled totals and zero/repeated values; separate literal worksheet and key. Four native tests, 2,401 builder row cases and 15,625 independent signed row pairs. Exact original pure parity predicate and preserved rights; classroom arithmetic only.
+Synthetic signed paper-number rows, even and odd sums for ordered left/right position pairs, four parity groups, reconciled totals and zero/repeated values; separate literal worksheet and key. Four native tests, 2,401 builder row cases and 15,625 independent signed row pairs. Exact original pure parity predicate and preserved rights; classroom arithmetic only.
 
 - [Current version and quickstart](../../releases/RE-ATHOS-RESEARCH-001-EVENPAIR/v0.1.0/README.md)
 - [Verified ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/82df543afb4e854be6ac02b593d58c4a211e00c0/releases/RE-ATHOS-RESEARCH-001-EVENPAIR/ATHOS-EvenPair-Cards-v0.1.0.zip)

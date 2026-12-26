@@ -1,6 +1,6 @@
 # FieldCards Classroom Studio
 
-Fictional fixed six-word label vocabulary, three authored fields, exact same/different/unfilled status and totals, raw preservation, case, whitespace and composed/decomposed acute accent. Separate literal worksheet/key. Four native tests, 175,616 builder combinations and 5,184 independent label pairs. Exact original pure normalization function and rights; no actual citation, registry, identity, audit, records or network.
+Synthetic fixed six-word label vocabulary, three authored fields, exact same/different/unfilled status and totals, raw preservation, case, whitespace and composed/decomposed acute accent. Separate literal worksheet/key. Four native tests, 175,616 builder combinations and 5,184 independent label pairs. Exact original pure normalization function and rights; no actual citation, registry, identity, audit, records or network.
 
 - [Current version and quickstart](../../releases/RE-CITE-FIELDCARDS-001/v0.1.0/README.md)
 - [Verified ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/693c3c97b87241ff37bd8df70bdd7eef3ce16cc2/releases/RE-CITE-FIELDCARDS-001/FieldCards-Classroom-Studio-v0.1.0.zip)

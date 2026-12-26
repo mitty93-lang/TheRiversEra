@@ -5,7 +5,7 @@
 ChartTeller turns chart data into text and a table readers can use without
 seeing the picture. Start with a CSV and units for each series. The result
 lists meaningful changes and missing data, and lets readers look up any exact
-value. It works offline and does not change the source files.
+value. The offline workflow preserves the source files.
 
 Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
@@ -16,4 +16,4 @@ documents the CLI, exact decimal analysis, markup, and how to verify the package
 
 ## Revision Review Workshop v0.2.0
 
-Compare two fictional educational chart editions, exact date/series values, missing and absent cells, metadata and unit changes. [Version guide](../../releases/RE-ACCESS-004/v0.2.0/README.md). [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e11bea607beb8895a0c516bc614fa13469a19c8d/releases/RE-ACCESS-004/ChartTeller-Revision-Review-Workshop-v0.2.0.zip) · SHA-256 3c70ae1dc250d5da4e3b8c6d42cfa723d164ec43b16d8cdffc5c5c7060958cb9.
+Compare two synthetic educational chart editions, exact date/series values, missing and absent cells, metadata and unit changes. [Version guide](../../releases/RE-ACCESS-004/v0.2.0/README.md). [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e11bea607beb8895a0c516bc614fa13469a19c8d/releases/RE-ACCESS-004/ChartTeller-Revision-Review-Workshop-v0.2.0.zip) · SHA-256 3c70ae1dc250d5da4e3b8c6d42cfa723d164ec43b16d8cdffc5c5c7060958cb9.

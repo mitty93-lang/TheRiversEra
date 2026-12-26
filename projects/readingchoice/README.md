@@ -2,7 +2,7 @@
 
 Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
-Offline two-switch fictional classroom reading and response workflow: read-only passages, editable selections, review, explicit approval, and digest-pinned draft recovery. Four native tests, 512 reachable states, 896 independent transitions, and additional real CLI save/resume/approval verified.
+Offline two-switch synthetic classroom reading and response workflow: read-only passages, editable selections, review, explicit approval, and digest-pinned draft recovery. Four native tests, 512 reachable states, 896 independent transitions, and additional real CLI save/resume/approval verified.
 
 ## Current release
 
