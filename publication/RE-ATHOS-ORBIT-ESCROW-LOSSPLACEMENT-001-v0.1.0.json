@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossPlacement",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001/OrbitEscrowLossPlacement-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossplacement/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001/v0.1.0/README.md",
+  "evidence": "Choose a source assignment under one dependency failure and a relocation limit for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "9ed90fbdb7f9a0330f27490fea1db07fede168d7",
+  "sha256": "8c2bf606b8dd63c46d3c9692d67112b2c3e8c4f3d4af4f7be9bf033a9c1b57f1",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ed90fbdb7f9a0330f27490fea1db07fede168d7/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001/OrbitEscrowLossPlacement-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 334834
+}

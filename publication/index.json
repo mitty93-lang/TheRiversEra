@@ -10917,6 +10917,47 @@
       "sha256": "0fcb17704add11666acbad5ae3f3c924e286919393014ea086f2fd391d6ba888",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a9814550e538e6d1d9e7dac90f525e467b5fb5a4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/OrbitEscrowLossDependencies-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "project_id": "RE-ARCHIVE-READINGCOPY-001",
+      "parent_project_id": "RE-ARCHIVE-DATE-001",
+      "related_project_ids": [
+        "RE-ARCHIVE-ISBN-001"
+      ],
+      "name": "ArchiveCard Reading Copy Studio",
+      "version": "0.2.1",
+      "source": "releases/RE-ARCHIVE-READINGCOPY-001/v0.2.1",
+      "archive": "releases/RE-ARCHIVE-READINGCOPY-001/ArchiveCard-Reading-Copy-Studio-v0.2.1.zip",
+      "project_page": "projects/archivecard-reading-copy/README.md",
+      "version_page": "releases/RE-ARCHIVE-READINGCOPY-001/v0.2.1/README.md",
+      "evidence": "Explicit SQLite connection closure with a regression check. Eight studio and eight native tests passed from source and the extracted archive. Optimized repackaging matched exactly.",
+      "tests": 16,
+      "artifact_commit": "9ed90fbdb7f9a0330f27490fea1db07fede168d7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ed90fbdb7f9a0330f27490fea1db07fede168d7/releases/RE-ARCHIVE-READINGCOPY-001/ArchiveCard-Reading-Copy-Studio-v0.2.1.zip",
+      "sha256": "55a1476d82c543873521182e28d285e6c83b321a0b47f1364066d1954c4dcb7e",
+      "license": "MIT and LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "prior_versions": [
+        "releases/RE-ARCHIVE-DATE-001/ArchiveWindow-v0.1.0.zip",
+        "releases/RE-ARCHIVE-ISBN-001/BookIDReview-v0.1.0.zip"
+      ],
+      "type": "additive fictional archive education product"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossPlacement",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001/OrbitEscrowLossPlacement-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossplacement/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001/v0.1.0/README.md",
+      "evidence": "Choose a source assignment under one dependency failure and a relocation limit for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "9ed90fbdb7f9a0330f27490fea1db07fede168d7",
+      "sha256": "8c2bf606b8dd63c46d3c9692d67112b2c3e8c4f3d4af4f7be9bf033a9c1b57f1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9ed90fbdb7f9a0330f27490fea1db07fede168d7/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPLACEMENT-001/OrbitEscrowLossPlacement-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
