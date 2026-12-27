@@ -11086,6 +11086,22 @@
       "sha256": "a8ae128d326020a94e13610c4d4f8f7d17a4553b9d7ca18e858e781c29307508",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/529c8135e686f3383b07eb0d9ab7628c1de88798/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOFTCAP-001/OrbitEscrowLossSoftCap-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossCapRepair",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/OrbitEscrowLossCapRepair-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlosscaprepair/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/v0.1.0/README.md",
+      "evidence": "Compare minimum changes to move limits, score goals and outage allowances for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "0119e69e96237f927beebece6da938e37f073916",
+      "sha256": "7837833b6230a6448f436512cadcac17ec6bb2229a4ebfedc4209d8c5cb17e51",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0119e69e96237f927beebece6da938e37f073916/releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/OrbitEscrowLossCapRepair-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
