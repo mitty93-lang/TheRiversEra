@@ -11054,6 +11054,22 @@
       "sha256": "6c259c01a5c99364a75242e5ea83f8b5d4acabb7e45960f6d7b52dcc26423565",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/579cbe08d844eee7c390c12988adb163b06d033a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/OrbitEscrowLossScoreTarget-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossMoveTradeoff",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001/OrbitEscrowLossMoveTradeoff-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossmovetradeoff/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001/v0.1.0/README.md",
+      "evidence": "Compare minimum moves and outage allowances for a net score target in ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "100b301454191dede576c89f8a555f98a83a9b3a",
+      "sha256": "f011e2e9675bcacdcb7570c6180d77df603ae80eba5bf1988810cbdf90457973",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/100b301454191dede576c89f8a555f98a83a9b3a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001/OrbitEscrowLossMoveTradeoff-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

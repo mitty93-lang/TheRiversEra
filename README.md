@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossScoreTarget v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/v0.1.0/README.md) Find the least per-outage allowance needed to reach a specified net score for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/579cbe08d844eee7c390c12988adb163b06d033a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/OrbitEscrowLossScoreTarget-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossMoveTradeoff v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001/v0.1.0/README.md) Compare minimum moves and outage allowances for a net score target in ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/100b301454191dede576c89f8a555f98a83a9b3a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001/OrbitEscrowLossMoveTradeoff-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossScoreTarget v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/v0.1.0/README.md) Find the least per-outage allowance needed to reach a specified net score for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/579cbe08d844eee7c390c12988adb163b06d033a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/OrbitEscrowLossScoreTarget-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossAllowanceMap v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/v0.1.0/README.md) Find every exact per-outage allowance where the preferred order changes for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/93dca5520c6bc2896e0d90782b4b3e7c2f9719fc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/OrbitEscrowLossAllowanceMap-v0.1.0.zip).
 
@@ -71,6 +73,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossMoveTradeoff](projects/orbitescrowlossmovetradeoff/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossScoreTarget](projects/orbitescrowlossscoretarget/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/v0.1.0/README.md)
 
@@ -145,3 +149,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossAllowanceMap v0.1.0**. Find every exact per-outage allowance where the preferred order changes for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/93dca5520c6bc2896e0d90782b4b3e7c2f9719fc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/93dca5520c6bc2896e0d90782b4b3e7c2f9719fc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/OrbitEscrowLossAllowanceMap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001-v0.1.0.json).
 
 - **OrbitEscrowLossScoreTarget v0.1.0**. Find the least per-outage allowance needed to reach a specified net score for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/579cbe08d844eee7c390c12988adb163b06d033a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/579cbe08d844eee7c390c12988adb163b06d033a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/OrbitEscrowLossScoreTarget-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001-v0.1.0.json).
+
+- **OrbitEscrowLossMoveTradeoff v0.1.0**. Compare minimum moves and outage allowances for a net score target in ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/100b301454191dede576c89f8a555f98a83a9b3a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/100b301454191dede576c89f8a555f98a83a9b3a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001/OrbitEscrowLossMoveTradeoff-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSMOVETRADEOFF-001-v0.1.0.json).
