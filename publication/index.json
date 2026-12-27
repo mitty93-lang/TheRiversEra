@@ -10974,6 +10974,22 @@
       "sha256": "3dbc1f86dfa3935345b5a44f53979990abc8eee209c8c1ef969b0b358317d52d",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c34fea37ac5d61745978f4ec86a0f4aac2417659/releases/RE-ATHOS-ORBIT-ESCROW-LOSSMIGRATION-001/OrbitEscrowLossMigration-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossJointFailure",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/OrbitEscrowLossJointFailure-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossjointfailure/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/v0.1.0/README.md",
+      "evidence": "Choose a minimum-risk assignment under user-defined simultaneous dependency outages and movement costs for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "2dab4f048109892f0f5513c89c138b19faebe3f2",
+      "sha256": "04668d19d2359638fac9f4e606ceb0117267f0676e5971247b139ac95f35dce7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2dab4f048109892f0f5513c89c138b19faebe3f2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/OrbitEscrowLossJointFailure-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
