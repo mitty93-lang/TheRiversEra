@@ -11006,6 +11006,22 @@
       "sha256": "e15cd49588fa3cc08be5193ce92dce26b0c8f54675534ad8ac5be1a64fcf32ef",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3bb892aec9a9e8211bd7112e4ff8a62e80109b71/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/OrbitEscrowLossRiskMix-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossEventGuard",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/OrbitEscrowLossEventGuard-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlosseventguard/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/v0.1.0/README.md",
+      "evidence": "Limit the decline in net saving relative to the current assignment separately for each outage in ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "601541e0bf7fff060bf8e68ab9c3cec6e882904f",
+      "sha256": "cb7b11ef248abebe471cb084aebd64ac3248001fba9122601d7715fbee1b053d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/601541e0bf7fff060bf8e68ab9c3cec6e882904f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/OrbitEscrowLossEventGuard-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
