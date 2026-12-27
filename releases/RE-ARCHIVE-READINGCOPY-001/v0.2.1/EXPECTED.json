@@ -1,0 +1,91 @@
+{
+  "cards": [
+    {
+      "date_bounds": {
+        "guaranteed": [
+          "2024-02-29",
+          "2024-03-01"
+        ],
+        "possible": [
+          "2024-02-01",
+          "2024-03-31"
+        ],
+        "precision": [
+          "month",
+          "month"
+        ]
+      },
+      "duplicate_card_ids": [
+        "fictional-card-a",
+        "fictional-card-b"
+      ],
+      "id": "fictional-card-a",
+      "isbn_status": "checksum-valid",
+      "issues": [],
+      "title": "Invented story card A",
+      "window_overlap": "guaranteed-overlap"
+    },
+    {
+      "date_bounds": {
+        "guaranteed": null,
+        "possible": [
+          "2024-02-01",
+          "2024-02-29"
+        ],
+        "precision": [
+          "month"
+        ]
+      },
+      "duplicate_card_ids": [
+        "fictional-card-a",
+        "fictional-card-b"
+      ],
+      "id": "fictional-card-b",
+      "isbn_status": "checksum-valid",
+      "issues": [],
+      "title": "Invented duplicate card B",
+      "window_overlap": "possible-overlap"
+    },
+    {
+      "date_bounds": null,
+      "duplicate_card_ids": [],
+      "id": "fictional-card-c",
+      "isbn_status": "checksum",
+      "issues": [
+        "invalid-date",
+        "isbn-checksum"
+      ],
+      "title": "Invented malformed card C",
+      "window_overlap": "invalid-date"
+    },
+    {
+      "date_bounds": {
+        "guaranteed": null,
+        "possible": [
+          "2022-01-01",
+          "2022-12-31"
+        ],
+        "precision": [
+          "year"
+        ]
+      },
+      "duplicate_card_ids": [],
+      "id": "fictional-card-d",
+      "isbn_status": "checksum-valid",
+      "issues": [
+        "outside-window"
+      ],
+      "title": "Invented outside card D",
+      "window_overlap": "outside"
+    }
+  ],
+  "collection": "fictional-library",
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "review_sha256": "f11808323d0143c97d493a3a867a5bdcaef256b12567ecd8b7dffde7b07401ed",
+  "schema": "archivecard.review.v1",
+  "source_sha256": "c6fbd4626ee35b3140c3a5ad96b397e64e2e681d52155fe2db3693dd8259a092",
+  "window": [
+    "2024-02-29",
+    "2024-03-02"
+  ]
+}
