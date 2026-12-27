@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossSecondOpinion v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/v0.1.0/README.md) Price a second opinion with different accuracy, cost and possible copying for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df0bd0f9e67ae8ffdd10fd46f39f66463e23cac4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/OrbitEscrowLossSecondOpinion-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossSourceMenu v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0/README.md) Choose an affordable follow-up after seeing the first result for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/OrbitEscrowLossSourceMenu-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossSecondOpinion v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/v0.1.0/README.md) Price a second opinion with different accuracy, cost and possible copying for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df0bd0f9e67ae8ffdd10fd46f39f66463e23cac4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/OrbitEscrowLossSecondOpinion-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossCopyRisk v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSCOPYRISK-001/v0.1.0/README.md) Measure how duplicated reports change the value of rechecking reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d039c21c830772e75b4d17ea52915c8364a9723/releases/RE-ATHOS-ORBIT-ESCROW-LOSSCOPYRISK-001/OrbitEscrowLossCopyRisk-v0.1.0.zip).
 
@@ -52,6 +54,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 
 ## Project directory
 
+- [ATHOS supporting tool · OrbitEscrowLossSourceMenu](projects/orbitescrowlosssourcemenu/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0/README.md)
+
 - [ATHOS supporting tool · OrbitEscrowLossSecondOpinion](projects/orbitescrowlosssecondopinion/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/v0.1.0/README.md)
 
 [Complete browsable project directory](PROJECT-DIRECTORY-2026-12-26.md) · [Current release index](publication/index.json) · [Research tracks](docs/research-tracks.md)
@@ -82,3 +86,5 @@ In the idealized rotating-Earth model, an equatorial tether needs a top cross-se
 Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https://synthicsoftlabs.com/) · [Company GitHub](https://github.com/SynthicsoftLabs) · [LinkedIn](https://www.linkedin.com/in/adamriverssynthicceo/)
 
 - **OrbitEscrowLossSecondOpinion v0.1.0**. Price a second opinion with different accuracy, cost and possible copying for reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/df0bd0f9e67ae8ffdd10fd46f39f66463e23cac4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df0bd0f9e67ae8ffdd10fd46f39f66463e23cac4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/OrbitEscrowLossSecondOpinion-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001-v0.1.0.json).
+
+- **OrbitEscrowLossSourceMenu v0.1.0**. Choose an affordable follow-up after seeing the first result for reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/OrbitEscrowLossSourceMenu-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001-v0.1.0.json).

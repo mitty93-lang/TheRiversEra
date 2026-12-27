@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossSourceMenu",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/OrbitEscrowLossSourceMenu-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlosssourcemenu/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0/README.md",
+  "evidence": "Choose an affordable follow-up after seeing the first result for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "dd6e6a0a39bf78471e3d04273e703dec3a66bdef",
+  "sha256": "3829c5e897c2aaa69bd952a5f5f09073764affc2c504e718b7dfd0c55a854474",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/OrbitEscrowLossSourceMenu-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 290835
+}
