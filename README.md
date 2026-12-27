@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossSourceMenu v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0/README.md) Choose an affordable follow-up after seeing the first result for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/OrbitEscrowLossSourceMenu-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossOutage v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/v0.1.0/README.md) Measure the guaranteed expected saving after follow-up source outages for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2cf19b95de1b330ca6f46d8679af9e1499b59873/releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/OrbitEscrowLossOutage-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossSourceMenu v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0/README.md) Choose an affordable follow-up after seeing the first result for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/OrbitEscrowLossSourceMenu-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossSecondOpinion v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/v0.1.0/README.md) Price a second opinion with different accuracy, cost and possible copying for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df0bd0f9e67ae8ffdd10fd46f39f66463e23cac4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/OrbitEscrowLossSecondOpinion-v0.1.0.zip).
 
@@ -54,6 +56,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 
 ## Project directory
 
+- [ATHOS supporting tool · OrbitEscrowLossOutage](projects/orbitescrowlossoutage/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/v0.1.0/README.md)
+
 - [ATHOS supporting tool · OrbitEscrowLossSourceMenu](projects/orbitescrowlosssourcemenu/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossSecondOpinion](projects/orbitescrowlosssecondopinion/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/v0.1.0/README.md)
@@ -88,3 +92,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossSecondOpinion v0.1.0**. Price a second opinion with different accuracy, cost and possible copying for reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/df0bd0f9e67ae8ffdd10fd46f39f66463e23cac4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/df0bd0f9e67ae8ffdd10fd46f39f66463e23cac4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001/OrbitEscrowLossSecondOpinion-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSSECONDOPINION-001-v0.1.0.json).
 
 - **OrbitEscrowLossSourceMenu v0.1.0**. Choose an affordable follow-up after seeing the first result for reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/OrbitEscrowLossSourceMenu-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001-v0.1.0.json).
+
+- **OrbitEscrowLossOutage v0.1.0**. Measure the guaranteed expected saving after follow-up source outages for reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/2cf19b95de1b330ca6f46d8679af9e1499b59873/releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2cf19b95de1b330ca6f46d8679af9e1499b59873/releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/OrbitEscrowLossOutage-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001-v0.1.0.json).

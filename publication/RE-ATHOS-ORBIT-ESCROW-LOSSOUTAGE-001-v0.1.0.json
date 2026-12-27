@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossOutage",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/OrbitEscrowLossOutage-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossoutage/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/v0.1.0/README.md",
+  "evidence": "Measure the guaranteed expected saving after follow-up source outages for reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "2cf19b95de1b330ca6f46d8679af9e1499b59873",
+  "sha256": "b0c19cad75b544e2d53c7385aebc4cf89ef641854ee1e67d3ae44e8b56325030",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2cf19b95de1b330ca6f46d8679af9e1499b59873/releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/OrbitEscrowLossOutage-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 285159
+}
