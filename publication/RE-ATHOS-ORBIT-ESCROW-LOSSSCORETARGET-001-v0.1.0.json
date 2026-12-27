@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossScoreTarget",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/OrbitEscrowLossScoreTarget-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossscoretarget/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/v0.1.0/README.md",
+  "evidence": "Find the least per-outage allowance needed to reach a specified net score for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "579cbe08d844eee7c390c12988adb163b06d033a",
+  "sha256": "6c259c01a5c99364a75242e5ea83f8b5d4acabb7e45960f6d7b52dcc26423565",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/579cbe08d844eee7c390c12988adb163b06d033a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSCORETARGET-001/OrbitEscrowLossScoreTarget-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 557821
+}
