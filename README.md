@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossEventGuard v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/v0.1.0/README.md) Limit the decline in net saving relative to the current assignment separately for each outage in ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/601541e0bf7fff060bf8e68ab9c3cec6e882904f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/OrbitEscrowLossEventGuard-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossAllowanceMap v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/v0.1.0/README.md) Find every exact per-outage allowance where the preferred order changes for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/93dca5520c6bc2896e0d90782b4b3e7c2f9719fc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/OrbitEscrowLossAllowanceMap-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossEventGuard v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/v0.1.0/README.md) Limit the decline in net saving relative to the current assignment separately for each outage in ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/601541e0bf7fff060bf8e68ab9c3cec6e882904f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/OrbitEscrowLossEventGuard-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossRiskMix v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/v0.1.0/README.md) Balance weighted average savings and worst-case savings under simultaneous outages for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3bb892aec9a9e8211bd7112e4ff8a62e80109b71/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/OrbitEscrowLossRiskMix-v0.1.0.zip).
 
@@ -67,6 +69,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossAllowanceMap](projects/orbitescrowlossallowancemap/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossEventGuard](projects/orbitescrowlosseventguard/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/v0.1.0/README.md)
 
@@ -133,3 +137,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossRiskMix v0.1.0**. Balance weighted average savings and worst-case savings under simultaneous outages for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/3bb892aec9a9e8211bd7112e4ff8a62e80109b71/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3bb892aec9a9e8211bd7112e4ff8a62e80109b71/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/OrbitEscrowLossRiskMix-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001-v0.1.0.json).
 
 - **OrbitEscrowLossEventGuard v0.1.0**. Limit the decline in net saving relative to the current assignment separately for each outage in ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/601541e0bf7fff060bf8e68ab9c3cec6e882904f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/601541e0bf7fff060bf8e68ab9c3cec6e882904f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001/OrbitEscrowLossEventGuard-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSEVENTGUARD-001-v0.1.0.json).
+
+- **OrbitEscrowLossAllowanceMap v0.1.0**. Find every exact per-outage allowance where the preferred order changes for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/93dca5520c6bc2896e0d90782b4b3e7c2f9719fc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/93dca5520c6bc2896e0d90782b4b3e7c2f9719fc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/OrbitEscrowLossAllowanceMap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001-v0.1.0.json).

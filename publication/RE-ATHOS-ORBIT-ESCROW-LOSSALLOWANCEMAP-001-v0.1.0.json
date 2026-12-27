@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossAllowanceMap",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/OrbitEscrowLossAllowanceMap-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossallowancemap/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/v0.1.0/README.md",
+  "evidence": "Find every exact per-outage allowance where the preferred order changes for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "93dca5520c6bc2896e0d90782b4b3e7c2f9719fc",
+  "sha256": "f1fccf65b8f48f21e5ffe26c0232bf39e1e4b08579f839f2b37a3d80464a5c31",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/93dca5520c6bc2896e0d90782b4b3e7c2f9719fc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSALLOWANCEMAP-001/OrbitEscrowLossAllowanceMap-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 602296
+}
