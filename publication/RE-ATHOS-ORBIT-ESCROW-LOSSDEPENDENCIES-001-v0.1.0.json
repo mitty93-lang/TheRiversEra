@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossDependencies",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/OrbitEscrowLossDependencies-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossdependencies/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/v0.1.0/README.md",
+  "evidence": "Calculate the effect of shared dependency failures on ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "a9814550e538e6d1d9e7dac90f525e467b5fb5a4",
+  "sha256": "0fcb17704add11666acbad5ae3f3c924e286919393014ea086f2fd391d6ba888",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a9814550e538e6d1d9e7dac90f525e467b5fb5a4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/OrbitEscrowLossDependencies-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 318321
+}

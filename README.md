@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossOutage v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/v0.1.0/README.md) Measure the guaranteed expected saving after follow-up source outages for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2cf19b95de1b330ca6f46d8679af9e1499b59873/releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/OrbitEscrowLossOutage-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossDependencies v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/v0.1.0/README.md) Calculate the effect of shared dependency failures on ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a9814550e538e6d1d9e7dac90f525e467b5fb5a4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/OrbitEscrowLossDependencies-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossOutage v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/v0.1.0/README.md) Measure the guaranteed expected saving after follow-up source outages for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2cf19b95de1b330ca6f46d8679af9e1499b59873/releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/OrbitEscrowLossOutage-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossSourceMenu v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0/README.md) Choose an affordable follow-up after seeing the first result for reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/OrbitEscrowLossSourceMenu-v0.1.0.zip).
 
@@ -56,6 +58,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 
 ## Project directory
 
+- [ATHOS supporting tool · OrbitEscrowLossDependencies](projects/orbitescrowlossdependencies/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/v0.1.0/README.md)
+
 - [ATHOS supporting tool · OrbitEscrowLossOutage](projects/orbitescrowlossoutage/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossSourceMenu](projects/orbitescrowlosssourcemenu/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0/README.md)
@@ -94,3 +98,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossSourceMenu v0.1.0**. Choose an affordable follow-up after seeing the first result for reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/dd6e6a0a39bf78471e3d04273e703dec3a66bdef/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001/OrbitEscrowLossSourceMenu-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSSOURCEMENU-001-v0.1.0.json).
 
 - **OrbitEscrowLossOutage v0.1.0**. Measure the guaranteed expected saving after follow-up source outages for reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/2cf19b95de1b330ca6f46d8679af9e1499b59873/releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2cf19b95de1b330ca6f46d8679af9e1499b59873/releases/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001/OrbitEscrowLossOutage-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSOUTAGE-001-v0.1.0.json).
+
+- **OrbitEscrowLossDependencies v0.1.0**. Calculate the effect of shared dependency failures on ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/a9814550e538e6d1d9e7dac90f525e467b5fb5a4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a9814550e538e6d1d9e7dac90f525e467b5fb5a4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001/OrbitEscrowLossDependencies-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSDEPENDENCIES-001-v0.1.0.json).
