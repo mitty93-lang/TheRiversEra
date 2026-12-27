@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossJointFailure v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/v0.1.0/README.md) Choose a minimum-risk assignment under user-defined simultaneous dependency outages and movement costs for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2dab4f048109892f0f5513c89c138b19faebe3f2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/OrbitEscrowLossJointFailure-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossRiskMix v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/v0.1.0/README.md) Balance weighted average savings and worst-case savings under simultaneous outages for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3bb892aec9a9e8211bd7112e4ff8a62e80109b71/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/OrbitEscrowLossRiskMix-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossJointFailure v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/v0.1.0/README.md) Choose a minimum-risk assignment under user-defined simultaneous dependency outages and movement costs for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2dab4f048109892f0f5513c89c138b19faebe3f2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/OrbitEscrowLossJointFailure-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossMigration v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSMIGRATION-001/v0.1.0/README.md) Optimize net saving with restricted source moves and destination-specific costs for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c34fea37ac5d61745978f4ec86a0f4aac2417659/releases/RE-ATHOS-ORBIT-ESCROW-LOSSMIGRATION-001/OrbitEscrowLossMigration-v0.1.0.zip).
 
@@ -63,6 +65,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossRiskMix](projects/orbitescrowlossriskmix/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossJointFailure](projects/orbitescrowlossjointfailure/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/v0.1.0/README.md)
 
@@ -121,3 +125,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossMigration v0.1.0**. Optimize net saving with restricted source moves and destination-specific costs for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/c34fea37ac5d61745978f4ec86a0f4aac2417659/releases/RE-ATHOS-ORBIT-ESCROW-LOSSMIGRATION-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c34fea37ac5d61745978f4ec86a0f4aac2417659/releases/RE-ATHOS-ORBIT-ESCROW-LOSSMIGRATION-001/OrbitEscrowLossMigration-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSMIGRATION-001-v0.1.0.json).
 
 - **OrbitEscrowLossJointFailure v0.1.0**. Choose a minimum-risk assignment under user-defined simultaneous dependency outages and movement costs for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/2dab4f048109892f0f5513c89c138b19faebe3f2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2dab4f048109892f0f5513c89c138b19faebe3f2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001/OrbitEscrowLossJointFailure-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSJOINTFAILURE-001-v0.1.0.json).
+
+- **OrbitEscrowLossRiskMix v0.1.0**. Balance weighted average savings and worst-case savings under simultaneous outages for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/3bb892aec9a9e8211bd7112e4ff8a62e80109b71/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3bb892aec9a9e8211bd7112e4ff8a62e80109b71/releases/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001/OrbitEscrowLossRiskMix-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSRISKMIX-001-v0.1.0.json).
