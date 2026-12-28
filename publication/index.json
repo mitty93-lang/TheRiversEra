@@ -11262,6 +11262,22 @@
       "sha256": "715a4fc7ae4f935b084ed6fe0a80092ecab18b38a6f54918f522c0064f3cdfa8",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/87edf4733abb15b17c0b9e3ed5eed1128dd2221c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKWIDTH-001/OrbitEscrowLossForkWidth-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTART-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkStart",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTART-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTART-001/OrbitEscrowLossForkStart-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkstart/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTART-001/v0.1.0/README.md",
+      "evidence": "Start before learning the required choice count while preserving optimal guarantees for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "cf4def1d4c83d38bddc933ed2247de8121ae4e36",
+      "sha256": "2ad5bfe799e3202a448c20a21ab59bca80681a6731be089d9bc0c61b35e552f1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cf4def1d4c83d38bddc933ed2247de8121ae4e36/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTART-001/OrbitEscrowLossForkStart-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
