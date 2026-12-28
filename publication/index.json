@@ -11374,6 +11374,22 @@
       "sha256": "b4797d0247ade9a10b34d776fab257ae7a5002b008817d9f6e9ec81b2718835e",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/602c0250c8bc61ff3ed522c3274b061e94a9e841/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWITCH-001/OrbitEscrowLossForkSwitch-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKHEDGE-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkHedge",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKHEDGE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKHEDGE-001/OrbitEscrowLossForkHedge-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkhedge/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKHEDGE-001/v0.1.0/README.md",
+      "evidence": "Prepare one opening shortlist before the change limit is known for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "03f4ce4a7c2e17a9a87e38e4b8f092cfa43d4c96",
+      "sha256": "0e3f558aa39a40cd26c4a02f696d5243f74f130409a20f6180c31fd750b53766",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/03f4ce4a7c2e17a9a87e38e4b8f092cfa43d4c96/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKHEDGE-001/OrbitEscrowLossForkHedge-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
