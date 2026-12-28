@@ -11278,6 +11278,22 @@
       "sha256": "2ad5bfe799e3202a448c20a21ab59bca80681a6731be089d9bc0c61b35e552f1",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/cf4def1d4c83d38bddc933ed2247de8121ae4e36/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTART-001/OrbitEscrowLossForkStart-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKRANGE-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkRange",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRANGE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRANGE-001/OrbitEscrowLossForkRange-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkrange/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRANGE-001/v0.1.0/README.md",
+      "evidence": "Plan shared steps when only a range of choice counts is known for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "38b56e2037a4d16a973bb2f89884b300afa751f7",
+      "sha256": "20da55d23b628bda4c0cc333d173c50d0495818eccd8e8fdc64e8755618e9b9b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/38b56e2037a4d16a973bb2f89884b300afa751f7/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRANGE-001/OrbitEscrowLossForkRange-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
