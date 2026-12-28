@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXCHOICE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossPrefixChoice",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXCHOICE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXCHOICE-001/OrbitEscrowLossPrefixChoice-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossprefixchoice/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXCHOICE-001/v0.1.0/README.md",
+  "evidence": "Find the longest initial order common to two feasible plans for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "335cacfe6c2e359eef0632f39f999592e9bff216",
+  "sha256": "559e44370aba32c4815211c4a309032b9cbe478797e89b91bb235dc58626c6b0",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/335cacfe6c2e359eef0632f39f999592e9bff216/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXCHOICE-001/OrbitEscrowLossPrefixChoice-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 310437
+}
