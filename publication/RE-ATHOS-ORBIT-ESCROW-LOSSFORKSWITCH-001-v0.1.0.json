@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWITCH-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkSwitch",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWITCH-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWITCH-001/OrbitEscrowLossForkSwitch-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkswitch/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWITCH-001/v0.1.0/README.md",
+  "evidence": "Plan repeated rounds with a bounded number of changes to the unavailable first source for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "602c0250c8bc61ff3ed522c3274b061e94a9e841",
+  "sha256": "b4797d0247ade9a10b34d776fab257ae7a5002b008817d9f6e9ec81b2718835e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/602c0250c8bc61ff3ed522c3274b061e94a9e841/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWITCH-001/OrbitEscrowLossForkSwitch-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 741888
+}
