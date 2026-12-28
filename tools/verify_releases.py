@@ -71,6 +71,46 @@ def path(base,loc):
     return p
 EPUB_STUDIO=("RE-ARCHIVE-EPUB-001","0.2.0",
              "89b37c4dcb34357c84d7159338073db833cf0955c48dce9f80410bf8ecfe7765")
+def verify_package(r):
+    key=(r["project_id"],r["version"])
+    src=path(ROOT,r["source"]);pkg=path(ROOT,r["archive"])
+    sums=(src/"SHA256SUMS").read_bytes()
+    archive_hash=sha(pkg.read_bytes())
+    if archive_hash!=r["sha256"]:raise ValueError(f"archive digest: {key}")
+    expected={"SHA256SUMS":sums}
+    for line in sums.decode("ascii").splitlines():
+        h,n=line.split("  ",1)
+        member=path(src,n)
+        if (not re.fullmatch(r"[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*", n)
+            or any(x in {".",".."} for x in n.split("/")) or not member.is_relative_to(src)
+            or n in expected or sha(member.read_bytes())!=h):
+            raise ValueError(f"invalid source member: {key} {n}")
+        expected[n]=member.read_bytes()
+    with ZipFile(pkg) as z:
+        if sorted(z.namelist())!=sorted(expected) or any(z.read(n)!=b for n,b in expected.items()):
+            raise ValueError(f"ZIP members differ from source: {key}")
+    with tempfile.TemporaryDirectory() as d:
+        checkout=Path(d)
+        for n,b in expected.items():
+            target=checkout/n;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b)
+        timeout=test_timeout(*key,archive_hash)
+        print(f"Checking packaged tests: {key[0]} {key[1]} (timeout {timeout} seconds)",flush=True)
+        exe=test_python(*key,archive_hash)
+        env={**os.environ,"PYTHONDONTWRITEBYTECODE":"1"}
+        if (*key,archive_hash)==EPUB_STUDIO:
+            # Both documented entry points. The studio integration script
+            # executes assertions directly and has no unittest.TestCase.
+            import time
+            deadline=time.monotonic()+timeout
+            subprocess.run([exe,"-B","test_studio.py"],cwd=checkout,check=True,timeout=timeout,env=env)
+            subprocess.run([exe,"-B","-m","unittest","-v"],cwd=checkout/"legacy",
+                           check=True,timeout=max(0,deadline-time.monotonic()),env=env)
+        else:
+            subprocess.run([exe,"-m","unittest","-q"],cwd=checkout,check=True,timeout=timeout,env=env)
+    path(ROOT,r["project_page"])
+    path(ROOT,r["version_page"])
+
+
 def verify():
     p=json.loads((ROOT/"publication/index.json").read_text(encoding="utf-8"))
     if p["schema"]!="rivers-era.release-index.v1":raise ValueError("wrong schema")
@@ -79,42 +119,12 @@ def verify():
         key=(r["project_id"],r["version"])
         if key in seen:raise ValueError(f"duplicate version: {key}")
         seen.add(key)
-        src=path(ROOT,r["source"]);pkg=path(ROOT,r["archive"])
-        sums=(src/"SHA256SUMS").read_bytes()
-        archive_hash=sha(pkg.read_bytes())
-        if archive_hash!=r["sha256"]:raise ValueError(f"archive digest: {key}")
-        expected={"SHA256SUMS":sums}
-        for line in sums.decode("ascii").splitlines():
-            h,n=line.split("  ",1)
-            member=path(src,n)
-            if (not re.fullmatch(r"[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*", n)
-                or any(x in {".",".."} for x in n.split("/")) or not member.is_relative_to(src)
-                or n in expected or sha(member.read_bytes())!=h):
-                raise ValueError(f"invalid source member: {key} {n}")
-            expected[n]=member.read_bytes()
-        with ZipFile(pkg) as z:
-            if sorted(z.namelist())!=sorted(expected) or any(z.read(n)!=b for n,b in expected.items()):
-                raise ValueError(f"ZIP members differ from source: {key}")
-        with tempfile.TemporaryDirectory() as d:
-            checkout=Path(d)
-            for n,b in expected.items():
-                target=checkout/n;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b)
-            timeout=test_timeout(*key,archive_hash)
-            print(f"Checking packaged tests: {key[0]} {key[1]} (timeout {timeout} seconds)",flush=True)
-            exe=test_python(*key,archive_hash)
-            env={**os.environ,"PYTHONDONTWRITEBYTECODE":"1"}
-            if (*key,archive_hash)==EPUB_STUDIO:
-                # Both documented entry points. The studio integration script
-                # executes assertions directly and has no unittest.TestCase.
-                import time
-                deadline=time.monotonic()+timeout
-                subprocess.run([exe,"-B","test_studio.py"],cwd=checkout,check=True,timeout=timeout,env=env)
-                subprocess.run([exe,"-B","-m","unittest","-v"],cwd=checkout/"legacy",
-                               check=True,timeout=max(0,deadline-time.monotonic()),env=env)
-            else:
-                subprocess.run([exe,"-m","unittest","-q"],cwd=checkout,check=True,timeout=timeout,env=env)
-        path(ROOT,r["project_page"])
-        path(ROOT,r["version_page"])
+    # Each suite has its own temporary checkout. Consume every result so
+    # exceptions in either worker still fail the release gate.
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        for _ in pool.map(verify_package,p["releases"]):
+            pass
     for f in [ROOT/"README.md",ROOT/"llms.txt",ROOT/"CONTRIBUTING.md",*ROOT.glob("docs/*.md"),*ROOT.glob("projects/*/README.md"),*ROOT.glob("releases/*/*/README.md")]:
         for m in re.findall(r"\]\(([^\)]+)\)",f.read_text(encoding="utf-8")):
             u=urlsplit(m)
