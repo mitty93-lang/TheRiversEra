@@ -11246,6 +11246,22 @@
       "sha256": "f63ee63b9834acf63161ba7f351d6c7157672ec1359d1040b53db8a1f9ed0d58",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6b64b95fb0e75eb1d0e3e3a7472bb2db414a036b/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKGUARANTEE-001/OrbitEscrowLossForkGuarantee-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKWIDTH-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkWidth",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKWIDTH-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKWIDTH-001/OrbitEscrowLossForkWidth-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkwidth/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKWIDTH-001/v0.1.0/README.md",
+      "evidence": "Compare decision deadlines across required numbers of shared next actions for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "87edf4733abb15b17c0b9e3ed5eed1128dd2221c",
+      "sha256": "715a4fc7ae4f935b084ed6fe0a80092ecab18b38a6f54918f522c0064f3cdfa8",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/87edf4733abb15b17c0b9e3ed5eed1128dd2221c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKWIDTH-001/OrbitEscrowLossForkWidth-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
