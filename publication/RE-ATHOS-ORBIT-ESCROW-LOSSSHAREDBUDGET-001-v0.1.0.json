@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossSharedBudget",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001/OrbitEscrowLossSharedBudget-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlosssharedbudget/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001/v0.1.0/README.md",
+  "evidence": "Find minimal shared budgets across both models for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "aed44e72a3eeb053ddeae7260cbf37c64de1c110",
+  "sha256": "f982dcc41dd1a861fa613fe9ee14564627125a5a018e28f4864796c2c2d4fe15",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aed44e72a3eeb053ddeae7260cbf37c64de1c110/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001/OrbitEscrowLossSharedBudget-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 812825
+}

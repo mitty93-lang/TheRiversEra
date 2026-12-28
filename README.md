@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossCapRepair v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/v0.1.0/README.md) Compare minimum changes to move limits, score goals and outage allowances for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0119e69e96237f927beebece6da938e37f073916/releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/OrbitEscrowLossCapRepair-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossSharedBudget v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001/v0.1.0/README.md) Find minimal shared budgets across both models for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aed44e72a3eeb053ddeae7260cbf37c64de1c110/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001/OrbitEscrowLossSharedBudget-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossCapRepair v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/v0.1.0/README.md) Compare minimum changes to move limits, score goals and outage allowances for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0119e69e96237f927beebece6da938e37f073916/releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/OrbitEscrowLossCapRepair-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossSoftCap v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOFTCAP-001/v0.1.0/README.md) Find the smallest penalty per excess move that preserves each feasible move cap for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/529c8135e686f3383b07eb0d9ab7628c1de88798/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOFTCAP-001/OrbitEscrowLossSoftCap-v0.1.0.zip).
 
@@ -77,6 +79,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossSharedBudget](projects/orbitescrowlosssharedbudget/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossCapRepair](projects/orbitescrowlosscaprepair/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/v0.1.0/README.md)
 
@@ -163,3 +167,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossSoftCap v0.1.0**. Find the smallest penalty per excess move that preserves each feasible move cap for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/529c8135e686f3383b07eb0d9ab7628c1de88798/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOFTCAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/529c8135e686f3383b07eb0d9ab7628c1de88798/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSOFTCAP-001/OrbitEscrowLossSoftCap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSSOFTCAP-001-v0.1.0.json).
 
 - **OrbitEscrowLossCapRepair v0.1.0**. Compare minimum changes to move limits, score goals and outage allowances for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/0119e69e96237f927beebece6da938e37f073916/releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0119e69e96237f927beebece6da938e37f073916/releases/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001/OrbitEscrowLossCapRepair-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSCAPREPAIR-001-v0.1.0.json).
+
+- **OrbitEscrowLossSharedBudget v0.1.0**. Find minimal shared budgets across both models for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/aed44e72a3eeb053ddeae7260cbf37c64de1c110/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/aed44e72a3eeb053ddeae7260cbf37c64de1c110/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001/OrbitEscrowLossSharedBudget-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDBUDGET-001-v0.1.0.json).
