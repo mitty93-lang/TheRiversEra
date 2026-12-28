@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVER-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkCover",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVER-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVER-001/OrbitEscrowLossForkCover-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkcover/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVER-001/v0.1.0/README.md",
+  "evidence": "Find the smallest preparation meeting every informed three-source benchmark for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "36ded72adf0a656ffa28abced466411ba7eab701",
+  "sha256": "097b65199ff47549f841d19cf1ff94df44e2187412d44f9575ffb1f35d87d153",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/36ded72adf0a656ffa28abced466411ba7eab701/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVER-001/OrbitEscrowLossForkCover-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 791555
+}
