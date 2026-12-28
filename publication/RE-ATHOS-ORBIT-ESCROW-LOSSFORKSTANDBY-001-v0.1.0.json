@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkStandby",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/OrbitEscrowLossForkStandby-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkstandby/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/v0.1.0/README.md",
+  "evidence": "Plan for one temporarily unavailable first source with up to three prepared options for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "bcfbdc4012775bb97dd590a5d9e810a55a935bcb",
+  "sha256": "64d49c8fe255b77b31ce1fd890d18b3c3bdd5f6ec2287c57f9e247237d49ac89",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bcfbdc4012775bb97dd590a5d9e810a55a935bcb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/OrbitEscrowLossForkStandby-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 696989
+}
