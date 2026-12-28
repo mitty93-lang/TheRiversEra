@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDFORK-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossSharedFork",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDFORK-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDFORK-001/OrbitEscrowLossSharedFork-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlosssharedfork/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDFORK-001/v0.1.0/README.md",
+  "evidence": "Find two next actions usable before model selection for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "f61b918c855ff6d1dd6793b68bae0fb9fa945d7b",
+  "sha256": "580ac5fcfcca86596af982b9002402447e748e92772eff8a2d2974c00ad2abdb",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f61b918c855ff6d1dd6793b68bae0fb9fa945d7b/releases/RE-ATHOS-ORBIT-ESCROW-LOSSSHAREDFORK-001/OrbitEscrowLossSharedFork-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 259505
+}
