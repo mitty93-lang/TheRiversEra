@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossPrefixReserve",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001/OrbitEscrowLossPrefixReserve-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossprefixreserve/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001/v0.1.0/README.md",
+  "evidence": "Keep the most fallback orders under either model for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "0718cad6eadca55644233e217454d2417893c236",
+  "sha256": "eb0c6684329d9a313523aa76d206d08d65146609db9534a2bd9ceed5362efa86",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0718cad6eadca55644233e217454d2417893c236/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001/OrbitEscrowLossPrefixReserve-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 277399
+}
