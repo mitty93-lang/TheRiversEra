@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkStandby v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/v0.1.0/README.md) Plan for one temporarily unavailable first source with up to three prepared options for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bcfbdc4012775bb97dd590a5d9e810a55a935bcb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/OrbitEscrowLossForkStandby-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkSeries v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001/v0.1.0/README.md) Minimize cumulative loss when the same source cannot start across repeated choice counts for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0a153adc0df7b90e6ad87971e7f072aaaa1619dc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001/OrbitEscrowLossForkSeries-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkStandby v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/v0.1.0/README.md) Plan for one temporarily unavailable first source with up to three prepared options for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bcfbdc4012775bb97dd590a5d9e810a55a935bcb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/OrbitEscrowLossForkStandby-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkBackup v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBACKUP-001/v0.1.0/README.md) Select up to two candidate openings before the required choice count is known for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b3569bcd2888aeb860a49336ccfc39ce4390b83/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBACKUP-001/OrbitEscrowLossForkBackup-v0.1.0.zip).
 
@@ -107,6 +109,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkSeries](projects/orbitescrowlossforkseries/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkStandby](projects/orbitescrowlossforkstandby/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/v0.1.0/README.md)
 
@@ -253,3 +257,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkBackup v0.1.0**. Select up to two candidate openings before the required choice count is known for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/1b3569bcd2888aeb860a49336ccfc39ce4390b83/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBACKUP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1b3569bcd2888aeb860a49336ccfc39ce4390b83/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBACKUP-001/OrbitEscrowLossForkBackup-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBACKUP-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkStandby v0.1.0**. Plan for one temporarily unavailable first source with up to three prepared options for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/bcfbdc4012775bb97dd590a5d9e810a55a935bcb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bcfbdc4012775bb97dd590a5d9e810a55a935bcb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/OrbitEscrowLossForkStandby-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkSeries v0.1.0**. Minimize cumulative loss when the same source cannot start across repeated choice counts for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/0a153adc0df7b90e6ad87971e7f072aaaa1619dc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0a153adc0df7b90e6ad87971e7f072aaaa1619dc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001/OrbitEscrowLossForkSeries-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001-v0.1.0.json).

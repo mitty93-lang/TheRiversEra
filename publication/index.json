@@ -11342,6 +11342,22 @@
       "sha256": "64d49c8fe255b77b31ce1fd890d18b3c3bdd5f6ec2287c57f9e247237d49ac89",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bcfbdc4012775bb97dd590a5d9e810a55a935bcb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTANDBY-001/OrbitEscrowLossForkStandby-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkSeries",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001/OrbitEscrowLossForkSeries-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkseries/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001/v0.1.0/README.md",
+      "evidence": "Minimize cumulative loss when the same source cannot start across repeated choice counts for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "0a153adc0df7b90e6ad87971e7f072aaaa1619dc",
+      "sha256": "0d65937d17f1b26423cefcde6f92ad44c6e802ff5dceb30e921fcec4eefbfe3f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0a153adc0df7b90e6ad87971e7f072aaaa1619dc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSERIES-001/OrbitEscrowLossForkSeries-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
