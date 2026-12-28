@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossPrefixPath v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXPATH-001/v0.1.0/README.md) Plan a consistent opening sequence with fallback orders for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74b85abf3f5bb65715791b0c97b73d3e4b9eafa5/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXPATH-001/OrbitEscrowLossPrefixPath-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossPrefixFork v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXFORK-001/v0.1.0/README.md) Find the longest shared opening retaining two distinct next choices per model for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/915f3cdb1c30b76e7bb97cc1778b9aa09ea92066/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXFORK-001/OrbitEscrowLossPrefixFork-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossPrefixPath v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXPATH-001/v0.1.0/README.md) Plan a consistent opening sequence with fallback orders for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74b85abf3f5bb65715791b0c97b73d3e4b9eafa5/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXPATH-001/OrbitEscrowLossPrefixPath-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossPrefixReserve v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001/v0.1.0/README.md) Keep the most fallback orders under either model for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0718cad6eadca55644233e217454d2417893c236/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001/OrbitEscrowLossPrefixReserve-v0.1.0.zip).
 
@@ -87,6 +89,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossPrefixFork](projects/orbitescrowlossprefixfork/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXFORK-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossPrefixPath](projects/orbitescrowlossprefixpath/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXPATH-001/v0.1.0/README.md)
 
@@ -193,3 +197,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossPrefixReserve v0.1.0**. Keep the most fallback orders under either model for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/0718cad6eadca55644233e217454d2417893c236/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0718cad6eadca55644233e217454d2417893c236/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001/OrbitEscrowLossPrefixReserve-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXRESERVE-001-v0.1.0.json).
 
 - **OrbitEscrowLossPrefixPath v0.1.0**. Plan a consistent opening sequence with fallback orders for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/74b85abf3f5bb65715791b0c97b73d3e4b9eafa5/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXPATH-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/74b85abf3f5bb65715791b0c97b73d3e4b9eafa5/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXPATH-001/OrbitEscrowLossPrefixPath-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXPATH-001-v0.1.0.json).
+
+- **OrbitEscrowLossPrefixFork v0.1.0**. Find the longest shared opening retaining two distinct next choices per model for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/915f3cdb1c30b76e7bb97cc1778b9aa09ea92066/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXFORK-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/915f3cdb1c30b76e7bb97cc1778b9aa09ea92066/releases/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXFORK-001/OrbitEscrowLossPrefixFork-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSPREFIXFORK-001-v0.1.0.json).
