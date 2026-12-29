@@ -11470,6 +11470,22 @@
       "sha256": "8e74c97f3ad9f058e560793878d642ee0cccd71c219a361d98d281cc0375c77f",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3a8f0fe86914782bbcc7e6ada14be37753ef574/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVERAGE-001/OrbitEscrowLossForkCoverage-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkPortfolio",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001/OrbitEscrowLossForkPortfolio-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkportfolio/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001/v0.1.0/README.md",
+      "evidence": "Choose one reservation before the outage size is known for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "43a27b35c762e3f9dff0871cf68a5ae0fff2064f",
+      "sha256": "512e684f20af7dd99d2c4b4ae14911969d37356e788bcf059dc0753999998a6d",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/43a27b35c762e3f9dff0871cf68a5ae0fff2064f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001/OrbitEscrowLossForkPortfolio-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
