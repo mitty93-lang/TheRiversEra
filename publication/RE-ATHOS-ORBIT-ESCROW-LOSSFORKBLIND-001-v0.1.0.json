@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKBLIND-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkBlind",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBLIND-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBLIND-001/OrbitEscrowLossForkBlind-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkblind/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBLIND-001/v0.1.0/README.md",
+  "evidence": "Commit to a route before learning which transition slot is lost for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "4a35f245c8ba63c34ce75615cd639af386aa4c91",
+  "sha256": "fb62633e11c517df8bb2dffacc6b259dc0f04334afb499b21820718dea08c249",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4a35f245c8ba63c34ce75615cd639af386aa4c91/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBLIND-001/OrbitEscrowLossForkBlind-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1584483
+}
