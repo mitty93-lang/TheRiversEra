@@ -11662,6 +11662,22 @@
       "sha256": "d5a750920b8be422ee14804d272893bc76f7201290138a3f56b56a66b8b5df39",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3a475bf126c1f53e8802f3d7bce22336a04701f6/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001/OrbitEscrowLossForkLimits-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkDeadline",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/OrbitEscrowLossForkDeadline-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkdeadline/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/v0.1.0/README.md",
+      "evidence": "Choose shared transition capacity for a completion deadline for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "7c38229166c06fbf2cc28aaca678cd9bbddcd9d5",
+      "sha256": "838d30908e41b33e10bc2713f4d149af4cc25643966b6f7b32cc9bab6d11f26b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7c38229166c06fbf2cc28aaca678cd9bbddcd9d5/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/OrbitEscrowLossForkDeadline-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
