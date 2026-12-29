@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkSpare",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/OrbitEscrowLossForkSpare-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkspare/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/v0.1.0/README.md",
+  "evidence": "Preselect one fallback for any single option withdrawal for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "78b91ede93763c07ec09a7f0af5c570192c0fc33",
+  "sha256": "298fefdbfe0bf5b5abb2c29778cb67bbbb33acd35432f00c989053afc33b1d79",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b91ede93763c07ec09a7f0af5c570192c0fc33/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/OrbitEscrowLossForkSpare-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1210767
+}
