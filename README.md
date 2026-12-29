@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkDeadline v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/v0.1.0/README.md) Choose shared transition capacity for a completion deadline for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7c38229166c06fbf2cc28aaca678cd9bbddcd9d5/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/OrbitEscrowLossForkDeadline-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkDerate v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDERATE-001/v0.1.0/README.md) Maintain deadline coverage after one transition slot is lost for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9b2cf2bb658eaa58f3a0e24e4777dbcf673fba55/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDERATE-001/OrbitEscrowLossForkDerate-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkDeadline v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/v0.1.0/README.md) Choose shared transition capacity for a completion deadline for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7c38229166c06fbf2cc28aaca678cd9bbddcd9d5/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/OrbitEscrowLossForkDeadline-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkLimits v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001/v0.1.0/README.md) Compare insertion and removal capacities against transition length for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3a475bf126c1f53e8802f3d7bce22336a04701f6/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001/OrbitEscrowLossForkLimits-v0.1.0.zip).
 
@@ -149,6 +151,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkDerate](projects/orbitescrowlossforkderate/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDERATE-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkDeadline](projects/orbitescrowlossforkdeadline/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/v0.1.0/README.md)
 
@@ -379,3 +383,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkLimits v0.1.0**. Compare insertion and removal capacities against transition length for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/3a475bf126c1f53e8802f3d7bce22336a04701f6/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3a475bf126c1f53e8802f3d7bce22336a04701f6/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001/OrbitEscrowLossForkLimits-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkDeadline v0.1.0**. Choose shared transition capacity for a completion deadline for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/7c38229166c06fbf2cc28aaca678cd9bbddcd9d5/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7c38229166c06fbf2cc28aaca678cd9bbddcd9d5/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001/OrbitEscrowLossForkDeadline-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDEADLINE-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkDerate v0.1.0**. Maintain deadline coverage after one transition slot is lost for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/9b2cf2bb658eaa58f3a0e24e4777dbcf673fba55/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDERATE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/9b2cf2bb658eaa58f3a0e24e4777dbcf673fba55/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDERATE-001/OrbitEscrowLossForkDerate-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDERATE-001-v0.1.0.json).
