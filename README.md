@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkRetain v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/v0.1.0/README.md) Evaluate each installed fallback with one optional addition for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f74083b77f8e69bac63610036d8267f098bfe734/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/OrbitEscrowLossForkRetain-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkEdit v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKEDIT-001/v0.1.0/README.md) Find the lowest loss within each change limit for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c858882cf6a6db3b25e0d25379cee99fd4259c0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKEDIT-001/OrbitEscrowLossForkEdit-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkRetain v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/v0.1.0/README.md) Evaluate each installed fallback with one optional addition for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f74083b77f8e69bac63610036d8267f098bfe734/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/OrbitEscrowLossForkRetain-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkCurve v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCURVE-001/v0.1.0/README.md) Measure combined loss at each fallback inventory limit for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92ab54bfe65342d11b58a56d23a2e8c76b5c46fb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCURVE-001/OrbitEscrowLossForkCurve-v0.1.0.zip).
 
@@ -141,6 +143,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkEdit](projects/orbitescrowlossforkedit/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKEDIT-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkRetain](projects/orbitescrowlossforkretain/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/v0.1.0/README.md)
 
@@ -355,3 +359,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkCurve v0.1.0**. Measure combined loss at each fallback inventory limit for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/92ab54bfe65342d11b58a56d23a2e8c76b5c46fb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCURVE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92ab54bfe65342d11b58a56d23a2e8c76b5c46fb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCURVE-001/OrbitEscrowLossForkCurve-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCURVE-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkRetain v0.1.0**. Evaluate each installed fallback with one optional addition for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/f74083b77f8e69bac63610036d8267f098bfe734/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f74083b77f8e69bac63610036d8267f098bfe734/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/OrbitEscrowLossForkRetain-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkEdit v0.1.0**. Find the lowest loss within each change limit for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/6c858882cf6a6db3b25e0d25379cee99fd4259c0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKEDIT-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c858882cf6a6db3b25e0d25379cee99fd4259c0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKEDIT-001/OrbitEscrowLossForkEdit-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKEDIT-001-v0.1.0.json).
