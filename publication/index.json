@@ -11518,6 +11518,22 @@
       "sha256": "f372584bb86db3e1e42e982dccdeb57154dd34c1bd39deb6f42886ae2c8a1242",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e279703af40e9d48e96025efaad560071d22ff8/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDUO-001/OrbitEscrowLossForkDuo-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPAN-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkSpan",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPAN-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPAN-001/OrbitEscrowLossForkSpan-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkspan/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPAN-001/v0.1.0/README.md",
+      "evidence": "Find the smallest menu attaining every interval optimum for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "ccc8a285e7df2357d75b5dc43dd1c5b6293cb37e",
+      "sha256": "12a8bf8d14c0dcde98e8ced3083d187e205aeebcaeed55c739070d2ad0d01179",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccc8a285e7df2357d75b5dc43dd1c5b6293cb37e/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPAN-001/OrbitEscrowLossForkSpan-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
