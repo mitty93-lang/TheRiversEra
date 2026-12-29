@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkLimits",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001/OrbitEscrowLossForkLimits-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforklimits/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001/v0.1.0/README.md",
+  "evidence": "Compare insertion and removal capacities against transition length for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "3a475bf126c1f53e8802f3d7bce22336a04701f6",
+  "sha256": "d5a750920b8be422ee14804d272893bc76f7201290138a3f56b56a66b8b5df39",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3a475bf126c1f53e8802f3d7bce22336a04701f6/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLIMITS-001/OrbitEscrowLossForkLimits-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1468968
+}
