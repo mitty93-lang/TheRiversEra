@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkShared v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/v0.1.0/README.md) Choose one shared reservation across uncertain demand intervals for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/166e3c1405ba5d46f3a91649bdcae15ea35611b4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/OrbitEscrowLossForkShared-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkDuo v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDUO-001/v0.1.0/README.md) Select up to two reservation alternatives before demand is known for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e279703af40e9d48e96025efaad560071d22ff8/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDUO-001/OrbitEscrowLossForkDuo-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkShared v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/v0.1.0/README.md) Choose one shared reservation across uncertain demand intervals for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/166e3c1405ba5d46f3a91649bdcae15ea35611b4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/OrbitEscrowLossForkShared-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkPortfolio v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001/v0.1.0/README.md) Choose one reservation before the outage size is known for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/43a27b35c762e3f9dff0871cf68a5ae0fff2064f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001/OrbitEscrowLossForkPortfolio-v0.1.0.zip).
 
@@ -127,6 +129,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkDuo](projects/orbitescrowlossforkduo/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDUO-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkShared](projects/orbitescrowlossforkshared/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/v0.1.0/README.md)
 
@@ -313,3 +317,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkPortfolio v0.1.0**. Choose one reservation before the outage size is known for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/43a27b35c762e3f9dff0871cf68a5ae0fff2064f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/43a27b35c762e3f9dff0871cf68a5ae0fff2064f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001/OrbitEscrowLossForkPortfolio-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPORTFOLIO-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkShared v0.1.0**. Choose one shared reservation across uncertain demand intervals for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/166e3c1405ba5d46f3a91649bdcae15ea35611b4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/166e3c1405ba5d46f3a91649bdcae15ea35611b4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/OrbitEscrowLossForkShared-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkDuo v0.1.0**. Select up to two reservation alternatives before demand is known for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/3e279703af40e9d48e96025efaad560071d22ff8/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDUO-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3e279703af40e9d48e96025efaad560071d22ff8/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDUO-001/OrbitEscrowLossForkDuo-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDUO-001-v0.1.0.json).
