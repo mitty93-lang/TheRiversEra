@@ -11598,6 +11598,22 @@
       "sha256": "0232dac3d409e0357a524fba88ebaf7d2a5e129af232080436467347dc812b63",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/92ab54bfe65342d11b58a56d23a2e8c76b5c46fb/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCURVE-001/OrbitEscrowLossForkCurve-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkRetain",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/OrbitEscrowLossForkRetain-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkretain/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/v0.1.0/README.md",
+      "evidence": "Evaluate each installed fallback with one optional addition for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "f74083b77f8e69bac63610036d8267f098bfe734",
+      "sha256": "1483ce9aee53761cc6c0ae12999524a7c4c2195e5b181c24239f9842a7b0c69a",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f74083b77f8e69bac63610036d8267f098bfe734/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRETAIN-001/OrbitEscrowLossForkRetain-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
