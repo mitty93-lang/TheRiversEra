@@ -11534,6 +11534,22 @@
       "sha256": "12a8bf8d14c0dcde98e8ced3083d187e205aeebcaeed55c739070d2ad0d01179",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/ccc8a285e7df2357d75b5dc43dd1c5b6293cb37e/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPAN-001/OrbitEscrowLossForkSpan-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkSwap",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001/OrbitEscrowLossForkSwap-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkswap/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001/v0.1.0/README.md",
+      "evidence": "Replace a withdrawn reservation while minimizing worst interval shortfall for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "2ca89402ec0093c8a8db40218816db2aef0911d4",
+      "sha256": "8c56dfa197a30ff819620685d0bc274efabe1beb48fa4116646acc4247762e2e",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ca89402ec0093c8a8db40218816db2aef0911d4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001/OrbitEscrowLossForkSwap-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
