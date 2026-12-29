@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkShared",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/OrbitEscrowLossForkShared-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkshared/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/v0.1.0/README.md",
+  "evidence": "Choose one shared reservation across uncertain demand intervals for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "166e3c1405ba5d46f3a91649bdcae15ea35611b4",
+  "sha256": "aab1f4452cb68123dfb07ad2726cafc3524d12caf6fb89406cc18ec86f335b68",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/166e3c1405ba5d46f3a91649bdcae15ea35611b4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHARED-001/OrbitEscrowLossForkShared-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1095716
+}
