@@ -11454,6 +11454,22 @@
       "sha256": "b00118deb8ec0093c6ee74e2a06580992f6200e5438af81681f351159a5afecf",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ee88ee9303a96144a281ac507580d285641f719/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSAFEGUARD-001/OrbitEscrowLossForkSafeguard-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVERAGE-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkCoverage",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVERAGE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVERAGE-001/OrbitEscrowLossForkCoverage-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkcoverage/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVERAGE-001/v0.1.0/README.md",
+      "evidence": "Maximize outage coverage under a reservation budget for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "c3a8f0fe86914782bbcc7e6ada14be37753ef574",
+      "sha256": "8e74c97f3ad9f058e560793878d642ee0cccd71c219a361d98d281cc0375c77f",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/c3a8f0fe86914782bbcc7e6ada14be37753ef574/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCOVERAGE-001/OrbitEscrowLossForkCoverage-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
