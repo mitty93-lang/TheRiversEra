@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkSpare v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/v0.1.0/README.md) Preselect one fallback for any single option withdrawal for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b91ede93763c07ec09a7f0af5c570192c0fc33/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/OrbitEscrowLossForkSpare-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkPool v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPOOL-001/v0.1.0/README.md) Minimize fallback inventory at the adaptive peak loss limit for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/123cd2f0bbac023eb786cf446d1dfa8a52e76ad0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPOOL-001/OrbitEscrowLossForkPool-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkSpare v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/v0.1.0/README.md) Preselect one fallback for any single option withdrawal for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b91ede93763c07ec09a7f0af5c570192c0fc33/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/OrbitEscrowLossForkSpare-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkSwap v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001/v0.1.0/README.md) Replace a withdrawn reservation while minimizing worst interval shortfall for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ca89402ec0093c8a8db40218816db2aef0911d4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001/OrbitEscrowLossForkSwap-v0.1.0.zip).
 
@@ -135,6 +137,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkPool](projects/orbitescrowlossforkpool/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPOOL-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkSpare](projects/orbitescrowlossforkspare/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/v0.1.0/README.md)
 
@@ -337,3 +341,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkSwap v0.1.0**. Replace a withdrawn reservation while minimizing worst interval shortfall for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/2ca89402ec0093c8a8db40218816db2aef0911d4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2ca89402ec0093c8a8db40218816db2aef0911d4/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001/OrbitEscrowLossForkSwap-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSWAP-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkSpare v0.1.0**. Preselect one fallback for any single option withdrawal for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/78b91ede93763c07ec09a7f0af5c570192c0fc33/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/78b91ede93763c07ec09a7f0af5c570192c0fc33/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001/OrbitEscrowLossForkSpare-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSPARE-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkPool v0.1.0**. Minimize fallback inventory at the adaptive peak loss limit for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/123cd2f0bbac023eb786cf446d1dfa8a52e76ad0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPOOL-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/123cd2f0bbac023eb786cf446d1dfa8a52e76ad0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPOOL-001/OrbitEscrowLossForkPool-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPOOL-001-v0.1.0.json).
