@@ -11630,6 +11630,22 @@
       "sha256": "0ebaa6cf197349343d9e97e49dd02cd68ee13e517cc1a1cc219633c26b74bfb0",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/6c858882cf6a6db3b25e0d25379cee99fd4259c0/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKEDIT-001/OrbitEscrowLossForkEdit-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKBRIDGE-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkBridge",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBRIDGE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBRIDGE-001/OrbitEscrowLossForkBridge-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkbridge/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBRIDGE-001/v0.1.0/README.md",
+      "evidence": "Plan feasible single changes and atomic replacements for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "2d34283039e996d916ce91a48d19a9130266cbcd",
+      "sha256": "133adcdbfe7a7ca343fa3267c64542cf076b909fa37071d6a8c267305aac1dd6",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2d34283039e996d916ce91a48d19a9130266cbcd/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBRIDGE-001/OrbitEscrowLossForkBridge-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
