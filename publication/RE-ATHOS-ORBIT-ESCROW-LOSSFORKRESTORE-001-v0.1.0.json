@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKRESTORE-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkRestore",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRESTORE-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRESTORE-001/OrbitEscrowLossForkRestore-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkrestore/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRESTORE-001/v0.1.0/README.md",
+  "evidence": "Find every minimum restoration of unavailable opening sources for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "b5a1d0edffb14b253e5697187cf072f4e4f6f912",
+  "sha256": "8f2dffbedb5c296d7925ce11ac3db4ac8ae74e2a2460f8685f984935cfcb5bc6",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/b5a1d0edffb14b253e5697187cf072f4e4f6f912/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRESTORE-001/OrbitEscrowLossForkRestore-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 846000
+}
