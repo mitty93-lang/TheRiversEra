@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkQuota v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/v0.1.0/README.md) Compute exact slot price intervals at every coverage quota after one slot loss for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f527facc71a45b75f336bfb4a7ec5a258ede77c3/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/OrbitEscrowLossForkQuota-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkMargin v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKMARGIN-001/v0.1.0/README.md) Minimize worst excess reservation cost across uncertain slot prices for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24eb61031e50e2398579d0bba022984a7eb68c30/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKMARGIN-001/OrbitEscrowLossForkMargin-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkQuota v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/v0.1.0/README.md) Compute exact slot price intervals at every coverage quota after one slot loss for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f527facc71a45b75f336bfb4a7ec5a258ede77c3/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/OrbitEscrowLossForkQuota-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkRatio v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATIO-001/v0.1.0/README.md) Find exact slot price breakpoints for maximum reachable coverage after one loss for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/64ac1d446e2f5ac80ec75a025181e88258de773f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATIO-001/OrbitEscrowLossForkRatio-v0.1.0.zip).
 
@@ -159,6 +161,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkMargin](projects/orbitescrowlossforkmargin/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKMARGIN-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkQuota](projects/orbitescrowlossforkquota/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/v0.1.0/README.md)
 
@@ -409,3 +413,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkRatio v0.1.0**. Find exact slot price breakpoints for maximum reachable coverage after one loss for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/64ac1d446e2f5ac80ec75a025181e88258de773f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATIO-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/64ac1d446e2f5ac80ec75a025181e88258de773f/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATIO-001/OrbitEscrowLossForkRatio-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATIO-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkQuota v0.1.0**. Compute exact slot price intervals at every coverage quota after one slot loss for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/f527facc71a45b75f336bfb4a7ec5a258ede77c3/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f527facc71a45b75f336bfb4a7ec5a258ede77c3/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/OrbitEscrowLossForkQuota-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkMargin v0.1.0**. Minimize worst excess reservation cost across uncertain slot prices for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/24eb61031e50e2398579d0bba022984a7eb68c30/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKMARGIN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/24eb61031e50e2398579d0bba022984a7eb68c30/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKMARGIN-001/OrbitEscrowLossForkMargin-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKMARGIN-001-v0.1.0.json).
