@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkKeep",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/OrbitEscrowLossForkKeep-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkkeep/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/v0.1.0/README.md",
+  "evidence": "Preserve covered starts when raising spending caps for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "428d003abce2c37cbb395c4b866ba0296bb0f684",
+  "sha256": "2760a54321c3c91f84fae3ca8c142d643b1bc1df6b17feeb6c17d2c18ce63fcf",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/428d003abce2c37cbb395c4b866ba0296bb0f684/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/OrbitEscrowLossForkKeep-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1725100
+}
