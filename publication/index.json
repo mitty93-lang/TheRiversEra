@@ -11806,6 +11806,22 @@
       "sha256": "2760a54321c3c91f84fae3ca8c142d643b1bc1df6b17feeb6c17d2c18ce63fcf",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/428d003abce2c37cbb395c4b866ba0296bb0f684/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/OrbitEscrowLossForkKeep-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkTurn",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/OrbitEscrowLossForkTurn-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkturn/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/v0.1.0/README.md",
+      "evidence": "Bound how many initially covered starts may be dropped under a spending cap for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "3b342970f9926f5b7dbdc45c53016a9378a4c71c",
+      "sha256": "f0e2da92d970432d9488459d746feb8ed81ddff6223d10d8b7c3042547463231",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3b342970f9926f5b7dbdc45c53016a9378a4c71c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/OrbitEscrowLossForkTurn-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

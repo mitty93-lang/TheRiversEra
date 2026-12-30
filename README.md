@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkKeep v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/v0.1.0/README.md) Preserve covered starts when raising spending caps for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/428d003abce2c37cbb395c4b866ba0296bb0f684/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/OrbitEscrowLossForkKeep-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkTurn v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/v0.1.0/README.md) Bound how many initially covered starts may be dropped under a spending cap for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3b342970f9926f5b7dbdc45c53016a9378a4c71c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/OrbitEscrowLossForkTurn-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkKeep v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/v0.1.0/README.md) Preserve covered starts when raising spending caps for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/428d003abce2c37cbb395c4b866ba0296bb0f684/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/OrbitEscrowLossForkKeep-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkCeiling v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCEILING-001/v0.1.0/README.md) Limit total reservation cost while minimizing worst excess under uncertain slot prices for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29ab88b6410681d5689910eff3dcc18730bed50a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCEILING-001/OrbitEscrowLossForkCeiling-v0.1.0.zip).
 
@@ -165,6 +167,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkTurn](projects/orbitescrowlossforkturn/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkKeep](projects/orbitescrowlossforkkeep/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/v0.1.0/README.md)
 
@@ -427,3 +431,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkCeiling v0.1.0**. Limit total reservation cost while minimizing worst excess under uncertain slot prices for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/29ab88b6410681d5689910eff3dcc18730bed50a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCEILING-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29ab88b6410681d5689910eff3dcc18730bed50a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCEILING-001/OrbitEscrowLossForkCeiling-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCEILING-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkKeep v0.1.0**. Preserve covered starts when raising spending caps for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/428d003abce2c37cbb395c4b866ba0296bb0f684/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/428d003abce2c37cbb395c4b866ba0296bb0f684/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/OrbitEscrowLossForkKeep-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkTurn v0.1.0**. Bound how many initially covered starts may be dropped under a spending cap for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/3b342970f9926f5b7dbdc45c53016a9378a4c71c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3b342970f9926f5b7dbdc45c53016a9378a4c71c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/OrbitEscrowLossForkTurn-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001-v0.1.0.json).
