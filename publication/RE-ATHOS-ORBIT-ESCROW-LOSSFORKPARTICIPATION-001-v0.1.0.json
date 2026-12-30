@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkParticipation",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/OrbitEscrowLossForkParticipation-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkparticipation/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/v0.1.0/README.md",
+  "evidence": "Count how often each requirement appears across all smallest conflicts for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "151a3f9dc3bc361a73a5bcca45c4378f92fc8a81",
+  "sha256": "d5dff9920cb8e4a8f223f3e49aea6706580cf9a79dabdf352bd06b052de28301",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/151a3f9dc3bc361a73a5bcca45c4378f92fc8a81/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/OrbitEscrowLossForkParticipation-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1825415
+}
