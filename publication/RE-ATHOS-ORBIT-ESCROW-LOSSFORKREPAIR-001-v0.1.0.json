@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkRepair",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/OrbitEscrowLossForkRepair-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkrepair/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/v0.1.0/README.md",
+  "evidence": "Find all least-cost withdrawals of incompatible starting requirements for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "66e7dfba05734f1d3a186d83ee789302003e03ee",
+  "sha256": "84b15aeb228253f9be0082d9821915aa4a139bbe9fd458b0a23fa6d91fdefb10",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e7dfba05734f1d3a186d83ee789302003e03ee/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/OrbitEscrowLossForkRepair-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1841042
+}

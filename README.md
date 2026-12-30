@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkParticipation v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/v0.1.0/README.md) Count how often each requirement appears across all smallest conflicts for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/151a3f9dc3bc361a73a5bcca45c4378f92fc8a81/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/OrbitEscrowLossForkParticipation-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkRepair v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/v0.1.0/README.md) Find all least-cost withdrawals of incompatible starting requirements for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e7dfba05734f1d3a186d83ee789302003e03ee/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/OrbitEscrowLossForkRepair-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkParticipation v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/v0.1.0/README.md) Count how often each requirement appears across all smallest conflicts for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/151a3f9dc3bc361a73a5bcca45c4378f92fc8a81/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/OrbitEscrowLossForkParticipation-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkLeast v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001/v0.1.0/README.md) Find a smallest conflicting set and count minimum conflicts under fixed limits for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfa75c69799908eb4091b160caef60cda480bb16/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001/OrbitEscrowLossForkLeast-v0.1.0.zip).
 
@@ -175,6 +177,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkRepair](projects/orbitescrowlossforkrepair/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkParticipation](projects/orbitescrowlossforkparticipation/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/v0.1.0/README.md)
 
@@ -457,3 +461,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkLeast v0.1.0**. Find a smallest conflicting set and count minimum conflicts under fixed limits for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/bfa75c69799908eb4091b160caef60cda480bb16/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfa75c69799908eb4091b160caef60cda480bb16/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001/OrbitEscrowLossForkLeast-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkParticipation v0.1.0**. Count how often each requirement appears across all smallest conflicts for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/151a3f9dc3bc361a73a5bcca45c4378f92fc8a81/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/151a3f9dc3bc361a73a5bcca45c4378f92fc8a81/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001/OrbitEscrowLossForkParticipation-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPARTICIPATION-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkRepair v0.1.0**. Find all least-cost withdrawals of incompatible starting requirements for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/66e7dfba05734f1d3a186d83ee789302003e03ee/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e7dfba05734f1d3a186d83ee789302003e03ee/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/OrbitEscrowLossForkRepair-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001-v0.1.0.json).
