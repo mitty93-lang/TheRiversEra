@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkCore v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/v0.1.0/README.md) Explain infeasible coverage requirements with independently checkable witnesses for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/80ed7dcb02276ee9b374c4bfe0111cee5a375ae2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/OrbitEscrowLossForkCore-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkLeast v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001/v0.1.0/README.md) Find a smallest conflicting set and count minimum conflicts under fixed limits for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfa75c69799908eb4091b160caef60cda480bb16/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001/OrbitEscrowLossForkLeast-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkCore v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/v0.1.0/README.md) Explain infeasible coverage requirements with independently checkable witnesses for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/80ed7dcb02276ee9b374c4bfe0111cee5a375ae2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/OrbitEscrowLossForkCore-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkPin v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/v0.1.0/README.md) Require specific starting configurations under spending and turnover limits for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f76a69118c5b0b70436e76038e5bc804fde0cea/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/OrbitEscrowLossForkPin-v0.1.0.zip).
 
@@ -171,6 +173,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkLeast](projects/orbitescrowlossforkleast/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkCore](projects/orbitescrowlossforkcore/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/v0.1.0/README.md)
 
@@ -445,3 +449,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkPin v0.1.0**. Require specific starting configurations under spending and turnover limits for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/7f76a69118c5b0b70436e76038e5bc804fde0cea/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f76a69118c5b0b70436e76038e5bc804fde0cea/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/OrbitEscrowLossForkPin-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkCore v0.1.0**. Explain infeasible coverage requirements with independently checkable witnesses for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/80ed7dcb02276ee9b374c4bfe0111cee5a375ae2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/80ed7dcb02276ee9b374c4bfe0111cee5a375ae2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/OrbitEscrowLossForkCore-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkLeast v0.1.0**. Find a smallest conflicting set and count minimum conflicts under fixed limits for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/bfa75c69799908eb4091b160caef60cda480bb16/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/bfa75c69799908eb4091b160caef60cda480bb16/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001/OrbitEscrowLossForkLeast-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKLEAST-001-v0.1.0.json).
