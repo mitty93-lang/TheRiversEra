@@ -11838,6 +11838,22 @@
       "sha256": "53015d9ad7a0e9d6c3c5cbcc30a94a2775e3de969dfbd6528c3841116c742202",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f76a69118c5b0b70436e76038e5bc804fde0cea/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/OrbitEscrowLossForkPin-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkCore",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/OrbitEscrowLossForkCore-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkcore/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/v0.1.0/README.md",
+      "evidence": "Explain infeasible coverage requirements with independently checkable witnesses for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "80ed7dcb02276ee9b374c4bfe0111cee5a375ae2",
+      "sha256": "39c345a772a46f7c9be2ba1a1241ea4ff51b781709763cf5adeb1115bfcf6f8b",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/80ed7dcb02276ee9b374c4bfe0111cee5a375ae2/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCORE-001/OrbitEscrowLossForkCore-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
