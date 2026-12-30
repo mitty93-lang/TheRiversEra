@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHOCK-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkShock",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHOCK-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHOCK-001/OrbitEscrowLossForkShock-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkshock/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHOCK-001/v0.1.0/README.md",
+  "evidence": "Choose withdrawals under a limit on simultaneous cost increases for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "8d4f92494940d714e91a761c722cf3e57324f4b8",
+  "sha256": "1154051480a7f1608098e060bc2b75fce29adbe2367891482a4b4c332b4630f6",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8d4f92494940d714e91a761c722cf3e57324f4b8/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHOCK-001/OrbitEscrowLossForkShock-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1876382
+}
