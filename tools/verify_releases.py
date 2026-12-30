@@ -55,6 +55,15 @@ CARDS=("RE-ARCHIVE-NORMALIZATIONCARDS-001","0.1.0",
        "f547359c41f871c145ccb8e5225aab5c7b3bfa7664e9f8cc18fb949e193ebef2")
 def test_python(project_id,version,verified_archive_hash):
     key=(project_id,version,verified_archive_hash)
+    # The exact Fraction oracle exceeded 120s on CPython locally.
+    # PyPy 3.11 ran the same two tests in 24.372s. Keep the existing
+    # interpreter when unavailable and retain the full suite and deadline.
+    if key==("RE-ATHOS-UNIFORMTAILPREFERENCEENVELOPE-001","0.1.0",
+             "263b578343d5b44b08d18f8c494ec8086df79e1cd46e392b22be59909f666053"):
+        import shutil
+        runtime=shutil.which("pypy3.11")
+        if runtime:
+            return str(Path(runtime).absolute())
     if ((sys.version_info >= (3,14) and key==WORKBOOK) or
             (sys.version_info[:2]!=(3,12) and key==CARDS)):
         import shutil
