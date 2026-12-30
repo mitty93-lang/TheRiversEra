@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKTARIFF-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkTariff",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTARIFF-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTARIFF-001/OrbitEscrowLossForkTariff-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforktariff/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTARIFF-001/v0.1.0/README.md",
+  "evidence": "Choose withdrawals when groups have unequal activation costs for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "e2841366659a5ad402cef05c329ad0632749f404",
+  "sha256": "7a7b9454a8a552286f1b143ff5b4dc03f43856767ef24e5fda3eedb4fbfbe26e",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e2841366659a5ad402cef05c329ad0632749f404/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTARIFF-001/OrbitEscrowLossForkTariff-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1914668
+}
