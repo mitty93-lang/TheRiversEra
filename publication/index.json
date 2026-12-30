@@ -11902,6 +11902,22 @@
       "sha256": "84b15aeb228253f9be0082d9821915aa4a139bbe9fd458b0a23fa6d91fdefb10",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/66e7dfba05734f1d3a186d83ee789302003e03ee/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREPAIR-001/OrbitEscrowLossForkRepair-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTABILITY-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkStability",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTABILITY-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTABILITY-001/OrbitEscrowLossForkStability-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkstability/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTABILITY-001/v0.1.0/README.md",
+      "evidence": "Minimize worst-case regret when withdrawal costs vary independently for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "a0198cd81c93b9ac8f6c2963b34af58c50c45799",
+      "sha256": "8be711e6128e41e99f6ea85edc3a1abbb3c4a22dc183847018ff88460bfb5fe3",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/a0198cd81c93b9ac8f6c2963b34af58c50c45799/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSTABILITY-001/OrbitEscrowLossForkStability-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
