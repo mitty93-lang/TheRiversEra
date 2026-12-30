@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkTurn v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/v0.1.0/README.md) Bound how many initially covered starts may be dropped under a spending cap for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3b342970f9926f5b7dbdc45c53016a9378a4c71c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/OrbitEscrowLossForkTurn-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkPin v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/v0.1.0/README.md) Require specific starting configurations under spending and turnover limits for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f76a69118c5b0b70436e76038e5bc804fde0cea/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/OrbitEscrowLossForkPin-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkTurn v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/v0.1.0/README.md) Bound how many initially covered starts may be dropped under a spending cap for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3b342970f9926f5b7dbdc45c53016a9378a4c71c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/OrbitEscrowLossForkTurn-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkKeep v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/v0.1.0/README.md) Preserve covered starts when raising spending caps for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/428d003abce2c37cbb395c4b866ba0296bb0f684/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/OrbitEscrowLossForkKeep-v0.1.0.zip).
 
@@ -167,6 +169,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkPin](projects/orbitescrowlossforkpin/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkTurn](projects/orbitescrowlossforkturn/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/v0.1.0/README.md)
 
@@ -433,3 +437,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkKeep v0.1.0**. Preserve covered starts when raising spending caps for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/428d003abce2c37cbb395c4b866ba0296bb0f684/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/428d003abce2c37cbb395c4b866ba0296bb0f684/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001/OrbitEscrowLossForkKeep-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKKEEP-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkTurn v0.1.0**. Bound how many initially covered starts may be dropped under a spending cap for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/3b342970f9926f5b7dbdc45c53016a9378a4c71c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/3b342970f9926f5b7dbdc45c53016a9378a4c71c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001/OrbitEscrowLossForkTurn-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTURN-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkPin v0.1.0**. Require specific starting configurations under spending and turnover limits for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/7f76a69118c5b0b70436e76038e5bc804fde0cea/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/7f76a69118c5b0b70436e76038e5bc804fde0cea/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001/OrbitEscrowLossForkPin-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKPIN-001-v0.1.0.json).
