@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkQuota",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/OrbitEscrowLossForkQuota-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkquota/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/v0.1.0/README.md",
+  "evidence": "Compute exact slot price intervals at every coverage quota after one slot loss for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "f527facc71a45b75f336bfb4a7ec5a258ede77c3",
+  "sha256": "0c352034cb89dd3da101a819d0981d44b7b56e488db7997b9ff3b5a4b34c530a",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/f527facc71a45b75f336bfb4a7ec5a258ede77c3/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKQUOTA-001/OrbitEscrowLossForkQuota-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1662711
+}
