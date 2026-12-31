@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkDomains",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/OrbitEscrowLossForkDomains-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkdomains/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/v0.1.0/README.md",
+  "evidence": "Minimize effort under shared dependency outages for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "0ab44cb2d45d5d5ff5732079968868b3adb56920",
+  "sha256": "981792199c377f03406932cb89fdc7f3d5fefb851da1d0914b8917e47b7a017c",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ab44cb2d45d5d5ff5732079968868b3adb56920/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/OrbitEscrowLossForkDomains-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1001759
+}
