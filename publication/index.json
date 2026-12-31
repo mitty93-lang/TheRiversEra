@@ -12030,6 +12030,22 @@
       "sha256": "2fda8131a35ac4cfe5dacf9056eccdeb0dd5dee4e93c997635b587231f8b95ed",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/993be3d84c494571ea7988ec53587de47b1b29b9/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKEFFORT-001/OrbitEscrowLossForkEffort-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkRedundancy",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001/OrbitEscrowLossForkRedundancy-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkredundancy/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001/v0.1.0/README.md",
+      "evidence": "Minimize upfront effort while tolerating failed interventions for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "90fb6df18ded7316e945e4760062aae995200e1a",
+      "sha256": "4f4d1c21d554be84e00fc48086711c197476c3652b4e9aa0fdcf954d58bc01b1",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/90fb6df18ded7316e945e4760062aae995200e1a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001/OrbitEscrowLossForkRedundancy-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
