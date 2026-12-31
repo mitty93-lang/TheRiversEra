@@ -11966,6 +11966,22 @@
       "sha256": "7a7b9454a8a552286f1b143ff5b4dc03f43856767ef24e5fda3eedb4fbfbe26e",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e2841366659a5ad402cef05c329ad0632749f404/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTARIFF-001/OrbitEscrowLossForkTariff-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkBreakpoints",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001/OrbitEscrowLossForkBreakpoints-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkbreakpoints/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001/v0.1.0/README.md",
+      "evidence": "Find every activation budget that changes optimal withdrawals or regret for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "84bd5346f9f63584cf327520db37306c4b254cff",
+      "sha256": "e5c4d72846155c0838fa7af32be478384ce5b3b52cc53604cfe68a68d3847ba7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/84bd5346f9f63584cf327520db37306c4b254cff/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001/OrbitEscrowLossForkBreakpoints-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
