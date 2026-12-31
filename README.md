@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkDomains v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/v0.1.0/README.md) Minimize effort under shared dependency outages for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ab44cb2d45d5d5ff5732079968868b3adb56920/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/OrbitEscrowLossForkDomains-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkCascade v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001/v0.1.0/README.md) Minimize effort under overlapping dependency outages for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1e56e225cfb8b4d523fdd9069c24282bb9e0885b/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001/OrbitEscrowLossForkCascade-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkDomains v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/v0.1.0/README.md) Minimize effort under shared dependency outages for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ab44cb2d45d5d5ff5732079968868b3adb56920/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/OrbitEscrowLossForkDomains-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkRedundancy v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001/v0.1.0/README.md) Minimize upfront effort while tolerating failed interventions for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/90fb6df18ded7316e945e4760062aae995200e1a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001/OrbitEscrowLossForkRedundancy-v0.1.0.zip).
 
@@ -197,6 +199,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkCascade](projects/orbitescrowlossforkcascade/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkDomains](projects/orbitescrowlossforkdomains/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/v0.1.0/README.md)
 
@@ -523,3 +527,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkRedundancy v0.1.0**. Minimize upfront effort while tolerating failed interventions for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/90fb6df18ded7316e945e4760062aae995200e1a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/90fb6df18ded7316e945e4760062aae995200e1a/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001/OrbitEscrowLossForkRedundancy-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREDUNDANCY-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkDomains v0.1.0**. Minimize effort under shared dependency outages for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/0ab44cb2d45d5d5ff5732079968868b3adb56920/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/0ab44cb2d45d5d5ff5732079968868b3adb56920/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001/OrbitEscrowLossForkDomains-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKDOMAINS-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkCascade v0.1.0**. Minimize effort under overlapping dependency outages for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/1e56e225cfb8b4d523fdd9069c24282bb9e0885b/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1e56e225cfb8b4d523fdd9069c24282bb9e0885b/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001/OrbitEscrowLossForkCascade-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001-v0.1.0.json).
