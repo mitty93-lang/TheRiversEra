@@ -12094,6 +12094,22 @@
       "sha256": "89cd6d5f10ff43ec2f658d152d7bdce91dcb8c2e02e219b6200f480372d7a026",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5095472bd4cfb5df95e25d9c546f073a60bbeec/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKFALLBACK-001/OrbitEscrowLossForkFallback-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkThroughput",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001/OrbitEscrowLossForkThroughput-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkthroughput/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001/v0.1.0/README.md",
+      "evidence": "Minimize effort with backup capacity and live service requirements for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "77d441b2080e6fb5b46b6e8c2c8980ead06f0f20",
+      "sha256": "13d1a9e3e3d92dfcd229e9de485ee4dd77f0a2e8846f9cd1b2260a5d883f4623",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77d441b2080e6fb5b46b6e8c2c8980ead06f0f20/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001/OrbitEscrowLossForkThroughput-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

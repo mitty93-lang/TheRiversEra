@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkFallback v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKFALLBACK-001/v0.1.0/README.md) Minimize effort with interchangeable backup services for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5095472bd4cfb5df95e25d9c546f073a60bbeec/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKFALLBACK-001/OrbitEscrowLossForkFallback-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkThroughput v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001/v0.1.0/README.md) Minimize effort with backup capacity and live service requirements for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77d441b2080e6fb5b46b6e8c2c8980ead06f0f20/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001/OrbitEscrowLossForkThroughput-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkFallback v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKFALLBACK-001/v0.1.0/README.md) Minimize effort with interchangeable backup services for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5095472bd4cfb5df95e25d9c546f073a60bbeec/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKFALLBACK-001/OrbitEscrowLossForkFallback-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkCascade v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001/v0.1.0/README.md) Minimize effort under overlapping dependency outages for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1e56e225cfb8b4d523fdd9069c24282bb9e0885b/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001/OrbitEscrowLossForkCascade-v0.1.0.zip).
 
@@ -201,6 +203,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkThroughput](projects/orbitescrowlossforkthroughput/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkFallback](projects/orbitescrowlossforkfallback/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKFALLBACK-001/v0.1.0/README.md)
 
@@ -535,3 +539,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkCascade v0.1.0**. Minimize effort under overlapping dependency outages for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/1e56e225cfb8b4d523fdd9069c24282bb9e0885b/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/1e56e225cfb8b4d523fdd9069c24282bb9e0885b/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001/OrbitEscrowLossForkCascade-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKCASCADE-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkFallback v0.1.0**. Minimize effort with interchangeable backup services for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/e5095472bd4cfb5df95e25d9c546f073a60bbeec/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKFALLBACK-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/e5095472bd4cfb5df95e25d9c546f073a60bbeec/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKFALLBACK-001/OrbitEscrowLossForkFallback-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKFALLBACK-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkThroughput v0.1.0**. Minimize effort with backup capacity and live service requirements for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/77d441b2080e6fb5b46b6e8c2c8980ead06f0f20/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/77d441b2080e6fb5b46b6e8c2c8980ead06f0f20/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001/OrbitEscrowLossForkThroughput-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKTHROUGHPUT-001-v0.1.0.json).
