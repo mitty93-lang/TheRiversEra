@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [OrbitEscrowLossForkReach v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/v0.1.0/README.md) Find the first budget that can breach each fixed withdrawal plan’s regret target for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8bff979fdb6b7025e0427f79ffbfbf1e9334a3cc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/OrbitEscrowLossForkReach-v0.1.0.zip).
+**Latest release:** [OrbitEscrowLossForkShield v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHIELD-001/v0.1.0/README.md) Find the smallest sets of groups to hold at baseline to meet each regret target for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2c6e0d435e22b96a78a29e563964755514a73d3c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHIELD-001/OrbitEscrowLossForkShield-v0.1.0.zip).
+
+**Previous release:** [OrbitEscrowLossForkReach v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/v0.1.0/README.md) Find the first budget that can breach each fixed withdrawal plan’s regret target for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8bff979fdb6b7025e0427f79ffbfbf1e9334a3cc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/OrbitEscrowLossForkReach-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkBreakpoints v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001/v0.1.0/README.md) Find every activation budget that changes optimal withdrawals or regret for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/84bd5346f9f63584cf327520db37306c4b254cff/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001/OrbitEscrowLossForkBreakpoints-v0.1.0.zip).
 
@@ -189,6 +191,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · OrbitEscrowLossForkShield](projects/orbitescrowlossforkshield/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHIELD-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · OrbitEscrowLossForkReach](projects/orbitescrowlossforkreach/README.md) · [Version guide](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/v0.1.0/README.md)
 
@@ -499,3 +503,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkBreakpoints v0.1.0**. Find every activation budget that changes optimal withdrawals or regret for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/84bd5346f9f63584cf327520db37306c4b254cff/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/84bd5346f9f63584cf327520db37306c4b254cff/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001/OrbitEscrowLossForkBreakpoints-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001-v0.1.0.json).
 
 - **OrbitEscrowLossForkReach v0.1.0**. Find the first budget that can breach each fixed withdrawal plan’s regret target for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/8bff979fdb6b7025e0427f79ffbfbf1e9334a3cc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8bff979fdb6b7025e0427f79ffbfbf1e9334a3cc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/OrbitEscrowLossForkReach-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001-v0.1.0.json).
+
+- **OrbitEscrowLossForkShield v0.1.0**. Find the smallest sets of groups to hold at baseline to meet each regret target for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/2c6e0d435e22b96a78a29e563964755514a73d3c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHIELD-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/2c6e0d435e22b96a78a29e563964755514a73d3c/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHIELD-001/OrbitEscrowLossForkShield-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKSHIELD-001-v0.1.0.json).
