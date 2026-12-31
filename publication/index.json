@@ -11982,6 +11982,22 @@
       "sha256": "e5c4d72846155c0838fa7af32be478384ce5b3b52cc53604cfe68a68d3847ba7",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/84bd5346f9f63584cf327520db37306c4b254cff/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKBREAKPOINTS-001/OrbitEscrowLossForkBreakpoints-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001",
+      "version": "0.1.0",
+      "name": "OrbitEscrowLossForkReach",
+      "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/OrbitEscrowLossForkReach-v0.1.0.zip",
+      "project_page": "projects/orbitescrowlossforkreach/README.md",
+      "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/v0.1.0/README.md",
+      "evidence": "Find the first budget that can breach each fixed withdrawal plan’s regret target for ATHOS reserve completion rounds.",
+      "tests": 4,
+      "artifact_commit": "8bff979fdb6b7025e0427f79ffbfbf1e9334a3cc",
+      "sha256": "5fdf9e7cc198e073aecd987fa9aabb7797bb4d3cfb37d401f098e27371d651bb",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/8bff979fdb6b7025e0427f79ffbfbf1e9334a3cc/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKREACH-001/OrbitEscrowLossForkReach-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
