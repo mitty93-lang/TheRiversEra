@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "project_id": "RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001",
+  "version": "0.1.0",
+  "name": "OrbitEscrowLossForkRates",
+  "source": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001/v0.1.0",
+  "archive": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001/OrbitEscrowLossForkRates-v0.1.0.zip",
+  "project_page": "projects/orbitescrowlossforkrates/README.md",
+  "version_page": "releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001/v0.1.0/README.md",
+  "evidence": "Compare service setup and unit charges against effort for capacity expansion for ATHOS reserve completion rounds.",
+  "tests": 4,
+  "artifact_commit": "af919173cdd7d8100935b32070fb1584911a0bbf",
+  "sha256": "c94da6914eed46bf0a4b25843990679f5eb8071d58f54c60d0c7ca6271d98373",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/af919173cdd7d8100935b32070fb1584911a0bbf/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001/OrbitEscrowLossForkRates-v0.1.0.zip",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "archive_bytes": 1050311
+}
