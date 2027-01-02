@@ -12190,6 +12190,22 @@
       "sha256": "324ff9d65bc06e610a42f5efa1dbe095a02146afc3371c9c106434e5821a7523",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b55f7b12390a1c360915a55896d0714390f0f01/releases/RE-ATHOS-RECALLSLOTS-001/RecallSlots-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-RECALLFIFO-001",
+      "version": "0.1.0",
+      "name": "RecallFIFO",
+      "source": "releases/RE-ATHOS-RECALLFIFO-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-RECALLFIFO-001/RecallFIFO-v0.1.0.zip",
+      "project_page": "projects/recallfifo/README.md",
+      "version_page": "releases/RE-ATHOS-RECALLFIFO-001/v0.1.0/README.md",
+      "evidence": "Compute minimum observation lifetime for exact ATHOS classification with a first-in, first-out recall queue.",
+      "tests": 4,
+      "artifact_commit": "4cfcbcebbf5760fb86ca9d903be4d4109f5dbb50",
+      "sha256": "115e8cb5de5a543130b000e51c49e46a328d9e47af4397cc24ca0fc5ebf30251",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4cfcbcebbf5760fb86ca9d903be4d4109f5dbb50/releases/RE-ATHOS-RECALLFIFO-001/RecallFIFO-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }

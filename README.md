@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [RecallSlots v0.1.0](releases/RE-ATHOS-RECALLSLOTS-001/v0.1.0/README.md) Compute the shortest feasible observation lifetime under a fixed number of ATHOS storage slots. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b55f7b12390a1c360915a55896d0714390f0f01/releases/RE-ATHOS-RECALLSLOTS-001/RecallSlots-v0.1.0.zip).
+**Latest release:** [RecallFIFO v0.1.0](releases/RE-ATHOS-RECALLFIFO-001/v0.1.0/README.md) Compute minimum observation lifetime for exact ATHOS classification with a first-in, first-out recall queue. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4cfcbcebbf5760fb86ca9d903be4d4109f5dbb50/releases/RE-ATHOS-RECALLFIFO-001/RecallFIFO-v0.1.0.zip).
+
+**Previous release:** [RecallSlots v0.1.0](releases/RE-ATHOS-RECALLSLOTS-001/v0.1.0/README.md) Compute the shortest feasible observation lifetime under a fixed number of ATHOS storage slots. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b55f7b12390a1c360915a55896d0714390f0f01/releases/RE-ATHOS-RECALLSLOTS-001/RecallSlots-v0.1.0.zip).
 
 **Previous release:** [RecallAge v0.1.0](releases/RE-ATHOS-RECALLAGE-001/v0.1.0/README.md) Compute the minimum storage lifetime for exact ATHOS classification with delayed binary observations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29ecbd18ea528052115c2d67007ca7ac0fdb7eda/releases/RE-ATHOS-RECALLAGE-001/RecallAge-v0.1.0.zip).
 
@@ -213,6 +215,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · RecallFIFO](projects/recallfifo/README.md) · [Version guide](releases/RE-ATHOS-RECALLFIFO-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · RecallSlots](projects/recallslots/README.md) · [Version guide](releases/RE-ATHOS-RECALLSLOTS-001/v0.1.0/README.md)
 
@@ -571,3 +575,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **RecallAge v0.1.0**. Compute the minimum storage lifetime for exact ATHOS classification with delayed binary observations. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/29ecbd18ea528052115c2d67007ca7ac0fdb7eda/releases/RE-ATHOS-RECALLAGE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29ecbd18ea528052115c2d67007ca7ac0fdb7eda/releases/RE-ATHOS-RECALLAGE-001/RecallAge-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-RECALLAGE-001-v0.1.0.json).
 
 - **RecallSlots v0.1.0**. Compute the shortest feasible observation lifetime under a fixed number of ATHOS storage slots. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/4b55f7b12390a1c360915a55896d0714390f0f01/releases/RE-ATHOS-RECALLSLOTS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b55f7b12390a1c360915a55896d0714390f0f01/releases/RE-ATHOS-RECALLSLOTS-001/RecallSlots-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-RECALLSLOTS-001-v0.1.0.json).
+
+- **RecallFIFO v0.1.0**. Compute minimum observation lifetime for exact ATHOS classification with a first-in, first-out recall queue. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/4cfcbcebbf5760fb86ca9d903be4d4109f5dbb50/releases/RE-ATHOS-RECALLFIFO-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4cfcbcebbf5760fb86ca9d903be4d4109f5dbb50/releases/RE-ATHOS-RECALLFIFO-001/RecallFIFO-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-RECALLFIFO-001-v0.1.0.json).
