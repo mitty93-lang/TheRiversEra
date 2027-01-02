@@ -8,7 +8,9 @@ The Rivers Era is Synthicsoft Labs’ public engineering programme for ambitious
 
 ## Latest releases
 
-**Latest release:** [RecallAge v0.1.0](releases/RE-ATHOS-RECALLAGE-001/v0.1.0/README.md) Compute the minimum storage lifetime for exact ATHOS classification with delayed binary observations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29ecbd18ea528052115c2d67007ca7ac0fdb7eda/releases/RE-ATHOS-RECALLAGE-001/RecallAge-v0.1.0.zip).
+**Latest release:** [RecallSlots v0.1.0](releases/RE-ATHOS-RECALLSLOTS-001/v0.1.0/README.md) Compute the shortest feasible observation lifetime under a fixed number of ATHOS storage slots. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b55f7b12390a1c360915a55896d0714390f0f01/releases/RE-ATHOS-RECALLSLOTS-001/RecallSlots-v0.1.0.zip).
+
+**Previous release:** [RecallAge v0.1.0](releases/RE-ATHOS-RECALLAGE-001/v0.1.0/README.md) Compute the minimum storage lifetime for exact ATHOS classification with delayed binary observations. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29ecbd18ea528052115c2d67007ca7ac0fdb7eda/releases/RE-ATHOS-RECALLAGE-001/RecallAge-v0.1.0.zip).
 
 **Previous release:** [OrbitEscrowLossForkRates v0.1.0](releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001/v0.1.0/README.md) Compare service setup and unit charges against effort for capacity expansion for ATHOS reserve completion rounds. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/af919173cdd7d8100935b32070fb1584911a0bbf/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001/OrbitEscrowLossForkRates-v0.1.0.zip).
 
@@ -211,6 +213,8 @@ SynthicFold is our company-controlled geometric folding research programme, with
 [Research overview, public use cases and access instructions](projects/synthicfold-access/README.md) · [StackWeft integration directory](https://github.com/mitty93-lang/StackWeft/tree/main/projects/synthicfold-access)
 
 ## Project directory
+
+- [ATHOS supporting tool · RecallSlots](projects/recallslots/README.md) · [Version guide](releases/RE-ATHOS-RECALLSLOTS-001/v0.1.0/README.md)
 
 - [ATHOS supporting tool · RecallAge](projects/recallage/README.md) · [Version guide](releases/RE-ATHOS-RECALLAGE-001/v0.1.0/README.md)
 
@@ -565,3 +569,5 @@ Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. [Company website](https
 - **OrbitEscrowLossForkRates v0.1.0**. Compare service setup and unit charges against effort for capacity expansion for ATHOS reserve completion rounds. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/af919173cdd7d8100935b32070fb1584911a0bbf/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/af919173cdd7d8100935b32070fb1584911a0bbf/releases/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001/OrbitEscrowLossForkRates-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-ORBIT-ESCROW-LOSSFORKRATES-001-v0.1.0.json).
 
 - **RecallAge v0.1.0**. Compute the minimum storage lifetime for exact ATHOS classification with delayed binary observations. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/29ecbd18ea528052115c2d67007ca7ac0fdb7eda/releases/RE-ATHOS-RECALLAGE-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29ecbd18ea528052115c2d67007ca7ac0fdb7eda/releases/RE-ATHOS-RECALLAGE-001/RecallAge-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-RECALLAGE-001-v0.1.0.json).
+
+- **RecallSlots v0.1.0**. Compute the shortest feasible observation lifetime under a fixed number of ATHOS storage slots. [Source](https://github.com/mitty93-lang/TheRiversEra/tree/4b55f7b12390a1c360915a55896d0714390f0f01/releases/RE-ATHOS-RECALLSLOTS-001/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b55f7b12390a1c360915a55896d0714390f0f01/releases/RE-ATHOS-RECALLSLOTS-001/RecallSlots-v0.1.0.zip) · [Receipt](publication/RE-ATHOS-RECALLSLOTS-001-v0.1.0.json).

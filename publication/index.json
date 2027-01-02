@@ -12174,6 +12174,22 @@
       "sha256": "2de5bdd19adf79fea0087221fb4fb61058b8a93b92a084146064783bdaa17069",
       "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/29ecbd18ea528052115c2d67007ca7ac0fdb7eda/releases/RE-ATHOS-RECALLAGE-001/RecallAge-v0.1.0.zip",
       "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "project_id": "RE-ATHOS-RECALLSLOTS-001",
+      "version": "0.1.0",
+      "name": "RecallSlots",
+      "source": "releases/RE-ATHOS-RECALLSLOTS-001/v0.1.0",
+      "archive": "releases/RE-ATHOS-RECALLSLOTS-001/RecallSlots-v0.1.0.zip",
+      "project_page": "projects/recallslots/README.md",
+      "version_page": "releases/RE-ATHOS-RECALLSLOTS-001/v0.1.0/README.md",
+      "evidence": "Compute the shortest feasible observation lifetime under a fixed number of ATHOS storage slots.",
+      "tests": 4,
+      "artifact_commit": "4b55f7b12390a1c360915a55896d0714390f0f01",
+      "sha256": "324ff9d65bc06e610a42f5efa1dbe095a02146afc3371c9c106434e5821a7523",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/TheRiversEra/4b55f7b12390a1c360915a55896d0714390f0f01/releases/RE-ATHOS-RECALLSLOTS-001/RecallSlots-v0.1.0.zip",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
     }
   ]
 }
